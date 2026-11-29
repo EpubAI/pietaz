@@ -1,3 +1,4 @@
+import { toiVoKhaXa } from './novels/toiVoKhaXa';
 import { hoSoDieuTraSuKienSieuNhien } from './novels/hoSoDieuTraSuKienSieuNhien';
 import { thamHaiDuTan } from './novels/thamHaiDuTan';
 import { hoangHonPhanGioi } from './novels/hoangHonPhanGioi';
@@ -113,6 +114,7 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  toiVoKhaXa,                      // Trinh thám hình sự & Tâm lý tội phạm: Tội Vô Khả Xá - Hình Hài
   hoSoDieuTraSuKienSieuNhien,      // Huyền bí & Trinh thám SCP: Hồ Sơ Điều Tra Sự Kiện Siêu Nhiên - Tinh Vận Lạc Yên Vũ
   thamHaiDuTan,                    // Cthulhu kỳ ảo & Hàng hải: Thâm Hải Dư Tẫn - Viễn Đồng
   hoangHonPhanGioi,                // Tiên hiệp quỷ dị & Huyền bí dân gian: Hoàng Hôn Phân Giới - Hắc Sơn Lão Quỷ

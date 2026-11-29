@@ -24,6 +24,14 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
+  "toi-vo-kha-xa": {
+    price: 300000,
+    priceDisplay: "300.000 đ",
+    rawWordCount: 5437703,
+    rawWordCountFormatted: "543.8 vạn ký tự tiếng Việt (497 chương)",
+    rawUnit: "ký tự",
+    priceTier: "Tier 5 (> 3M chữ)",
+  },
   "ho-so-dieu-tra-su-kien-sieu-nhien": {
     price: 300000,
     priceDisplay: "300.000 đ",
