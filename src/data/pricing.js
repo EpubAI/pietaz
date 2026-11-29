@@ -24,7 +24,15 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
-  "toi-vo-kha-xa": {
+      "tuyen-tap-kindaichi-kosuke": {
+      price: 500000,
+      priceDisplay: "500.000 đ",
+      rawWordCount: 12227186,
+      rawWordCountFormatted: "1.222,7 vạn ký tự tiếng Việt (Trọn bộ 25 tập · 404 chương)",
+      rawUnit: "ký tự",
+      priceTier: "Tier Siêu Tuyển Tập (> 10M ký tự)",
+    },
+"toi-vo-kha-xa": {
     price: 300000,
     priceDisplay: "300.000 đ",
     rawWordCount: 5437703,

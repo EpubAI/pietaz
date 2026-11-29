@@ -1,3 +1,4 @@
+import { tuyenTapKindaichiKosuke } from './novels/tuyenTapKindaichiKosuke';
 import { toiVoKhaXa } from './novels/toiVoKhaXa';
 import { hoSoDieuTraSuKienSieuNhien } from './novels/hoSoDieuTraSuKienSieuNhien';
 import { thamHaiDuTan } from './novels/thamHaiDuTan';
