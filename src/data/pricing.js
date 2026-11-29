@@ -24,7 +24,15 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
-              "hong-nam-luc-nu": {
+                  "ke-cho-ban-nghe-mot-cau-chuyen-dung-khoc-nhe": {
+      price: 160000,
+      priceDisplay: "160.000 đ",
+      rawWordCount: 1793671,
+      rawWordCountFormatted: "179.3 vạn ký tự tiếng Việt (Trọn bộ 10 tập Thượng · 174 chương)",
+      rawUnit: "ký tự",
+      priceTier: "Tier 3 (1M - 2M chữ)",
+    },
+"hong-nam-luc-nu": {
       price: 500000,
       priceDisplay: "500.000 đ",
       rawWordCount: 10558329,
