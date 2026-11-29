@@ -1,3 +1,4 @@
+import { hongNamLucNu } from './novels/hongNamLucNu';
 import { taLaPhongDoDaiDe } from './novels/taLaPhongDoDaiDe';
 import { tuyenTapKindaichiKosuke } from './novels/tuyenTapKindaichiKosuke';
 import { toiVoKhaXa } from './novels/toiVoKhaXa';
@@ -116,6 +117,7 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  hongNamLucNu,                    // Hiện thực xã hội & Hình sự thương trường (1.055 vạn ký tự): Hồng Nam Lục Nữ - Thường Thư Hân
   taLaPhongDoDaiDe,                // Linh dị quy tắc quái đàm & Vô địch lưu hài hước: Ta Là Phong Đô Đại Đế - Hội Thuyết Thoại Đích Nhiệt Cẩu
   tuyenTapKindaichiKosuke,         // Đại tuyển tập trinh thám Honkaku kinh điển (25 tập, 1.222 vạn ký tự) - Yokomizo Seishi
   toiVoKhaXa,                      // Trinh thám hình sự & Tâm lý tội phạm: Tội Vô Khả Xá - Hình Hài

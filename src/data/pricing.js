@@ -24,7 +24,15 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
-          "ta-la-phong-do-dai-de": {
+              "hong-nam-luc-nu": {
+      price: 500000,
+      priceDisplay: "500.000 đ",
+      rawWordCount: 10558329,
+      rawWordCountFormatted: "1.055,8 vạn ký tự tiếng Việt (453 chương)",
+      rawUnit: "ký tự",
+      priceTier: "Tier Siêu Tuyển Tập (> 10M ký tự)",
+    },
+"ta-la-phong-do-dai-de": {
       price: 190000,
       priceDisplay: "190.000 đ",
       rawWordCount: 2727138,
