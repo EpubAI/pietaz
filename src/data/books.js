@@ -1,3 +1,4 @@
+import { taLaPhongDoDaiDe } from './novels/taLaPhongDoDaiDe';
 import { tuyenTapKindaichiKosuke } from './novels/tuyenTapKindaichiKosuke';
 import { toiVoKhaXa } from './novels/toiVoKhaXa';
 import { hoSoDieuTraSuKienSieuNhien } from './novels/hoSoDieuTraSuKienSieuNhien';
@@ -115,6 +116,7 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  taLaPhongDoDaiDe,                // Linh dị quy tắc quái đàm & Vô địch lưu hài hước: Ta Là Phong Đô Đại Đế - Hội Thuyết Thoại Đích Nhiệt Cẩu
   tuyenTapKindaichiKosuke,         // Đại tuyển tập trinh thám Honkaku kinh điển (25 tập, 1.222 vạn ký tự) - Yokomizo Seishi
   toiVoKhaXa,                      // Trinh thám hình sự & Tâm lý tội phạm: Tội Vô Khả Xá - Hình Hài
   hoSoDieuTraSuKienSieuNhien,      // Huyền bí & Trinh thám SCP: Hồ Sơ Điều Tra Sự Kiện Siêu Nhiên - Tinh Vận Lạc Yên Vũ

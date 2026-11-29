@@ -24,7 +24,15 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
-      "tuyen-tap-kindaichi-kosuke": {
+          "ta-la-phong-do-dai-de": {
+      price: 190000,
+      priceDisplay: "190.000 đ",
+      rawWordCount: 2727138,
+      rawWordCountFormatted: "272.7 vạn ký tự tiếng Việt (357 chương)",
+      rawUnit: "ký tự",
+      priceTier: "Tier 4 (2M - 3M chữ)",
+    },
+"tuyen-tap-kindaichi-kosuke": {
       price: 500000,
       priceDisplay: "500.000 đ",
       rawWordCount: 12227186,
