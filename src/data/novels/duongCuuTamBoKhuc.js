@@ -9,7 +9,7 @@ export const duongCuuTamBoKhuc = {
   "category": "tan-van",
   "wordCount": "33.0 vạn chữ (329,810 chữ)",
   "totalChapters": "87 chương (33.0 vạn chữ (329,810 chữ))",
-  "cover": "./covers/duong-cuu-tam-bo-khuc.jpg",
+  "cover": "/covers/duong-cuu-tam-bo-khuc.jpg",
   "awards": "Đoạt Giải thưởng Văn học Lỗ Tấn & Giải thưởng Văn học Nhân dân, di sản tản văn du mục kinh điển",
   "description": "Trọn bộ ba tản văn phi hư cấu kinh điển (Mục trường mùa xuân, Mục trường mùa hè vùng núi trước, Mục trường mùa hè trên núi sâu) theo chân gia đình du mục Kazakh thiên di qua những đại ngàn và thảo nguyên Altay hùng vĩ, trong trẻo và lắng đọng sâu xa.",
   "extendedReview": `Tác phẩm: Đường Cừu — Tam Bộ Khúc (羊道三部曲)
