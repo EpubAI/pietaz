@@ -24,6 +24,14 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
+  "ben-bo-phai-song-ngach-nhi-co-nap": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 133145,
+    rawWordCountFormatted: "13.3 vạn chữ (133.145 từ · 33 chương)",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
   "thanh-hoan-tam-quyen": {
     price: 70000,
     priceDisplay: "70.000 đ",
