@@ -24,6 +24,14 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
+  "thanh-hoan-tam-quyen": {
+    price: 70000,
+    priceDisplay: "70.000 đ",
+    rawWordCount: 209869,
+    rawWordCountFormatted: "21.0 vạn chữ (209.869 từ · 132 chương)",
+    rawUnit: "từ",
+    priceTier: "Tier 1B (150k – 300k chữ)",
+  },
                   "ke-cho-ban-nghe-mot-cau-chuyen-dung-khoc-nhe": {
       price: 160000,
       priceDisplay: "160.000 đ",

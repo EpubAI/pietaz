@@ -1,3 +1,4 @@
+import { thanhHoanTamQuyen } from './novels/thanhHoanTamQuyen';
 import { keChoBanNgheMotCauChuyenDungKhocNhe } from './novels/keChoBanNgheMotCauChuyenDungKhocNhe';
 import { hongNamLucNu } from './novels/hongNamLucNu';
 import { taLaPhongDoDaiDe } from './novels/taLaPhongDoDaiDe';
@@ -118,6 +119,7 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  thanhHoanTamQuyen,               // Tản văn thiền vị & Mỹ học nhân sinh (132 chương, 21.0 vạn chữ): Thanh Hoan Tam Quyển - Lâm Thanh Huyền
   keChoBanNgheMotCauChuyenDungKhocNhe, // Tản văn & Truyện ngắn đô thị hiện thực (10 cuốn, 179.3 vạn ký tự): Kể Cho Bạn Nghe Một Câu Chuyện, Đừng Khóc Nhé! - Douban Reading
   hongNamLucNu,                    // Hiện thực xã hội & Hình sự thương trường (1.055 vạn ký tự): Hồng Nam Lục Nữ - Thường Thư Hân
   taLaPhongDoDaiDe,                // Linh dị quy tắc quái đàm & Vô địch lưu hài hước: Ta Là Phong Đô Đại Đế - Hội Thuyết Thoại Đích Nhiệt Cẩu
