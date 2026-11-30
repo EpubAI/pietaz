@@ -24,6 +24,38 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
+  "duyen-the-gian-moi-tuong-ngo-deu-la-cuu-biet-trung-phung": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 90094,
+    rawWordCountFormatted: "9.0 vạn chữ (90.094 từ · 48 chương)",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
+  "chuyen-dua-man-dang": {
+    price: 70000,
+    priceDisplay: "70.000 đ",
+    rawWordCount: 204979,
+    rawWordCountFormatted: "20.5 vạn chữ (204.979 từ · 56 chương)",
+    rawUnit: "từ",
+    priceTier: "Tier 1B (150k – 300k chữ)",
+  },
+  "nam-hoa-kinh-trang-tu": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 100205,
+    rawWordCountFormatted: "10.0 vạn chữ (100.205 từ · 34 chương)",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
+  "nhan-gian-thao-moc": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 106459,
+    rawWordCountFormatted: "10.6 vạn chữ (106.459 từ · 9 chương)",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
   "ben-bo-phai-song-ngach-nhi-co-nap": {
     price: 50000,
     priceDisplay: "50.000 đ",

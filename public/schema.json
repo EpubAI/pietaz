@@ -7,11 +7,75 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 119,
+    "numberOfItems": 123,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Duyên — Thế gian mọi tương ngộ đều là cửu biệt trùng phùng",
+          "alternateName": "世间所有相遇都是久别重逢 (All Encounters in Life Are Reunions After Long Separations)",
+          "author": {
+            "@type": "Person",
+            "name": "Bạch Lạc Mai"
+          },
+          "inLanguage": "vi",
+          "description": "Tuyệt tác tản văn thiền vị diễm lệ của Bạch Lạc Mai: Mọi cuộc gặp gỡ trên đời dẫu thoáng qua hay gắn bó đều là duyên ước từ vô lượng kiếp trước hội ngộ sau ngàn năm xa cách.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "name": "Chuyện Đùa Mặn Đắng",
+          "alternateName": "一日三秋 (One Day, Three Autumns / Yi Ri San Qiu)",
+          "author": {
+            "@type": "Person",
+            "name": "Lưu Chấn Vân"
+          },
+          "inLanguage": "vi",
+          "description": "Tiểu thuyết hiện thực trào phúng đỉnh cao của Lưu Chấn Vân: Viết trọn nỗi hài hước và sự cô đơn thế gian — nhiều chuyện đùa trên đời, định sẵn phải vừa rơi lệ vừa đùa cho trót.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Book",
+          "name": "Nam Hoa Kinh (Trang Tử)",
+          "alternateName": "南华真经 / 庄子 (Zhuangzi / Nan Hua Zhen Jing)",
+          "author": {
+            "@type": "Person",
+            "name": "Trang Tử (Trang Chu)"
+          },
+          "inLanguage": "vi",
+          "description": "Kiệt tác triết học và văn học đồ sộ của Trang Tử: Đỉnh cao tư tưởng Tiêu dao, giải phóng tinh thần tối thượng và tuệ giác tề vật vô biên giữa đất trời.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Book",
+          "name": "Nhân Gian Thảo Mộc",
+          "alternateName": "人间草木 (Plants and Trees in the Mortal World / Ren Jian Cao Mu)",
+          "author": {
+            "@type": "Person",
+            "name": "Uông Tăng Kỳ"
+          },
+          "inLanguage": "vi",
+          "description": "Tuyệt tác tản văn kinh điển của Uông Tăng Kỳ: Khúc hoan ca trong trẻo và thanh nhã dành cho muôn loài cỏ cây, ẩm thực bốn mùa và tình người ấm áp giữa nhân gian.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
         "item": {
           "@type": "Book",
           "name": "Bên Bờ Phải Sông Ngạch Nhĩ Cổ Nạp",
@@ -27,7 +91,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 6,
         "item": {
           "@type": "Book",
           "name": "Thanh Hoan Tam Quyển",
@@ -43,7 +107,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 7,
         "item": {
           "@type": "Book",
           "name": "Kể Cho Bạn Nghe Một Câu Chuyện, Đừng Khóc Nhé! (Tập Thượng)",
@@ -59,7 +123,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 8,
         "item": {
           "@type": "Book",
           "name": "Hồng Nam Lục Nữ",
@@ -75,7 +139,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 9,
         "item": {
           "@type": "Book",
           "name": "Ta Là Phong Đô Đại Đế, Ngươi Kéo Ta Chơi Quy Tắc Quái Đàm?",
@@ -91,7 +155,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 10,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập Trinh thám Kindaichi Kosuke (Trọn bộ 25 tập)",
@@ -107,7 +171,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 11,
         "item": {
           "@type": "Book",
           "name": "Tội Vô Khả Xá",
@@ -123,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "Hồ Sơ Điều Tra Sự Kiện Siêu Nhiên",
@@ -139,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "Thâm Hải Dư Tẫn (Tro Tàn Biển Sâu)",
@@ -155,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "Hoàng Hôn Phân Giới",
@@ -171,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Quỷ Vị Nhân Gian 2",
@@ -187,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "AI-First Leader",
@@ -203,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "Lão Tử và Khổng Tử gặp Heisenberg",
@@ -219,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "Mật Mã Luận Ngữ",
@@ -235,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Đại Đường Bất Lương Nhân",
@@ -251,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Cuống Rốn",
@@ -267,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Hiến Tế Hư Vô",
@@ -283,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Trường Thi Khoa Cử Có Kẻ Sát Nhân",
@@ -299,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Mật Thất Pharaoh",
@@ -315,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "The Thirst (Cơn Khát)",
@@ -331,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Knife (Lưỡi Dao)",
@@ -347,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Police (Cảnh Sát)",
@@ -363,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Phantom (Bóng Ma)",
@@ -379,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "The Leopard (Báo Hoa Mai)",
@@ -395,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Phật Khôi Cuối Cùng",
@@ -411,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Thiên Hạ Không Có Bí Kíp Vô Địch Bốn Đồng Rưỡi Một Cuốn",
@@ -427,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 27,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Tuyết Mù",
@@ -443,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Những Điều Quan Trọng Khi Làm Cha Mẹ",
@@ -459,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Đông Bắc Vãng Sự: Hắc Đạo Phong Vân Hai Mươi Năm",
@@ -475,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 30,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Ta Chính Là Yêu Quái",
@@ -491,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 31,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Ban Liệp (Linh Cẩu Đốm)",
@@ -502,70 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Kiệt tác trinh thám xã hội đen tối (Social Noir) và tâm lý gia đình nghẹt thở của Lục Xuân Ngô — tác giả của hiện tượng \\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 32,
-        "item": {
-          "@type": "Book",
-          "name": "Phương Pháp Tư Duy Hệ Thống",
-          "alternateName": "Methods for Systems Thinking: 65+ Practical Approaches",
-          "author": {
-            "@type": "Person",
-            "name": "Christian Baron"
-          },
-          "inLanguage": "vi",
-          "description": "Kiệt tác chuyên khảo thực hành về Tư duy Hệ thống (Systems Thinking) mang tầm vóc quốc tế của Christian Baron. Cuốn sách phá vỡ rào cản lý thuyết hàn lâm trừu tượng, trao vào tay các nhà lãnh đạo, chuyên gia điều phối và người quản trị một hộp công cụ thực chiến đỉnh cao để làm chủ tính phức tạp trong thế kỷ 21.\\n\\nTrung tâm của cuốn sách là Khung kiến trúc Ma trận 5M (Motivate - Meet - Map - Make - Manage): một bản đồ điều hướng hoàn hảo kết nối hơn 65 phương pháp tiếp cận thực tiễn theo chuẩn mực mô-đun 3 trang trực quan (Bản chất, Sơ đồ minh họa và Các bước điều phối hành động).\\n\\nTừ giải quyết xung đột đa phương, lập bản đồ vòng lặp phản hồi, đến thiết kế điểm đòn bẩy can thiệp và xây dựng tổ chức thích ứng, tác phẩm mở ra tầm nhìn toàn diện, giúp bạn tái cấu trúc thế giới quan và chuyển hóa thách thức phức tạp thành cơ hội phát triển bền vững.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 33,
-        "item": {
-          "@type": "Book",
-          "name": "Đôi Mắt Vực Thẳm (Mùa 2) 2: Lãnh Huyết Phí Đằng",
-          "alternateName": "凝渊之眸（第二季）2-冷血沸腾",
-          "author": {
-            "@type": "Person",
-            "name": "Trần Mãnh"
-          },
-          "inLanguage": "vi",
-          "description": "Khúc cao trào xuất sắc của Mùa 2 series trinh thám hình sự hiện thực \\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 34,
-        "item": {
-          "@type": "Book",
-          "name": "Đôi Mắt Vực Thẳm (Mùa 2) 1: Dã Thú Chi Hà",
-          "alternateName": "凝渊之眸（第二季）1-野兽之河",
-          "author": {
-            "@type": "Person",
-            "name": "Trần Mãnh"
-          },
-          "inLanguage": "vi",
-          "description": "Sự trở lại ngoạn mục của series trinh thám hình sự hiện thực đỉnh cao \\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Đôi Mắt Vực Thẳm 3: Tội Dư Tẫn",
-          "alternateName": "凝渊之眸 3：罪余烬",
-          "author": {
-            "@type": "Person",
-            "name": "Trần Mãnh"
-          },
-          "inLanguage": "vi",
-          "description": "Phần 3 khép lại trọn vẹn bộ ba tác phẩm đỉnh cao \\",
           "url": "https://piepub.net"
         }
       }

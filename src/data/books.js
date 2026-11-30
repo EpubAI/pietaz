@@ -1,3 +1,7 @@
+import { duyenTheGianMoiTuongNgoDeuLaCuuBietTrungPhung } from './novels/duyenTheGianMoiTuongNgoDeuLaCuuBietTrungPhung';
+import { chuyenDuaManDang } from './novels/chuyenDuaManDang';
+import { namHoaKinhTrangTu } from './novels/namHoaChanKinhTrangTu';
+import { nhanGianThaoMoc } from './novels/nhanGianThaoMoc';
 import { benBoPhaiSongNgachNhiCoNap } from './novels/benBoPhaiSongNgachNhiCoNap';
 import { thanhHoanTamQuyen } from './novels/thanhHoanTamQuyen';
 import { keChoBanNgheMotCauChuyenDungKhocNhe } from './novels/keChoBanNgheMotCauChuyenDungKhocNhe';
@@ -120,6 +124,10 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  duyenTheGianMoiTuongNgoDeuLaCuuBietTrungPhung, // Tản văn thiền vị cổ phong (48 chương, 9.0 vạn chữ): Duyên - Bạch Lạc Mai
+  chuyenDuaManDang,                              // Hiện thực trào phúng (56 chương, 20.5 vạn chữ): Chuyện Đùa Mặn Đắng - Lưu Chấn Vân
+  namHoaKinhTrangTu,                             // Triết học Đạo gia & Lục tài tử thư (34 chương, 10.0 vạn chữ): Nam Hoa Kinh - Trang Tử
+  nhanGianThaoMoc,                               // Tản văn kinh điển thế kỷ 20 (9 chương, 10.6 vạn chữ): Nhân Gian Thảo Mộc - Uông Tăng Kỳ
   benBoPhaiSongNgachNhiCoNap,      // Tiểu thuyết sử thi đoạt giải Mao Thuẫn (33 chương, 13.3 vạn chữ): Bên Bờ Phải Sông Ngạch Nhĩ Cổ Nạp - Trì Tử Kiến
   thanhHoanTamQuyen,               // Tản văn thiền vị & Mỹ học nhân sinh (132 chương, 21.0 vạn chữ): Thanh Hoan Tam Quyển - Lâm Thanh Huyền
   keChoBanNgheMotCauChuyenDungKhocNhe, // Tản văn & Truyện ngắn đô thị hiện thực (10 cuốn, 179.3 vạn ký tự): Kể Cho Bạn Nghe Một Câu Chuyện, Đừng Khóc Nhé! - Douban Reading
