@@ -1,3 +1,13 @@
+import { huongViSuoiAmTamHon } from './novels/huongViSuoiAmTamHon';
+import { tiemNamHoa } from './novels/tiemNamHoa';
+import { niemMacNhanGian } from './novels/niemMacNhanGian';
+import { niemMacTichDich } from './novels/niemMacTichDich';
+import { niemMacHuynhDe } from './novels/niemMacHuynhDe';
+import { niemMacChienSi } from './novels/niemMacChienSi';
+import { niemMacTrinhTham } from './novels/niemMacTrinhTham';
+import { keSatNhanVinhVien } from './novels/keSatNhanVinhVien';
+import { oanhTacTokyo1942TranDanhPhucHanTranChauCangCuaNguoiMy } from './novels/oanhTacTokyo1942TranDanhPhucHanTranChauCangCuaNguoiMy';
+import { nhiHaoThuTruongToanTap } from './novels/nhiHaoThuTruongToanTap';
 import { duyenTheGianMoiTuongNgoDeuLaCuuBietTrungPhung } from './novels/duyenTheGianMoiTuongNgoDeuLaCuuBietTrungPhung';
 import { chuyenDuaManDang } from './novels/chuyenDuaManDang';
 import { namHoaKinhTrangTu } from './novels/namHoaChanKinhTrangTu';
@@ -124,6 +134,16 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  huongViSuoiAmTamHon,
+  tiemNamHoa,
+  niemMacNhanGian,
+  niemMacTichDich,
+  niemMacHuynhDe,
+  niemMacChienSi,
+  niemMacTrinhTham,
+  keSatNhanVinhVien,
+  oanhTacTokyo1942TranDanhPhucHanTranChauCangCuaNguoiMy,
+  nhiHaoThuTruongToanTap,
   duyenTheGianMoiTuongNgoDeuLaCuuBietTrungPhung, // Tản văn thiền vị cổ phong (48 chương, 9.0 vạn chữ): Duyên - Bạch Lạc Mai
   chuyenDuaManDang,                              // Hiện thực trào phúng (56 chương, 20.5 vạn chữ): Chuyện Đùa Mặn Đắng - Lưu Chấn Vân
   namHoaKinhTrangTu,                             // Triết học Đạo gia & Lục tài tử thư (34 chương, 10.0 vạn chữ): Nam Hoa Kinh - Trang Tử

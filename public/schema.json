@@ -7,11 +7,171 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 123,
+    "numberOfItems": 133,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Hương Vị Sưởi Ấm Tâm Hồn",
+          "alternateName": "人间烟火 / 暖心食光 (Tản văn ẩm thực Phượng Hoàng Giang Tô)",
+          "author": {
+            "@type": "Person",
+            "name": "Trương Giai Vĩ và nhiều tác giả"
+          },
+          "inLanguage": "vi",
+          "description": "Tuyển tập 31 thiên tản văn ẩm thực và hồi ức quê hương ấm áp của Trương Giai Vĩ cùng nhiều tác giả, đánh thức ký ức qua khói bếp, hương vị món ăn gia đình và tình người dung dị.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "name": "Tiệm Nam Hóa",
+          "alternateName": "南货店 (Nanhuodian)",
+          "author": {
+            "@type": "Person",
+            "name": "Trương Kỵ"
+          },
+          "inLanguage": "vi",
+          "description": "Qua không gian một tiệm nam hóa vùng quê từ thập niên 70 đến 90, tiểu thuyết tái hiện số phận thăng trầm của những con người nhỏ bé giữa cơn lốc biến động thời đại.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Book",
+          "name": "Niêm Mạc Nhân Gian",
+          "alternateName": "粘膜人間 (Nenmaku Ningen - Tập 1)",
+          "author": {
+            "@type": "Person",
+            "name": "Amemura Ko"
+          },
+          "inLanguage": "vi",
+          "description": "Tác phẩm đầu tay đoạt Giải Tiểu thuyết Kinh dị Nhật Bản mở ra thế giới quan tàn bạo, quái đản của sê-ri Niêm Mạc — nơi dục vọng, đố kỵ và dị biến thể xác đan xen đến nghẹt thở.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Book",
+          "name": "Niêm Mạc Tích Dịch",
+          "alternateName": "粘膜蜥蜴 (Nenmaku Tokage - Tập 2)",
+          "author": {
+            "@type": "Person",
+            "name": "Amemura Ko"
+          },
+          "inLanguage": "vi",
+          "description": "Tập 2 sê-ri Niêm Mạc đoạt Giải Hiệp hội Nhà văn Trinh thám Nhật Bản: Mở rộng thế giới ngầm với chủng tộc người bò sát Helbino và những cuộc thanh trừng đẫm máu.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Book",
+          "name": "Niêm Mạc Huynh Đệ",
+          "alternateName": "粘膜兄弟 (Nenmaku Kyoudai - Tập 3)",
+          "author": {
+            "@type": "Person",
+            "name": "Amemura Ko"
+          },
+          "inLanguage": "vi",
+          "description": "Tập 3 sê-ri Niêm Mạc: Xoáy sâu vào mối quan hệ gia đình vặn vẹo, tàn nhẫn và những bí mật huyết thống kinh hoàng nơi vùng quê u tối.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "Book",
+          "name": "Niêm Mạc Chiến Sĩ",
+          "alternateName": "粘膜戦士 (Nenmaku Senshi - Tập 4)",
+          "author": {
+            "@type": "Person",
+            "name": "Amemura Ko"
+          },
+          "inLanguage": "vi",
+          "description": "Tập 4 sê-ri Niêm Mạc: Mở rộng chiến trường đẫm máu và những màn sinh tồn dị biến giữa con người và các thực thể quái dị.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "item": {
+          "@type": "Book",
+          "name": "Niêm Mạc Trinh Thám",
+          "alternateName": "粘膜探偵 (Nenmaku Tantei - Tập 5)",
+          "author": {
+            "@type": "Person",
+            "name": "Amemura Ko"
+          },
+          "inLanguage": "vi",
+          "description": "Tập 5 sê-ri Niêm Mạc: Đưa yếu tố phá án trinh thám vào không gian đẫm máu và quái đản đặc trưng của vũ trụ Niêm Mạc.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "item": {
+          "@type": "Book",
+          "name": "Kẻ Sát Nhân Vĩnh Viễn",
+          "alternateName": "永遠の殺人者 (Eien no Satsujinsha)",
+          "author": {
+            "@type": "Person",
+            "name": "Kojima Masaki"
+          },
+          "inLanguage": "vi",
+          "description": "Vụ án phi lý đến tột cùng: Thi thể trong bồn máu không đông ở Tokyo, hai bàn tay bị chặt rời xuất hiện ở Osaka khi nạn nhân còn sống — và nữ thám tử ngồi trên lưng cháu trai đi phá án.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "item": {
+          "@type": "Book",
+          "name": "Oanh Tạc Tokyo: 1942, Trận Đánh Phục Hận Trân Châu Cảng Của Người Mỹ",
+          "alternateName": "Target Tokyo: Jimmy Doolittle and the Raid That Avenged Pearl Harbor",
+          "author": {
+            "@type": "Person",
+            "name": "James M. Scott"
+          },
+          "inLanguage": "vi",
+          "description": "Hồ sơ lịch sử chấn động về chiến dịch Doolittle ngày 18/4/1942: 16 oanh tạc cơ B-25 cất cánh từ hàng không mẫu hạm USS Hornet đánh thẳng vào thủ đô Tokyo báo thù cho Trân Châu Cảng.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "item": {
+          "@type": "Book",
+          "name": "Nhị Hào Thủ Trưởng (Toàn tập)",
+          "alternateName": "二号首长 (Toàn tập)",
+          "author": {
+            "@type": "Person",
+            "name": "Hoàng Hiểu Dương"
+          },
+          "inLanguage": "vi",
+          "description": "Kiệt tác quan trường toàn tập (556 chương): Hành trình từ một phóng viên bế tắc trở thành thư ký quyền lực cho Bí thư Tỉnh ủy của Đường Tiểu Chu giữa vòng xoáy đấu đá phe cánh.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
         "item": {
           "@type": "Book",
           "name": "Duyên — Thế gian mọi tương ngộ đều là cửu biệt trùng phùng",
@@ -27,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "Chuyện Đùa Mặn Đắng",
@@ -43,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "Nam Hoa Kinh (Trang Tử)",
@@ -59,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "Nhân Gian Thảo Mộc",
@@ -75,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Bên Bờ Phải Sông Ngạch Nhĩ Cổ Nạp",
@@ -91,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "Thanh Hoan Tam Quyển",
@@ -107,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "Kể Cho Bạn Nghe Một Câu Chuyện, Đừng Khóc Nhé! (Tập Thượng)",
@@ -123,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "Hồng Nam Lục Nữ",
@@ -139,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Ta Là Phong Đô Đại Đế, Ngươi Kéo Ta Chơi Quy Tắc Quái Đàm?",
@@ -155,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập Trinh thám Kindaichi Kosuke (Trọn bộ 25 tập)",
@@ -171,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Tội Vô Khả Xá",
@@ -187,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Hồ Sơ Điều Tra Sự Kiện Siêu Nhiên",
@@ -203,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Thâm Hải Dư Tẫn (Tro Tàn Biển Sâu)",
@@ -219,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Hoàng Hôn Phân Giới",
@@ -235,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Quỷ Vị Nhân Gian 2",
@@ -251,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "AI-First Leader",
@@ -267,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Lão Tử và Khổng Tử gặp Heisenberg",
@@ -283,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Mật Mã Luận Ngữ",
@@ -299,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Đại Đường Bất Lương Nhân",
@@ -315,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Cuống Rốn",
@@ -331,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Hiến Tế Hư Vô",
@@ -347,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Trường Thi Khoa Cử Có Kẻ Sát Nhân",
@@ -363,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Mật Thất Pharaoh",
@@ -379,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "The Thirst (Cơn Khát)",
@@ -395,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Knife (Lưỡi Dao)",
@@ -406,166 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Harry Hole tỉnh dậy với hai bàn tay nhuốm máu và khoảng trống ký ức, đối mặt với bi kịch lớn nhất đời mình và cuộc săn đuổi đơn độc tìm ra kẻ sát nhân thực sự.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 26,
-        "item": {
-          "@type": "Book",
-          "name": "Police (Cảnh Sát)",
-          "alternateName": "Police (Politi)",
-          "author": {
-            "@type": "Person",
-            "name": "Jo Nesbø"
-          },
-          "inLanguage": "vi",
-          "description": "Hàng loạt sĩ quan cảnh sát Oslo bị sát hại dã man ngay tại hiện trường các vụ án cũ chưa có lời giải, buộc nhóm điều tra nhỏ bé phải âm thầm lần theo dấu vết kẻ thanh trừng.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 27,
-        "item": {
-          "@type": "Book",
-          "name": "Phantom (Bóng Ma)",
-          "alternateName": "Phantom (Gjenferd)",
-          "author": {
-            "@type": "Person",
-            "name": "Jo Nesbø"
-          },
-          "inLanguage": "vi",
-          "description": "Harry Hole trở lại Oslo không phù hiệu, không đồng đội, đơn độc điều tra vụ án giết người liên quan đến cậu bé Oleg và loại ma túy mới mang tên Violin.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 28,
-        "item": {
-          "@type": "Book",
-          "name": "The Leopard (Báo Hoa Mai)",
-          "alternateName": "The Leopard (Panserhjerte)",
-          "author": {
-            "@type": "Person",
-            "name": "Jo Nesbø"
-          },
-          "inLanguage": "vi",
-          "description": "Thanh tra Harry Hole rời bỏ chốn lưu đày ở Hồng Kông để trở về Oslo băng giá, truy lùng kẻ sát nhân hàng loạt sử dụng thứ hung khí tàn bạo chưa từng thấy: Quả táo Leopold.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 29,
-        "item": {
-          "@type": "Book",
-          "name": "Phật Khôi Cuối Cùng",
-          "alternateName": "最后的佛傀",
-          "author": {
-            "@type": "Person",
-            "name": "Liệp Y Dương"
-          },
-          "inLanguage": "vi",
-          "description": "Những pho tượng Phật khôi cổ xưa ẩn chứa bí thuật kỳ môn thất truyền và lời nguyền hàng thế kỷ, kéo nhân vật chính vào hành trình giải mã sinh tử nơi cổ mộ và miếu hoang.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 30,
-        "item": {
-          "@type": "Book",
-          "name": "Thiên Hạ Không Có Bí Kíp Vô Địch Bốn Đồng Rưỡi Một Cuốn",
-          "alternateName": "天下没有四块五一本的无敌秘籍",
-          "author": {
-            "@type": "Person",
-            "name": "Phong Hòa Nhất Thanh (风和一声)"
-          },
-          "inLanguage": "vi",
-          "description": "Không có bí kíp vô địch giá bốn đồng rưỡi ngoài sạp báo! Một câu chuyện giang hồ võ hiệp phá cách, hài hước tự trào và đầy những tình huống dở khóc dở cười.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 31,
-        "item": {
-          "@type": "Book",
-          "name": "Tuyết Mù",
-          "alternateName": "雪盲",
-          "author": {
-            "@type": "Person",
-            "name": "Lý Đại Phát (李大发)"
-          },
-          "inLanguage": "vi",
-          "description": "Giữa vùng băng tuyết trắng xóa làm lóa mắt người đi đường, những vụ án mạng tưởng chừng rời rạc dần hé lộ một mạng lưới bí mật chôn giấu nhiều năm và bi kịch tâm lý rợn người.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 32,
-        "item": {
-          "@type": "Book",
-          "name": "Những Điều Quan Trọng Khi Làm Cha Mẹ",
-          "alternateName": "为人父母重要的事",
-          "author": {
-            "@type": "Person",
-            "name": "Matsushita Konosuke (松下幸之助)"
-          },
-          "inLanguage": "vi",
-          "description": "Những chiêm nghiệm giản dị, sâu sắc và đầy tính nhân văn của \\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 33,
-        "item": {
-          "@type": "Book",
-          "name": "Đông Bắc Vãng Sự: Hắc Đạo Phong Vân Hai Mươi Năm",
-          "alternateName": "东北往事：黑道风云20年",
-          "author": {
-            "@type": "Person",
-            "name": "Khổng Nhị Cẩu (孔二狗)"
-          },
-          "inLanguage": "vi",
-          "description": "Pho sử biên niên trần trụi và tàn khốc suốt hai thập kỷ (1986–2006) về sự trỗi dậy, thanh trừng và sụp đổ của các thế lực giang hồ miền Đông Bắc Trung Quốc qua số phận nhóm Triệu Hồng Binh.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 34,
-        "item": {
-          "@type": "Book",
-          "name": "Ta Chính Là Yêu Quái",
-          "alternateName": "我就是妖怪",
-          "author": {
-            "@type": "Person",
-            "name": "Trương Tiểu Hoa (张小花)"
-          },
-          "inLanguage": "vi",
-          "description": "Mang quyền năng điều khiển thời gian tối thượng, yêu quái Hà An Ức lại chọn làm chủ nhiệm tổ dân phố tại Bắc Kinh, mở tiệm tạp hóa cùng hội bạn Tứ Yêu và giải quyết những rắc rối dở khóc dở cười giữa đời thường.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Ban Liệp (Linh Cẩu Đốm)",
-          "alternateName": "斑鬣（番外全）",
-          "author": {
-            "@type": "Person",
-            "name": "Lục Xuân Ngô"
-          },
-          "inLanguage": "vi",
-          "description": "Kiệt tác trinh thám xã hội đen tối (Social Noir) và tâm lý gia đình nghẹt thở của Lục Xuân Ngô — tác giả của hiện tượng \\",
           "url": "https://piepub.net"
         }
       }
