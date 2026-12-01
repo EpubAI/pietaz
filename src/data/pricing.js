@@ -24,6 +24,14 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
+  "moi-nguoi-trong-gia-dinh-toi-deu-tung-giet-ai-do": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 131980,
+    rawWordCountFormatted: "13.2 vạn chữ (131.980 từ · 48 chương)",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
   "huong-vi-suoi-am-tam-hon": {
     price: 50000,
     priceDisplay: "50.000 đ",

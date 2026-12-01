@@ -1,3 +1,4 @@
+import { moiNguoiTrongGiaDinhToiDeuTungGietAiDo } from './novels/moiNguoiTrongGiaDinhToiDeuTungGietAiDo';
 import { huongViSuoiAmTamHon } from './novels/huongViSuoiAmTamHon';
 import { tiemNamHoa } from './novels/tiemNamHoa';
 import { niemMacNhanGian } from './novels/niemMacNhanGian';
@@ -134,6 +135,7 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  moiNguoiTrongGiaDinhToiDeuTungGietAiDo, // Trinh thám trào phúng (48 chương, 13.2 vạn chữ): Mọi người trong gia đình tôi đều từng giết ai đó - Benjamin Stevenson
   huongViSuoiAmTamHon,
   tiemNamHoa,
   niemMacNhanGian,
