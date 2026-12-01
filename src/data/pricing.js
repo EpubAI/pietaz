@@ -24,6 +24,14 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
+  "de-tam-trong-nhan-cach": {
+    price: 130000,
+    priceDisplay: "130.000 đ",
+    rawWordCount: 810761,
+    rawWordCountFormatted: "81.1 vạn chữ (810.761 từ · 177 chương)",
+    rawUnit: "từ",
+    priceTier: "Tier 2F (800k – 900k chữ)",
+  },
   "moi-nguoi-trong-gia-dinh-toi-deu-tung-giet-ai-do": {
     price: 50000,
     priceDisplay: "50.000 đ",
