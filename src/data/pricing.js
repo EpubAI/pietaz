@@ -136,14 +136,6 @@ export const BOOK_PRICING = {
     rawUnit: "từ",
     priceTier: "Tier 2A (300k – 400k chữ)",
   },
-  "matterhorn-tieu-thuyet-ve-chien-tranh-viet-nam": {
-    price: 70000,
-    priceDisplay: "70.000 đ",
-    rawWordCount: 279895,
-    rawWordCountFormatted: "279,895 từ · 28 chương",
-    rawUnit: "từ",
-    priceTier: "Tier 1B (150k – 300k chữ)",
-  },
   "khong-chi-canh-gioi-toan-tap-vi-lai-phuc-am": {
     price: 80000,
     priceDisplay: "80.000 đ",

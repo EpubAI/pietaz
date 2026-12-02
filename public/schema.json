@@ -7,7 +7,7 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 248,
+    "numberOfItems": 247,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -238,22 +238,6 @@
         "position": 15,
         "item": {
           "@type": "Book",
-          "name": "Matterhorn: Tiểu thuyết về Chiến tranh Việt Nam",
-          "alternateName": "Matterhorn: A Novel of the Vietnam War",
-          "author": {
-            "@type": "Person",
-            "name": "Karl Marlantes"
-          },
-          "inLanguage": "vi",
-          "description": "Bức tranh trần trụi, khốc liệt về những người lính trẻ trên căn cứ hỏa lực Matterhorn giữa rừng rậm mưa gió năm 1969 — nơi kẻ thù lớn nhất đôi khi không phải đạn pháo mà là sự phi lý của chiến tranh.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 16,
-        "item": {
-          "@type": "Book",
           "name": "Không Chi Cảnh Giới: Toàn Tập + Vị Lai Phúc Âm",
           "alternateName": "空の境界 (Kara no Kyoukai - The Garden of Sinners)",
           "author": {
@@ -267,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "Mười Kiểu Người: Ai Đang Quyết Định Lựa Chọn Thiện Ác Của Chúng Ta?",
@@ -283,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "Thi Nhãn Quyện Thiên Nhai",
@@ -299,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "Nhật Ký Công Tác Đồn Công An Thần Nữ Sơn",
@@ -315,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Tiếng Động Trên Lầu",
@@ -331,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Thụ Giới: Tuyển Tập Truyện Ngắn Uông Tăng Kỳ",
@@ -347,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Toàn Tập Lịch Sử Chiến Tranh Thế Giới Thứ Hai (Bộ 38 Tập)",
@@ -363,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Long Tộc (Trọn Bộ 7 Tập)",
@@ -379,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập truyện ngắn Anton Chekhov",
@@ -395,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Yêu Em Như Yêu Sinh Mệnh",
@@ -411,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Vi Thành",
@@ -427,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 27,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Tử Linh Thư: Tuyển Tập Truyện H. P. Lovecraft",
@@ -443,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập 6 tác phẩm kinh điển của Erich Maria Remarque",
@@ -459,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Tôi và Địa Đàn",
@@ -475,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 30,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập Altay — Lý Quyên",
@@ -491,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 31,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Văn phòng Thám tử Ngô Kỵ (Trọn bộ 9 quyển)",
@@ -507,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 32,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Tiêu Dao Du",
@@ -523,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 33,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Tư Đồ Sơn Không Truyện",
@@ -539,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 34,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Quỷ Dị Khó Giết? Xin Lỗi, Tôi Mới Là Bất Tử Thật Sự",
@@ -555,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 35,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Tối Tiên Du",
@@ -566,6 +550,22 @@
           },
           "inLanguage": "vi",
           "description": "Đêm khuya trong cổ trạch có cỗ quan tài, ngoài sân có hai gốc cây hòe. Giữa hai gốc hòe kê một chiếc bàn, hướng đông ngồi một con ma già, hướng tây ngồi một thiếu niên...",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 35,
+        "item": {
+          "@type": "Book",
+          "name": "Thoát khỏi Nguyệt Lượng Đà",
+          "alternateName": "逃离月亮沱",
+          "author": {
+            "@type": "Person",
+            "name": "Nam Sơn"
+          },
+          "inLanguage": "vi",
+          "description": "Mở màn bằng chương đầu 'Mang thai bảy năm' đầy ám ảnh, cuộc đào thoát nghẹt thở khỏi vùng đất Nguyệt Lượng Đà nơi ẩn chứa những tập tục quái đản và cái bẫy chết người.",
           "url": "https://piepub.net"
         }
       }

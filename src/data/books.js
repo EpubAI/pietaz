@@ -12,7 +12,6 @@ import { huongGiangThanThamPhucNhiTuMaTu2SinhTuQuyetChien } from './novels/huong
 import { huongGiangThanThamPhucNhiTuMaTu3QuyenThoTrongLai } from './novels/huongGiangThanThamPhucNhiTuMaTu3QuyenThoTrongLai';
 import { fyodorDostoevskyConBaoTuHoi18461847CuocDoiQuaThuTuHoiKyVaPheBinh } from './novels/fyodorDostoevskyConBaoTuHoi18461847CuocDoiQuaThuTuHoiKyVaPheBinh';
 import { bachKhoaToanThuVuTruTapHopNguonTuLieuTuCacCoQuanThienVanVaHocThuatHangDauTronBo6Quyen } from './novels/bachKhoaToanThuVuTruTapHopNguonTuLieuTuCacCoQuanThienVanVaHocThuatHangDauTronBo6Quyen';
-import { matterhornTieuThuyetVeChienTranhVietNam } from './novels/matterhornTieuThuyetVeChienTranhVietNam';
 import { khongChiCanhGioiToanTapViLaiPhucAm } from './novels/khongChiCanhGioiToanTapViLaiPhucAm';
 import { muoiKieuNguoiAiDangQuyetDinhLuaChonThienAcCuaChungTa } from './novels/muoiKieuNguoiAiDangQuyetDinhLuaChonThienAcCuaChungTa';
 import { thiNhanQuyenThienNhai } from './novels/thiNhanQuyenThienNhai';
@@ -263,7 +262,6 @@ export const BOOKS = [
   huongGiangThanThamPhucNhiTuMaTu3QuyenThoTrongLai,
   fyodorDostoevskyConBaoTuHoi18461847CuocDoiQuaThuTuHoiKyVaPheBinh,
   bachKhoaToanThuVuTruTapHopNguonTuLieuTuCacCoQuanThienVanVaHocThuatHangDauTronBo6Quyen,
-  matterhornTieuThuyetVeChienTranhVietNam,
   khongChiCanhGioiToanTapViLaiPhucAm,
   muoiKieuNguoiAiDangQuyetDinhLuaChonThienAcCuaChungTa,
   thiNhanQuyenThienNhai,
