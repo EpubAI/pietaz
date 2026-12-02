@@ -14,8 +14,8 @@ export const tieuDaoDu = {
   "totalChapters": "8 chương (11.2 vạn chữ (111,802 chữ))",
   "cover": "/covers/tieu-dao-du.jpg",
   "awards": "Tác phẩm tiêu biểu của làn sóng Văn học Đông Bắc mới • Được chuyển thể điện ảnh",
-  "description": "Bức tranh hiện thực trầm buồn mà kiên cường về những công nhân mất việc nơi thành phố công nghiệp Thẩm Dương lạnh giá hậu cải cách.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBan Vũ (班宇, sinh năm 1986 tại Thẩm Dương) là đại diện kiệt xuất của làn sóng \"Phục hưng văn học Đông Bắc\" đương đại Trung Quốc (cùng Song Tuyết Đào, Trịnh Chấp), nổi tiếng với những trang viết lạnh lùng mà thấm đẫm tình người về vùng đất công nghiệp cũ kỹ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMở đầu bằng câu chuyện \"Hồ Dạ Oanh\" đầy ám ảnh và những tin nhắn ngập ngừng sau một năm rưỡi chia tay của Ngô Tiểu Nghệ, \"Tiêu Dao Du\" khắc họa số phận của những con người bình dân bị bỏ lại phía sau cơn lốc chuyển đổi kinh tế ở Thẩm Dương. Giữa tuyết trắng, những khu tập thể cũ nát và bệnh tật, họ vẫn tìm cách giữ lấy phẩm giá, tình thân và chút hài hước chua chát để bước tiếp.",
+  "description": "Bức tranh hiện thực trầm buồn mà kiên cường về những con người bình dân bị bỏ lại phía sau cơn lốc chuyển đổi kinh tế nơi thành phố công nghiệp Thẩm Dương lạnh giá.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBan Vũ (班宇, sinh năm 1986 tại Thẩm Dương) là đại diện kiệt xuất của làn sóng \"Phục hưng văn học Đông Bắc\" đương đại Trung Quốc (cùng Song Tuyết Đào, Trịnh Chấp).\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMở đầu bằng câu chuyện \"Hồ Dạ Oanh\" với những tin nhắn ngập ngừng sau một năm rưỡi chia tay của Ngô Tiểu Nghệ, \"Tiêu Dao Du\" khắc họa số phận của những công nhân mất việc nơi thành phố Thẩm Dương lạnh giá. Giữa tuyết trắng và những khu tập thể cũ nát, họ vẫn tìm cách giữ lấy phẩm giá, tình thân và chút hài hước chua chát để bước tiếp.",
   "tags": [
     "Ban Vũ",
     "Văn học Đông Bắc",

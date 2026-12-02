@@ -14,8 +14,8 @@ export const huongGiangThanThamPhucNhiTuMaTu3QuyenThoTrongLai = {
   "totalChapters": "8 chương (14.3 vạn chữ (142,747 chữ))",
   "cover": "/covers/huong-giang-than-tham-phuc-nhi-tu-ma-tu-3-quyen-tho-trong-lai.jpg",
   "awards": "Tập 3 Series Hương Giang Thần Thám",
-  "description": "Tập 3: Thế lực bóng tối trỗi dậy mạnh mẽ hơn bao giờ hết, buộc thần thám Phúc Nhĩ phải dốc toàn lực giải mã âm mưu kinh thiên.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Quyển Thổ Trọng Lai\" là tập thứ 3 trong bộ tiểu thuyết trinh thám lịch sử đặc sắc của Mạc Lý Tư, nhận được lời tựa trân trọng từ nữ văn sĩ Dương Giai Nhàn về sức sống bền bỉ của hình tượng Sherlock Holmes trong văn hóa Hồng Kông.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhi những bóng ma quá khứ tưởng đã bị chôn vùi bất ngờ quay trở lại báo thù, thành phố cảng chìm trong bầu không khí căng thẳng tột độ. Những màn suy luận sắc bén, nhịp truyện dồn dập và đậm chất điện ảnh Hồng Kông xưa tiếp tục tỏa sáng qua từng trang sách.",
+  "description": "Tập 3: Thế lực bóng tối trỗi dậy mạnh mẽ hơn bao giờ hết, buộc thần thám Phúc Nhĩ và bác sĩ Tự Ma Tư phải dốc toàn lực giải mã âm mưu kinh thiên giữa lòng Hương Cảng cổ.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nMạc Lý Tư (sinh năm 1965) — Tiến sĩ Luật Đại học Cambridge, nhà văn trinh thám lịch sử hàng đầu Hồng Kông. Tập 3 \"Quyển Thổ Trọng Lai\" nhận được lời tựa trân trọng từ nữ văn sĩ Dương Giai Nhàn về sức sống bền bỉ của hình tượng Sherlock Holmes trong văn hóa Hồng Kông.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Sherlock Holmes không chỉ là một nhân vật thám tử hư cấu, mà còn là một nguồn tài nguyên văn hóa vô tận.\" — Khi những bóng ma quá khứ tưởng đã bị chôn vùi bất ngờ quay trở lại báo thù, thành phố cảng chìm trong bầu không khí căng thẳng tột độ. Những màn suy luận sắc bén, nhịp truyện dồn dập và đậm chất điện ảnh Hồng Kông xưa tiếp tục tỏa sáng qua từng trang sách, khép lại bộ ba phá án kinh điển đầy thỏa mãn.",
   "tags": [
     "Mạc Lý Tư",
     "Trinh thám Hồng Kông",

@@ -14,8 +14,8 @@ export const taTuDiaNgucDenNamSinhTuNhanGian = {
   "totalChapters": "598 chương (109.8 vạn chữ (1,098,144 chữ))",
   "cover": "/covers/ta-tu-dia-nguc-den-nam-sinh-tu-nhan-gian.jpg",
   "awards": "Tiểu thuyết huyền bí đô thị lôi cuốn",
-  "description": "Trở về từ cõi địa ngục với quyền năng phán xét sinh tử, nhân vật chính quét sạch mọi thế lực tà ác và bất công nơi nhân gian.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nVân Hội Tiếu (云会笑) là tác giả dòng truyện huyền bí đô thị kết hợp hài hước đen tối và sảng văn linh dị.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Xin chào, đây là Trung tâm Tiếp nhận Báo án 110...\" / \"Đồng chí cảnh sát ơi, có người giết tôi!\" — Mở đầu bằng cuộc gọi báo án dở khóc dở cười, tác phẩm kể về hành trình của kẻ trở về từ cõi địa ngục với quyền năng phán xét sinh tử. Kết hợp giữa nhịp văn nhanh, tình huống hài hước bất ngờ và những màn trừng trị thế lực tà ác đầy sảng khoái.",
+  "description": "Mở đầu bằng cuộc gọi báo án 110 dở khóc dở cười: 'Đồng chí cảnh sát ơi, có người giết tôi!' — hành trình của kẻ trở về từ địa ngục nắm giữ quyền năng phán xét sinh tử nhân gian.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nVân Hội Tiếu (云会笑) là tác giả dòng truyện huyền bí đô thị kết hợp hài hước đen tối và sảng văn linh dị.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKết hợp giữa nhịp văn nhanh, tình huống hài hước bất ngờ ngay từ cuộc gọi báo án đầu tiên và những màn trừng trị thế lực tà ác đầy sảng khoái, tác phẩm mang lại trải nghiệm giải trí lôi cuốn.",
   "tags": [
     "Vân Hội Tiếu",
     "Huyền bí",

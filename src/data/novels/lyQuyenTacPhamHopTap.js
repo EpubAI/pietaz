@@ -14,7 +14,7 @@ export const lyQuyenTacPhamHopTap = {
   "totalChapters": "380 chương (98.2 vạn chữ (982,364 chữ))",
   "cover": "/covers/ly-quyen-tac-pham-hop-tap.jpg",
   "awards": "Hợp tuyển tinh hoa tản văn của Lý Quyên",
-  "description": "Toàn bộ những trang tản văn trong trẻo, giàu sức sống và thấm đẫm phong vị thảo nguyên Tân Cương của nữ nhà văn Lý Quyên.",
+  "description": "Gom trọn tinh hoa sáng tác của Lý Quyên từ 'Chín khúc tuyết' đến 'Altay của tôi' — những trang tản văn trong trẻo, dí dỏm và thấm đẫm phong vị thảo nguyên Tân Cương.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLý Quyên (李娟) là nữ nhà văn tản văn hàng đầu Trung Quốc đương đại, chủ nhân Giải thưởng Văn học Lỗ Tấn và Giải Văn học Nhân dân, người đưa vùng đất Altay và người du mục Kazakh bước vào văn chương bằng thứ ngôn ngữ tinh khôi nhất.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ những trang viết đầu tay đầy băn khoăn trong *Chín khúc tuyết* đến *Altay của tôi* và *Đông mục trường*, hợp tập này gom trọn tinh hoa sáng tác của Lý Quyên. Ngòi bút hồn nhiên, dí dỏm và tinh tế lạ thường của bà biến mọi nhọc nhằn mưu sinh giữa hoang mạc tuyết trắng thành niềm vui sống thuần khiết.",
   "tags": [
     "Lý Quyên",

@@ -14,8 +14,8 @@ export const tuDoSonKhongTruyen = {
   "totalChapters": "323 chương (74.0 vạn chữ (739,898 chữ))",
   "cover": "/covers/tu-do-son-khong-truyen.jpg",
   "awards": "Tiểu thuyết kỳ ảo giang hồ đặc sắc",
-  "description": "Hành trình phiêu lưu kỳ bí của Tư Đồ Sơn Không giữa giang hồ hiểm ác và những bí mật cổ xưa bị chôn vùi.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLý Nghệ Phàm (李艺凡) là tác giả chuyên viết dòng truyện ký sự giang hồ, kỳ nhân dị sĩ và huyền bí dân gian Trung Quốc thế kỷ XX.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Tôi sinh năm 1943, đúng năm toàn quốc giải phóng thì bắt đầu đi học trường tư thục... Cha tôi trước kia từng là phần tử bang phái, đến năm 1959 bị bắt giam rồi qua đời trong ngục.\" — Với giọng kể tự sự chân thực như một cuốn hồi ký, \"Tư Đồ Sơn Không Truyện\" mở đầu bằng số phận bấp bênh của một đứa trẻ thời loạn, rồi bước ngoặt theo học một vị đạo sĩ bí ẩn. Tác phẩm tái hiện sinh động thế giới giang hồ xưa, những kỳ nhân ẩn dật và triết lý nhân quả sâu sắc.",
+  "description": "Sinh năm 1943, cha mất trong ngục năm 1959, cậu bé thời loạn bước vào con đường theo học một vị đạo sĩ bí ẩn — mở ra thiên ký sự giang hồ đầy kỳ nhân dị sĩ.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLý Nghệ Phàm (李艺凡) là tác giả chuyên viết dòng truyện ký sự giang hồ, kỳ nhân dị sĩ và huyền bí dân gian Trung Quốc thế kỷ XX.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nVới giọng kể tự sự chân thực như một cuốn hồi ký, \"Tư Đồ Sơn Không Truyện\" mở đầu bằng số phận bấp bênh của một đứa trẻ thời loạn, rồi bước ngoặt theo học một vị đạo sĩ bí ẩn. Tác phẩm tái hiện sinh động thế giới giang hồ xưa, những kỳ nhân ẩn dật và triết lý nhân quả sâu sắc.",
   "tags": [
     "Lý Nghệ Phàm",
     "Giang hồ",

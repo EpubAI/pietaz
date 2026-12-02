@@ -14,8 +14,8 @@ export const quyDiKhoGietXinLoiToiMoiLaBatTuThatSu = {
   "totalChapters": "984 chương (164.6 vạn chữ (1,645,833 chữ))",
   "cover": "/covers/quy-di-kho-giet-xin-loi-toi-moi-la-bat-tu-that-su.jpg",
   "awards": "Tiểu thuyết linh dị vô địch lưu được yêu thích trên Qidian",
-  "description": "Trong thế giới đầy rẫy quỷ dị bất tử khiến nhân loại tuyệt vọng, nhân vật chính mới thực sự là kẻ bất tử chân chính — dùng nắm đấm dạy cho lũ quỷ thế nào là tuyệt vọng.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLục Cá Hồ Lô (六个葫芦) là cây bút nổi bật dòng đô thị cao võ kết hợp linh dị và vô hạn lưu trên Qidian.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Tuyệt đối đừng để chúng biết cậu có thể nhìn thấy!\" — Ngay từ lời cảnh báo rợn người ở Chương 1, tác phẩm đưa người đọc vào một thế giới đô thị bị quỷ dị bất tử xâm chiếm, nơi con người chỉ có thể sống trong sợ hãi và tuân thủ quy tắc. Thế nhưng nhân vật chính lại sở hữu khả năng hồi sinh vô hạn và nhìn thấu mọi quân bài tẩy của quỷ dị. Khi kẻ bất tử chân chính ra tay, mọi màn hù dọa kinh dị bỗng biến thành sân khấu sảng khoái và đầy bất ngờ.",
+  "description": "Tuyệt đối đừng để chúng biết cậu có thể nhìn thấy! Trong thế giới đầy rẫy quỷ dị bất tử, nhân vật chính sở hữu khả năng hồi sinh vô hạn và nhìn thấu mọi quân bài tẩy.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLục Cá Hồ Lô (六个葫芦) là cây bút nổi bật dòng đô thị cao võ kết hợp linh dị và vô hạn lưu trên Qidian.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nNgay từ lời cảnh báo rợn người ở Chương 1, tác phẩm đưa người đọc vào thế giới đô thị bị quỷ dị bất tử xâm chiếm, nơi con người chỉ có thể sống trong sợ hãi. Thế nhưng nhân vật chính lại sở hữu khả năng hồi sinh vô hạn và nhìn thấu mọi quy luật quỷ dị, biến những màn hù dọa kinh dị thành sân khấu sảng khoái và đầy bất ngờ.",
   "tags": [
     "Lục Cá Hồ Lô",
     "Linh dị",

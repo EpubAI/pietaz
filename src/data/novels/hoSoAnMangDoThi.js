@@ -14,7 +14,7 @@ export const hoSoAnMangDoThi = {
   "totalChapters": "17 chương (11.2 vạn chữ (111,912 chữ))",
   "cover": "/covers/ho-so-an-mang-do-thi.jpg",
   "awards": "Series Pháp Y Tần Minh nổi tiếng toàn châu Á • Chuyển thể phim truyền hình ăn khách",
-  "description": "Những vụ án mạng tàn khốc giữa lòng đô thị hiện đại được bóc tách từng milimet qua con dao giải phẫu lạnh lùng của bác sĩ pháp y Tần Minh.",
+  "description": "Từ thi thể nam giới trong hang núi với chiếc tua vít cắm ngập hoàn toàn vào hộp sọ, bác sĩ pháp y Tần Minh bóc tách từng milimet dấu vết để vạch mặt hung thủ.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nPháp Y Tần Minh (法医秦明) là bác sĩ pháp y thực thụ và nhà văn trinh thám hình sự bán chạy hàng đầu Trung Quốc, tác giả series cùng tên được chuyển thể thành phim truyền hình ăn khách.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Trong một hang núi, người ta phát hiện một thi thể nam giới. Qua khám nghiệm pháp y, trên đỉnh đầu nạn nhân có cắm một chiếc tua vít, phần thân kim loại cắm ngập hoàn toàn vào trong hộp sọ...\" — Bằng kiến thức giải phẫu học và hiện trường thực tế chuẩn xác, bác sĩ Tần Minh dẫn dắt độc giả đi qua những vụ án mạng tàn khốc giữa lòng đô thị, vạch trần bộ mặt thật của hung thủ.",
   "tags": [
     "Pháp Y Tần Minh",

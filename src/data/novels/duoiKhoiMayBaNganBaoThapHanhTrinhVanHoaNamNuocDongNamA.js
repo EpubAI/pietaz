@@ -14,7 +14,7 @@ export const duoiKhoiMayBaNganBaoThapHanhTrinhVanHoaNamNuocDongNamA = {
   "totalChapters": "13 chương (13.4 vạn chữ (134,466 chữ))",
   "cover": "/covers/duoi-khoi-may-ba-ngan-bao-thap-hanh-trinh-van-hoa-nam-nuoc-dong-nam-a.jpg",
   "awards": "Tác phẩm du ký văn hóa Đông Nam Á đặc sắc",
-  "description": "Hành trình đi qua 5 quốc gia Đông Nam Á (Myanmar, Thái Lan, Lào, Campuchia, Việt Nam) để giải mã lịch sử Phật giáo, kiến trúc bảo tháp và bản sắc văn hóa khu vực.",
+  "description": "Từ khuôn mặt đá khổng lồ tại đền Bayon đến thánh địa Mỹ Sơn cổ đại, hành trình văn hóa qua 5 nước Đông Nam Á giải mã lịch sử Phật giáo và kiến trúc bảo tháp.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nQuách Kiến Long (郭建龙) là nhà báo, nhà nghiên cứu văn hóa - lịch sử và tác giả du ký uyên bác người Trung Quốc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ khuôn mặt đá khổng lồ tại đền Bayon (Campuchia) đến thánh địa Mỹ Sơn của vương quốc Chăm Pa cổ đại, cuốn sách là hành trình đi qua 5 quốc gia Đông Nam Á (Myanmar, Thái Lan, Lào, Campuchia, Việt Nam) để giải mã lịch sử Phật giáo, kiến trúc bảo tháp và bản sắc văn hóa khu vực.",
   "tags": [
     "Quách Kiến Long",

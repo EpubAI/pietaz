@@ -14,8 +14,8 @@ export const vanPhongThamTuNgoKyTronBo9Quyen = {
   "totalChapters": "331 chương (74.8 vạn chữ (747,795 chữ))",
   "cover": "/covers/van-phong-tham-tu-ngo-ky-tron-bo-9-quyen.jpg",
   "awards": "Series trinh thám linh dị ăn khách trọn bộ 9 quyển",
-  "description": "Thám tử Ngô Kỵ chuyên tiếp nhận những vụ án quái dị mà cảnh sát bó tay — nơi ranh giới giữa tội ác nhân tính và tà thuật dân gian bị xóa nhòa.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNgải Thạch (艾石) là cây bút trinh thám - tâm lý xã hội nổi bật của văn học mạng Trung Quốc. Bộ \"Văn phòng Thám tử Ngô Kỵ (Trọn bộ 9 quyển)\" là series phá án dài hơi được yêu thích nhờ sự kết hợp giữa nghiệp vụ hình sự thực tế và yếu tố huyền bí dân gian.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nNgô Kỵ — 33 tuổi, cựu cảnh sát hình sự chuyển sang làm thám tử tư tại thành phố Tích An giăng đầy sương mù thu. Mang theo lời phán kỳ lạ của thầy bói (\"Vừa gặp đã thân, gặp lại hóa người dưng\"), mỗi vụ ủy thác anh nhận đều dẫn vào một mê cung của án mạng liên hoàn, tâm lý vặn vẹo và những bí mật chôn giấu nhiều năm. Nhịp truyện chặt chẽ, logic suy luận sắc bén và đầy kịch tính.",
+  "description": "Ngô Kỵ — cựu cảnh sát hình sự 33 tuổi chuyển sang làm thám tử tư tại thành phố Tích An giăng đầy sương mù thu, chuyên tiếp nhận những vụ án quái dị và án mạng liên hoàn.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNgải Thạch (艾石) là cây bút trinh thám - tâm lý xã hội nổi bật của văn học mạng Trung Quốc. Bộ \"Văn phòng Thám tử Ngô Kỵ (Trọn bộ 9 quyển)\" là series phá án dài hơi được yêu thích nhờ sự kết hợp giữa nghiệp vụ hình sự thực tế và yếu tố huyền bí dân gian.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nCứ mỗi lần nhận một vụ ủy thác mới, Ngô Kỵ lại đi xem một quẻ. Mang theo lời phán kỳ lạ của thầy bói: \"Vừa gặp đã thân, gặp lại hóa người dưng\", mỗi vụ án anh tiếp nhận tại thành phố Tích An đều dẫn vào mê cung của tâm lý vặn vẹo và những bí mật chôn giấu nhiều năm.",
   "tags": [
     "Ngải Thạch",
     "Trinh thám linh dị",

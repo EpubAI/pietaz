@@ -14,7 +14,7 @@ export const kienDiaVaTuDaoCuaPhatGiao = {
   "totalChapters": "22 chương (7.0 vạn chữ (69,860 chữ))",
   "cover": "/covers/kien-dia-va-tu-dao-cua-phat-giao.jpg",
   "awards": "Tác phẩm khai thị Phật học sâu sắc và hiện đại",
-  "description": "Những bài giảng sắc bén, hài hước và phá chấp của Dzongsar Khyentse Rinpoche về Chánh kiến (Kiến địa) và con đường thực hành tu tập (Tu đạo) giữa đời thường.",
+  "description": "Những bài giảng sắc bén, hài hước và phá chấp của Dzongsar Khyentse Rinpoche về Chánh kiến (Kiến địa) và con đường thực hành chuyển hóa tâm thức ngay giữa đời thường.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nDzongsar Jamyang Khyentse Rinpoche là vị Lạt-ma nổi tiếng của Phật giáo Tây Tạng và đạo diễn điện ảnh tài danh, tác giả cuốn *Điều gì khiến bạn không phải là Phật tử*.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nNhững bài giảng sắc bén, hài hước và phá chấp của Ngài giúp độc giả hiện đại phân biệt rạch ròi giữa hình thức tôn giáo bề ngoài và bản chất cốt lõi của Đạo Phật: nhận thức đúng đắn về thực tại vô thường (Kiến địa) và con đường thực hành chuyển hóa tâm thức ngay giữa đời thường (Tu đạo).",
   "tags": [
     "Dzongsar Khyentse Rinpoche",

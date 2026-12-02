@@ -14,7 +14,7 @@ export const dongMucTruong = {
   "totalChapters": "38 chương (14.3 vạn chữ (143,099 chữ))",
   "cover": "/covers/dong-muc-truong.jpg",
   "awards": "Giải thưởng Văn học Nhân dân • Tác phẩm phi hư cấu xuất sắc nhất năm",
-  "description": "Bốn tháng mùa đông khắc nghiệt âm ba bốn mươi độ sống cùng gia đình du mục Kazakh trong căn hầm đất giữa sa mạc Gurbantünggüt hoang vu.",
+  "description": "Bỏ lại danh tiếng 'nhà văn' sau lưng, Lý Quyên lên hoang mạc Gurbantünggüt sống bốn tháng mùa đông âm ba bốn mươi độ cùng gia đình du mục Kazakh trong căn hầm đất.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLý Quyên (李娟) — Nữ nhà văn tản văn hàng đầu Trung Quốc, chủ nhân Giải thưởng Văn học Lỗ Tấn và Giải Văn học Nhân dân.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Từ dạo tôi ra được hai cuốn sách, mẹ tôi liền đi khắp làng khoe khoang con gái mình là nhà văn. Nhưng dân làng chỉ thấy suốt ngày tôi đầu bù tóc rối đuổi vịt khắp xóm...\" — Bỏ lại danh tiếng sau lưng, Lý Quyên lên hoang mạc Gurbantünggüt sống bốn tháng mùa đông âm ba bốn mươi độ cùng gia đình du mục Kazakh trong căn hầm đất. Chân thực đến gai người nhưng vẫn lấp lánh niềm lạc quan và tình người ấm áp.",
   "tags": [
     "Lý Quyên",

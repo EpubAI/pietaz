@@ -14,7 +14,7 @@ export const banCoLonViTheToiThuongCuaMyVaCacMenhLenhDiaChienLuoc = {
   "totalChapters": "10 chương (10.3 vạn chữ (103,004 chữ))",
   "cover": "/covers/ban-co-lon-vi-the-toi-thuong-cua-my-va-cac-menh-lenh-dia-chien-luoc.jpg",
   "awards": "Kinh điển Địa chính trị học toàn cầu • Sách gối đầu giường của các nhà hoạch định chiến lược",
-  "description": "Phân tích sắc bén về 'Bàn cờ Lớn' lục địa Á-Âu — nơi quyết định quyền lực tối thượng toàn cầu của Hoa Kỳ trong thế kỷ 21.",
+  "description": "Kiệt tác địa chính trị của Zbigniew Brzezinski phân tích cục diện lục địa Á-Âu — bàn cờ trung tâm quyết định quyền lực tối thượng toàn cầu của Hoa Kỳ trong thế kỷ 21.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTiến sĩ Zbigniew Brzezinski (1928–2017) là Cố vấn An ninh Quốc gia Hoa Kỳ dưới thời Tổng thống Jimmy Carter và là một trong những nhà địa chính trị vĩ đại nhất thế kỷ 20.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nXuất bản năm 1997 nhưng đến nay vẫn giữ nguyên giá trị dự báo đáng kinh ngạc, \"Bàn Cờ Lớn\" phân tích sắc bén cục diện lục địa Á-Âu — bàn cờ trung tâm quyết định quyền lực tối thượng toàn cầu của Hoa Kỳ. Từ Đông Âu, Trung Á đến Đông Á, cuốn sách giải mã từng nước đi chiến lược sinh tử của các cường quốc.",
   "tags": [
     "Zbigniew Brzezinski",

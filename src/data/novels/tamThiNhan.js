@@ -14,8 +14,8 @@ export const tamThiNhan = {
   "totalChapters": "1969 chương (324.3 vạn chữ (3,242,997 chữ))",
   "cover": "/covers/tam-thi-nhan.jpg",
   "awards": "Tiểu thuyết cổ phong giàu chất thơ và bí ẩn",
-  "description": "Hành trình đi tìm tung tích nhà thơ bí ẩn và giải mã những vần thơ ẩn chứa bí mật kinh thiên.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLạc Lâm Lang (洛琳琅) là nữ tác giả văn học thanh xuân và huyền bí nhẹ nhàng, nổi tiếng với giọng văn giàu chất thơ và hoài niệm.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Mọi chuyện bắt đầu vào một buổi chiều mùa xuân năm ấy, nắng gắt hơn ngày thường một chút... lớp mười một chúng tôi nhận nhiệm vụ ra công viên Bắc dọn vệ sinh tình nguyện.\" — Từ ký ức thanh xuân tươi đẹp nhưng phảng phất nỗi buồn ấy, \"Tầm Thi Nhân\" mở ra hành trình đi tìm tung tích một nhà thơ bí ẩn và giải mã những vần thơ lưu lạc mang theo bí mật của nhiều thế hệ.",
+  "description": "Bắt đầu từ buổi chiều mùa xuân lớp 11 đi dọn vệ sinh tình nguyện tại công viên Bắc, 'Tầm Thi Nhân' mở ra hành trình đi tìm tung tích nhà thơ bí ẩn và giải mã những vần thơ lưu lạc.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLạc Lâm Lang (洛琳琅) là nữ tác giả văn học thanh xuân và huyền bí nhẹ nhàng, nổi tiếng với giọng văn giàu chất thơ và hoài niệm.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ ký ức thanh xuân tươi đẹp nhưng phảng phất nỗi buồn ấy, \"Tầm Thi Nhân\" kết hợp vẻ đẹp thanh tao của thi ca cổ điển với những nút thắt bí ẩn mang theo câu chuyện của nhiều thế hệ.",
   "tags": [
     "Lạc Lâm Lang",
     "Cổ phong",

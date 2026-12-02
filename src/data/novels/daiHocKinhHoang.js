@@ -14,7 +14,7 @@ export const daiHocKinhHoang = {
   "totalChapters": "1276 chương (312.9 vạn chữ (3,128,586 chữ))",
   "cover": "/covers/dai-hoc-kinh-hoang.jpg",
   "awards": "Tiểu thuyết kinh dị học đường kịch tính",
-  "description": "Ngôi trường đại học bị nguyền rủa với những quy tắc sinh tồn đẫm máu — nơi sinh viên phải thi cử bằng chính mạng sống của mình.",
+  "description": "Niềm tự hào của cả Làng Lưu Long khi Doãn Khoáng đỗ Đại học Kinh Hạ nhanh chóng biến thành cơn ác mộng tại ngôi trường bị nguyền rủa với quy tắc sinh tồn đẫm máu.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐại Tống Phúc Hồng Phường (大宋福红坊) là tác giả dòng kinh dị sinh tồn học đường với nhịp truyện nhanh và nhiều yếu tố bất ngờ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Doãn Khoáng thi đỗ đại học rồi, lại còn đỗ vào Đại học Kinh Hạ lừng danh cả nước!\" — Niềm tự hào của cả Làng Lưu Long nơi vùng núi hẻo lánh nhanh chóng biến thành cơn ác mộng khi Doãn Khoáng bước chân vào ngôi trường đại học bị nguyền rủa với những quy tắc sinh tồn đẫm máu.",
   "tags": [
     "Kinh dị",

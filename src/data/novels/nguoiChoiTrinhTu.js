@@ -14,7 +14,7 @@ export const nguoiChoiTrinhTu = {
   "totalChapters": "1506 chương (298.6 vạn chữ (2,986,419 chữ))",
   "cover": "/covers/nguoi-choi-trinh-tu.jpg",
   "awards": "Tiểu thuyết kỳ ảo trình tự lôi cuốn",
-  "description": "Thế giới nơi con người thăng tiến qua các con đường Trình Tự siêu phàm — và kẻ nắm giữ quy luật sẽ làm chủ cuộc chơi.",
+  "description": "Giữa cảnh kẹt xe kinh hoàng trên cầu vượt sông Yến Vân, Lý Trường Hà đang đạp chiếc xe đạp cà tàng bỗng bị cuốn vào thế giới nơi con người thăng tiến qua các Trình Tự siêu phàm.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐạp Lãng Tầm Chu (踏浪寻舟) là tác giả dòng kỳ ảo - siêu năng lực trình tự nổi bật trên văn đàn mạng Trung Quốc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nGiữa cảnh kẹt xe kinh hoàng trên cầu vượt sông Yến Vân, Lý Trường Hà đang đạp chiếc xe đạp cà tàng bỗng bị cuốn vào thế giới nơi con người thăng tiến qua các con đường Trình Tự siêu phàm. Hệ thống sức mạnh chặt chẽ, đấu trí sắc bén và những màn phiêu lưu kịch tính.",
   "tags": [
     "Đạp Lãng Tầm Chu",

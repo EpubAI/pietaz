@@ -14,8 +14,8 @@ export const nuoiDayConVuaVanPhuongPhapNuoiDayTheoCotMocPhatTrien06TuoiNheNhangV
   "totalChapters": "9 chương (10.9 vạn chữ (109,162 chữ))",
   "cover": "/covers/nuoi-day-con-vua-van-phuong-phap-nuoi-day-theo-cot-moc-phat-trien-0-6-tuoi-nhe-nhang-va-hieu-qua.jpg",
   "awards": "Cẩm nang nuôi dạy con 0–6 tuổi thực tiễn và nhân văn",
-  "description": "Phương pháp nuôi dạy con dựa trên các cột mốc phát triển tự nhiên từ 0 đến 6 tuổi — giúp cha mẹ buông bỏ âu lo, đồng hành cùng con nhẹ nhàng và hiệu quả.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐường Văn (唐文) là giáo viên mầm non kỳ cựu kiêm chuyên gia tư vấn giáo dục gia đình với hơn mười năm kinh nghiệm đồng hành cùng hàng ngàn phụ huynh trẻ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMở đầu từ nỗi trăn trở về những em bé mới hơn hai tuổi đã bị cha mẹ ép làm bài tập toán mỗi ngày đến mức sợ sai, sợ thất bại, cuốn sách chỉ ra cái bẫy của \"giáo dục chạy đua\". Đường Văn hướng dẫn phụ huynh cách quan sát từng cột mốc phát triển tự nhiên về vận động, ngôn ngữ và cảm xúc của trẻ từ 0 đến 6 tuổi để tương tác \"vừa vặn\" — đủ yêu thương, đủ kỷ luật và tôn trọng nhịp độ riêng của con.",
+  "description": "Từ nỗi trăn trở về những em bé mới hơn hai tuổi đã bị ép làm toán đến mức sợ sai, Đường Văn hướng dẫn cha mẹ đồng hành cùng con theo từng cột mốc phát triển tự nhiên 0–6 tuổi.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐường Văn (唐文) là giáo viên mầm non kỳ cựu kiêm chuyên gia tư vấn giáo dục gia đình với hơn mười năm kinh nghiệm đồng hành cùng hàng ngàn phụ huynh trẻ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nThay vì áp đặt những kỳ vọng quá mức hay chạy đua theo \"giáo dục sớm\" cực đoan, tác giả hướng dẫn phụ huynh cách quan sát từng cột mốc phát triển nhận thức, ngôn ngữ và cảm xúc của trẻ từ 0 đến 6 tuổi để tương tác \"vừa vặn\" — đủ yêu thương, đủ kỷ luật và đầy tôn trọng.",
   "tags": [
     "Đường Văn",
     "Nuôi dạy con",

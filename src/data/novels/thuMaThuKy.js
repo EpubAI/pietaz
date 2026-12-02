@@ -15,7 +15,7 @@ export const thuMaThuKy = {
   "cover": "/covers/thu-ma-thu-ky.jpg",
   "awards": "Kinh điển kỳ ảo hậu tận thế của văn học mạng Trung Quốc",
   "description": "Hậu tận thế hạt nhân, quái vật đột biến hoành hành — Tô từ một kẻ săn mồi dưới đáy bùn vùng lên, bước vào cuộc chiến tiến hóa khốc liệt để sinh tồn.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nYên Vũ Giang Nam (烟雨江南) là đại thần kỳ ảo hàng đầu Trung Quốc, tác giả của *Tiết Độc*, *Tội Ác Chi Thành*, *Vĩnh Dạ Quân Vương*, nổi tiếng với văn phong đậm chất điện ảnh phương Tây và thế giới quan tàn khốc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Chiến tranh hủy diệt một thời đại, chiến tranh cũng khai sinh một thế giới mới. Dưới màn đêm, hai đốm huỳnh quang đỏ sẫm u uẩn sáng lên...\" — \"Thú Ma Thủ Ký\" dựng nên một thế giới hoang tàn sau thảm họa hạt nhân, nơi nhân loại phải đối mặt với bức xạ, quái vật đột biến và các tập đoàn quân sự tàn bạo. Nhân vật chính Tô từ kẻ săn mồi dưới đáy bùn vùng lên, lạnh lùng và quyết đoán trên con đường tiến hóa sinh tồn.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nYên Vũ Giang Nam (烟雨江南) là đại thần kỳ ảo hàng đầu Trung Quốc, tác giả của *Tiết Độc*, *Tội Ác Chi Thành*, *Vĩnh Dạ Quân Vương*.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Chiến tranh hủy diệt một thời đại, chiến tranh cũng khai sinh một thế giới mới. Dưới màn đêm, hai đốm huỳnh quang đỏ sẫm u uẩn sáng lên...\" — \"Thú Ma Thủ Ký\" dựng nên một thế giới hoang tàn sau thảm họa hạt nhân, nơi nhân loại phải đối mặt với bức xạ, quái vật đột biến và các tập đoàn quân sự tàn bạo. Nhân vật chính Tô lạnh lùng, quyết đoán trên con đường tiến hóa sinh tồn.",
   "tags": [
     "Yên Vũ Giang Nam",
     "Kỳ ảo",

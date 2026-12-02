@@ -14,7 +14,7 @@ export const buocRaKhoiQuanNiemChanLyDuyNhat = {
   "totalChapters": "33 chương (19.7 vạn chữ (196,945 chữ))",
   "cover": "/covers/buoc-ra-khoi-quan-niem-chan-ly-duy-nhat.jpg",
   "awards": "Tác phẩm Triết học Xuất sắc nhất năm tại Trung Quốc",
-  "description": "Cuộc đối thoại sâu sắc về bản chất của chân lý, khoa học, đạo đức và nghệ thuật — giúp con người thoát khỏi tư duy giáo điều độc đoán.",
+  "description": "Qua các cuộc đối thoại và diễn giảng sâu sắc, triết gia Trần Gia Ánh giúp người đọc bước ra khỏi tư duy giáo điều 'chỉ có một chân lý duy nhất' để đón nhận góc nhìn đa chiều.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrần Gia Ánh (陈嘉映) là triết gia hàng đầu Trung Quốc đương đại, giáo sư triết học nổi tiếng với các công trình nghiên cứu Heidegger và Wittgenstein.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nQua các cuộc đối thoại, phỏng vấn và diễn giảng sâu sắc, Trần Gia Ánh phân tích bản chất của chân lý, khoa học và đạo đức, giúp người đọc bước ra khỏi tư duy giáo điều \"chỉ có một chân lý duy nhất\" để đón nhận góc nhìn đa chiều, khoan dung và tỉnh thức hơn.",
   "tags": [
     "Trần Gia Ánh",

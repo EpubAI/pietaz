@@ -14,7 +14,7 @@ export const cuc749BiVanToanTap = {
   "totalChapters": "715 chương (141.3 vạn chữ (1,413,064 chữ))",
   "cover": "/covers/cuc-749-bi-van-toan-tap.jpg",
   "awards": "Series bí văn Cục 749 toàn tập",
-  "description": "Hồ sơ tuyệt mật về Cục 749 — tổ chức nghiên cứu năng lực đặc biệt và các sự kiện siêu nhiên bí ẩn nhất lịch sử hiện đại.",
+  "description": "'Trên đời này có hàng trăm ngàn kiểu chết khác nhau, nhưng bạn có biết kiểu chết nào đáng sợ nhất không?' — Bộ hồ sơ tuyệt mật vén màn bí ẩn về Cục 749.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐương Nhân Bất Nhượng (当仁不让) là tác giả dòng truyện bí văn, hiện tượng siêu nhiên và Cục 749 huyền thoại.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Trên đời này có hàng trăm ngàn kiểu chết khác nhau, nhưng bạn có biết kiểu chết nào đáng sợ nhất không? Tôi biết... Bởi vì ngay lúc này đây, tôi đang tận mắt chứng kiến điều đó.\" — Mở đầu rợn tóc gáy với nhân vật Lâm Tứ Cửu và Lâm Thiên Di, bộ sách vén bức màn bí mật về Cục 749 — tổ chức nghiên cứu các hiện tượng siêu nhiên tuyệt mật.",
   "tags": [
     "Đương Nhân Bất Nhượng",

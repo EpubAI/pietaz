@@ -14,8 +14,8 @@ export const thamKim = {
   "totalChapters": "18 chương (15.3 vạn chữ (153,144 chữ))",
   "cover": "/covers/tham-kim.jpg",
   "awards": "Tác phẩm trinh thám thám hiểm hấp dẫn",
-  "description": "Hành trình lần theo dấu vết kho báu và những vụ án mạng bí ẩn ẩn giấu đằng sau ánh hào quang của vàng bạc.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nYên Thư (烟书) là tác giả dòng truyện trinh thám cổ phong và thám hiểm bí ẩn, nổi tiếng với bút pháp tỉ mỉ, tái hiện chân thực từng ngõ ngách kinh thành xưa.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Lúc lên đèn, trong một khu viện ở Phấn Tử Hồ Đồng, Tái Thanh bắc thang lên tường rồi leo lên không một tiếng động, thoăn thoắt như con mèo đen.\" — Mở đầu giữa những ngày kinh thành mưa dầm dề, mái ngói phủ rêu trơn tuột, nhân vật Tái Thanh bước vào màn đêm đầy cạm bẫy. \"Thám Kim\" khai thác lòng tham con người trước cám dỗ của vàng bạc và cổ vật, dẫn dắt độc giả qua những màn đột nhập nghẹt thở, những vụ án mạng bí ẩn và cuộc đấu trí cân não.",
+  "description": "Lúc lên đèn trong một khu viện ở Phấn Tử Hồ Đồng, Tái Thanh bắc thang leo tường thoăn thoắt như mèo đen dưới cơn mưa dầm kinh thành — mở màn cuộc truy tìm kho báu và án mạng.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nYên Thư (烟书) là tác giả dòng truyện trinh thám cổ phong và thám hiểm bí ẩn, nổi tiếng với bút pháp tỉ mỉ tái hiện kinh thành xưa.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Thám Kim\" khai thác lòng tham con người trước cám dỗ của vàng bạc và cổ vật, dẫn dắt độc giả qua những màn đột nhập nghẹt thở dưới mái ngói phủ rêu kinh thành, những vụ án mạng bí ẩn và cuộc đấu trí cân não.",
   "tags": [
     "Yên Thư",
     "Trinh thám",

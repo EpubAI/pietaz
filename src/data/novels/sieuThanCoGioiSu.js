@@ -14,8 +14,8 @@ export const sieuThanCoGioiSu = {
   "totalChapters": "1465 chương (423.6 vạn chữ (4,235,569 chữ))",
   "cover": "/covers/sieu-than-co-gioi-su.jpg",
   "awards": "Top 10 tác phẩm Khoa huyễn kinh điển nhất Qidian • Chuyển thể manhua & donghua đình đám",
-  "description": "Xuyên không vào thế giới game 'Tinh Hải' trước ngày mở server với thân phận NPC cùi bắp, Hàn Tiêu dùng kiến thức tương lai bước lên đỉnh cao Cơ Giới Sư vũ trụ.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTề Bội Giáp (齐佩甲) là đại thần dòng khoa huyễn - trò chơi trên Qidian, tác giả của siêu phẩm \"Siêu Thần Cơ Giới Sư\" — bộ truyện nằm trong Top 10 khoa huyễn kinh điển nhất và được chuyển thể thành manhua, donghua đình đám.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nHàn Tiêu — một cao thủ cày thuê lão làng của game *Tinh Hải* — bất ngờ xuyên không về thời điểm trước khi server mở cửa, nhưng lại biến thành một NPC thí nghiệm cùi bắp mang bảng điều khiển người chơi. Bằng sự điềm tĩnh, mưu trí và khả năng \"cắt lông cừu\" đám người chơi một cách hài hước vô đối, anh từng bước chế tạo quân đoàn cơ giáp, chinh phục các nền văn minh liên sao. Hài hước, hoành tráng và cực kỳ cuốn hút.",
+  "description": "Hàn Tiêu — cao thủ cày thuê game 'Tinh Hải' — xuyên không về trước ngày mở server trong thân xác NPC cùi bắp, dùng kiến thức tương lai chế tạo quân đoàn cơ giáp chinh phục vũ trụ.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTề Bội Giáp (齐佩甲) là đại thần dòng khoa huyễn - trò chơi trên Qidian, tác giả siêu phẩm \"Siêu Thần Cơ Giới Sư\" — bộ truyện nằm trong Top 10 khoa huyễn kinh điển nhất.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nBằng sự điềm tĩnh, mưu trí và khả năng \"cắt lông cừu\" đám người chơi một cách hài hước vô đối, Hàn Tiêu từng bước chế tạo quân đoàn cơ giáp, chinh phục các nền văn minh liên sao. Hài hước, hoành tráng và cực kỳ cuốn hút.",
   "tags": [
     "Tề Bội Giáp",
     "Khoa huyễn",

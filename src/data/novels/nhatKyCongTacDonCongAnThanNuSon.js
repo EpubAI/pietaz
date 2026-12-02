@@ -14,8 +14,8 @@ export const nhatKyCongTacDonCongAnThanNuSon = {
   "totalChapters": "108 chương (38.6 vạn chữ (385,860 chữ))",
   "cover": "/covers/nhat-ky-cong-tac-don-cong-an-than-nu-son.jpg",
   "awards": "Tác phẩm hiện thực đời sống cảnh sát cơ sở được yêu thích",
-  "description": "Những câu chuyện chân thực, dở khóc dở cười nhưng thấm đẫm tình người của các chiến sĩ công an cắm chốt tại đồn vùng núi hẻo lánh Thần Nữ Sơn.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nPhí Nhận nổi tiếng với lối viết hiện thực gần gũi, hài hước và giàu tính nhân văn về lực lượng cảnh sát tuyến đầu nơi vùng sâu vùng xa.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nCâu chuyện mở đầu khi cô nữ cảnh sát trẻ đầy nhiệt huyết Tiền Việt đặt chân đến Đồn Công an Thần Nữ Sơn — đồn có nhiều nữ cảnh sát nhất trong tổng số 23 đồn trực thuộc Phân cục. Không có những màn đấu súng Hollywood, cuốn sách là chuỗi vụ việc đời thường dở khóc dở cười: tranh chấp đất đai, hòa giải gia đình, giải cứu người lạc núi... Qua ngòi bút ấm áp, hình ảnh người chiến sĩ cơ sở hiện lên chân thành và đầy trách nhiệm.",
+  "description": "Những câu chuyện chân thực, dở khóc dở cười nhưng thấm đẫm tình người của nữ cảnh sát mới vào nghề Tiền Việt và đồng đội cắm chốt tại Đồn Công an vùng núi hẻo lánh Thần Nữ Sơn.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nPhí Nhận (沸刃) là tác giả chuyên viết về đề tài cảnh sát cơ sở và hiện thực đời sống vùng núi Trung Quốc, nổi tiếng với lối viết gần gũi, hài hước và giàu tính nhân văn.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nCâu chuyện mở đầu khi cô nữ cảnh sát trẻ đầy nhiệt huyết Tiền Việt đặt chân đến Đồn Công an Thần Nữ Sơn — đồn có nhiều nữ cảnh sát nhất trong tổng số 23 đồn trực thuộc Phân cục. Không có những màn đấu súng Hollywood, cuốn sách là chuỗi vụ việc đời thường dở khóc dở cười: tranh chấp đất đai, hòa giải mâu thuẫn gia đình, giải cứu người lạc núi... Qua ngòi bút ấm áp, hình ảnh người chiến sĩ cơ sở hiện lên chân thành và đầy trách nhiệm.",
   "tags": [
     "Phí Nhận",
     "Hiện thực xã hội",

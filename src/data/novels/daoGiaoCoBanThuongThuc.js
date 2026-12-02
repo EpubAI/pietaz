@@ -14,7 +14,7 @@ export const daoGiaoCoBanThuongThuc = {
   "totalChapters": "11 chương (24.2 vạn chữ (241,951 chữ))",
   "cover": "/covers/dao-giao-co-ban-thuong-thuc.jpg",
   "awards": "Tài liệu nhập môn Đạo giáo phổ thông chuẩn xác",
-  "description": "Hệ thống kiến thức nền tảng dễ hiểu về lịch sử hình thành, kinh điển, thần tiên, phù lục và triết lý dưỡng sinh của Đạo giáo.",
+  "description": "Hệ thống kiến thức nền tảng dễ hiểu về lịch sử hơn 1.800 năm của Đạo giáo bản địa Trung Hoa từ thời Trương Đạo Lăng, kinh điển, thần tiên đến triết lý dưỡng sinh.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nVương Nghị (王毅) là học giả nghiên cứu tôn giáo và văn hóa truyền thống Trung Hoa.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đạo giáo là một tôn giáo bản địa của Trung Quốc, do Trương Đạo Lăng sáng lập vào cuối thời Đông Hán, đến nay đã có hơn 1.800 năm lịch sử.\" — Cuốn sách hệ thống hóa rõ ràng giáo lý, quy giới, thần tiên, phù lục và triết lý dưỡng sinh của Đạo giáo, giúp độc giả phân biệt rạch ròi giữa Đạo gia (triết học Lão-Trang) và Đạo giáo (tôn giáo bản địa).",
   "tags": [
     "Vương Nghị",

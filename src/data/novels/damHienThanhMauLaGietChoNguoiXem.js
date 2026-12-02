@@ -14,7 +14,7 @@ export const damHienThanhMauLaGietChoNguoiXem = {
   "totalChapters": "220 chương (83.6 vạn chữ (836,363 chữ))",
   "cover": "/covers/dam-hien-thanh-mau-la-giet-cho-nguoi-xem.jpg",
   "awards": "Tiểu thuyết kỳ ảo sảng văn được yêu thích",
-  "description": "Chỉ cần mục tiêu hiện thanh máu, bất kể là thần linh hay ma vương đều có thể bị chém gục dưới lưỡi đao của nhân vật chính.",
+  "description": "Tiết Vô Di xuyên không vào thế giới phế thổ đầy ô nhiễm, phấn đấu bảy năm thi đỗ Trường Quân sự Số 1 và sở hữu năng lực nhìn thấy thanh máu của mọi quỷ dị.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nVĩ Ngã Vô Tửu (唯我无酒) là tác giả dòng kỳ ảo vô địch lưu trên mạng văn học Trung Quốc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTiết Vô Di xuyên không vào thế giới phế thổ đầy rẫy ô nhiễm và quỷ dị vật, phấn đấu suốt bảy năm để thi đỗ Trường Quân sự Số 1. Với năng lực đặc biệt nhìn thấy thanh máu của mọi thực thể — bất kể là thần linh hay quái vật, chỉ cần hiện thanh máu là có thể bị chém gục.",
   "tags": [
     "Vĩ Ngã Vô Tửu",

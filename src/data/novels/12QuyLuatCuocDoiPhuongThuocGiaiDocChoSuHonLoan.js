@@ -14,7 +14,7 @@ export const n12QuyLuatCuocDoiPhuongThuocGiaiDocChoSuHonLoan = {
   "totalChapters": "17 chương (20.4 vạn chữ (204,388 chữ))",
   "cover": "/covers/12-quy-luat-cuoc-doi-phuong-thuoc-giai-doc-cho-su-hon-loan.jpg",
   "awards": "Best-seller #1 toàn cầu (hơn 10 triệu bản) • Hiện tượng tâm lý học & triết lý sống",
-  "description": "12 nguyên tắc thực tiễn kết hợp tâm lý học tiến hóa, thần thoại và triết học cổ điển giúp con người đứng vững trước sự hỗn loạn của cuộc đời.",
+  "description": "12 nguyên tắc thực tiễn kết hợp tâm lý học tiến hóa, thần thoại và triết học cổ điển của Jordan B. Peterson giúp con người đứng vững trước sự hỗn loạn của cuộc đời.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTiến sĩ Jordan B. Peterson là Giáo sư Tâm lý học lâm sàng tại Đại học Toronto, tác giả của cuốn sách bán chạy #1 toàn cầu với hơn 10 triệu bản in.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nĐược bác sĩ tâm thần Norman Doidge viết lời giới thiệu sâu sắc, cuốn sách kết hợp tâm lý học tiến hóa, thần thoại và triết học cổ điển thành 12 nguyên tắc thực tiễn giúp con người đứng vững, gánh vác trách nhiệm và tìm thấy ý nghĩa giữa cuộc đời đầy hỗn loạn.",
   "tags": [
     "Jordan B. Peterson",

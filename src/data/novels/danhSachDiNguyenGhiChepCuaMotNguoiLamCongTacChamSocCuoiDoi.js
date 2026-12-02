@@ -14,7 +14,7 @@ export const danhSachDiNguyenGhiChepCuaMotNguoiLamCongTacChamSocCuoiDoi = {
   "totalChapters": "27 chương (10.7 vạn chữ (107,455 chữ))",
   "cover": "/covers/danh-sach-di-nguyen-ghi-chep-cua-mot-nguoi-lam-cong-tac-cham-soc-cuoi-doi.jpg",
   "awards": "Tác phẩm phi hư cấu xúc động sâu sắc về ý nghĩa của sự sống và cái chết",
-  "description": "Những ghi chép chân thực, lặng lẽ và đầy nước mắt bên giường bệnh của những người sắp đi hết cuộc đời — để người đang sống biết trân trọng hiện tại hơn.",
+  "description": "Những ghi chép chân thực, lặng lẽ và đẫm nước mắt bên giường bệnh của Kỷ Từ Ân — người làm công tác chăm sóc cuối đời chứng kiến bao cuộc chia ly ái biệt ly.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nKỷ Từ Ân (纪慈恩) là nhân viên công tác chăm sóc giảm nhẹ cuối đời (Hospice Care) với nhiều năm đồng hành cùng bệnh nhân giai đoạn cuối.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Tôi đã sống trong ý nghĩa, chẳng cần đi tìm nữa.\" — Cuốn sách là những ghi chép chân thực, lặng lẽ và đẫm nước mắt bên giường bệnh của những người sắp đi hết cuộc đời: từ ngày thực hiện an tử đến những cuộc chia ly ái biệt ly. Một tác phẩm nhân văn sâu sắc giúp người đang sống biết trân trọng từng phút giây hiện tại.",
   "tags": [
     "Kỷ Từ Ân",

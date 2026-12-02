@@ -14,7 +14,7 @@ export const nghiXuongQuySu = {
   "totalChapters": "101 chương (60.3 vạn chữ (603,251 chữ))",
   "cover": "/covers/nghi-xuong-quy-su.jpg",
   "awards": "Series linh dị dân gian kinh điển trên mạng xã hội Trung Quốc",
-  "description": "Những câu chuyện ma quái, truyền thuyết tâm linh rợn người lưu truyền suốt hàng thập kỷ tại vùng đất cổ Nghi Xương bên bờ Trường Giang.",
+  "description": "Mở ra từ nhà tang lễ cổ và nhân vật Ngụy Hạt Tử, 'Nghi Xương Quỷ Sự' ghi lại những truyền thuyết tâm linh rợn người lưu truyền suốt hàng thập kỷ tại vùng đất Nghi Xương bên bờ Trường Giang.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nXà Tòng Cách (蛇从革) là tác giả kỳ cựu của dòng tiểu thuyết linh dị dân gian và ký sự quái đàm Trung Quốc, nổi tiếng với lối viết chân thực như lời kể truyền miệng.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Thế giới chúng ta đang sống ít nhiều có phần tẻ nhạt. Khoa học gần như đã mổ xẻ sạch sành sanh mọi thứ ta có thể cảm nhận được... có lẽ đó chính là khoảng không gian để văn hóa ma quỷ tồn tại.\" — \"Nghi Xương Quỷ Sự\" mở ra từ nhà tang lễ cổ và nhân vật Ngụy Hạt Tử, ghi lại những truyền thuyết tâm linh rợn người lưu truyền suốt hàng thập kỷ tại vùng đất Nghi Xương bên bờ Trường Giang.",
   "tags": [
     "Xà Tòng Cách",

@@ -14,7 +14,7 @@ export const daoSiDaTruongKiem = {
   "totalChapters": "451 chương (127.2 vạn chữ (1,272,217 chữ))",
   "cover": "/covers/dao-si-da-truong-kiem.jpg",
   "awards": "Tiểu thuyết tiên hiệp trừ ma đặc sắc",
-  "description": "Vị đạo sĩ chống gậy đeo kiếm đi khắp nhân gian trong đêm tối, trảm yêu trừ ma và giữ gìn đạo tâm giữa hồng trần cuồn cuộn.",
+  "description": "Trong ngôi miếu hoang tượng Sơn Thần gãy đầu giữa đồng không mông quạnh dưới ánh trăng tròn, thanh niên ôm thanh trường kiếm vỏ đen mở đầu hành trình trảm yêu trừ ma.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nThân Vẫn Chỉ Tiêm (亲吻指尖) là tác giả chuyên viết tiên hiệp cổ phong và trảm yêu trừ ma.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Ngôi miếu là một ngôi miếu hoang giữa đồng không mông quạnh, tượng Sơn Thần đã gãy đầu. Vầng trăng tròn vằng vặc rọi sáng góc tây nam ngổn ngang gạch ngói...\" — Cạnh đống lửa trong ngôi miếu hoang ấy, một thanh niên ôm thanh trường kiếm vỏ đen mở đầu cho hành trình trảm yêu trừ ma, giữ gìn đạo tâm giữa hồng trần cuồn cuộn.",
   "tags": [
     "Thân Vẫn Chỉ Tiêm",

@@ -14,8 +14,8 @@ export const huongGiangThanThamPhucNhiTuMaTu2SinhTuQuyetChien = {
   "totalChapters": "9 chương (14.5 vạn chữ (145,311 chữ))",
   "cover": "/covers/huong-giang-than-tham-phuc-nhi-tu-ma-tu-2-sinh-tu-quyet-chien.jpg",
   "awards": "Tập 2 Series Hương Giang Thần Thám",
-  "description": "Tập 2: Cuộc đối đầu sinh tử giữa thần thám Phúc Nhĩ và mạng lưới tội phạm ngầm tinh vi bậc nhất cảng Hương Giang.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTiếp nối thành công vang dội của tập 1, Mạc Lý Tư nâng tầm quy mô các vụ án trong \"Sinh Tử Quyết Chiến\", đưa người đọc đi sâu hơn vào thế giới ngầm phức tạp và những biến động chính trị của Hồng Kông đầu thế kỷ XX.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhông còn là những vụ án đơn lẻ, tập 2 đẩy thần thám Phúc Nhĩ và bác sĩ Tự Ma Tư vào một trận quyết chiến thực sự với kẻ thù giấu mặt ngang tài ngang sức — phiên bản Moriarty của cảng Hương Giang. Từng manh mối lịch sử, mật mã cổ điển và tâm lý tội phạm được cài cắm khéo léo, tạo nên sức hút không thể rời mắt.",
+  "description": "Tập 2: Cuộc đối đầu sinh tử giữa thần thám Phúc Nhĩ và mạng lưới tội phạm ngầm tinh vi bậc nhất cảng Hương Giang — nơi từng manh mối lịch sử và mật mã cổ điển dẫn tới trận quyết chiến sống còn.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nMạc Lý Tư (sinh năm 1965) — Tiến sĩ Luật Đại học Cambridge, anh trai nữ nghệ sĩ Mạc Văn Úy — đã khẳng định vị thế cây bút trinh thám lịch sử hàng đầu Hồng Kông qua series \"Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư\".\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTiếp nối thành công vang dội của tập 1, Mạc Lý Tư nâng tầm quy mô các vụ án trong \"Sinh Tử Quyết Chiến\", đưa người đọc đi sâu hơn vào thế giới ngầm phức tạp và những biến động chính trị của Hồng Kông đầu thế kỷ XX.\n\nKhông còn là những vụ án đơn lẻ, tập 2 đẩy thần thám Phúc Nhĩ và bác sĩ Tự Ma Tư vào một trận quyết chiến thực sự với kẻ thù giấu mặt ngang tài ngang sức — phiên bản Moriarty của cảng Hương Giang. Từng manh mối lịch sử, mật mã cổ điển và tâm lý tội phạm được cài cắm khéo léo, tạo nên sức hút không thể rời mắt.",
   "tags": [
     "Mạc Lý Tư",
     "Trinh thám Hồng Kông",

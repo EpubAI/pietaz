@@ -14,8 +14,8 @@ export const phapYTuThiPhongGiaiPhauToanTap3Cuon = {
   "totalChapters": "231 chương (33.5 vạn chữ (334,941 chữ))",
   "cover": "/covers/phap-y-tu-thi-phong-giai-phau-toan-tap-3-cuon.jpg",
   "awards": "Cẩm nang Pháp y kinh điển dành cho giới viết trinh thám & độc giả yêu khoa học hình sự",
-  "description": "Trọn bộ 3 cuốn bóc trần mọi bí mật của khoa học pháp y, phòng giải phẫu tử thi, vết máu, độc chất và cách tử thi 'lên tiếng' vạch mặt hung thủ.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTiến sĩ Y khoa Douglas P. Lyle là bác sĩ tim mạch và chuyên gia tư vấn pháp y hàng đầu cho các nhà văn trinh thám New York Times và nhiều series truyền hình đình đám của Hollywood như *Law & Order*, *CSI: Miami*.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTrọn bộ 3 cuốn (*Pháp y · Tử thi · Phòng Giải phẫu*) tổng hợp hàng trăm câu hỏi rợn người nhưng cực kỳ khoa học mà các tác giả trinh thám gửi tới bác sĩ Lyle: Làm sao xác định chính xác thời điểm tử vong qua thân nhiệt và vết hoen tử thi? Các loại chất độc để lại dấu vết gì trong nội tạng? Đạn bắn ở cự ly gần khác xa thế nào? Một cuốn bách khoa toàn thư sống động và chuẩn xác bậc nhất về khoa học hình sự.",
+  "description": "Trọn bộ 3 cuốn bóc trần mọi bí mật của khoa học pháp y, phòng giải phẫu tử thi, vết máu, độc chất và cách tử thi 'lên tiếng' vạch mặt hung thủ qua giải đáp của bác sĩ Douglas P. Lyle.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTiến sĩ Y khoa Douglas P. Lyle là bác sĩ tim mạch và chuyên gia tư vấn pháp y hàng đầu cho các nhà văn trinh thám New York Times và nhiều series truyền hình đình đám của Hollywood như *Law & Order*, *CSI: Miami*.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nBộ 3 cuốn (*Pháp y · Tử thi · Phòng Giải phẫu*) giải đáp hàng trăm câu hỏi rợn người nhưng cực kỳ khoa học: Làm sao xác định chính xác thời điểm tử vong? Các loại chất độc để lại dấu vết gì trong nội tạng? Một cuốn bách khoa toàn thư sống động và chuẩn xác bậc nhất về khoa học hình sự.",
   "tags": [
     "Douglas P. Lyle",
     "Pháp y",

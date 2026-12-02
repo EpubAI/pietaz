@@ -14,7 +14,7 @@ export const phaMieuHuuThanTien = {
   "totalChapters": "1572 chương (259.7 vạn chữ (2,596,900 chữ))",
   "cover": "/covers/pha-mieu-huu-than-tien.jpg",
   "awards": "Tiểu thuyết cổ phong huyền bí nhẹ nhàng sâu lắng",
-  "description": "Ngôi miếu hoang đổ nát nơi thâm sơn cùng cốc lại cất giữ vị thần tiên bị thế gian lãng quên cùng những câu chuyện nhân quả ấm áp.",
+  "description": "Trên đỉnh núi Âm Dương cấm kỵ của vùng Hạ Giang, ngôi miếu Tướng Quân đổ nát lại cất giữ một vị thần tiên bị thế gian lãng quên cùng những câu chuyện nhân quả ấm áp.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTuyết Mãn Lâm Trung (雪满林中) là tác giả dòng truyện cổ phong huyền bí và tiên hiệp dân gian với giọng văn nhẹ nhàng, sâu lắng.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Núi Âm Dương là một nơi kỳ lạ: nửa bên sườn núi rừng cây rậm rạp xanh tốt, nửa bên kia lại trơ trụi xác xơ... Với người dân vùng Hạ Giang, ngọn núi này là một điều cấm kỵ.\" — Ngôi miếu Tướng Quân đổ nát trên đỉnh núi cấm kỵ ấy lại cất giữ một vị thần tiên bị thế gian lãng quên cùng những câu chuyện nhân quả ấm áp tình người.",
   "tags": [
     "Tuyết Mãn Lâm Trung",

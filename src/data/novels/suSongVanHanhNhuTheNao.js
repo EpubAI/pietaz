@@ -14,8 +14,8 @@ export const suSongVanHanhNhuTheNao = {
   "totalChapters": "14 chương (20.6 vạn chữ (206,319 chữ))",
   "cover": "/covers/su-song-van-hanh-nhu-the-nao.jpg",
   "awards": "Sách Khoa học Xuất sắc của năm (Financial Times, Nature bình chọn)",
-  "description": "Cuộc cách mạng trong sinh học hiện đại: Vì sao cơ thể sống không chỉ là một cỗ máy cơ học do DNA lập trình sẵn, mà là bản giao hưởng linh hoạt của sự sống.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nPhilip Ball là tiến sĩ vật lý và cây bút khoa học kỳ cựu hơn 20 năm gắn bó với tạp chí danh tiếng *Nature*. Ông là tác giả của hàng chục cuốn sách khoa học phổ thông xuất sắc tại Anh, nổi tiếng với khả năng biến những khái niệm sinh học phức tạp nhất thành văn chương mạch lạc, đầy cảm hứng.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nNgày 26/6/2000, khi Tổng thống Bill Clinton tuyên bố giải mã xong bộ gen người và gọi đó là \"ngôn ngữ mà Thượng đế dùng để tạo ra sự sống\", Philip Ball chỉ ra rằng: ông đã sai. \"Sự Sống Vận Hành Như Thế Nào\" đập tan phép ẩn dụ cũ kỹ coi ADN như bản thiết kế cơ học cố định. Tác giả đưa người đọc đi qua từng tầng lớp kỳ diệu từ phân tử, protein, tế bào đến mô sống — nơi sự sống tự tổ chức, thích nghi và sáng tạo không ngừng.",
+  "description": "Cuộc cách mạng trong sinh học hiện đại: Vì sao cơ thể sống không chỉ là một cỗ máy cơ học do ADN lập trình sẵn, mà là bản giao hưởng linh hoạt của sự sống.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nPhilip Ball là tiến sĩ vật lý và cây bút khoa học kỳ cựu hơn 20 năm gắn bó với tạp chí *Nature*, tác giả của hàng chục cuốn sách khoa học phổ thông xuất sắc tại Anh.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nNgày 26/6/2000, khi Tổng thống Bill Clinton công bố bản thảo đầu tiên của bộ gen người và gọi đó là \"ngôn ngữ mà Thượng đế dùng để tạo ra sự sống\", Philip Ball chỉ ra rằng: ông đã sai. \"Sự Sống Vận Hành Như Thế Nào\" đập tan phép ẩn dụ cũ kỹ coi ADN như bản thiết kế cố định, đưa người đọc khám phá sự tự tổ chức kỳ diệu từ protein, tế bào đến mô sống.",
   "tags": [
     "Philip Ball",
     "Sinh học hiện đại",

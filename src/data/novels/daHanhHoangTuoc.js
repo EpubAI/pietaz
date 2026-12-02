@@ -14,7 +14,7 @@ export const daHanhHoangTuoc = {
   "totalChapters": "10 chương (11.9 vạn chữ (119,036 chữ))",
   "cover": "/covers/da-hanh-hoang-tuoc.jpg",
   "awards": "Tác phẩm huyền nghi cổ phong đặc sắc của Đằng Bình",
-  "description": "Những vụ án kỳ bí trong màn đêm chốn giang hồ, nơi chim hoàng tước ẩn mình chờ đợi kẻ săn mồi sơ hở.",
+  "description": "Một giờ sáng tại Hội quán Số 13 ở Vân Thành, vài bóng người lén lút xuất hiện bên giường cậu sinh viên năm ba khoa Triết học say mềm — mở đầu vụ án 'Búp bê'.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐằng Bình (藤萍) là nữ nhà văn võ hiệp - huyền nghi hàng đầu Trung Quốc, tác giả siêu phẩm *Liên Hoa Lâu*.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đêm khuya, tại Hội quán Số 13 ở Vân Thành, Dịch Phàm — sinh viên năm ba khoa Triết học — bao trọn một phòng riêng để mừng sinh nhật...\" — Một giờ sáng, vài bóng người lén lút xuất hiện bên giường cậu sinh viên say mềm, mở đầu cho chuỗi án mạng bí ẩn mang tên \"Búp bê\". Văn phong tinh tế, sắc bén và đầy kịch tính.",
   "tags": [
     "Đằng Bình",

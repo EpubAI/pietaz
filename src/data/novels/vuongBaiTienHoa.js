@@ -14,8 +14,8 @@ export const vuongBaiTienHoa = {
   "totalChapters": "1216 chương (306.3 vạn chữ (3,062,626 chữ))",
   "cover": "/covers/vuong-bai-tien-hoa.jpg",
   "awards": "Tượng đài dòng Vô hạn lưu trên Qidian • Khai sinh chuẩn mực chiến đấu số liệu",
-  "description": "Bước vào thế giới ác mộng của các trò chơi arcade kinh điển, Phương Lâm dùng trí tuệ tàn nhẫn và tính toán chi li để sinh tồn và tiến hóa.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nQuyển Thổ (卷土) là đại thần khai sáng dòng văn học \"Vô hạn lưu số liệu hóa\" trên Qidian. Tác phẩm \"Vương Bài Tiến Hóa\" của ông đã thiết lập nên chuẩn mực về hệ thống thuộc tính, trang bị và đấu trí sinh tồn cho hàng ngàn tác phẩm hậu bối.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Trong mắt bạn học, cậu là một thiếu niên ít nói, tính tình đờ đẫn. Trong mắt ông chủ, cậu là một lao động thời vụ vô cảm... Trong mắt cảnh sát, cậu là một tên tội phạm truy nã mưu mô, tàn nhẫn và độc ác.\" — Phương Lâm, cậu thanh niên hằng ngày chặt hơn hai trăm cân sườn heo kiếm sống, bất ngờ bị cuốn vào thế giới ác mộng của các trò chơi arcade kinh điển. Không dựa vào may mắn, Phương Lâm chiến thắng bằng bộ óc tính toán lạnh lùng, tận dụng từng kẽ hở của quy tắc không gian để sinh tồn và tiến hóa.",
+  "description": "Phương Lâm — thiếu niên chặt sườn heo mỗi ngày kiếm sống nhưng lại là tên tội phạm truy nã mưu mô, tàn nhẫn — bước vào thế giới ác mộng của các trò chơi arcade kinh điển.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nQuyển Thổ (卷土) là đại thần khai sáng dòng văn học \"Vô hạn lưu số liệu hóa\" trên Qidian. Tác phẩm \"Vương Bài Tiến Hóa\" của ông đã thiết lập nên chuẩn mực về hệ thống thuộc tính, trang bị và đấu trí sinh tồn cho hàng ngàn tác phẩm hậu bối.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Trong mắt bạn học, cậu là một thiếu niên ít nói, tính tình đờ đẫn... Trong mắt cảnh sát, cậu là một tên tội phạm truy nã mưu mô, tàn nhẫn và độc ác.\" — Không dựa vào may mắn, Phương Lâm chiến thắng bằng bộ óc tính toán lạnh lùng, tận dụng từng kẽ hở của quy tắc không gian để sinh tồn và tiến hóa.",
   "tags": [
     "Quyển Thổ",
     "Vô hạn lưu",

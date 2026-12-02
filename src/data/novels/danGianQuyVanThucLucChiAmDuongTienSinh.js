@@ -14,7 +14,7 @@ export const danGianQuyVanThucLucChiAmDuongTienSinh = {
   "totalChapters": "1065 chương (199.3 vạn chữ (1,993,478 chữ))",
   "cover": "/covers/dan-gian-quy-van-thuc-luc-chi-am-duong-tien-sinh.jpg",
   "awards": "Series Dân Gian Quỷ Văn Thực Lục được yêu thích",
-  "description": "Những câu chuyện trừ tà, xem phong thủy và chạm trán quỷ dị chân thực của một vị Âm Dương Tiên Sinh hành tẩu chốn nhân gian.",
+  "description": "Sinh vào tiết Đông chí nên mang tên Lý Âm Dương, có cha là người vớt xác trên sông Huyền Hà — tác phẩm tái hiện sinh động những nghi thức trừ tà dân gian.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLa Tiều Sâm (罗樵森) là tác giả nổi tiếng dòng linh dị dân gian Trung Quốc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Ngày tôi chào đời là tiết Đông chí, đúng vào lúc âm dương giao chuyển. Cha tôi đặt tên cho tôi là Lý Âm Dương... Ông là người vớt xác trên sông Huyền Hà.\" — Từ biến cố đêm Đông chí năm Nhâm Tuất khi người cha chèo thuyền gặp sản phụ chết đuối, tác phẩm tái hiện sinh động những nghi thức trừ tà, vớt xác và quy luật nhân quả chốn dân gian.",
   "tags": [
     "La Tiều Sâm",

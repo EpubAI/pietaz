@@ -14,7 +14,7 @@ export const n1988ToiMuonNoiChuyenVoiTheGioiNay = {
   "totalChapters": "41 chương (2.9 vạn chữ (28,601 chữ))",
   "cover": "/covers/1988-toi-muon-noi-chuyen-voi-the-gioi-nay.jpg",
   "awards": "Tiểu thuyết đường trường bán chạy hàng triệu bản của Hàn Hàn",
-  "description": "Chuyến hành trình xuyên đêm trên chiếc xe 1988 cũ kỹ cùng cô gái điếm Na Na — cuộc đối thoại châm biếm, cô độc nhưng đầy trắc ẩn với thế giới hiện đại.",
+  "description": "Chuyến hành trình xuyên đêm trên chiếc xe station wagon 1988 cũ kỹ cùng cô gái điếm Na Na — cuộc đối thoại ngông nghênh, chua cay nhưng đầy trắc ẩn của Hàn Hàn.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHàn Hàn (韩寒, sinh năm 1982) là nhà văn, tay đua xe chuyên nghiệp và đạo diễn điện ảnh nổi tiếng nhất thế hệ 8x Trung Quốc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nHoàn thành trong giai đoạn 2009–2010, cuốn tiểu thuyết đường trường (road novel) theo chân nhân vật chính lái chiếc xe station wagon 1988 cũ kỹ cùng cô gái điếm Na Na băng qua màn đêm. Giọng văn vừa ngông nghênh, hài hước chua cay, vừa ẩn chứa nỗi buồn sâu thẳm của những kẻ lạc lối giữa xã hội thực dụng.",
   "tags": [
     "Hàn Hàn",

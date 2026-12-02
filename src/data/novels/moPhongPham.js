@@ -14,7 +14,7 @@ export const moPhongPham = {
   "totalChapters": "45 chương (56.9 vạn chữ (569,311 chữ))",
   "cover": "/covers/mo-phong-pham.jpg",
   "awards": "Kiệt tác trinh thám xã hội Nhật Bản • Chuyển thể thành series Netflix & phim điện ảnh",
-  "description": "Hai kẻ sát nhân tàn bạo biến các vụ bắt cóc và giết hại phụ nữ thành trò chơi truyền thông ngạo mạn, thách thức cả cảnh sát lẫn gia đình nạn nhân.",
+  "description": "Bắt đầu từ buổi sáng ngày 12/9/1996 định mệnh của Tsukada Shinichi, kiệt tác trinh thám xã hội của Miyabe Miyuki mổ xẻ vụ án mạng liên hoàn biến nỗi đau nạn nhân thành trò chơi truyền thông.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nMiyabe Miyuki (宮部みゆき) là \"Nữ hoàng trinh thám\" số một Nhật Bản, chủ nhân hàng loạt giải thưởng Naoki, Edogawa Ranpo và Hiệp hội Nhà văn Trinh thám. \"Mô Phỏng Phạm\" (Copycat Killer) là kiệt tác trinh thám xã hội đồ sộ và gây ám ảnh sâu sắc nhất trong sự nghiệp của bà.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nBắt đầu từ buổi sáng ngày 12 tháng 9 năm 1996 định mệnh trong ký ức của cậu bé Tsukada Shinichi, cuốn tiểu thuyết bóc trần vụ án mạng liên hoàn tàn bạo khi hai kẻ sát nhân biến nỗi đau của gia đình nạn nhân thành trò chơi truyền thông ngạo mạn. Không chỉ là cuộc truy tìm hung thủ, Miyabe Miyuki mổ xẻ sâu sắc tâm lý tội phạm, sự vô cảm của truyền thông và vết thương không bao giờ lành của người ở lại.",
   "tags": [
     "Miyabe Miyuki",

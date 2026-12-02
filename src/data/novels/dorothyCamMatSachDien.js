@@ -14,7 +14,7 @@ export const dorothyCamMatSachDien = {
   "totalChapters": "828 chương (302.3 vạn chữ (3,023,136 chữ))",
   "cover": "/covers/dorothy-cam-mat-sach-dien.jpg",
   "awards": "Tiểu thuyết kỳ ảo ma pháp huyền bí được yêu thích",
-  "description": "Cuốn sách phép cấm mật của Dorothy mở ra cánh cổng dẫn đến những tri thức bị cấm đoán và các thực thể cổ xưa ngoài không gian.",
+  "description": "Đêm đen không trăng dưới đáy hẻm núi sâu hun hút mưa phùn lạnh lẽo, cuốn sách phép cấm mật của Dorothy mở ra cánh cổng dẫn đến các thực thể cổ xưa ngoài không gian.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nThiên Sử Mạt Nhật (千史末日) là tác giả dòng kỳ ảo huyền bí phương Tây phong cách Cthulhu - ma pháp.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đêm đen không trăng, làn mưa phùn lạnh lẽo rả rích rơi xuống... Đây là đáy một hẻm núi sâu hun hút, nơi dòng suối xiết xẻ đôi vách đá.\" — Từ hiện trường nhuốm máu và mùi tanh phảng phất ấy, cuốn sách phép cấm mật của Dorothy mở ra cánh cổng dẫn đến những tri thức bị cấm đoán và các thực thể cổ xưa ngoài không gian.",
   "tags": [
     "Thiên Sử Mạt Nhật",

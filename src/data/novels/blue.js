@@ -14,7 +14,7 @@ export const blue = {
   "totalChapters": "53 chương (15.1 vạn chữ (150,647 chữ))",
   "cover": "/covers/blue.jpg",
   "awards": "Tiểu thuyết tâm lý thanh xuân tinh tế của Nhật Bản",
-  "description": "Câu chuyện nhẹ nhàng, trong trẻo nhưng phảng phất nỗi buồn man mác về tuổi trẻ, tình bạn và những rung động đầu đời.",
+  "description": "Mang sắc xanh man mác của tuổi trẻ, 'Blue' ghi lại những rung động đầu đời, tình bạn và nỗi cô đơn dịu dàng của thế hệ lớn lên cùng thời đại Heisei (1989–2019).",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHamanaka Aki (浜中アキ) là tác giả văn học thanh xuân và tâm lý Nhật Bản, nổi tiếng với lối viết tinh tế, giàu hoài niệm về thời đại Heisei.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Từng có một thời đại mang tên Heisei. Thời đại ấy bắt đầu vào ngày 8 tháng 1 năm 1989 và kết thúc vào ngày 30 tháng 4 năm 2019, kéo dài ba mươi năm bốn tháng.\" — Mang sắc xanh man mác của tuổi trẻ, \"Blue\" ghi lại những rung động đầu đời, tình bạn và nỗi cô đơn dịu dàng của thế hệ lớn lên cùng những năm tháng chuyển giao lịch sử tại Nhật Bản.",
   "tags": [
     "Hamanaka Aki",

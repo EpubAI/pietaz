@@ -14,8 +14,8 @@ export const phucThu = {
   "totalChapters": "593 chương (188.5 vạn chữ (1,884,620 chữ))",
   "cover": "/covers/phuc-thu.jpg",
   "awards": "Tiểu thuyết đô thị y thuật hấp dẫn",
-  "description": "Đôi bàn tay thần kỳ mang lại phúc lành và những màn đấu trí chốn đô thị đầy cạm bẫy.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHà Tả (何左) — Tác giả kỳ cựu của văn học mạng Trung Quốc, nổi tiếng với văn phong đời thực, dí dỏm và hiểu rõ tâm lý xã hội đô thị.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ khung giờ tám đến chín giờ tối đầy trớ trêu của cư dân thành thị, \"Phúc Thủ\" mở ra câu chuyện về những con người nhỏ bé thuộc \"nhóm yếu thế\" giữa đô thị phồn hoa. Bằng đôi bàn tay mang lại phúc lành kỳ lạ và trí thông minh sắc sảo, nhân vật chính từng bước vượt qua những cạm bẫy chốn thị thành, mang đến một tác phẩm giải trí vừa thực tế vừa ấm áp.",
+  "description": "Từ khung giờ tám đến chín giờ tối đầy trớ trêu của cư dân thành thị, câu chuyện về những con người nhỏ bé thuộc 'nhóm yếu thế' và đôi bàn tay mang lại phúc lành giữa đô thị phồn hoa.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHà Tả (何左) — Tác giả kỳ cựu của văn học mạng Trung Quốc, nổi tiếng với văn phong đời thực, dí dỏm và hiểu rõ tâm lý xã hội đô thị.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Phúc Thủ\" kết hợp khéo léo yếu tố y thuật dân gian với những va chạm thực tế chốn đô thị, mang đến câu chuyện giải trí vừa thực tế vừa ấm áp.",
   "tags": [
     "Hà Tả",
     "Đô thị",

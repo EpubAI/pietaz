@@ -14,7 +14,7 @@ export const biNang = {
   "totalChapters": "17 chương (8.4 vạn chữ (84,459 chữ))",
   "cover": "/covers/bi-nang.jpg",
   "awards": "Best-seller hơn 4 triệu bản tại Trung Quốc • Giải thưởng Sách Hay Nhất Năm",
-  "description": "Tập tản văn tự truyện đẫm nước mắt về quê hương Mân Nam, người cha bị liệt, người mẹ kiên cường và hành trình đi tìm linh hồn ẩn sau 'túi da' thể xác.",
+  "description": "Tập tản văn tự truyện bán hơn 4 triệu bản của Thái Sùng Đạt về quê hương Mân Nam, người cha bị liệt, người bà A Thái và hành trình tìm linh hồn ẩn sau 'túi da' thể xác.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nThái Sùng Đạt (蔡崇达) là nhà báo, nhà văn nổi tiếng Trung Quốc; cuốn \"Bì Nang\" (2014) do Lưu Đức Hoa và Hàn Hàn đồng tiến cử, bán hơn 4 triệu bản.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Túi da (bì nang) là thứ ta dùng để chứa đựng linh hồn, nhưng đừng để nó trở thành gánh nặng.\" — Với giọng văn chân thành, gan ruột, Thái Sùng Đạt kể lại những câu chuyện đẫm nước mắt về quê hương Mân Nam, người cha bị liệt, người bà A Thái và hành trình đi tìm ý nghĩa cuộc sống ẩn sau thân xác phàm trần.",
   "tags": [
     "Thái Sùng Đạt",

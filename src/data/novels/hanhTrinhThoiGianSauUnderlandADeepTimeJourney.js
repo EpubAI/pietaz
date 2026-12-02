@@ -14,7 +14,7 @@ export const hanhTrinhThoiGianSauUnderlandADeepTimeJourney = {
   "totalChapters": "20 chương (17.4 vạn chữ (173,669 chữ))",
   "cover": "/covers/hanh-trinh-thoi-gian-sau-underland-a-deep-time-journey.jpg",
   "awards": "Giải thưởng Wainwright • Sách hay nhất năm của The New York Times, The Guardian, Economist",
-  "description": "Chuyến thám hiểm kỳ vĩ xuống thế giới ngầm dưới lòng đất: từ hang động tiền sử, hầm mộ Paris, sông ngầm Karst đến kho lưu trữ rác thải hạt nhân ngàn năm.",
+  "description": "Chui qua thân cây tần bì già nứt toác để bước vào 'Thời gian sâu' dưới lòng đất: từ hang động tiền sử, hầm mộ Paris đến kho lưu trữ rác thải hạt nhân ngàn năm.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nRobert Macfarlane là giáo sư văn học tại Đại học Cambridge và là bậc thầy của dòng văn học du ký — thiên nhiên (Nature Writing) đương đại. \"Underland\" đã giành Giải thưởng Wainwright và lọt Top sách hay nhất năm của *The New York Times*, *The Guardian*.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Muốn vào thế giới ngầm, phải chui qua thân cây tần bì già nứt toác mới tới được.\" — Macfarlane đưa người đọc rời khỏi bề mặt trái đất để bước vào \"Thời gian sâu\" (Deep Time) dưới lòng đất: từ hang động tiền sử, hầm mộ Paris, sông ngầm Karst đến kho lưu trữ rác thải hạt nhân ngàn năm. Một áng văn xuôi tráng lệ và đầy ám ảnh.",
   "tags": [
     "Robert Macfarlane",

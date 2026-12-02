@@ -14,7 +14,7 @@ export const chuThienDauAnh = {
   "totalChapters": "1607 chương (407.9 vạn chữ (4,078,985 chữ))",
   "cover": "/covers/chu-thien-dau-anh.jpg",
   "awards": "Siêu phẩm chư thiên lưu kinh điển",
-  "description": "Mang theo năng lực chiếu ảnh xuyên qua chư thiên vạn giới, nhân vật chính thu thập võ học và công pháp từ vô số thế giới để chứng đạo trường sinh.",
+  "description": "Dưới chân Đại Minh Sơn năm Vĩnh An thứ bảy, giữa thế giới ngoài có chư địch, trong có yêu thú, nhân vật chính kích hoạt Chư Thiên Đầu Ảnh Kính xuyên qua vạn giới.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBùi Đồ Cẩu (裴屠狗) là tác giả nổi tiếng dòng chư thiên vạn giới trên Qidian.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đại Yến năm thứ 162, mùa thu năm Vĩnh An thứ bảy. Dưới chân Đại Minh Sơn thuộc quận Nghi Xương là Cố Gia Trang...\" — Giữa thế giới ngoài có chư địch, trong có yêu thú và giặc cướp, nhân vật chính kích hoạt Chư Thiên Đầu Ảnh Kính, xuyên qua vạn giới thu thập võ học và công pháp để chứng đạo trường sinh.",
   "tags": [
     "Bùi Đồ Cẩu",

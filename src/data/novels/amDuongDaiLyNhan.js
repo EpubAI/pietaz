@@ -14,7 +14,7 @@ export const amDuongDaiLyNhan = {
   "totalChapters": "2266 chương (525.9 vạn chữ (5,258,738 chữ))",
   "cover": "/covers/am-duong-dai-ly-nhan.jpg",
   "awards": "Series linh dị đô thị dài hơi ăn khách",
-  "description": "Người đại diện giữa hai cõi âm dương, chuyên giải quyết những hợp đồng tâm linh và oán linh quấy phá nơi trần thế.",
+  "description": "Chín mươi phần trăm kẻ thông linh là lừa đảo, nhưng tôi là một Chiêu Hồn Sư thật sự — người đại diện giữa hai cõi âm dương giải quyết những hợp đồng tâm linh.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nÁm Tu Lan (暗修兰) là tác giả nổi tiếng dòng linh dị đô thị và trừ tà.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Chín mươi phần trăm kẻ tự xưng thông linh là bọn lừa đảo. Nhưng vẫn có một phần là thật, và tôi chính là một Chiêu Hồn Sư...\" — Là người đại diện giữa hai cõi âm dương, nhân vật chính chuyên giải quyết những hợp đồng tâm linh và oán linh quấy phá nơi trần thế.",
   "tags": [
     "Ám Tu Lan",

@@ -14,8 +14,8 @@ export const taCoMeTung = {
   "totalChapters": "22 chương (22.2 vạn chữ (222,428 chữ))",
   "cover": "/covers/ta-co-me-tung.jpg",
   "awards": "Tiểu thuyết linh dị cổ thuật Miêu Cương lôi cuốn",
-  "description": "Những bí ẩn rợn người về cổ trùng Miêu Cương, lời nguyền truyền kiếp và cuộc điều tra đẫm máu nơi rừng sâu núi thẳm.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nPhong Vũ Tàn Vân (风雨残云) là tác giả chuyên viết tiểu thuyết linh dị dân gian và cổ thuật Miêu Cương, nổi tiếng với không khí ma mị và các truyền thuyết vùng núi Tây Nam.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Một đêm mùa thu. Vầng trăng sáng lặng lẽ treo trên nền trời xanh thẫm như mực... Cô gái dẫn chàng trai chạy thục mạng trên con đường mòn rợp bóng cây, trước mắt bỗng hiện ra mặt hồ mênh mông trắng xóa.\" — Từ cuộc chạy trốn trong đêm trăng lạnh lẽo ấy, \"Tà Cổ Mê Tung\" kéo người đọc vào vùng đất Miêu Cương huyền bí với những truyền thuyết về hạ cổ, cổ trùng, lời nguyền truyền kiếp và cuộc điều tra đẫm máu nơi rừng sâu núi thẳm.",
+  "description": "Đêm mùa thu dưới ánh trăng xanh thẫm, cô gái dẫn chàng trai chạy thục mạng qua rừng tạp tới mặt hồ trắng xóa sương voan — mở màn hành trình giải mã cổ thuật Miêu Cương rợn người.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nPhong Vũ Tàn Vân (风雨残云) là tác giả chuyên viết tiểu thuyết linh dị dân gian và cổ thuật Miêu Cương, nổi tiếng với không khí ma mị và các truyền thuyết vùng núi Tây Nam.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ cuộc chạy trốn trong đêm trăng lạnh lẽo ấy, \"Tà Cổ Mê Tung\" kéo người đọc vào vùng đất Miêu Cương huyền bí với những truyền thuyết về hạ cổ, cổ trùng, lời nguyền truyền kiếp và cuộc điều tra đẫm máu nơi rừng sâu núi thẳm.",
   "tags": [
     "Phong Vũ Tàn Vân",
     "Linh dị",

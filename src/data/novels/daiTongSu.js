@@ -14,7 +14,7 @@ export const daiTongSu = {
   "totalChapters": "498 chương (178.1 vạn chữ (1,780,628 chữ))",
   "cover": "/covers/dai-tong-su.jpg",
   "awards": "Tiểu thuyết võ hiệp - huyền bí đặc sắc",
-  "description": "Hành trình từ kẻ vô danh bước lên đỉnh cao võ học Đại Tông Sư giữa thời đại biến loạn.",
+  "description": "Từ ngòi bút của Xà Tòng Cách (Từ Vân Phong — tác giả Nghi Xương Quỷ Sự), 'Đại Tông Sư' kết hợp võ học truyền thống với những yếu tố huyền bí dân gian đặc sắc.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nXà Tòng Cách (tên thật Từ Vân Phong, sinh năm 1976 tại Nghi Xương) là tác giả nổi tiếng từ diễn đàn Thiên Nhai với loạt truyện *Nghi Xương Quỷ Sự* khi đang làm việc tại công trường ở Pakistan.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đại Tông Sư\" kết hợp võ học truyền thống với những yếu tố huyền bí dân gian đặc trưng của Xà Tòng Cách, khắc họa hành trình từ kẻ vô danh bước lên đỉnh cao võ đạo giữa thời đại biến loạn.",
   "tags": [
     "Xà Tòng Cách",

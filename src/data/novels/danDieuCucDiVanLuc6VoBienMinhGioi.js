@@ -14,7 +14,7 @@ export const danDieuCucDiVanLuc6VoBienMinhGioi = {
   "totalChapters": "41 chương (15.3 vạn chữ (153,307 chữ))",
   "cover": "/covers/dan-dieu-cuc-di-van-luc-6-vo-bien-minh-gioi.jpg",
   "awards": "Tập 6 Series Dân Điều Cục Dị Văn Lục",
-  "description": "Cuộc thám hiểm đầy hiểm nguy của Cục Điều Tra Dân Sự vào cõi Minh Giới vô biên để ngăn chặn tai họa diệt thế.",
+  "description": "Mở đầu bằng tình huống hài hước khi Thẩm Lạt bày dưa cải muối và trứng vịt muối trước mặt Quảng Nhân, tập 6 đưa tổ điều tra bước vào cõi Minh Giới vô biên đầy hiểm nguy.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNhĩ Đông Thủy Thọ (耳东水寿) là tác giả kỳ cựu của series linh dị phá án \"Dân Điều Cục Dị Văn Lục\" nổi tiếng khắp châu Á.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMở đầu bằng tình huống hài hước khi Thẩm Lạt dốc túi bày dưa cải muối, xúc xích và trứng vịt muối trước mặt Quảng Nhân, tập 6 nhanh chóng đưa tổ điều tra đặc biệt bước vào cõi Minh Giới vô biên đầy rẫy hiểm nguy để ngăn chặn tai họa diệt thế.",
   "tags": [
     "Nhĩ Đông Thủy Thọ",

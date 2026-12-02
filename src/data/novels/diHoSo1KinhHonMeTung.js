@@ -14,7 +14,7 @@ export const diHoSo1KinhHonMeTung = {
   "totalChapters": "34 chương (13.0 vạn chữ (130,105 chữ))",
   "cover": "/covers/di-ho-so-1-kinh-hon-me-tung.jpg",
   "awards": "Series Dị Hồ Sơ kỳ bí hấp dẫn",
-  "description": "Tập 1 mở ra những hồ sơ mật ghi chép các sự kiện siêu nhiên không thể giải thích bằng khoa học thông thường.",
+  "description": "'Anh muốn thấy ma thật không? Sáu giờ tối mai đến cổng Nhà máy Hướng Dương!' — Từ trang Sưu Dị Võng, nhân vật chính bị cuốn vào những hồ sơ mật rợn người.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nSưu Dị Giả (搜异者) là tác giả chuyên viết hồ sơ kỳ bí và trinh thám siêu nhiên đô thị.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Anh muốn thấy ma thật không? Sáu giờ tối mai đến cổng Nhà máy Hướng Dương!\" — Từ những bài điều tra địa điểm tâm linh trên trang Sưu Dị Võng, nhân vật chính bị cuốn vào những hồ sơ mật rợn người không thể giải thích bằng khoa học thông thường.",
   "tags": [
     "Sưu Dị Giả",

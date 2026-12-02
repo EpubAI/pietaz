@@ -14,7 +14,7 @@ export const danGianPhongThuyKyDamToanTap = {
   "totalChapters": "2159 chương (468.4 vạn chữ (4,684,469 chữ))",
   "cover": "/covers/dan-gian-phong-thuy-ky-dam-toan-tap.jpg",
   "awards": "Tuyển tập phong thủy kỳ đàm toàn tập",
-  "description": "Những câu chuyện kỳ bí về long mạch, mộ phần, hướng nhà và quy luật nhân quả phong thủy lưu truyền trong dân gian.",
+  "description": "Từ sự kiện công trường Đại Kịch Viện Tứ Xuyên năm 2013 đào trúng thần thú trấn thủy gây đại hồng thủy, toàn tập ghi lại những câu chuyện phong thủy kỳ bí rợn người.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrương Tự Đạo (张自道) là tác giả chuyên viết về phong thủy dân gian và kỳ đàm huyền bí.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Năm 2013, công trường Đại Kịch Viện Tứ Xuyên đào trúng thần thú trấn thủy, ngay sau đó là trận đại hồng thủy ập tới... Ngươi không động ta, ta không động ngươi.\" — Mở đầu bằng giai thoại phong thủy rợn người, toàn tập ghi lại những câu chuyện kỳ bí về long mạch, cỗ quan tài dưới lòng sông và quy luật nhân quả phong thủy.",
   "tags": [
     "Trương Tự Đạo",

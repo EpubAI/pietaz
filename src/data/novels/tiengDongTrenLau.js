@@ -14,8 +14,8 @@ export const tiengDongTrenLau = {
   "totalChapters": "1 chương (2.2 vạn chữ (22,182 chữ))",
   "cover": "/covers/tieng-dong-tren-lau.jpg",
   "awards": "Tiểu thuyết huyền nghi đô thị lôi cuốn",
-  "description": "Những âm thanh kỳ quái vọng xuống từ căn hộ tầng trên lúc nửa đêm kéo nhân vật chính vào một bí ẩn rợn người ngay giữa khu chung cư tưởng chừng yên bình.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐông Môn Đại Vi chuyên khai thác những nỗi ám ảnh tâm lý và bí mật ẩn giấu ngay trong không gian sống hiện đại của cư dân thành thị.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMùa đông năm ấy, Hà Tú Vân mua lại căn hộ tầng năm tòa 74 khu Vạn Hoa Đô Hội ở Liễu Thành — vị trí kẹp giữa Bệnh viện Nhân dân số 2 và Miếu Thành Hoàng. Ngay sau khi dọn vào, những âm thanh kỳ quái liên tục vọng xuống từ căn hộ tầng trên lúc nửa đêm. Với nhịp điệu căng thẳng và nghệ thuật dẫn dắt nghi vấn khéo léo, tác phẩm biến không gian chung cư chật hẹp thành mê cung của sự nghi kỵ và bí mật rợn người.",
+  "description": "Mùa đông năm ấy, Hà Tú Vân mua căn hộ tầng 5 tòa 74 khu Vạn Hoa Đô Hội kẹp giữa bệnh viện và miếu Thành Hoàng. Ngay sau đó, những âm thanh kỳ quái liên tục vọng xuống từ tầng trên lúc nửa đêm.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐông Môn Đại Vi (东门大维) là cây bút trinh thám - huyền nghi đô thị sắc sảo của văn học mạng Trung Quốc, có sở trường khai thác nỗi ám ảnh tâm lý từ không gian sống hiện đại.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nGiữa khu dân cư Vạn Hoa Đô Hội ở Liễu Thành, căn hộ mặt sàn rộng của Hà Tú Vân tưởng là chốn an cư lý tưởng, cho đến khi tiếng bước chân, tiếng kéo đồ vật kỳ quái liên tục vọng xuống từ căn hộ tầng trên lúc nửa đêm. Với nhịp điệu căng thẳng và nghệ thuật dẫn dắt nghi vấn khéo léo, Đông Môn Đại Vi biến không gian chung cư chật hẹp thành một mê cung của sự nghi kỵ, bí mật quá khứ và những cú lật mặt bất ngờ.",
   "tags": [
     "Đông Môn Đại Vi",
     "Huyền nghi",

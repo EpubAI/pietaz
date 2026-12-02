@@ -14,8 +14,8 @@ export const tiemSachDemKhuya = {
   "totalChapters": "1167 chương (287.6 vạn chữ (2,875,797 chữ))",
   "cover": "/covers/tiem-sach-dem-khuya.jpg",
   "awards": "Siêu phẩm linh dị đô thị đứng đầu bảng xếp hạng Qidian",
-  "description": "Tiệm sách chỉ mở cửa lúc nửa đêm đón tiếp cả người sống lẫn vong hồn — nơi mỗi cuốn sách là một câu chuyện nhân quả rợn người.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nThuần Khiết Đích Tiểu Long (纯洁滴小龙) là đại thần dòng linh dị - trinh thám hàng đầu trên Qidian, nổi tiếng với khả năng tạo dựng không khí ma mị nhưng vẫn đan xen nét hài hước đen tối và chiều sâu nhân tính.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Vốc một vốc nước tạt lên mặt, Chu Trạch chậm rãi ngẩng đầu nhìn mình trong gương... Y tá Vương Nhã gọi vọng vào: Bác sĩ Chu, sắp có bệnh nhân rơi từ trên lầu xuống!\" — Chu Trạch, bác sĩ khoa cấp cứu mang bí mật kinh hoàng về thân phận mình, mở một tiệm sách kỳ lạ chỉ sáng đèn vào lúc nửa đêm. Từng vị khách ghé thăm đều mang theo những chấp niệm, tội ác và oán hận từ cõi âm. Một siêu phẩm linh dị đô thị vừa rợn gáy vừa thấm thía nhân quả.",
+  "description": "Bác sĩ khoa cấp cứu Chu Trạch mở một tiệm sách kỳ lạ chỉ sáng đèn lúc nửa đêm, đón tiếp cả người sống lẫn vong hồn — nơi mỗi cuốn sách là một câu chuyện nhân quả rợn người.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nThuần Khiết Đích Tiểu Long (纯洁滴小龙) là đại thần dòng linh dị - trinh thám hàng đầu trên Qidian, nổi tiếng với khả năng tạo dựng không khí ma mị nhưng vẫn đan xen nét hài hước đen tối.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ ca trực cấp cứu đầy áp lực với bệnh nhân rơi lầu đến quầy sách âm u lúc nửa đêm, từng vị khách ghé thăm tiệm sách đều mang theo những chấp niệm, tội ác và oán hận từ cõi âm. Một siêu phẩm linh dị đô thị vừa rợn gáy vừa thấm thía nhân quả.",
   "tags": [
     "Thuần Khiết Đích Tiểu Long",
     "Linh dị",

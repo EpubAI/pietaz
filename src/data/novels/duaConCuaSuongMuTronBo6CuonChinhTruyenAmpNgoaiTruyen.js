@@ -14,7 +14,7 @@ export const duaConCuaSuongMuTronBo6CuonChinhTruyenAmpNgoaiTruyen = {
   "totalChapters": "281 chương (140.4 vạn chữ (1,403,618 chữ))",
   "cover": "/covers/dua-con-cua-suong-mu-tron-bo-6-cuon-chinh-truyen-amp-ngoai-truyen.jpg",
   "awards": "Top Fantasy kinh điển thế giới • Bán hơn 40 triệu bản toàn cầu",
-  "description": "Thế giới nơi tro bụi rơi từ bầu trời và Chúa Tể Tối Cao thống trị suốt ngàn năm — cô gái trộm cắp Vin phát hiện mình là Mistborn, người mang sức mạnh nuốt kim loại để chiến đấu.",
+  "description": "Thế giới nơi tro bụi rơi từ bầu trời và Chúa Tể Tối Cao thống trị ngàn năm — cô gái trộm cắp Vin phát hiện mình là Mistborn, người nuốt kim loại để chiến đấu.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBrandon Sanderson là \"Ông hoàng Fantasy hiện đại\" người Mỹ, tác giả của *The Stormlight Archive*, *Mistborn* và người được chọn hoàn thành bộ sử thi *Bánh Xe Thời Gian*. Tác phẩm của ông đã bán hơn 40 triệu bản trên toàn thế giới.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTrọn bộ 6 cuốn \"Đứa Con Của Sương Mù\" (Mistborn) mở ra một thế giới u ám nơi tro bụi rơi từ bầu trời và Chúa Tể Tối Cao thống trị suốt một ngàn năm. Cô gái trộm cắp Vin phát hiện mình là một Mistborn — người sở hữu năng lực Allomancy nuốt các loại kim loại để thi triển sức mạnh siêu phàm. Với hệ thống phép thuật chặt chẽ bậc nhất lịch sử Fantasy và những cú twist lịch sử chấn động, đây là kiệt tác sử thi không thể bỏ qua.",
   "tags": [
     "Brandon Sanderson",

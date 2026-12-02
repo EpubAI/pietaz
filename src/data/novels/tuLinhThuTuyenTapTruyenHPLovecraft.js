@@ -14,8 +14,8 @@ export const tuLinhThuTuyenTapTruyenHPLovecraft = {
   "totalChapters": "156 chương (155.9 vạn chữ (1,558,774 chữ))",
   "cover": "/covers/tu-linh-thu-tuyen-tap-truyen-h-p-lovecraft.jpg",
   "awards": "Kinh điển văn học kinh dị thế giới • Đặt nền móng cho vũ trụ Cthulhu",
-  "description": "Tuyển tập những kiệt tác kinh dị vũ trụ rợn người nhất của H. P. Lovecraft: Tiếng gọi Cthulhu, Nỗi kinh hoàng Dunwich, Những ngọn núi điên loạn...",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHoward Phillips Lovecraft (1890–1937) là nhà văn Mỹ vĩ đại, cha đẻ của dòng văn học Kinh dị Vũ trụ (Cosmic Horror) và thần thoại Cthulhu. Tư tưởng của ông đã định hình toàn bộ nền văn học và điện ảnh kinh dị hiện đại.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Tử Linh Thư\" quy tụ những kiệt tác ám ảnh nhất của Lovecraft: *Tiếng gọi Cthulhu*, *Nỗi kinh hoàng Dunwich*, *Những ngọn núi điên loạn*... Không dựa vào ma quỷ hù dọa tầm thường, Lovecraft đánh thẳng vào nỗi sợ hãi nguyên thủy của nhân loại trước những Cổ Thần vĩ đại đang ngủ say dưới đáy đại dương hay giữa băng tuyết Nam Cực. Con người chỉ là hạt bụi vô nghĩa, và cái giá của việc chạm tới sự thật vũ trụ chính là sự điên loạn.",
+  "description": "Tuyển tập những kiệt tác kinh dị vũ trụ (Cosmic Horror) rợn người nhất của H. P. Lovecraft: Tiếng gọi Cthulhu, Nỗi kinh hoàng Dunwich, Những ngọn núi điên loạn...",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHoward Phillips Lovecraft (1890–1937) là nhà văn Mỹ vĩ đại, cha đẻ của dòng văn học Kinh dị Vũ trụ (Cosmic Horror) và thần thoại Cthulhu. Tư tưởng của ông đã định hình toàn bộ nền văn học và điện ảnh kinh dị hiện đại.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Tử Linh Thư\" quy tụ những câu chuyện ám ảnh nhất về các Cổ Thần ngủ say dưới đáy đại dương hay giữa băng tuyết Nam Cực. Không dựa vào ma quỷ hù dọa tầm thường, Lovecraft đánh thẳng vào nỗi sợ hãi nguyên thủy của nhân loại: con người chỉ là hạt bụi vô nghĩa, và cái giá của việc chạm tới sự thật vũ trụ chính là sự điên loạn.",
   "tags": [
     "H. P. Lovecraft",
     "Cthulhu",

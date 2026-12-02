@@ -14,7 +14,7 @@ export const chienTranhVoiHoaBinhSuKetThucCuaNgoaiGiaoVaSuSuyTanAnhHuongCuaMy = 
   "totalChapters": "30 chương (17.5 vạn chữ (175,225 chữ))",
   "cover": "/covers/chien-tranh-voi-hoa-binh-su-ket-thuc-cua-ngoai-giao-va-su-suy-tan-anh-huong-cua-my.jpg",
   "awards": "Best-seller New York Times • Tác phẩm Chính trị - Ngoại giao Xuất sắc nhất năm",
-  "description": "Phóng sự điều tra sắc lạnh về sự suy tàn của ngành ngoại giao Hoa Kỳ và việc quân sự hóa chính sách đối ngoại trên toàn cầu.",
+  "description": "Phóng sự điều tra đoạt giải Pulitzer của Ronan Farrow phanh phui sự suy tàn của ngành ngoại giao Hoa Kỳ khi quyền lực chuyển từ bàn đàm phán sang quân sự.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nRonan Farrow là nhà báo điều tra lừng danh người Mỹ, chủ nhân Giải thưởng Pulitzer danh giá.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ những chuyến công tác thực địa tại Afghanistan và Pakistan của các nhà ngoại giao Mỹ như Thomas Countryman hay Robin Raphel, Ronan Farrow phanh phui sự suy tàn của ngành ngoại giao Hoa Kỳ khi quyền lực dần chuyển từ bàn đàm phán sang các chiến dịch quân sự và tình báo.",
   "tags": [
     "Ronan Farrow",

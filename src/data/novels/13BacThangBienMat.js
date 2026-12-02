@@ -14,7 +14,7 @@ export const n13BacThangBienMat = {
   "totalChapters": "9 chương (11.2 vạn chữ (112,439 chữ))",
   "cover": "/covers/13-bac-thang-bien-mat.jpg",
   "awards": "Giải thưởng Edogawa Ranpo lần thứ 47 (2001) • Kiệt tác trinh thám phản ánh án tử hình",
-  "description": "Chỉ còn vài ngày trước khi tử tù bị đưa lên 13 bậc thang giá treo cổ, hai người đàn ông chạy đua với thời gian để tìm bằng chứng minh oan cho một người mất trí nhớ.",
+  "description": "Tử thần luôn giáng xuống lúc 9 giờ sáng. Chỉ còn vài ngày trước khi tử tù bước lên 13 bậc thang giá treo cổ, hai người đàn ông chạy đua với thời gian để minh oan.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTakano Kazuaki (高野和明) giành Giải thưởng Edogawa Ranpo lần thứ 47 (2001) ngay với kiệt tác đầu tay \"13 Bậc Thang Biến Mất\".\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Ở nơi này, Tử thần luôn giáng xuống vào lúc 9 giờ sáng. Nhưng Kihara Ryo mới chỉ nghe thấy tiếng bước chân của Tử thần đúng một lần.\" — Chỉ còn vài ngày trước khi tử tù bị đưa lên giá treo cổ, một quản giáo trại giam và một cựu tù nhân trẻ tuổi chạy đua với thời gian để điều tra lại vụ án mạng 10 năm trước. Nghẹt thở từng giờ, nhân văn sâu sắc và đầy ám ảnh.",
   "tags": [
     "Takano Kazuaki",

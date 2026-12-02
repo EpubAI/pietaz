@@ -14,7 +14,7 @@ export const atChuBai = {
   "totalChapters": "848 chương (209.7 vạn chữ (2,097,494 chữ))",
   "cover": "/covers/at-chu-bai.jpg",
   "awards": "Tiểu thuyết đô thị đấu trí hấp dẫn",
-  "description": "Những màn đấu trí cân não nơi thương trường và xã hội hiện đại, nơi kẻ nắm giữ quân bài tẩy cuối cùng sẽ là người chiến thắng.",
+  "description": "Mánh khóe lừa gạt là thứ vũ khí dùng vào việc thiện thành chính đạo, dùng vào việc ác hóa tà ma — khi một gã lừa đảo vặt bước chân vào nghề thám tử tư.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHà Tả (何左) — Tác giả kỳ cựu của dòng tiểu thuyết đô thị, trinh thám và đấu trí.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Mánh khóe lừa gạt không phải tà thuật, mà là một thứ vũ khí. Dùng vào việc thiện thì thành chính đạo, dùng vào việc ác thì hóa tà ma.\" — Khi một gã lừa đảo vặt bước chân vào nghề thám tử tư, chân tướng không bao giờ chỉ có một. Những màn đấu trí lắt léo, thực tế và đầy bất ngờ.",
   "tags": [
     "Hà Tả",

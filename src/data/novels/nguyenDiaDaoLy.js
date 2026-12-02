@@ -14,7 +14,7 @@ export const nguyenDiaDaoLy = {
   "totalChapters": "69 chương (20.8 vạn chữ (208,452 chữ))",
   "cover": "/covers/nguyen-dia-dao-ly.jpg",
   "awards": "Tiểu thuyết tâm lý hiện thực đáng suy ngẫm",
-  "description": "Cuộc giằng xé nội tâm để thoát khỏi những bế tắc vô hình ngay tại nơi mình đang đứng.",
+  "description": "Bảy giờ rưỡi tối trong khu văn phòng kiến trúc 600 mét vuông vắng lặng chỉ còn một mình Dương Anh Minh — một vụ án mạng bất ngờ ập đến kéo anh vào cuộc đấu trí sinh tử.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLý Đại Phát (李大发) là cây bút văn học mạng chuyên viết về hiện thực tâm lý công sở, kiến trúc sư đô thị và những vụ án bí ẩn.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Bảy giờ rưỡi tối, Dương Anh Minh thò đầu ra khỏi bàn làm việc... cả khu văn phòng mở rộng sáu trăm mét vuông giờ chỉ còn lại một mình anh ta.\" — Từ không gian văn phòng kiến trúc vắng lặng lúc đêm muộn ấy, một vụ án mạng bất ngờ ập đến, kéo Dương Anh Minh vào cuộc đấu trí sinh tử để thoát khỏi những bế tắc vô hình ngay tại nơi mình đang đứng.",
   "tags": [
     "Lý Đại Phát",
