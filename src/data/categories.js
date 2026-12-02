@@ -6,6 +6,7 @@ export const CATEGORIES = [
   { id: 'trinh-tham', label: 'Trinh thám / Hình sự', icon: 'Compass' },
   { id: 'huyen-bi', label: 'Huyền bí / Ma dị', icon: 'Ghost' },
   { id: 'tien-hiep', label: 'Tiên hiệp / Cổ phong', icon: 'Sword' },
+  { id: 'ky-ao', label: 'Kỳ ảo / Giả tưởng', icon: 'Sparkles' },
   { id: 'khoa-hoc', label: 'Khoa học / Viễn tưởng', icon: 'Rocket' },
   { id: 'hien-thuc', label: 'Hiện thực / Xã hội', icon: 'Building' },
   { id: 'tam-ly', label: 'Tâm lý / Giáo dục', icon: 'Brain' },
@@ -50,6 +51,9 @@ export const CATEGORY_KEYWORDS_MAP = {
   'trinh-tham': [
     'trinh thám', 'hình sự', 'trọng án', 'tội phạm', 'phá án', 
     'vô hạn lưu', 'giải đố', 'sinh tồn', 'scp', 'bàn tròn', 'mật thất', 'honkaku'
+  ],
+  'ky-ao': [
+    'kỳ ảo', 'giả tưởng', 'fantasy', 'mistborn', 'long tộc', 'ma pháp', 'dị giới', 'light novel', 'thần thoại', 'vô hạn lưu'
   ],
   'tien-hiep': [
     'tiên hiệp', 'kiếm hiệp', 'cổ phong', 'huyền huyễn', 'tu chân', 
