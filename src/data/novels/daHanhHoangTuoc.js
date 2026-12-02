@@ -15,7 +15,7 @@ export const daHanhHoangTuoc = {
   "cover": "/covers/da-hanh-hoang-tuoc.jpg",
   "awards": "Tác phẩm huyền nghi cổ phong đặc sắc của Đằng Bình",
   "description": "Những vụ án kỳ bí trong màn đêm chốn giang hồ, nơi chim hoàng tước ẩn mình chờ đợi kẻ săn mồi sơ hở.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐằng Bình là nữ tác giả nổi danh với phong cách viết cổ phong huyền nghi tinh tế, nổi tiếng nhất với siêu phẩm \"Liên Hoa Lâu\".\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Dạ Hành · Hoàng Tước\" giữ nguyên nét văn uyển chuyển nhưng sắc bén, đan xen các vụ án lắt léo và tâm lý nhân vật sâu sắc.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐằng Bình (藤萍) là nữ nhà văn võ hiệp - huyền nghi hàng đầu Trung Quốc, tác giả siêu phẩm *Liên Hoa Lâu*.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đêm khuya, tại Hội quán Số 13 ở Vân Thành, Dịch Phàm — sinh viên năm ba khoa Triết học — bao trọn một phòng riêng để mừng sinh nhật...\" — Một giờ sáng, vài bóng người lén lút xuất hiện bên giường cậu sinh viên say mềm, mở đầu cho chuỗi án mạng bí ẩn mang tên \"Búp bê\". Văn phong tinh tế, sắc bén và đầy kịch tính.",
   "tags": [
     "Đằng Bình",
     "Huyền nghi",

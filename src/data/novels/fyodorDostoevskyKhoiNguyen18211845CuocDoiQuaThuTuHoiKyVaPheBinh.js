@@ -15,7 +15,7 @@ export const fyodorDostoevskyKhoiNguyen18211845CuocDoiQuaThuTuHoiKyVaPheBinh = {
   "cover": "/covers/fyodor-dostoevsky-khoi-nguyen-1821-1845-cuoc-doi-qua-thu-tu-hoi-ky-va-phe-binh.jpg",
   "awards": "Công trình nghiên cứu tiểu sử Dostoevsky kinh điển",
   "description": "Hành trình từ cậu bé Fyodor lớn lên tại bệnh viện người nghèo ở Moscow đến khi hoàn thành tiểu thuyết đầu tay chấn động 'Những người nghèo khổ'.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nTập sách tái hiện 24 năm đầu đời đầy biến động của Dostoevsky qua thư từ gia đình và hồi ký của những người thân cận, giải mã nguồn gốc của nỗi trắc ẩn sâu sắc trong văn chương ông.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nGiáo sư Thomas Gaiton Marullo (Đại học Notre Dame) là học giả hàng đầu thế giới chuyên nghiên cứu tiểu sử Fyodor Dostoevsky.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTập đầu tiên trong bộ công trình 3 tập đồ sộ tái hiện 24 năm đầu đời (1821–1845) của đại văn hào Nga: từ tuổi thơ lớn lên tại bệnh viện người nghèo ở Moscow đến những bước chân chập chững trên văn đàn Saint Petersburg. Một bức chân dung sống động qua thư từ gia đình và hồi ký người đương thời.",
   "tags": [
     "Dostoevsky",
     "Tiểu sử văn học",

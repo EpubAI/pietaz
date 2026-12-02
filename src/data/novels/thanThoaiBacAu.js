@@ -15,7 +15,7 @@ export const thanThoaiBacAu = {
   "cover": "/covers/than-thoai-bac-au.jpg",
   "awards": "Công trình nghiên cứu và kể lại Thần thoại Bắc Âu kinh điển bằng tiếng Hoa",
   "description": "Khám phá thế giới hùng tráng của Odin, Thor, Loki, cây thế giới Yggdrasil và trận chiến tận thế Ragnarok qua ngòi bút uyên bác của đại văn hào Mao Thuẫn.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nMao Thuẫn (Thẩm Nhạn Băng) là một trong những nhà văn, học giả vĩ đại nhất Trung Quốc hiện đại (tên ông được đặt cho Giải thưởng Văn học Mao Thuẫn danh giá).\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nVới văn phong trang trọng, giàu chất sử thi nhưng vô cùng dễ tiếp cận, Mao Thuẫn tái hiện trọn vẹn hệ thống Thần thoại Bắc Âu từ thuở hồng hoang khai thiên lập địa, những cuộc phiêu lưu của các vị thần Asgard cho đến hoàng hôn của chư thần (Ragnarok).",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nMao Thuẫn (茅盾 / Thẩm Nhạn Băng, 1896–1981) là đại văn hào, học giả và nhà nghiên cứu thần thoại học lỗi lạc của Trung Quốc thế kỷ 20 (tên ông được đặt cho Giải thưởng Văn học Mao Thuẫn danh giá nhất Trung Quốc).\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nVới văn phong trang trọng, uyên bác nhưng vô cùng mạch lạc, Mao Thuẫn tái hiện trọn vẹn hệ thống Thần thoại Bắc Âu — mạch nguồn quan trọng của văn học châu Âu và Scandinavia. Từ thuở hồng hoang khai thiên lập địa, cây thế giới Yggdrasil, những cuộc phiêu lưu của Odin, Thor, Loki cho đến trận chiến tận thế Ragnarok, cuốn sách là công trình nhập môn thần thoại Bắc Âu chuẩn mực và lôi cuốn bậc nhất.",
   "tags": [
     "Mao Thuẫn",
     "Thần thoại Bắc Âu",

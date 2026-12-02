@@ -15,7 +15,7 @@ export const thoatKhoiThuVien = {
   "cover": "/covers/thoat-khoi-thu-vien.jpg",
   "awards": "Tác phẩm giải đố sinh tồn vô hạn lưu được yêu thích",
   "description": "Bị mắc kẹt trong thư viện quỷ dị với những quy tắc chết người, nhóm nhân vật chính phải giải mã các cuốn sách để tìm đường sống.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Thoát Khỏi Thư Viện\" kết hợp khéo léo yếu tố giải đố trí tuệ với không khí sinh tồn nghẹt thở trong không gian thư viện khép kín.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMỗi tầng sách là một phó bản đầy cạm bẫy. Tác phẩm hấp dẫn nhờ sự phối hợp ăn ý giữa các nhân vật, logic phá giải quy tắc chặt chẽ và những màn lật ngược tình thế ngoạn mục.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐiệp Chi Linh (蝶之灵) là tác giả nổi tiếng của văn học mạng Trung Quốc với các tác phẩm vô hạn lưu học đường và giải đố đồng đội.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nViệt Tinh Văn — sinh viên năm ba Khoa Ngữ văn, Đại học Hoa An — đang vùi đầu viết luận văn cuối kỳ thì bất ngờ bị kéo vào một thư viện quỷ dị với những quy tắc chết người. Mang tinh thần chủ đạo \"Học hành chăm chỉ, tri thức chính là sức mạnh\", mỗi tầng sách là một phó bản giải đố đầy cạm bẫy. Sự phối hợp ăn ý giữa các sinh viên và logic phá giải quy tắc chặt chẽ tạo nên sức hút đặc biệt cho tác phẩm.",
   "tags": [
     "Điệp Chi Linh",
     "Vô hạn lưu",

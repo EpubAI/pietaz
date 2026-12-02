@@ -15,7 +15,7 @@ export const daiTongThanThamChi = {
   "cover": "/covers/dai-tong-than-tham-chi.jpg",
   "awards": "Tiểu thuyết trinh thám cổ đại đặc sắc",
   "description": "Bối cảnh Đại Tống phồn hoa nhưng ẩn chứa vô số kỳ án chốn quan trường và dân gian, chờ đợi vị thần thám phá giải.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đại Tống Thần Thám Chí\" tái hiện sinh động xã hội thời Tống cùng những vụ án hóc búa đòi hỏi suy luận sắc bén.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHưng Bá Thiên (兴霸天) là tác giả chuyên viết tiểu thuyết trinh thám lịch sử thời Tống.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nLấy bối cảnh Đại Tống, lộ Hà Đông, Tịnh Châu (Tấn Dương / Thái Nguyên phủ), câu chuyện theo chân Địch Tiến rời khỏi tông từ vào thành, bắt đầu từ vụ án \"Đồng tiền váng dầu\" kỳ bí để phá giải hàng loạt kỳ án chốn quan trường và dân gian thời Tống.",
   "tags": [
     "Hưng Bá Thiên",
     "Trinh thám cổ đại",

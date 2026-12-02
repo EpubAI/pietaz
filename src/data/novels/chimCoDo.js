@@ -3,7 +3,7 @@ export const chimCoDo = {
   "title": "Chim Cổ Đỏ",
   "originalTitle": "Rødstrupe (The Redbreast)",
   "author": "Jo Nesbø",
-  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
+  "authorBio": "Jo Nesbø (sinh năm 1960) là ông hoàng trinh thám Bắc Âu (Na Uy), cựu nhà báo kinh tế và nhạc sĩ rock. Tác phẩm của ông đã được dịch ra hơn 50 ngôn ngữ với doanh số vượt mốc 55 triệu bản toàn cầu, giành hàng loạt giải thưởng danh giá như Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Edgar Allan Poe.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -15,7 +15,7 @@ export const chimCoDo = {
   "cover": "/covers/chim-co-do.jpg",
   "awards": "Giải thưởng Sách Hay Nhất Mọi Thời Đại của Na Uy • Đề cử Dagger Quốc tế",
   "description": "Khẩu súng trường bắn tỉa hiếm hoi từ Thế chiến II xuất hiện tại Oslo kéo Harry Hole vào âm mưu ám sát Thái tử gắn liền với quá khứ phát xít bị chôn vùi.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Chim Cổ Đỏ\" (The Redbreast) được độc giả Na Uy bình chọn là \"Tiểu thuyết trinh thám Na Uy hay nhất mọi thời đại\", đưa tên tuổi Jo Nesbø và thanh tra Harry Hole lên bản đồ văn học thế giới.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nHai dòng thời gian đan xen: chiến trường Leningrad đẫm máu năm 1942 của những người lính Na Uy tham gia đội quân SS và thành phố Oslo hiện đại. Khi một khẩu súng trường Mauser cực hiếm được tuồn vào Na Uy, Harry Hole lần theo dấu vết của một kẻ báo thù mang mật danh \"Hoàng tử\". Một kiệt tác về lịch sử, lòng trung thành và sự chuộc tội.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Chim Cổ Đỏ\" (Rødstrupe / The Redbreast) được độc giả Na Uy bình chọn là \"Tiểu thuyết trinh thám Na Uy hay nhất mọi thời đại\", đưa tên tuổi Jo Nesbø và thanh tra Harry Hole bước lên hàng ngũ những tượng đài trinh thám thế giới.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Trạm thu phí Alnabru. Ngày 1 tháng 11 năm 1999. Thời gian chậm...\" — Jo Nesbø mở ra hai dòng thời gian song song đan xen chặt chẽ: chiến trường Leningrad đẫm máu năm 1942 của những người lính tình nguyện Na Uy trong quân đội Đức Quốc xã, và thành phố Oslo hiện đại.\n\nKhi một khẩu súng trường bắn tỉa Mauser cực hiếm — thứ vũ khí có khả năng xuyên thủng xe bọc thép từ cự ly xa — bị tuồn lậu vào Na Uy, thanh tra Harry Hole lần theo dấu vết của một kẻ báo thù mang mật danh \"Hoàng tử\". Bị ám ảnh bởi cái chết của đồng đội và âm mưu ám sát Thái tử, Harry phải đối mặt với những vết sẹo lịch sử chưa từng được người Na Uy thừa nhận. Một kiệt tác về chiến tranh, lòng trung thành và cái giá của sự tha thứ.",
   "tags": [
     "Jo Nesbø",
     "Harry Hole",

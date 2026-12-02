@@ -15,7 +15,7 @@ export const danDieuCucDiVanLuc6VoBienMinhGioi = {
   "cover": "/covers/dan-dieu-cuc-di-van-luc-6-vo-bien-minh-gioi.jpg",
   "awards": "Tập 6 Series Dân Điều Cục Dị Văn Lục",
   "description": "Cuộc thám hiểm đầy hiểm nguy của Cục Điều Tra Dân Sự vào cõi Minh Giới vô biên để ngăn chặn tai họa diệt thế.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nThuộc series kinh điển \"Dân Điều Cục Dị Văn Lục\", tập 6 đưa Thẩm Lạt, Tôn Đức Thắng và Ngô Miễn tiến sâu vào những bí mật kinh thiên của cõi âm.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNhĩ Đông Thủy Thọ (耳东水寿) là tác giả kỳ cựu của series linh dị phá án \"Dân Điều Cục Dị Văn Lục\" nổi tiếng khắp châu Á.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMở đầu bằng tình huống hài hước khi Thẩm Lạt dốc túi bày dưa cải muối, xúc xích và trứng vịt muối trước mặt Quảng Nhân, tập 6 nhanh chóng đưa tổ điều tra đặc biệt bước vào cõi Minh Giới vô biên đầy rẫy hiểm nguy để ngăn chặn tai họa diệt thế.",
   "tags": [
     "Nhĩ Đông Thủy Thọ",
     "Dân Điều Cục",

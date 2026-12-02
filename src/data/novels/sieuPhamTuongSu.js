@@ -15,7 +15,7 @@ export const sieuPhamTuongSu = {
   "cover": "/covers/sieu-pham-tuong-su.jpg",
   "awards": "Siêu phẩm huyền học phong thủy đô thị nhiều triệu lượt đọc",
   "description": "Sở hữu nhãn lực nhìn thấu vận mệnh và phong thủy long mạch, nhân vật chính từng bước hóa giải sát cục và tung hoành chốn đô thị.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Siêu Phẩm Tướng Sư\" kết hợp kiến thức phong thủy, tướng thuật cổ truyền với nhịp điệu đô thị hiện đại, tạo nên câu chuyện giải trí lôi cuốn và đậm màu sắc huyền bí.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nCửu Đăng Hòa Thiện (九灯和善) là tác giả nổi tiếng dòng huyền học, phong thủy và tướng số đô thị trên Qidian.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Tương truyền năm xưa tại gò Ngũ Trượng, Gia Cát Lượng lập đàn thi pháp cầu thọ, thắp chín chín tám mươi mốt ngọn đèn trường minh... Ngờ đâu Ngụy Diên xông vào thổi tắt mất một ngọn.\" — Khởi nguồn từ bí ẩn của bộ cổ thư *Gia Cát Nội Kinh*, nhân vật chính sở hữu nhãn lực nhìn thấu vận mệnh và phong thủy long mạch, từng bước hóa giải sát cục và tung hoành chốn đô thị.",
   "tags": [
     "Cửu Đăng Hòa Thiện",
     "Phong thủy",

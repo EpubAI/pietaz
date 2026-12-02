@@ -3,7 +3,7 @@ export const nguoiTuyet = {
   "title": "Người Tuyết",
   "originalTitle": "Snømannen (The Snowman)",
   "author": "Jo Nesbø",
-  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
+  "authorBio": "Jo Nesbø (sinh năm 1960) là ông hoàng trinh thám Bắc Âu (Na Uy), cựu nhà báo kinh tế và nhạc sĩ rock. Tác phẩm của ông đã được dịch ra hơn 50 ngôn ngữ với doanh số vượt mốc 55 triệu bản toàn cầu, giành hàng loạt giải thưởng danh giá như Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Edgar Allan Poe.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -15,7 +15,7 @@ export const nguoiTuyet = {
   "cover": "/covers/nguoi-tuyet.jpg",
   "awards": "Top Best-seller New York Times • Chuyển thể thành phim điện ảnh Hollywood (Michael Fassbender đóng chính)",
   "description": "Mỗi khi trận tuyết đầu mùa rơi xuống, những người phụ nữ có gia đình lại biến mất bí ẩn, để lại trước cửa nhà một người tuyết nhìn thẳng vào phòng ngủ.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Người Tuyết\" (The Snowman) là cuốn tiểu thuyết trinh thám nổi tiếng nhất của Jo Nesbø trên toàn cầu, đứng đầu bảng xếp hạng New York Times và được Hollywood chuyển thể thành phim điện ảnh cùng tên.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhi tuyết đầu mùa phủ trắng Oslo, cậu bé Jonas tỉnh dậy không thấy mẹ đâu, chỉ thấy chiếc khăn quàng cổ màu hồng của mẹ quấn quanh cổ một người tuyết ngoài sân. Thanh tra Harry Hole nhận ra đây là dấu ấn của kẻ sát nhân hàng loạt đầu tiên tại Na Uy — kẻ luôn ra tay đúng ngày tuyết đầu mùa rơi suốt nhiều thập kỷ. Một cuộc đấu trí nghẹt thở, lạnh lẽo đến thấu xương.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Người Tuyết\" (Snømannen / The Snowman) là cuốn tiểu thuyết trinh thám nổi tiếng nhất của Jo Nesbø trên toàn cầu, đứng đầu bảng xếp hạng New York Times và được Hollywood chuyển thể thành phim điện ảnh do Michael Fassbender thủ vai chính.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đó là ngày tuyết bắt đầu rơi. Lúc mười một giờ sáng, những bông tuyết lớn xuất hiện từ bầu trời xám bạc vô sắc...\" — Khi trận tuyết đầu mùa phủ trắng vùng Romerike và Oslo, cậu bé Jonas tỉnh dậy không thấy mẹ đâu, chỉ thấy chiếc khăn quàng cổ màu hồng của mẹ quấn quanh cổ một người tuyết đứng ngoài sân, đôi mắt đen trừng trừng nhìn thẳng vào cửa sổ phòng ngủ.\n\nThanh tra Harry Hole nhận ra đây là dấu ấn của kẻ sát nhân hàng loạt đầu tiên tại Na Uy — kẻ luôn chọn những người phụ nữ có gia đình làm nạn nhân vào đúng ngày tuyết đầu mùa rơi suốt nhiều thập kỷ. Cuộc đấu trí giữa Harry và \"Người Tuyết\" lạnh lẽo đến thấu xương, với hàng loạt nghi phạm giả, những cái bẫy tàn khốc và sự thật khiến người đọc lạnh sống lưng.",
   "tags": [
     "Jo Nesbø",
     "Harry Hole",

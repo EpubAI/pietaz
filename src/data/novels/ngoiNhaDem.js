@@ -3,7 +3,7 @@ export const ngoiNhaDem = {
   "title": "NGÔI NHÀ ĐÊM",
   "originalTitle": "Natthuset (The Night House)",
   "author": "Jo Nesbø",
-  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
+  "authorBio": "Jo Nesbø (sinh năm 1960) là ông hoàng trinh thám Bắc Âu (Na Uy), cựu nhà báo kinh tế và nhạc sĩ rock. Tác phẩm của ông đã được dịch ra hơn 50 ngôn ngữ với doanh số vượt mốc 55 triệu bản toàn cầu, giành hàng loạt giải thưởng danh giá như Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Edgar Allan Poe.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -15,7 +15,7 @@ export const ngoiNhaDem = {
   "cover": "/covers/ngoi-nha-dem.jpg",
   "awards": "Tác phẩm kinh dị siêu nhiên đột phá của Jo Nesbø (2023)",
   "description": "Tại thị trấn nhỏ Ballantyne, cậu thiếu niên Richard chứng kiến bạn mình bị chiếc điện thoại công cộng... nuốt chửng vào bóng tối, mở ra cơn ác mộng kinh hoàng.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Ngôi Nhà Đêm\" (The Night House) đánh dấu bước chuyển mình táo bạo của Jo Nesbø từ trinh thám hình sự sang dòng tiểu thuyết kinh dị tâm lý siêu nhiên, lấy cảm hứng từ những bậc thầy như Stephen King.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nSau cái chết của cha mẹ, Richard chuyển đến sống với họ hàng tại thị trấn hẻo lánh Ballantyne. Một trò đùa tai quái bên bốt điện thoại công cộng bỗng hóa thành ác mộng khi người bạn đi cùng bị ống nghe hút vào cõi hư vô. Không một ai tin lời Richard, ngoại trừ Karen — cô bạn cùng lớp kỳ lạ.\n\nJo Nesbø bện chặt nỗi sợ hãi tuổi mới lớn với những tầng lớp ký ức giả tạo, biến \"Ngôi Nhà Đêm\" thành một mê cung tâm lý rợn gáy mà càng đọc, độc giả càng rùng mình nhận ra kẻ đáng sợ nhất không nằm trong bóng tối.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Ngôi Nhà Đêm\" (Natthuset / The Night House, 2023) đánh dấu bước chuyển mình táo bạo của Jo Nesbø từ trinh thám hình sự sang dòng tiểu thuyết kinh dị tâm lý siêu nhiên, lấy cảm hứng từ những bậc thầy kinh dị như Stephen King.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nSau cái chết thương tâm của cha mẹ trong trận hỏa hoạn, cậu thiếu niên mười bốn tuổi Richard Elauved chuyển đến sống cùng dì và chú tại thị trấn hẻo lánh Ballantyne. Ngay từ những trang đầu tiên bên bờ sông, trò nghịch dại với mô hình Luke Skywalker và tiếng kêu cảnh báo từ khu rừng rậm đã báo hiệu điều chẳng lành. Một cuộc gọi trêu chọc tại bốt điện thoại công cộng bỗng biến thành cơn ác mộng kinh hoàng khi cậu bạn Tom bị ống nghe... nuốt chửng vào bóng tối.\n\nKhông một ai tin lời Richard — từ cảnh sát đến bác sĩ tâm thần — ngoại trừ cô bạn cùng lớp kỳ lạ Karen. Jo Nesbø bện chặt nỗi cô đơn tuổi mới lớn với những tầng lớp ký ức giả tạo và ảo giác kinh hoàng, biến \"Ngôi Nhà Đêm\" thành một mê cung tâm lý rợn gáy mà càng tiến sâu, độc giả càng rùng mình nhận ra thứ đáng sợ nhất không nằm ngoài khu rừng, mà nằm ngay trong tâm trí con người.",
   "tags": [
     "Jo Nesbø",
     "Kinh dị siêu nhiên",

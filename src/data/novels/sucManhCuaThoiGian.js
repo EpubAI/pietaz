@@ -15,7 +15,7 @@ export const sucManhCuaThoiGian = {
   "cover": "/covers/suc-manh-cua-thoi-gian.jpg",
   "awards": "Tác phẩm tản văn chiêm nghiệm thời gian và trưởng thành",
   "description": "Những suy ngẫm sâu lắng về giá trị của thời gian, sự kiên nhẫn và cách con người trưởng thành qua từng năm tháng.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Sức Mạnh Của Thời Gian\" là lời nhắc nhở dịu dàng nhưng thấm thía về việc trân trọng từng khoảnh khắc hiện tại và tin vào sự tích lũy bền bỉ theo năm tháng.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nQuách Vi (郭炜) là doanh nhân và nhà quản trị công nghệ kỳ cựu tại Trung Quốc, người sáng lập và dẫn dắt Digital China vượt qua những giai đoạn chuyển mình khốc liệt nhất của ngành công nghệ thông tin.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Digital China ra đời trong một bối cảnh lịch sử đặc biệt... như một con thuyền nhỏ, vừa phải rẽ sóng dữ từ bên ngoài, vừa phải tự lột xác để chuyển mình.\" — Không chỉ là hồi ký thương trường, \"Sức Mạnh Của Thời Gian\" là bản tổng kết sâu sắc về quản trị doanh nghiệp, văn hóa tổ chức, sự kiên nhẫn chiến lược và cách biến áp lực thời gian thành lợi thế cạnh tranh bền vững.",
   "tags": [
     "Quách Vi",
     "Tản văn",

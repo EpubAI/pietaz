@@ -15,7 +15,7 @@ export const nhungChiTietCuaLichSuTronBo5Quyen = {
   "cover": "/covers/nhung-chi-tiet-cua-lich-su-tron-bo-5-quyen.jpg",
   "awards": "Bộ sách lịch sử văn hóa bán chạy hàng đầu tại Trung Quốc",
   "description": "Khám phá lịch sử thế giới và Trung Hoa qua những chi tiết nhỏ bé nhưng làm xoay chuyển thời đại: từ chiếc bàn đạp ngựa, cối xay gió, đồng hồ cơ đến thuốc súng và máy hơi nước.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐỗ Quân Lập nổi tiếng với góc nhìn lịch sử duy vật kỹ thuật sắc bén: thay vì chỉ chép tên các vị vua và trận đánh, ông đi tìm động lực thực sự của lịch sử ẩn sau từng phát minh đời thường.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTrọn bộ 5 quyển \"Những Chi Tiết Của Lịch Sử\" dẫn dắt người đọc qua hàng ngàn năm văn minh nhân loại dưới lăng kính mới mẻ, lôi cuốn và đầy ắp tri thức.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐỗ Quân Lập (杜君立) là học giả lịch sử văn hóa độc lập nổi tiếng của Trung Quốc, chuyên nghiên cứu mối quan hệ giữa kỹ thuật, công cụ lao động và tiến trình văn minh nhân loại.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ bánh xe sơ khai vùng Lưỡng Hà cổ đại, đại mộ Trung Sơn Tĩnh Vương Lưu Thắng khai quật năm 1968 với 10 cỗ xe an xa thời Hán cho đến máy hơi nước và kỷ nguyên công nghiệp — trọn bộ 5 quyển \"Những Chi Tiết Của Lịch Sử\" không chỉ chép tên các vị vua và trận đánh, mà đi tìm động lực thực sự của lịch sử ẩn sau từng phát minh đời thường. Một công trình khảo cứu hấp dẫn, giàu tư liệu và mở rộng tầm nhìn.",
   "tags": [
     "Đỗ Quân Lập",
     "Lịch sử văn minh",

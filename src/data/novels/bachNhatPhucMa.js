@@ -15,7 +15,7 @@ export const bachNhatPhucMa = {
   "cover": "/covers/bach-nhat-phuc-ma.jpg",
   "awards": "Tiểu thuyết tiên hiệp trừ ma kịch tính",
   "description": "Cuộc chiến một trăm ngày trảm yêu trừ ma đầy cam go của các tu sĩ chính đạo.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Bách Nhật Phục Ma\" mang đến không khí chiến đấu dồn dập, pháp thuật đa dạng và tinh thần hiệp nghĩa cổ điển.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNam Sơn Cựu Tàng (南山旧藏) là tác giả dòng linh dị - trừ ma hiện đại kết hợp cổ phong.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Mười một giờ đêm, lúc này tôi đang ngơ ngác ngồi xổm trong phòng thẩm vấn của cục cảnh sát... Họ tên? Kiển Nam Sơn.\" — Mở đầu bằng cái chết kỳ bí của Đặng Mãnh và cuộc thẩm vấn lúc nửa đêm, Kiển Nam Sơn bước vào cuộc chiến một trăm ngày trảm yêu trừ ma đầy cam go.",
   "tags": [
     "Nam Sơn Cựu Tàng",
     "Tiên hiệp",

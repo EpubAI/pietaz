@@ -15,7 +15,7 @@ export const toiTienDu = {
   "cover": "/covers/toi-tien-du.jpg",
   "awards": "Tác phẩm kỳ ảo cổ phong đặc sắc của Hà Tả",
   "description": "Cuộc phiêu lưu phóng khoáng giữa cõi tiên phàm, nơi rượu ngon, kiếm sắc và những bí mật tu chân đan xen thành khúc ca tiêu dao.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tối Tiên Du\" thể hiện bút lực vững vàng của Hà Tả khi xây dựng một thế giới tu chân kỳ ảo vừa hào sảng vừa sâu lắng.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhông đi theo lối mòn cày cấp khô khan, tác phẩm chú trọng vào phong vị giang hồ, tâm cảnh tu hành và những mối duyên nợ trớ trêu giữa người và tiên.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHà Tả (何左) là tác giả kỳ cựu của văn học mạng Trung Quốc với bút lực dồi dào ở nhiều thể loại từ tiên hiệp, trinh thám đến đô thị.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đêm khuya trong cổ trạch, ánh nến lập lòe... Ngoài sân có hai gốc cây, một cây là cây hòe, cây còn lại cũng là cây hòe. Giữa hai gốc hòe kê một chiếc bàn, hướng đông ngồi một con ma già, hướng tây ngồi một thiếu niên.\" — Mở đầu bằng khung cảnh liêu trai đầy ấn tượng, \"Tối Tiên Du\" dẫn dắt người đọc vào thế giới tu chân kỳ ảo pha lẫn nét hài hước cổ điển, nơi rượu ngon, kiếm sắc và những màn trừ quỷ tạo nên khúc ca tiêu dao phóng khoáng.",
   "tags": [
     "Hà Tả",
     "Tiên hiệp",

@@ -15,7 +15,7 @@ export const matDanhDTronBo4TapJokerGame = {
   "cover": "/covers/mat-danh-d-tron-bo-4-tap-joker-game.jpg",
   "awards": "Giải thưởng Hiệp hội Nhà văn Trinh thám Nhật Bản • Giải Eiji Yoshikawa cho Tác giả mới • Chuyển thể anime & live-action đình đám",
   "description": "Cơ quan D — tổ chức gián điệp bí mật của Lục quân Đế quốc Nhật Bản trước Thế chiến II với tôn chỉ lạnh lùng: 'Không giết, không bị giết, không bị bắt.'",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nYanagi Kōji đã thổi một luồng gió mới vào dòng tiểu thuyết gián điệp Nhật Bản với kiệt tác \"Joker Game\", mang về hai giải thưởng văn học lớn nhất xứ Phù Tang.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTrọn bộ 4 tập xoay quanh những điệp viên ưu tú được Trung tá Yuuki đào tạo tại \"Cơ quan D\". Trong bóng tối của các đại sứ quán tại Tokyo, London, Thượng Hải hay Berlin, họ thực hiện những màn đấu trí tình báo hoàn hảo, lạnh lùng và sắc bén đến từng chi tiết.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nYanagi Kōji (柳広司) là nhà văn trinh thám - gián điệp hàng đầu Nhật Bản, chủ nhân Giải thưởng Hiệp hội Nhà văn Trinh thám Nhật Bản và Giải Eiji Yoshikawa với kiệt tác *Joker Game*.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Tôi rất yêu văn hóa Nhật Bản... giờ chỉ còn thiếu mỗi màn mổ bụng tự sát thôi!\" — Trước thái độ ngạo mạn của kỹ sư Mỹ John Gordon, Trung úy Sakuma và đội Hiến binh ập vào nhà, mở đầu cho những màn đấu trí tình báo lạnh lùng của Cơ quan D — tổ chức gián điệp bí mật do Trung tá Yuuki sáng lập với tôn chỉ: \"Không giết, không bị giết, không bị bắt.\" Trọn bộ 4 tập sắc bén và kịch tính đến nghẹt thở.",
   "tags": [
     "Yanagi Koji",
     "Joker Game",

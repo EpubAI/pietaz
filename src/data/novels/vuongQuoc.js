@@ -3,7 +3,7 @@ export const vuongQuoc = {
   "title": "VƯƠNG QUỐC",
   "originalTitle": "Kongeriket (The Kingdom)",
   "author": "Jo Nesbø",
-  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
+  "authorBio": "Jo Nesbø (sinh năm 1960) là ông hoàng trinh thám Bắc Âu (Na Uy), cựu nhà báo kinh tế và nhạc sĩ rock. Tác phẩm của ông đã được dịch ra hơn 50 ngôn ngữ với doanh số vượt mốc 55 triệu bản toàn cầu, giành hàng loạt giải thưởng danh giá như Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Edgar Allan Poe.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -15,7 +15,7 @@ export const vuongQuoc = {
   "cover": "/covers/vuong-quoc.jpg",
   "awards": "Top Best-seller Quốc tế • Tiểu thuyết tâm lý gia đình đen tối xuất sắc nhất của Jo Nesbø",
   "description": "Hai anh em Roy và Carl tưởng chừng đã chôn vùi bí mật đẫm máu nơi thị trấn núi cao hẻo lánh, cho đến khi Carl trở về cùng người vợ mới và tham vọng xây khách sạn lớn.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nThoát khỏi bóng dáng Harry Hole, \"Vương Quốc\" (The Kingdom) là kiệt tác tâm lý tội phạm độc lập của Jo Nesbø, xoay quanh tình anh em, lòng trung thành mù quáng và những tội ác được che giấu dưới lớp tuyết dày.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nRoy sống lặng lẽ tại trạm xăng nơi thị trấn núi Os, giữ kín bí mật về cái chết của cha mẹ nhiều năm trước. Sự trở về của người em trai Carl cùng tham vọng khuếch trương kinh doanh đã đánh thức sự nghi ngờ của viên cảnh sát địa phương. Jo Nesbø vẽ nên một vở bi kịch gia đình nặng trĩu, nơi tình yêu thương anh em trở thành lời nguyền đẫm máu.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nThoát khỏi bóng dáng thanh tra Harry Hole, \"Vương Quốc\" (Kongeriket / The Kingdom) là kiệt tác tâm lý tội phạm độc lập của Jo Nesbø, xoay quanh tình anh em, lòng trung thành mù quáng và những tội ác được chôn giấu dưới lớp tuyết dày.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Hôm ấy là ngày con chó Dog chết. Tôi mười sáu tuổi, Carl mười lăm.\" — Ngay từ lời mở đầu với con dao đi săn lấp loáng dưới ánh nắng, Jo Nesbø đã thiết lập mối quan hệ đầy ám ảnh giữa hai anh em Roy và Carl Opgard. Roy sống lặng lẽ tại trạm xăng nơi thị trấn núi Os hẻo lánh, giữ kín bí mật về cái chết của cha mẹ nhiều năm trước.\n\nSự trở về của người em trai Carl cùng cô vợ mới quyến rũ Shannon và tham vọng xây dựng khu nghỉ dưỡng lớn đã đánh thức sự nghi ngờ của viên cảnh sát địa phương. Jo Nesbø vẽ nên một vở bi kịch gia đình nặng trĩu, nơi tình yêu thương anh em trở thành lời nguyền đẫm máu kéo cả hai xuống vực sâu.",
   "tags": [
     "Jo Nesbø",
     "Tâm lý tội phạm",

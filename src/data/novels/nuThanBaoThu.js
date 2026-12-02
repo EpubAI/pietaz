@@ -3,7 +3,7 @@ export const nuThanBaoThu = {
   "title": "Nữ Thần Báo Thù",
   "originalTitle": "Sorgenfri (Nemesis)",
   "author": "Jo Nesbø",
-  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
+  "authorBio": "Jo Nesbø (sinh năm 1960) là ông hoàng trinh thám Bắc Âu (Na Uy), cựu nhà báo kinh tế và nhạc sĩ rock. Tác phẩm của ông đã được dịch ra hơn 50 ngôn ngữ với doanh số vượt mốc 55 triệu bản toàn cầu, giành hàng loạt giải thưởng danh giá như Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Edgar Allan Poe.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -15,7 +15,7 @@ export const nuThanBaoThu = {
   "cover": "/covers/nu-than-bao-thu.jpg",
   "awards": "Đề cử Giải Edgar Allan Poe cho Tiểu thuyết xuất sắc nhất",
   "description": "Một vụ cướp ngân hàng kết thúc bằng cái chết của nữ nhân viên, cùng cái chết bí ẩn của người tình cũ ngay sau đêm Harry Hole say bất tỉnh.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Nữ Thần Báo Thù\" (Nemesis) nhận đề cử giải Edgar Allan Poe danh giá tại Mỹ, là tập truyện khẳng định sự trưởng thành vượt bậc về cấu trúc lắt léo của series Harry Hole.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTên cướp ngân hàng lạnh lùng hạ sát giao dịch viên dù cô đã giao nộp tiền đúng hạn. Cùng lúc đó, Harry Hole tỉnh dậy sau cơn say bất tỉnh mà không nhớ gì về đêm hôm trước — đúng lúc người tình cũ Anna được phát hiện chết tại nhà riêng. Bị kẹp giữa hai vụ án, Harry phải tự minh oan cho mình trước khi bàn tay báo thù siết chặt.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Nữ Thần Báo Thù\" (Sorgenfri / Nemesis) nhận đề cử giải Edgar Allan Poe danh giá tại Mỹ cho Tiểu thuyết xuất sắc nhất, là tập truyện khẳng định sự trưởng thành vượt bậc về cấu trúc lắt léo của series Harry Hole.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTrên phố Bogstadveien chiều thứ Sáu, một tên cướp ngân hàng bình tĩnh bước vào quầy, đếm ngược đúng 25 giây và lạnh lùng bắn chết nữ giao dịch viên dù cô đã giao nộp tiền đúng hạn. Cùng lúc đó, thanh tra Harry Hole tỉnh dậy trong căn hộ của mình sau một đêm say bất tỉnh mà không nhớ bất kỳ chi tiết nào — đúng lúc người tình cũ Anna được phát hiện chết tại nhà riêng với khẩu súng bên cạnh.\n\nBị kẹp giữa hai vụ án tưởng chừng không liên quan nhưng lại đan cài chặt chẽ, Harry vừa phải truy tìm tên cướp ngân hàng quỷ quyệt, vừa phải tự minh oan cho bản thân trước bàn tay báo thù vô hình đang siết chặt.",
   "tags": [
     "Jo Nesbø",
     "Harry Hole",

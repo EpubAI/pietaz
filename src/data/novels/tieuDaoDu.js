@@ -15,7 +15,7 @@ export const tieuDaoDu = {
   "cover": "/covers/tieu-dao-du.jpg",
   "awards": "Tác phẩm tiêu biểu của làn sóng Văn học Đông Bắc mới • Được chuyển thể điện ảnh",
   "description": "Bức tranh hiện thực trầm buồn mà kiên cường về những công nhân mất việc nơi thành phố công nghiệp Thẩm Dương lạnh giá hậu cải cách.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBan Vũ là một trong \"Tam kiệt văn học Đông Bắc\" (cùng Song Tuyết Đào, Trịnh Chấp), nổi danh với văn phong lạnh lùng, trầm mặc nhưng ấm áp tình người về vùng đất công nghiệp cũ kỹ Đông Bắc Trung Quốc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Tiêu Dao Du\" khắc họa số phận của những con người bình dân bị bỏ lại phía sau cơn lốc chuyển đổi kinh tế ở Thẩm Dương. Giữa tuyết trắng và những nhà máy hoang tàn, họ vẫn tìm cách giữ lấy phẩm giá, tình thân và chút hài hước chua chát để bước tiếp.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBan Vũ (班宇, sinh năm 1986 tại Thẩm Dương) là đại diện kiệt xuất của làn sóng \"Phục hưng văn học Đông Bắc\" đương đại Trung Quốc (cùng Song Tuyết Đào, Trịnh Chấp), nổi tiếng với những trang viết lạnh lùng mà thấm đẫm tình người về vùng đất công nghiệp cũ kỹ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMở đầu bằng câu chuyện \"Hồ Dạ Oanh\" đầy ám ảnh và những tin nhắn ngập ngừng sau một năm rưỡi chia tay của Ngô Tiểu Nghệ, \"Tiêu Dao Du\" khắc họa số phận của những con người bình dân bị bỏ lại phía sau cơn lốc chuyển đổi kinh tế ở Thẩm Dương. Giữa tuyết trắng, những khu tập thể cũ nát và bệnh tật, họ vẫn tìm cách giữ lấy phẩm giá, tình thân và chút hài hước chua chát để bước tiếp.",
   "tags": [
     "Ban Vũ",
     "Văn học Đông Bắc",

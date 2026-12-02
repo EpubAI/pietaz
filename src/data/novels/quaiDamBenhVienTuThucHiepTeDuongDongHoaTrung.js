@@ -15,7 +15,7 @@ export const quaiDamBenhVienTuThucHiepTeDuongDongHoaTrung = {
   "cover": "/covers/quai-dam-benh-vien-tu-thuc-hiep-te-duong-dong-hoa-trung.jpg",
   "awards": "Tác phẩm quái đàm bệnh viện rợn người đặc sắc",
   "description": "Bệnh viện tư thục Hiệp Tế Đường với những quy tắc trực đêm kỳ quái — chỉ cần làm sai một bước, cái chết sẽ ập xuống ngay lập tức.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Quái Đàm Bệnh Viện Tư Thục Hiệp Tế Đường Đồng Hoa Trung\" tận dụng triệt để không gian bệnh viện lạnh lẽo để tạo nên bầu không khí kinh dị ngột ngạt cùng hệ thống quy tắc sinh tồn đầy cạm bẫy.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNam Lang (南琅) là tác giả nổi bật dòng quy tắc quái đàm và kinh dị đô thị, có sở trường biến những không gian sinh hoạt quen thuộc thành mê cung chết chóc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Nếu không phải mấy hôm trước lỡ làm mẻ răng cửa, Tôn Chính hẳn chẳng bao giờ đặt chân tới Bệnh viện Tư thục Hiệp Tế đường Đồng Hoa Trung này.\" — Tiền thân là một bệnh viện công lập làm ăn ế ẩm, sau khi được ông chủ họ Lộ mua lại và cải tạo suốt năm tháng, nơi đây ẩn giấu những quy tắc trực đêm quái đản. Chỉ cần bệnh nhân hay bác sĩ làm sai một bước, cơn ác mộng đẫm máu sẽ lập tức ập xuống.",
   "tags": [
     "Nam Lang",
     "Quái đàm",

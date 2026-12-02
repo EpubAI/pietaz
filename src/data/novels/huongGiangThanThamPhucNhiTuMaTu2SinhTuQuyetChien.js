@@ -3,7 +3,7 @@ export const huongGiangThanThamPhucNhiTuMaTu2SinhTuQuyetChien = {
   "title": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 2: Sinh Tử Quyết Chiến",
   "originalTitle": "香江神探福尔摩斯 2：生死决战",
   "author": "Mạc Lý Tư",
-  "authorBio": "Mạc Lý Tư (莫理斯) — Tác giả hàng đầu dòng trinh thám lịch sử Hồng Kông.",
+  "authorBio": "Mạc Lý Tư (sinh năm 1965) — Tiến sĩ Luật Đại học Cambridge, anh trai nữ nghệ sĩ Mạc Văn Úy, tác giả series trinh thám lịch sử Hương Giang Thần Thám.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -15,7 +15,7 @@ export const huongGiangThanThamPhucNhiTuMaTu2SinhTuQuyetChien = {
   "cover": "/covers/huong-giang-than-tham-phuc-nhi-tu-ma-tu-2-sinh-tu-quyet-chien.jpg",
   "awards": "Tập 2 Series Hương Giang Thần Thám",
   "description": "Tập 2: Cuộc đối đầu sinh tử giữa thần thám Phúc Nhĩ và mạng lưới tội phạm ngầm tinh vi bậc nhất cảng Hương Giang.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTiếp nối thành công của tập 1, Mạc Lý Tư nâng tầm quy mô các vụ án trong \"Sinh Tử Quyết Chiến\", đưa người đọc đi sâu hơn vào thế giới ngầm phức tạp của Hồng Kông đầu thế kỷ XX.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhông còn là những vụ án đơn lẻ, tập 2 đẩy Phúc Nhĩ và Tự Ma Tư vào một trận quyết chiến thực sự với kẻ thù giấu mặt ngang tài ngang sức. Từng manh mối lịch sử, mật mã và tâm lý tội phạm được cài cắm khéo léo, tạo nên sức hút không thể rời mắt.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTiếp nối thành công vang dội của tập 1, Mạc Lý Tư nâng tầm quy mô các vụ án trong \"Sinh Tử Quyết Chiến\", đưa người đọc đi sâu hơn vào thế giới ngầm phức tạp và những biến động chính trị của Hồng Kông đầu thế kỷ XX.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhông còn là những vụ án đơn lẻ, tập 2 đẩy thần thám Phúc Nhĩ và bác sĩ Tự Ma Tư vào một trận quyết chiến thực sự với kẻ thù giấu mặt ngang tài ngang sức — phiên bản Moriarty của cảng Hương Giang. Từng manh mối lịch sử, mật mã cổ điển và tâm lý tội phạm được cài cắm khéo léo, tạo nên sức hút không thể rời mắt.",
   "tags": [
     "Mạc Lý Tư",
     "Trinh thám Hồng Kông",

@@ -15,7 +15,7 @@ export const quangQuaiLucLyTrinhThamXa = {
   "cover": "/covers/quang-quai-luc-ly-trinh-tham-xa.jpg",
   "awards": "Tiểu thuyết trinh thám kỳ ảo giải trí hấp dẫn",
   "description": "Văn phòng thám tử kỳ quặc nhất thành phố chuyên giải quyết những vụ án dở khóc dở cười pha lẫn yếu tố siêu nhiên.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Quang Quái Lục Ly Trinh Thám Xã\" mang đến làn gió mới mẻ khi kết hợp phá án trinh thám với những tình huống quái đản, hài hước đầy duyên dáng.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNgô Tức Chính Đạo (吾即正道) là tác giả chuyên viết trinh thám hài hước pha yếu tố kỳ ảo đô thị phong cách phương Tây cổ điển.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Cây bút lông ngỗng chấm mực nằm gọn trong lòng bàn tay... Ngoài cửa sổ là một vùng hải cảng u ám xám xịt khiến Cảng Rodster chỉ còn lại một đường viền mờ nhạt.\" — Từ phòng khám của bác sĩ tâm lý nhìn ra Cảng Rodster đầy sương mù, nhân vật Lục Ly dẫn dắt người đọc bước vào văn phòng thám tử kỳ quặc nhất, nơi những vụ án quái đản giao thoa giữa suy luận logic và các thế lực siêu nhiên.",
   "tags": [
     "Ngô Tức Chính Đạo",
     "Trinh thám",

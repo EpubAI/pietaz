@@ -15,7 +15,7 @@ export const khungBoVongVan = {
   "cover": "/covers/khung-bo-vong-van.jpg",
   "awards": "Tác phẩm mở màn phong cách kinh dị phá cách của Thuần Khiết Đích Tiểu Long",
   "description": "Khi những tình tiết kinh dị viết trong tiểu thuyết mạng bỗng trở thành sự thật ngoài đời thực, tác giả phải tự mình đối mặt với cơn ác mộng do chính tay mình tạo ra.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nÝ tưởng meta độc đáo kết hợp bầu không khí rợn người giúp \"Khủng Bố Võng Văn\" trở thành tác phẩm kinh dị giải trí cực kỳ cuốn hút.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nThuần Khiết Đích Tiểu Long (纯洁滴小龙) là đại thần dòng linh dị - trinh thám hàng đầu trên Qidian, tác giả của *Tiệm Sách Đêm Khuya*.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Bác sĩ Triệu, bệnh nhân phòng 205 lại phát bệnh rồi.\" — Triệu Chú khoác chiếc áo blouse trắng bước lên tầng hai khu nội trú bệnh viện tâm thần, đối diện với những tiếng đập phá và gào thét điên loạn. Từ không gian bệnh viện u ám ấy, những tình tiết kinh dị viết trong tiểu thuyết mạng bỗng biến thành sự thật ngoài đời thực, kéo nhân vật chính vào cơn ác mộng không lối thoát.",
   "tags": [
     "Thuần Khiết Đích Tiểu Long",
     "Kinh dị",

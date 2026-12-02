@@ -15,7 +15,7 @@ export const chuThienDauAnh = {
   "cover": "/covers/chu-thien-dau-anh.jpg",
   "awards": "Siêu phẩm chư thiên lưu kinh điển",
   "description": "Mang theo năng lực chiếu ảnh xuyên qua chư thiên vạn giới, nhân vật chính thu thập võ học và công pháp từ vô số thế giới để chứng đạo trường sinh.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Chư Thiên Đầu Ảnh\" là một trong những tác phẩm tiêu biểu nhất của dòng chư thiên lưu, với hệ thống thế giới phong phú và màn nâng cấp sức mạnh logic, mãn nhãn.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBùi Đồ Cẩu (裴屠狗) là tác giả nổi tiếng dòng chư thiên vạn giới trên Qidian.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đại Yến năm thứ 162, mùa thu năm Vĩnh An thứ bảy. Dưới chân Đại Minh Sơn thuộc quận Nghi Xương là Cố Gia Trang...\" — Giữa thế giới ngoài có chư địch, trong có yêu thú và giặc cướp, nhân vật chính kích hoạt Chư Thiên Đầu Ảnh Kính, xuyên qua vạn giới thu thập võ học và công pháp để chứng đạo trường sinh.",
   "tags": [
     "Bùi Đồ Cẩu",
     "Chư thiên lưu",

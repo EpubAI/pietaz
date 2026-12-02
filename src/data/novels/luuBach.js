@@ -15,7 +15,7 @@ export const luuBach = {
   "cover": "/covers/luu-bach.jpg",
   "awards": "Tác phẩm tản văn triết lý và mỹ học phương Đông",
   "description": "Nghệ thuật 'chừa khoảng trắng' trong hội họa, văn chương và cách sống — tìm thấy sự viên mãn trong những điều chưa nói hết.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Lưu Bạch\" bàn về khoảng lặng quý giá giữa cuộc sống ồn ào, kết nối mỹ học cổ điển phương Đông với nghệ thuật sống an nhiên hiện đại.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrình Nhạc Tùng (程乐松) là học giả triết học và tác giả văn học văn hóa nổi tiếng Trung Quốc, chuyên nghiên cứu mỹ học và tư tưởng phương Đông.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Thông thường, lời tựa — phần độc giả đọc đầu tiên trong một cuốn sách — lại là những dòng tác giả viết sau cùng. Vòng tròn rắn tự cắn đuôi độc đáo ấy...\" — \"Lưu Bạch\" bàn về nghệ thuật chừa khoảng trắng trong hội họa, văn chương và cách sống: tìm thấy sự viên mãn và tĩnh tại trong những điều chưa nói hết giữa nhịp sống hối hả.",
   "tags": [
     "Trình Nhạc Tùng",
     "Mỹ học",

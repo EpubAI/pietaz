@@ -15,7 +15,7 @@ export const cauChuyenKieuNhatNayKhongQuaLanh = {
   "cover": "/covers/cau-chuyen-kieu-nhat-nay-khong-qua-lanh.jpg",
   "awards": "Tác phẩm đời thường nhẹ nhàng phong cách Nhật",
   "description": "Những câu chuyện nhỏ bé, ấm áp và hài hước mang phong vị đời sống Nhật Bản đương đại.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nCuốn sách mang đến những phút giây thư giãn nhẹ nhàng với góc nhìn dí dỏm về văn hóa và con người Nhật Bản.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHòa Phong Ngộ Nguyệt (和风遇月) là tác giả chuyên viết tiểu thuyết đời thường pha chút kinh dị nhẹ nhàng, hài hước phong cách Nhật Bản.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đây là một căn nhà gỗ hai tầng kiểu Nhật âm u và lạnh lẽo... Bạch Phàm đứng giữa phòng khách...\" — Từ căn nhà gỗ cũ kỹ kêu cọt kẹt lúc nửa đêm, tác phẩm lại mở ra những câu chuyện ấm áp, dí dỏm và đầy tính chữa lành đúng như tên gọi \"không quá lạnh\".",
   "tags": [
     "Hòa Phong Ngộ Nguyệt",
     "Đời thường",

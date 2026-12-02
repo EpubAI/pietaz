@@ -15,7 +15,7 @@ export const n13BacThangBienMat = {
   "cover": "/covers/13-bac-thang-bien-mat.jpg",
   "awards": "Giải thưởng Edogawa Ranpo lần thứ 47 (2001) • Kiệt tác trinh thám phản ánh án tử hình",
   "description": "Chỉ còn vài ngày trước khi tử tù bị đưa lên 13 bậc thang giá treo cổ, hai người đàn ông chạy đua với thời gian để tìm bằng chứng minh oan cho một người mất trí nhớ.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTakano Kazuaki đã giành Giải Edogawa Ranpo danh giá ngay với tác phẩm đầu tay \"13 Bậc Thang Biến Mất\" (2001), gây tiếng vang lớn trong dư luận Nhật Bản về vấn đề án tử hình.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMột quản giáo trại giam và một cựu tù nhân trẻ tuổi hợp tác điều tra lại vụ án mạng xảy ra 10 năm trước để cứu một tử tù không còn nhớ mình có giết người hay không. Nhịp truyện nghẹt thở từng giờ, nhân văn sâu sắc và cú kết đầy ám ảnh.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTakano Kazuaki (高野和明) giành Giải thưởng Edogawa Ranpo lần thứ 47 (2001) ngay với kiệt tác đầu tay \"13 Bậc Thang Biến Mất\".\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Ở nơi này, Tử thần luôn giáng xuống vào lúc 9 giờ sáng. Nhưng Kihara Ryo mới chỉ nghe thấy tiếng bước chân của Tử thần đúng một lần.\" — Chỉ còn vài ngày trước khi tử tù bị đưa lên giá treo cổ, một quản giáo trại giam và một cựu tù nhân trẻ tuổi chạy đua với thời gian để điều tra lại vụ án mạng 10 năm trước. Nghẹt thở từng giờ, nhân văn sâu sắc và đầy ám ảnh.",
   "tags": [
     "Takano Kazuaki",
     "Giải Edogawa Ranpo",

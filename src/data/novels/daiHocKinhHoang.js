@@ -15,7 +15,7 @@ export const daiHocKinhHoang = {
   "cover": "/covers/dai-hoc-kinh-hoang.jpg",
   "awards": "Tiểu thuyết kinh dị học đường kịch tính",
   "description": "Ngôi trường đại học bị nguyền rủa với những quy tắc sinh tồn đẫm máu — nơi sinh viên phải thi cử bằng chính mạng sống của mình.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đại Học Kinh Hoàng\" kết hợp không khí giảng đường quen thuộc với những màn sinh tồn rợn người, tạo nên sức hút căng thẳng liên tục.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐại Tống Phúc Hồng Phường (大宋福红坊) là tác giả dòng kinh dị sinh tồn học đường với nhịp truyện nhanh và nhiều yếu tố bất ngờ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Doãn Khoáng thi đỗ đại học rồi, lại còn đỗ vào Đại học Kinh Hạ lừng danh cả nước!\" — Niềm tự hào của cả Làng Lưu Long nơi vùng núi hẻo lánh nhanh chóng biến thành cơn ác mộng khi Doãn Khoáng bước chân vào ngôi trường đại học bị nguyền rủa với những quy tắc sinh tồn đẫm máu.",
   "tags": [
     "Kinh dị",
     "Học đường",

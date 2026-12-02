@@ -15,7 +15,7 @@ export const hoSoAnMangLamThanh = {
   "cover": "/covers/ho-so-an-mang-lam-thanh.jpg",
   "awards": "Tiểu thuyết hình sự phá án gai góc",
   "description": "Chuỗi trọng án liên hoàn tại thành phố Lâm Thành thử thách bản lĩnh và trực giác sắc bén của đội trọng án.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Hồ Sơ Án Mạng Lâm Thành\" tái hiện quy trình điều tra phá án chân thực, kịch tính với những màn truy vết tội phạm nghẹt thở.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTứ Đan Phô (四丹铺) là tác giả chuyên viết tiểu thuyết trinh thám hình sự thực tế và kỳ án mật thất.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTại thành phố vùng biên Lâm Thành có một tòa lầu nhỏ kỳ bí cao bảy tầng, không cửa sổ, cửa lớn khóa chặt không ai vào được. Từ cuộc điện thoại của Từ Cương vào tiết Tiểu Mãn năm 2014, chuỗi trọng án liên hoàn nổ ra thử thách bản lĩnh của đội trọng án.",
   "tags": [
     "Tứ Đan Phô",
     "Trinh thám",

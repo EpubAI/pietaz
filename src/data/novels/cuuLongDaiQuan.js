@@ -15,7 +15,7 @@ export const cuuLongDaiQuan = {
   "cover": "/covers/cuu-long-dai-quan.jpg",
   "awards": "Tiểu thuyết huyền bí đạo quán đặc sắc",
   "description": "Những bí mật tâm linh và truyền thuyết cổ xưa ẩn giấu bên trong ngôi đạo quán Cửu Long Đài.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nKhông khí u tịch của đạo quán cổ hòa cùng những câu chuyện linh dị dân gian tạo nên sức hút riêng cho \"Cửu Long Đài Quan\".",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nDư Nguyên Kiệt (余元杰) là tác giả dòng huyền bí dân gian và đạo quán cổ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Chào mọi người, tôi tên La Đường, là một thợ làm hàng mã chuyên phục vụ việc hiếu... Ban ngày tôi vừa làm xong lô hình nhân giấy, tối đến nửa đêm bỗng nghe tiếng thì thầm: Vợ mày... không phải người.\" — Từ nghề làm hàng mã đầy kiêng kỵ, tác phẩm mở ra những bí mật tâm linh rợn người gắn liền với ngôi đạo quán Cửu Long Đài.",
   "tags": [
     "Dư Nguyên Kiệt",
     "Huyền bí",

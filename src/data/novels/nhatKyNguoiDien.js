@@ -15,7 +15,7 @@ export const nhatKyNguoiDien = {
   "cover": "/covers/nhat-ky-nguoi-dien.jpg",
   "awards": "Tác phẩm khai sinh văn học Bạch Thoại hiện đại Trung Quốc (1918)",
   "description": "Bản cáo trạng đanh thép đầu tiên chống lại lễ giáo phong kiến 'ăn thịt người' qua lời tự sự đầy ám ảnh của một người bị coi là điên.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLỗ Tấn là linh hồn của văn học Trung Quốc thế kỷ 20. \"Nhật Ký Người Điên\" (1918) là truyện ngắn viết bằng bạch thoại hiện đại đầu tiên, mở ra kỷ nguyên mới cho văn đàn Trung Hoa.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nQua góc nhìn hoang tưởng của \"người điên\", Lỗ Tấn lật tẩy bộ mặt giả nhân giả nghĩa của xã hội phong kiến hàng ngàn năm: đằng sau hai chữ \"Nhân Nghĩa Đạo Đức\" chỉ là hai chữ \"Ăn Thịt Người\". Ngắn gọn, sắc lạnh và mang sức công phá tư tưởng bất hủ.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLỗ Tấn (鲁迅, 1881–1936) là đại văn hào vĩ đại nhất của văn học Trung Quốc hiện đại, người đặt nền móng cho phong trào Văn học mới Ngũ Tứ. \"Nhật Ký Người Điên\" (1918) là truyện ngắn viết bằng bạch thoại hiện đại đầu tiên, mở ra kỷ nguyên mới cho văn đàn Trung Hoa.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nQua lời kể của người bạn cũ về hai anh em họ nọ và tập nhật ký ghi lại trong cơn bệnh hoang tưởng, Lỗ Tấn lật tẩy bộ mặt giả nhân giả nghĩa của xã hội phong kiến hàng ngàn năm: đằng sau những trang sử chói lọi hai chữ \"Nhân Nghĩa Đạo Đức\", người điên chỉ nhìn thấy hai chữ \"Ăn Thịt Người\". Ngắn gọn, sắc lạnh và mang sức công phá tư tưởng bất hủ vượt thời gian.",
   "tags": [
     "Lỗ Tấn",
     "Nhật Ký Người Điên",

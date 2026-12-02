@@ -15,7 +15,7 @@ export const tiengDongTrenLau = {
   "cover": "/covers/tieng-dong-tren-lau.jpg",
   "awards": "Tiểu thuyết huyền nghi đô thị lôi cuốn",
   "description": "Những âm thanh kỳ quái vọng xuống từ căn hộ tầng trên lúc nửa đêm kéo nhân vật chính vào một bí ẩn rợn người ngay giữa khu chung cư tưởng chừng yên bình.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tiếng Động Trên Lầu\" khai thác nỗi ám ảnh rất đỗi đời thường của cư dân đô thị hiện đại: tiếng bước chân, tiếng kéo đồ lúc nửa đêm từ căn hộ tầng trên vốn đang bỏ trống.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nVới nhịp điệu căng thẳng và nghệ thuật dẫn dắt nghi vấn khéo léo, Đông Môn Đại Vi biến không gian chung cư chật hẹp thành một mê cung của sự nghi kỵ, bí mật quá khứ và những cú lật mặt bất ngờ.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐông Môn Đại Vi chuyên khai thác những nỗi ám ảnh tâm lý và bí mật ẩn giấu ngay trong không gian sống hiện đại của cư dân thành thị.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMùa đông năm ấy, Hà Tú Vân mua lại căn hộ tầng năm tòa 74 khu Vạn Hoa Đô Hội ở Liễu Thành — vị trí kẹp giữa Bệnh viện Nhân dân số 2 và Miếu Thành Hoàng. Ngay sau khi dọn vào, những âm thanh kỳ quái liên tục vọng xuống từ căn hộ tầng trên lúc nửa đêm. Với nhịp điệu căng thẳng và nghệ thuật dẫn dắt nghi vấn khéo léo, tác phẩm biến không gian chung cư chật hẹp thành mê cung của sự nghi kỵ và bí mật rợn người.",
   "tags": [
     "Đông Môn Đại Vi",
     "Huyền nghi",

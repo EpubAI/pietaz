@@ -15,7 +15,7 @@ export const nghiXuongQuySu = {
   "cover": "/covers/nghi-xuong-quy-su.jpg",
   "awards": "Series linh dị dân gian kinh điển trên mạng xã hội Trung Quốc",
   "description": "Những câu chuyện ma quái, truyền thuyết tâm linh rợn người lưu truyền suốt hàng thập kỷ tại vùng đất cổ Nghi Xương bên bờ Trường Giang.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Nghi Xương Quỷ Sự\" của Xà Tòng Cách nổi tiếng nhờ cảm giác chân thực như một cuốn nhật ký điều tra hiện tượng siêu nhiên tại vùng Tam Hiệp — Nghi Xương.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMỗi câu chuyện đều gắn liền với địa danh có thật, phong tục mai táng cổ xưa và những lời đồn đại rợn tóc gáy, tạo nên sức hút ma mị khó cưỡng.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nXà Tòng Cách (蛇从革) là tác giả kỳ cựu của dòng tiểu thuyết linh dị dân gian và ký sự quái đàm Trung Quốc, nổi tiếng với lối viết chân thực như lời kể truyền miệng.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Thế giới chúng ta đang sống ít nhiều có phần tẻ nhạt. Khoa học gần như đã mổ xẻ sạch sành sanh mọi thứ ta có thể cảm nhận được... có lẽ đó chính là khoảng không gian để văn hóa ma quỷ tồn tại.\" — \"Nghi Xương Quỷ Sự\" mở ra từ nhà tang lễ cổ và nhân vật Ngụy Hạt Tử, ghi lại những truyền thuyết tâm linh rợn người lưu truyền suốt hàng thập kỷ tại vùng đất Nghi Xương bên bờ Trường Giang.",
   "tags": [
     "Xà Tòng Cách",
     "Linh dị dân gian",

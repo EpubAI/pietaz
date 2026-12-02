@@ -15,7 +15,7 @@ export const nganHaDeQuocTronBo15Quyen = {
   "cover": "/covers/ngan-ha-de-quoc-tron-bo-15-quyen.jpg",
   "awards": "Giải thưởng Hugo cho Bộ sách hay nhất mọi thời đại (Best All-Time Series)",
   "description": "Trọn bộ 15 tập sử thi vĩ đại nhất lịch sử Sci-Fi: Từ kỷ nguyên Robot Positronic đến sự sụp đổ của Đế Quốc Ngân Hà và kế hoạch Tâm lý sử học ngàn năm của Hari Seldon.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nIsaac Asimov là tượng đài bất tử của nền văn học Khoa học Viễn tưởng nhân loại. Bộ sử thi liên kết giữa chuỗi *Robot*, *Đế Quốc* và *Foundation (Cơ Sở)* đã giành Giải Hugo danh giá cho \"Bộ sách hay nhất mọi thời đại\".\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTrọn bộ 15 tập mở ra một biên niên sử kéo dài hàng vạn năm của nhân loại ngoài vũ trụ. Bằng trí tuệ siêu việt, Asimov đặt ra những câu hỏi lớn lao về trí tuệ nhân tạo, quy luật thăng trầm của các đế chế và vận mệnh của văn minh loài người.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nIsaac Asimov (1920–1992) là một trong \"Tam đại kiện tướng\" vĩ đại nhất lịch sử Khoa học Viễn tưởng thế giới, cha đẻ của Ba Định Luật Robot và Tâm lý sử học. Bộ sử thi liên kết giữa *Robot*, *Đế Quốc* và *Foundation* của ông đã giành Giải Hugo danh giá cho \"Bộ sách hay nhất mọi thời đại\".\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nBắt đầu từ hồ sơ của Hari Seldon — nhà Tâm sử học sinh năm 11988 Kỷ nguyên Ngân Hà tại hành tinh Helicon — trọn bộ 15 tập mở ra một biên niên sử kéo dài hàng vạn năm của nhân loại ngoài vũ trụ. Bằng trí tuệ siêu việt, Asimov đặt ra những câu hỏi lớn lao về trí tuệ nhân tạo, quy luật thăng trầm của các đế chế và vận mệnh của nền văn minh loài người.",
   "tags": [
     "Isaac Asimov",
     "Ngân Hà Đế Quốc",

@@ -15,7 +15,7 @@ export const danDieuCucDiVanLuc3HuyetHaiQuyThuyen = {
   "cover": "/covers/dan-dieu-cuc-di-van-luc-3-huyet-hai-quy-thuyen.jpg",
   "awards": "Tập 3 Series Dân Điều Cục Dị Văn Lục",
   "description": "Con tàu ma trôi dạt giữa biển máu và cuộc chạm trán sinh tử của đội điều tra đặc biệt với thế lực tà ác cổ xưa.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nTập 3 đẩy không khí kinh dị lên cao trào trên đại dương mênh mông với những bí ẩn rợn người về con tàu ma.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNhĩ Đông Thủy Thọ (耳东水寿) — Tác giả series linh dị phá án \"Dân Điều Cục Dị Văn Lục\" nổi tiếng khắp châu Á.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMở đầu bằng cảnh Lâm Phong tỉnh dậy trước khuôn mặt béo tròn của Tôn Béo và chiếc lọ sứ của Chủ nhiệm Ngô, tập 3 đưa đội điều tra đặc biệt ra giữa đại dương mênh mông chạm trán con tàu ma trôi dạt trên biển máu và thế lực tà ác cổ xưa.",
   "tags": [
     "Nhĩ Đông Thủy Thọ",
     "Dân Điều Cục",

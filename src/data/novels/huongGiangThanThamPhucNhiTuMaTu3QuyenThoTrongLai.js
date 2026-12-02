@@ -3,7 +3,7 @@ export const huongGiangThanThamPhucNhiTuMaTu3QuyenThoTrongLai = {
   "title": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 3: Quyển Thổ Trọng Lai",
   "originalTitle": "香江神探福尔摩斯 3：卷土重来",
   "author": "Mạc Lý Tư",
-  "authorBio": "Mạc Lý Tư (莫理斯) — Nhà văn trinh thám lịch sử nổi tiếng Hồng Kông.",
+  "authorBio": "Mạc Lý Tư (sinh năm 1965) — Tiến sĩ Luật Đại học Cambridge, nhà văn trinh thám lịch sử hàng đầu Hồng Kông.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -15,7 +15,7 @@ export const huongGiangThanThamPhucNhiTuMaTu3QuyenThoTrongLai = {
   "cover": "/covers/huong-giang-than-tham-phuc-nhi-tu-ma-tu-3-quyen-tho-trong-lai.jpg",
   "awards": "Tập 3 Series Hương Giang Thần Thám",
   "description": "Tập 3: Thế lực bóng tối trỗi dậy mạnh mẽ hơn bao giờ hết, buộc thần thám Phúc Nhĩ phải dốc toàn lực giải mã âm mưu kinh thiên.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Quyển Thổ Trọng Lai\" là tập thứ 3 trong bộ tiểu thuyết trinh thám lịch sử đặc sắc của Mạc Lý Tư, hoàn thiện bức tranh phá án kinh điển nơi cảng Hương Giang.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhi những bóng ma quá khứ tưởng đã bị chôn vùi bất ngờ quay trở lại báo thù, thành phố cảng chìm trong bầu không khí căng thẳng tột độ. Suy luận sắc bén, nhịp truyện dồn dập và đậm chất điện ảnh Hồng Kông xưa.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Quyển Thổ Trọng Lai\" là tập thứ 3 trong bộ tiểu thuyết trinh thám lịch sử đặc sắc của Mạc Lý Tư, nhận được lời tựa trân trọng từ nữ văn sĩ Dương Giai Nhàn về sức sống bền bỉ của hình tượng Sherlock Holmes trong văn hóa Hồng Kông.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhi những bóng ma quá khứ tưởng đã bị chôn vùi bất ngờ quay trở lại báo thù, thành phố cảng chìm trong bầu không khí căng thẳng tột độ. Những màn suy luận sắc bén, nhịp truyện dồn dập và đậm chất điện ảnh Hồng Kông xưa tiếp tục tỏa sáng qua từng trang sách.",
   "tags": [
     "Mạc Lý Tư",
     "Trinh thám Hồng Kông",

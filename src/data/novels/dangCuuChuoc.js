@@ -3,7 +3,7 @@ export const dangCuuChuoc = {
   "title": "Đấng Cứu Chuộc",
   "originalTitle": "Frelseren (The Redeemer)",
   "author": "Jo Nesbø",
-  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
+  "authorBio": "Jo Nesbø (sinh năm 1960) là ông hoàng trinh thám Bắc Âu (Na Uy), cựu nhà báo kinh tế và nhạc sĩ rock. Tác phẩm của ông đã được dịch ra hơn 50 ngôn ngữ với doanh số vượt mốc 55 triệu bản toàn cầu, giành hàng loạt giải thưởng danh giá như Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Edgar Allan Poe.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -15,7 +15,7 @@ export const dangCuuChuoc = {
   "cover": "/covers/dang-cuu-chuoc.jpg",
   "awards": "Tập 6 Series Harry Hole • Best-seller quốc tế",
   "description": "Giữa mùa Giáng Sinh lạnh giá ở Oslo, một sát thủ chuyên nghiệp từ Croatia thực hiện vụ ám sát công khai giữa đám đông và biến mất không dấu vết trước mắt Harry Hole.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLà tập thứ 6 trong series kinh điển về thanh tra Harry Hole, \"Đấng Cứu Chuộc\" (The Redeemer) tiếp tục khẳng định tài năng bậc thầy của Jo Nesbø trong việc lồng ghép lịch sử chiến tranh đẫm máu vùng Balkan vào không khí lạnh lẽo của trinh thám Bắc Âu.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nGiữa đêm nhạc từ thiện của Cứu Thế Quân tại quảng trường Oslo tuyết rơi trắng xóa, một phát súng vang lên hạ gục người chỉ huy ngay trước mắt hàng trăm nhân chứng. Hung thủ là \"Kẻ Cứu Chuộc\" — tên sát thủ bí ẩn mang theo quá khứ chiến tranh đẫm máu từ Vukovar.\n\nHarry Hole phải lao vào cuộc truy đuổi xuyên biên giới đầy rẫy âm mưu chính trị, sự phản bội và những vết thương chiến tranh chưa bao giờ khép miệng. Càng tiến gần sự thật, Harry càng nhận ra ranh giới giữa kẻ thủ ác và nạn nhân mong manh hơn bao giờ hết.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLà tập thứ 6 trong series kinh điển về thanh tra Harry Hole, \"Đấng Cứu Chuộc\" (Frelseren / The Redeemer) tiếp tục khẳng định tài năng bậc thầy của Jo Nesbø trong việc lồng ghép lịch sử chiến tranh đẫm máu vùng Balkan vào không khí lạnh lẽo của trinh thám Bắc Âu.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nCâu chuyện mở đầu bằng hồi ức đêm tháng Tám năm 1991, khi cô bé mười bốn tuổi nằm nghe nhịp thở nặng nhọc của những người phụ nữ trong trại và tin rằng nhắm mắt lại có thể nhìn thấy những vì sao xuyên qua mái nhà. Mười mấy năm sau, giữa đêm nhạc Giáng Sinh từ thiện của Cứu Thế Quân tại quảng trường Oslo tuyết rơi trắng xóa, một phát súng lạnh lùng vang lên hạ gục người chỉ huy ngay trước mắt hàng trăm nhân chứng.\n\nHung thủ là \"Kẻ Cứu Chuộc\" — tên sát thủ chuyên nghiệp mang theo quá khứ chiến tranh đẫm máu từ cuộc vây hãm Vukovar (Croatia). Harry Hole phải lao vào cuộc truy đuổi xuyên biên giới giữa cái rét cắt da của Oslo và những góc khuất chính trị, tôn giáo phức tạp. Càng đào sâu vào vụ án, Harry càng nhận ra kẻ bóp cò không phải là ác quỷ duy nhất, và ranh giới giữa sự chuộc tội với tội ác mong manh hơn bao giờ hết.",
   "tags": [
     "Jo Nesbø",
     "Harry Hole",

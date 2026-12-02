@@ -15,7 +15,7 @@ export const denTruocLucNuaDem = {
   "cover": "/covers/den-truoc-luc-nua-dem.jpg",
   "awards": "Giải thưởng Du ký Văn học Xuất sắc • Sách hay của năm tại Trung Quốc",
   "description": "Chuyến hành trình xuyên qua Trung Á bí ẩn (Uzbekistan, Kazakhstan, Kyrgyzstan, Tajikistan) trên con đường tơ lụa cổ xưa đang đổi thay.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLưu Tử Siêu là cây bút du ký văn học hàng đầu thế hệ mới của Trung Quốc, được ví như \"Bruce Chatwin của phương Đông\".\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đến Trước Lúc Nửa Đêm\" là những ghi chép tuyệt đẹp, thấm đẫm nỗi buồn hoài cổ về vùng đất Trung Á — nơi tàn tích Liên Xô cũ giao thoa cùng văn minh Hồi giáo và Con đường Tơ lụa huyền thoại.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLưu Tử Siêu (刘子超) là nhà văn du ký và nhà báo nổi tiếng của Trung Quốc đương đại, được ví như \"Bruce Chatwin của phương Đông\" với lối viết du ký giàu chiều sâu lịch sử và văn hóa.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đến trước lúc nửa đêm ghi lại hai chuyến lãng du của tôi trên lục địa châu Âu: mùa Hạ đi bằng tàu hỏa, còn mùa Đông tự lái xe. Suốt ba năm qua, hết cơ duyên này đến cơ duyên khác cứ đưa tôi trở lại Trung Âu, như một bóng ma tìm về chốn cũ.\" — Cuốn sách là những ghi chép tuyệt đẹp, thấm đẫm nỗi buồn hoài cổ về vùng đất Trung Âu và Trung Á, nơi ký ức lịch sử giao thoa cùng nhịp sống hiện đại.",
   "tags": [
     "Lưu Tử Siêu",
     "Du ký",

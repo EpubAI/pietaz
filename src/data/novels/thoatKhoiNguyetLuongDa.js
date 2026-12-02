@@ -15,7 +15,7 @@ export const thoatKhoiNguyetLuongDa = {
   "cover": "/covers/thoat-khoi-nguyet-luong-da.jpg",
   "awards": "Tiểu thuyết trinh thám phiêu lưu hấp dẫn",
   "description": "Cuộc đào thoát nghẹt thở khỏi vùng đất bí ẩn Nguyệt Lượng Đà — nơi ẩn chứa những tập tục quái đản và cái bẫy chết người.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Thoát Khỏi Nguyệt Lượng Đà\" dẫn dắt người đọc vào một không gian khép kín đầy rẫy nguy hiểm và bí mật không lời giải.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừng bước chạy trốn là từng bước lật mở chân tướng rợn người về vùng đất Nguyệt Lượng Đà. Nhịp văn căng thẳng, giàu kịch tính và giữ được sự tò mò đến trang cuối.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNam Sơn (南山) là tác giả dòng truyện hiện thực kỳ bí và trinh thám sinh tồn, nổi tiếng với khả năng tạo dựng bầu không khí ngột ngạt, bí ẩn từ những chi tiết đời thường.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMở màn bằng chương đầu mang tên đầy ám ảnh \"Mang thai bảy năm\" với hai nhân vật Triệu Lệ Vân và Lý Khánh Đông, \"Thoát Khỏi Nguyệt Lượng Đà\" kéo người đọc vào một vùng đất hẻo lánh bị bao phủ bởi những tập tục quái đản và cái bẫy chết người. Từng bước chạy trốn là từng bước lật mở chân tướng rợn người ẩn sau vẻ ngoài yên bình giả tạo.",
   "tags": [
     "Nam Sơn",
     "Sinh tồn",

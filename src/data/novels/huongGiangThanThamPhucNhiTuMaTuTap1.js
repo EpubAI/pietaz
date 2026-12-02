@@ -3,7 +3,7 @@ export const huongGiangThanThamPhucNhiTuMaTuTap1 = {
   "title": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư (Tập 1)",
   "originalTitle": "香江神探福尔摩斯 1 (Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư)",
   "author": "Mạc Lý Tư",
-  "authorBio": "Mạc Lý Tư (莫理斯) là nhà văn trinh thám và học giả nổi tiếng tại Hồng Kông, tác giả chuỗi tiểu thuyết phá án lấy cảm hứng từ Sherlock Holmes đặt trong bối cảnh Hồng Kông xưa.",
+  "authorBio": "Mạc Lý Tư (sinh năm 1965 tại Hồng Kông) là anh trai của nữ diễn viên, ca sĩ nổi tiếng Mạc Văn Úy. Tốt nghiệp ngành Luật tại Đại học Cambridge (Anh), ông là nhà văn trinh thám lịch sử tài hoa bậc nhất Hồng Kông.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -15,7 +15,7 @@ export const huongGiangThanThamPhucNhiTuMaTuTap1 = {
   "cover": "/covers/huong-giang-than-tham-phuc-nhi-tu-ma-tu-tap-1.jpg",
   "awards": "Series trinh thám lịch sử Hồng Kông ăn khách bậc nhất • Kết hợp văn hóa Đông - Tây",
   "description": "Tập 1: Đặt chân vào Hồng Kông đầu thế kỷ 20 đầy biến động, nơi thần thám Phúc Nhĩ và bác sĩ Tự Ma Tư đối mặt với những kỳ án đẫm màu sắc bản địa.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nMạc Lý Tư (莫理斯) là cây bút trinh thám lịch sử tài hoa của Hồng Kông. Ông sáng tạo nên series \"Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư\" — phiên bản đối thoại văn hóa xuất sắc giữa tinh thần suy luận Sherlock Holmes của Arthur Conan Doyle và bối cảnh xã hội Hồng Kông giao thời.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTập 1 mở ra bức tranh Hồng Kông xưa đầy sống động với bến cảng nhộn nhịp, các bang hội ngầm, phong tục tập quán Á Đông và sự giao thoa Đông — Tây. Bằng tư duy logic sắc bén, bộ đôi Phúc Nhĩ và Tự Ma Tư từng bước bóc trần những vụ án hóc búa tưởng chừng nhuốm màu ma quỷ.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nMạc Lý Tư (莫理斯) từng nhận Giải thưởng Học sinh Xuất sắc nhất năm 1984 của nhật báo South China Morning Post và theo học Tiến sĩ Luật tại Đại học Cambridge. Vốn am hiểu sâu sắc lịch sử, pháp luật và văn hóa Hồng Kông xưa, ông sáng tạo nên series \"Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư\" — cuộc đối thoại văn hóa xuất sắc giữa tinh thần suy luận Sherlock Holmes và bối cảnh xã hội Hồng Kông giao thời.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTập 1 mở ra bức tranh Hồng Kông đầu thế kỷ XX đầy sống động: những bến cảng sầm uất, các bang hội ngầm, phong tục tập quán Á Đông và sự giao thoa văn minh Đông — Tây. Bằng tư duy logic sắc bén kết hợp kiến thức pháp y, bộ đôi Phúc Nhĩ và Tự Ma Tư từng bước bóc trần những vụ án hóc búa tưởng chừng nhuốm màu ma quỷ, tái hiện một Hương Cảng cổ kính mà đầy kịch tính.",
   "tags": [
     "Mạc Lý Tư",
     "Trinh thám Hồng Kông",

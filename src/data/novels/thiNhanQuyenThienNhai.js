@@ -3,7 +3,7 @@ export const thiNhanQuyenThienNhai = {
   "title": "Thi Nhãn Quyện Thiên Nhai",
   "originalTitle": "诗眼倦天涯 (Thi Nhãn Quyện Thiên Nhai)",
   "author": "Từ Hạo Phong",
-  "authorBio": "Từ Hạo Phong (徐皓峰) là đạo diễn, nhà biên kịch và tiểu thuyết gia võ hiệp hiện đại hàng đầu Trung Quốc (tác giả Nhất Đại Tông Sư, Sư Phụ, Đạo Sĩ Hạ Sơn).",
+  "authorBio": "Từ Hạo Phong (徐皓峰) là đạo diễn, nhà biên kịch và tiểu thuyết gia võ hiệp hiện đại hàng đầu Trung Quốc, đồng biên kịch kiệt tác 'Nhất Đại Tông Sư' của Vương Gia Vệ.",
   "updatedAt": "03/11/2026",
   "categories": [
     "tien-hiep",
@@ -15,7 +15,7 @@ export const thiNhanQuyenThienNhai = {
   "cover": "/covers/thi-nhan-quyen-thien-nhai.jpg",
   "awards": "Tác phẩm võ hiệp văn học xuất sắc • Đậm chất điện ảnh và triết lý võ đạo",
   "description": "Bức tranh giang hồ cuối thời Nguyên mạt Minh sơ đầy bụi bặm, nơi kiếm khách không chỉ so tài cao thấp bằng đao kiếm mà còn bằng thơ ca và nhân cách.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTừ Hạo Phong nổi danh với dòng \"Võ hiệp hiện thực\" (không bay lượn thần thánh hóa, chú trọng thực chiến, quy tắc giang hồ và chiều sâu văn hóa). Ông là biên kịch của kiệt tác \"Nhất Đại Tông Sư\" (Vương Gia Vệ).\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nLấy bối cảnh cuối triều Nguyên đầy nhiễu nhương, \"Thi Nhãn Quyện Thiên Nhai\" kể về những cuộc quyết đấu sinh tử của các cao thủ võ lâm ẩn mình giữa thế tục. Không khí trầm mặc, cô độc, những chiêu thức võ học thực chiến sắc lạnh hòa quyện cùng chất thơ cổ điển tạo nên một tác phẩm võ hiệp độc đáo có một không hai.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTừ Hạo Phong nổi danh với dòng \"Võ hiệp hiện thực\" (không bay lượn thần thánh hóa, chú trọng thực chiến, quy tắc giang hồ và chiều sâu văn hóa). Ông là tác giả của hàng loạt tiểu thuyết võ hiệp đậm chất điện ảnh như *Sư Phụ*, *Đạo Sĩ Hạ Sơn*, *Thi Nhãn Quyện Thiên Nhai*.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nLấy bối cảnh cuối triều Nguyên đầy nhiễu nhương, \"Thi Nhãn Quyện Thiên Nhai\" kể về những cuộc quyết đấu sinh tử của các cao thủ võ lâm ẩn mình giữa thế tục. Không khí trầm mặc, cô độc, những chiêu thức võ học thực chiến sắc lạnh hòa quyện cùng chất thơ cổ điển tạo nên một tác phẩm võ hiệp độc đáo có một không hai.",
   "tags": [
     "Từ Hạo Phong",
     "Võ hiệp",

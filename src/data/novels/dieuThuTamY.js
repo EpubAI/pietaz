@@ -15,7 +15,7 @@ export const dieuThuTamY = {
   "cover": "/covers/dieu-thu-tam-y.jpg",
   "awards": "Tiểu thuyết y thuật đô thị hấp dẫn",
   "description": "Bậc thầy y thuật không chỉ chữa lành thân xác mà còn thấu thị và chữa lành những tổn thương tâm lý sâu kín của con người.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Diệu Thủ Tâm Y\" kết hợp y lý cổ truyền với tâm lý học hiện đại, mang đến những câu chuyện nhân văn và cuốn hút.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrần Gia Tam Lang (陈家三郎) là tác giả dòng truyện y thuật kết hợp tâm lý đô thị.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Ánh sáng trước mắt hơi chói, Lâm Kiệt phải mất một lúc thích nghi mới nhìn rõ bức tường trắng toát, máy theo dõi đang chạy và mùi thuốc sát trùng...\" — Từ giường bệnh với nỗi lo chi phí khổng lồ và sự bất lực trước thực tế, nhân vật chính bước vào con đường y thuật, dùng tài năng chữa lành cả thân xác lẫn tâm hồn con người.",
   "tags": [
     "Trần Gia Tam Lang",
     "Y thuật",

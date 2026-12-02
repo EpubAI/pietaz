@@ -15,7 +15,7 @@ export const dorothyCamMatSachDien = {
   "cover": "/covers/dorothy-cam-mat-sach-dien.jpg",
   "awards": "Tiểu thuyết kỳ ảo ma pháp huyền bí được yêu thích",
   "description": "Cuốn sách phép cấm mật của Dorothy mở ra cánh cổng dẫn đến những tri thức bị cấm đoán và các thực thể cổ xưa ngoài không gian.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dorothy Cấm Mật Sách Điển\" kết hợp nhuần nhuyễn bầu không khí ma pháp cổ điển phương Tây với sự rợn ngợp của thần thoại ngoại lai.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nThiên Sử Mạt Nhật (千史末日) là tác giả dòng kỳ ảo huyền bí phương Tây phong cách Cthulhu - ma pháp.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đêm đen không trăng, làn mưa phùn lạnh lẽo rả rích rơi xuống... Đây là đáy một hẻm núi sâu hun hút, nơi dòng suối xiết xẻ đôi vách đá.\" — Từ hiện trường nhuốm máu và mùi tanh phảng phất ấy, cuốn sách phép cấm mật của Dorothy mở ra cánh cổng dẫn đến những tri thức bị cấm đoán và các thực thể cổ xưa ngoài không gian.",
   "tags": [
     "Thiên Sử Mạt Nhật",
     "Ma pháp",

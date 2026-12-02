@@ -15,7 +15,7 @@ export const atChuBai = {
   "cover": "/covers/at-chu-bai.jpg",
   "awards": "Tiểu thuyết đô thị đấu trí hấp dẫn",
   "description": "Những màn đấu trí cân não nơi thương trường và xã hội hiện đại, nơi kẻ nắm giữ quân bài tẩy cuối cùng sẽ là người chiến thắng.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Át Chủ Bài\" tiếp tục khẳng định phong cách kể chuyện chắc tay, nhiều tình tiết bất ngờ của Hà Tả.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHà Tả (何左) — Tác giả kỳ cựu của dòng tiểu thuyết đô thị, trinh thám và đấu trí.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Mánh khóe lừa gạt không phải tà thuật, mà là một thứ vũ khí. Dùng vào việc thiện thì thành chính đạo, dùng vào việc ác thì hóa tà ma.\" — Khi một gã lừa đảo vặt bước chân vào nghề thám tử tư, chân tướng không bao giờ chỉ có một. Những màn đấu trí lắt léo, thực tế và đầy bất ngờ.",
   "tags": [
     "Hà Tả",
     "Đô thị",

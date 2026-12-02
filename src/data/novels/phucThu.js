@@ -15,7 +15,7 @@ export const phucThu = {
   "cover": "/covers/phuc-thu.jpg",
   "awards": "Tiểu thuyết đô thị y thuật hấp dẫn",
   "description": "Đôi bàn tay thần kỳ mang lại phúc lành và những màn đấu trí chốn đô thị đầy cạm bẫy.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Phúc Thủ\" của Hà Tả kết hợp khéo léo yếu tố y thuật dân gian với những va chạm thực tế chốn đô thị, mang đến câu chuyện lôi cuốn và giàu tính giải trí.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHà Tả (何左) — Tác giả kỳ cựu của văn học mạng Trung Quốc, nổi tiếng với văn phong đời thực, dí dỏm và hiểu rõ tâm lý xã hội đô thị.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ khung giờ tám đến chín giờ tối đầy trớ trêu của cư dân thành thị, \"Phúc Thủ\" mở ra câu chuyện về những con người nhỏ bé thuộc \"nhóm yếu thế\" giữa đô thị phồn hoa. Bằng đôi bàn tay mang lại phúc lành kỳ lạ và trí thông minh sắc sảo, nhân vật chính từng bước vượt qua những cạm bẫy chốn thị thành, mang đến một tác phẩm giải trí vừa thực tế vừa ấm áp.",
   "tags": [
     "Hà Tả",
     "Đô thị",

@@ -15,7 +15,7 @@ export const chienTranhVoiHoaBinhSuKetThucCuaNgoaiGiaoVaSuSuyTanAnhHuongCuaMy = 
   "cover": "/covers/chien-tranh-voi-hoa-binh-su-ket-thuc-cua-ngoai-giao-va-su-suy-tan-anh-huong-cua-my.jpg",
   "awards": "Best-seller New York Times • Tác phẩm Chính trị - Ngoại giao Xuất sắc nhất năm",
   "description": "Phóng sự điều tra sắc lạnh về sự suy tàn của ngành ngoại giao Hoa Kỳ và việc quân sự hóa chính sách đối ngoại trên toàn cầu.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nRonan Farrow là nhà báo điều tra đoạt Giải Pulitzer, nổi tiếng với khả năng tiếp cận các nguồn tin mật cấp cao nhất tại Washington.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nDựa trên hàng trăm cuộc phỏng vấn với các cựu Ngoại trưởng Mỹ, tướng lĩnh và điệp viên, \"Chiến Tranh Với Hòa Bình\" vạch trần cách Bộ Ngoại giao Mỹ bị gạt ra bên lề, nhường chỗ cho các chiến dịch quân sự và sự trỗi dậy của các cường quốc đối thủ.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nRonan Farrow là nhà báo điều tra lừng danh người Mỹ, chủ nhân Giải thưởng Pulitzer danh giá.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ những chuyến công tác thực địa tại Afghanistan và Pakistan của các nhà ngoại giao Mỹ như Thomas Countryman hay Robin Raphel, Ronan Farrow phanh phui sự suy tàn của ngành ngoại giao Hoa Kỳ khi quyền lực dần chuyển từ bàn đàm phán sang các chiến dịch quân sự và tình báo.",
   "tags": [
     "Ronan Farrow",
     "Chính trị quốc tế",

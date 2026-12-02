@@ -15,7 +15,7 @@ export const nhatThietCanh = {
   "cover": "/covers/nhat-thiet-canh.jpg",
   "awards": "Tác phẩm tản văn triết lý sâu sắc của Khánh Sơn",
   "description": "Những trang viết tĩnh tại về tâm cảnh, sự cô độc, tình yêu và hành trình tìm kiếm tự do tinh thần giữa cõi đời vạn biến.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nKhánh Sơn (từng được biết đến với bút danh An Ni Bảo Bối) là tượng đài văn học thanh xuân và tản văn chiêm nghiệm của Trung Quốc suốt hơn hai thập kỷ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Nhất Thiết Cảnh\" phản ánh độ chín muồi trong tư tưởng của Khánh Sơn: mọi cảnh giới bên ngoài đều bắt nguồn từ tự tâm. Văn phong tinh khiết, sâu thẳm và đầy sức gợi.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nKhánh Sơn (庆山 — bút danh trước đây là An Ni Bảo Bối) là nữ nhà văn hàng đầu Trung Quốc đương đại, tượng đài của dòng văn học thanh xuân và tản văn chiêm nghiệm nội tâm suốt hơn hai thập kỷ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Năm 2002, tôi xuất bản Tường Vi Đảo Tự... Đến năm 2013, tôi xuất bản Miên Không, dấu mốc mở ra một chặng đường tản văn mới.\" — \"Nhất Thiết Cảnh\" đánh dấu độ chín muồi trong tư tưởng của Khánh Sơn khi rời xa những xao động tuổi trẻ để đi vào sự tĩnh tại của thiền vị. Mọi cảnh giới bên ngoài đều bắt nguồn từ tự tâm. Văn phong tinh khiết, sâu thẳm và đầy sức gợi mở cho những tâm hồn đi tìm bình an.",
   "tags": [
     "Khánh Sơn",
     "An Ni Bảo Bối",

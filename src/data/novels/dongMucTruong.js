@@ -15,7 +15,7 @@ export const dongMucTruong = {
   "cover": "/covers/dong-muc-truong.jpg",
   "awards": "Giải thưởng Văn học Nhân dân • Tác phẩm phi hư cấu xuất sắc nhất năm",
   "description": "Bốn tháng mùa đông khắc nghiệt âm ba bốn mươi độ sống cùng gia đình du mục Kazakh trong căn hầm đất giữa sa mạc Gurbantünggüt hoang vu.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐể viết \"Đông Mục Trường\", Lý Quyên đã thực sự bỏ phố lên hoang mạc sống suốt một mùa đông lạnh thấu xương cùng người du mục Kazakh.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhông tô vẽ lãng mạn, cuốn sách ghi lại từng chi tiết chân thực đến gai người của cuộc sống du mục mùa đông: tuyết ngập trời, nước đóng băng, công việc chăn cừu cực nhọc... nhưng vẫn ánh lên niềm lạc quan, sự kiên cường và vẻ đẹp nguyên sơ của con người trước thiên nhiên.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLý Quyên (李娟) — Nữ nhà văn tản văn hàng đầu Trung Quốc, chủ nhân Giải thưởng Văn học Lỗ Tấn và Giải Văn học Nhân dân.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Từ dạo tôi ra được hai cuốn sách, mẹ tôi liền đi khắp làng khoe khoang con gái mình là nhà văn. Nhưng dân làng chỉ thấy suốt ngày tôi đầu bù tóc rối đuổi vịt khắp xóm...\" — Bỏ lại danh tiếng sau lưng, Lý Quyên lên hoang mạc Gurbantünggüt sống bốn tháng mùa đông âm ba bốn mươi độ cùng gia đình du mục Kazakh trong căn hầm đất. Chân thực đến gai người nhưng vẫn lấp lánh niềm lạc quan và tình người ấm áp.",
   "tags": [
     "Lý Quyên",
     "Đông Mục Trường",

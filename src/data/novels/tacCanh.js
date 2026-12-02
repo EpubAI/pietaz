@@ -15,7 +15,7 @@ export const tacCanh = {
   "cover": "/covers/tac-canh.jpg",
   "awards": "Tiểu thuyết hình sự phá án thực tế hấp dẫn",
   "description": "Cuộc đấu trí căng thẳng giữa lực lượng cảnh sát hình sự và những băng nhóm trộm cắp chuyên nghiệp tinh vi bậc nhất.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tặc Cảnh\" khắc họa chân thực thế giới ngầm của giới đạo chích và những màn truy bắt nghẹt thở của lực lượng cảnh sát. Tình tiết chặt chẽ, thực tế và lôi cuốn.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHà Tả (何左) là cây bút kỳ cựu của dòng tiểu thuyết hình sự, trinh thám và đô thị Trung Quốc, nổi tiếng với những màn đấu trí thực tế và tuyến nhân vật phản anh hùng sắc sảo.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTrước làn sóng tấn công và trả thù tàn bạo của các băng nhóm tội phạm xuyên quốc gia có trí tuệ cao, Tổ Trọng Án 7 đứng bên bờ vực giải thể. Tả La nhận lệnh giữa lúc nguy nan để làm đội trưởng Tổ 7, thông qua \"Kế hoạch Thủy Nghịch\" chiêu mộ Tô Thành — một kẻ ngoài vòng pháp luật thông minh tuyệt đỉnh nhưng đầy bất trắc. Cuộc hợp tác giữa \"cảnh sát\" và \"tặc\" tạo nên những màn phá án nghẹt thở và đầy kịch tính.",
   "tags": [
     "Hà Tả",
     "Trinh thám",

@@ -15,7 +15,7 @@ export const danGianPhongThuyKyDamToanTap = {
   "cover": "/covers/dan-gian-phong-thuy-ky-dam-toan-tap.jpg",
   "awards": "Tuyển tập phong thủy kỳ đàm toàn tập",
   "description": "Những câu chuyện kỳ bí về long mạch, mộ phần, hướng nhà và quy luật nhân quả phong thủy lưu truyền trong dân gian.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dân Gian Phong Thủy Kỳ Đàm\" là kho tàng truyện kể hấp dẫn về nghệ thuật phong thủy cổ truyền và những bài học nhân sinh sâu sắc.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrương Tự Đạo (张自道) là tác giả chuyên viết về phong thủy dân gian và kỳ đàm huyền bí.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Năm 2013, công trường Đại Kịch Viện Tứ Xuyên đào trúng thần thú trấn thủy, ngay sau đó là trận đại hồng thủy ập tới... Ngươi không động ta, ta không động ngươi.\" — Mở đầu bằng giai thoại phong thủy rợn người, toàn tập ghi lại những câu chuyện kỳ bí về long mạch, cỗ quan tài dưới lòng sông và quy luật nhân quả phong thủy.",
   "tags": [
     "Trương Tự Đạo",
     "Phong thủy",

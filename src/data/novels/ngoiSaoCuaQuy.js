@@ -3,7 +3,7 @@ export const ngoiSaoCuaQuy = {
   "title": "Ngôi Sao Của Quỷ",
   "originalTitle": "Marekors (The Devil's Star)",
   "author": "Jo Nesbø",
-  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
+  "authorBio": "Jo Nesbø (sinh năm 1960) là ông hoàng trinh thám Bắc Âu (Na Uy), cựu nhà báo kinh tế và nhạc sĩ rock. Tác phẩm của ông đã được dịch ra hơn 50 ngôn ngữ với doanh số vượt mốc 55 triệu bản toàn cầu, giành hàng loạt giải thưởng danh giá như Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Edgar Allan Poe.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -15,7 +15,7 @@ export const ngoiSaoCuaQuy = {
   "cover": "/covers/ngoi-sao-cua-quy.jpg",
   "awards": "Tập 5 Series Harry Hole • Đỉnh cao bộ ba Oslo",
   "description": "Một kẻ sát nhân hàng loạt chọn nạn nhân theo quy luật ngôi sao năm cánh của quỷ, để lại viên kim cương hình ngôi sao đỏ dưới mí mắt mỗi xác chết.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLà phần kết thúc cho bộ ba tác phẩm Oslo kinh điển (cùng *Chim Cổ Đỏ* và *Nữ Thần Báo Thù*), \"Ngôi Sao Của Quỷ\" đưa Harry Hole vào cuộc đối đầu sinh tử với cả kẻ sát nhân biến thái lẫn đồng nghiệp biến chất ngay trong sở cảnh sát.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nGiữa cái nóng oi ả bất thường của mùa hè Oslo, hàng loạt vụ án mạng kỳ bí xảy ra theo đúng năm đỉnh của ngôi sao năm cánh. Tại mỗi hiện trường, hung thủ chặt một ngón tay nạn nhân và để lại viên kim cương đỏ hình ngôi sao quỷ. Vừa phải chống chọi với chứng nghiện rượu và lệnh sa thải, Harry Hole chỉ còn vài ngày để lật mặt kẻ đứng sau tất cả.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLà phần kết thúc cho bộ ba tác phẩm Oslo kinh điển (cùng *Chim Cổ Đỏ* và *Nữ Thần Báo Thù*), \"Ngôi Sao Của Quỷ\" (Marekors / The Devil's Star) đưa thanh tra Harry Hole vào cuộc đối đầu sinh tử với cả kẻ sát nhân biến thái lẫn kẻ phản bội ngay trong nội bộ sở cảnh sát.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nGiữa cái nóng oi ả bất thường của mùa hè Oslo, khu dân cư cổ kính quanh Nghĩa trang Đấng Cứu Thế trở thành sân khấu cho hàng loạt vụ án mạng kỳ bí. Cứ năm ngày một lần, hung thủ lại ra tay theo đúng năm đỉnh của ngôi sao năm cánh, chặt một ngón tay nạn nhân và để lại viên kim cương đỏ hình ngôi sao quỷ dưới mí mắt.\n\nĐang chìm trong cơn nghiện rượu và đối mặt với lệnh sa thải, Harry Hole buộc phải bắt tay với Tom Waaler — người đồng nghiệp mà chính anh nghi ngờ là trùm buôn vũ khí. Áp lực thời gian đếm ngược từng giờ biến \"Ngôi Sao Của Quỷ\" thành một trong những tập truyện căng thẳng và nghẹt thở nhất của cả series.",
   "tags": [
     "Jo Nesbø",
     "Harry Hole",

@@ -15,7 +15,7 @@ export const thanHoaThu = {
   "cover": "/covers/than-hoa-thu.jpg",
   "awards": "Tiểu thuyết kỳ ảo thám hiểm đặc sắc",
   "description": "Cuốn sách cổ mang tên Thần Hỏa Thư đánh thức những bí mật ngàn năm, kéo nhân vật chính vào cuộc truy tìm kho báu và thế lực siêu nhiên.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Thần Hỏa Thư\" mang đậm màu sắc thám hiểm kỳ bí, nơi lịch sử cổ đại giao thoa với những năng lực siêu nhiên khó lường.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nCốt truyện lôi cuốn với hàng loạt manh mối cổ thư, mật thất và những cuộc đụng độ nảy lửa giữa các phe phái săn tìm bí bảo.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBất Minh Nhãn (不明眼) là tác giả chuyên viết tiểu thuyết kỳ ảo cổ phong và thám hiểm bí ẩn.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Nói đến Ninh Châu, nơi này quả thực là một chốn nhỏ bé chẳng có lấy một thứ đặc sản nào... vậy mà ngày qua ngày, đám bách tính ngồi ở quán trà lại chỉ bàn tán toàn chuyện bên Song...\" — Từ một thành nhỏ yên ả, cuốn sách mở ra những bí mật ngàn năm gắn liền với cổ thư mang tên Thần Hỏa Thư, kéo nhân vật chính vào cuộc truy tìm kho báu và những thế lực siêu nhiên khó lường.",
   "tags": [
     "Bất Minh Nhãn",
     "Kỳ ảo",

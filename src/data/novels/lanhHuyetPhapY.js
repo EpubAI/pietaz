@@ -15,7 +15,7 @@ export const lanhHuyetPhapY = {
   "cover": "/covers/lanh-huyet-phap-y.jpg",
   "awards": "Tiểu thuyết trinh thám pháp y kịch tính",
   "description": "Bác sĩ pháp y lạnh lùng giải mã những vụ án mạng phức tạp nhất từ những dấu vết tưởng như đã bị xóa sạch.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Lãnh Huyết Pháp Y\" kết hợp kiến thức giải phẫu hình sự với nhịp độ điều tra nhanh, mang lại trải nghiệm trinh thám lôi cuốn.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTam Sinh Thạch 3 (三生石3) là tác giả dòng trinh thám pháp y và điều tra hình sự đô thị.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nGiữa ánh đèn neon phồn hoa của đô thị nhưng ẩn chứa những góc khuất tối tăm nhất, câu chuyện mở màn từ đêm khuya định mệnh của cô gái Tiểu Tịch bước ra khỏi hộp đêm. Một bác sĩ pháp y lạnh lùng vào cuộc, giải mã những vụ án mạng phức tạp từ những dấu vết tưởng như đã bị xóa sạch.",
   "tags": [
     "Tam Sinh Thạch 3",
     "Pháp y",

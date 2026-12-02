@@ -15,7 +15,7 @@ export const taTuDiaNgucDenNamSinhTuNhanGian = {
   "cover": "/covers/ta-tu-dia-nguc-den-nam-sinh-tu-nhan-gian.jpg",
   "awards": "Tiểu thuyết huyền bí đô thị lôi cuốn",
   "description": "Trở về từ cõi địa ngục với quyền năng phán xét sinh tử, nhân vật chính quét sạch mọi thế lực tà ác và bất công nơi nhân gian.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nNhịp truyện nhanh, tình tiết sảng khoái cùng yếu tố huyền bí nhân quả tạo nên sức hút đặc trưng cho \"Ta Từ Địa Ngục Đến, Nắm Sinh Tử Nhân Gian\".",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nVân Hội Tiếu (云会笑) là tác giả dòng truyện huyền bí đô thị kết hợp hài hước đen tối và sảng văn linh dị.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Xin chào, đây là Trung tâm Tiếp nhận Báo án 110...\" / \"Đồng chí cảnh sát ơi, có người giết tôi!\" — Mở đầu bằng cuộc gọi báo án dở khóc dở cười, tác phẩm kể về hành trình của kẻ trở về từ cõi địa ngục với quyền năng phán xét sinh tử. Kết hợp giữa nhịp văn nhanh, tình huống hài hước bất ngờ và những màn trừng trị thế lực tà ác đầy sảng khoái.",
   "tags": [
     "Vân Hội Tiếu",
     "Huyền bí",

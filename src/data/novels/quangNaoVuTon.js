@@ -15,7 +15,7 @@ export const quangNaoVuTon = {
   "cover": "/covers/quang-nao-vu-ton.jpg",
   "awards": "Tiểu thuyết khoa huyễn võ đạo đặc sắc",
   "description": "Khi công nghệ quang não siêu việt kết hợp cùng võ đạo cổ truyền giữa kỷ nguyên tinh tế.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Quang Não Vũ Tôn\" xây dựng thế giới tương lai nơi võ học truyền thống được nâng tầm nhờ trí tuệ nhân tạo và quang não, tạo nên những trận chiến mãn nhãn.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nVãn Gian Bát Điểm Đáng (晚间八点档) là tác giả chuyên viết dòng khoa huyễn kết hợp võ đạo tương lai, được yêu thích nhờ hệ thống tu luyện logic và những trận chiến mãn nhãn.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Sở Nam hít sâu một hơi, dùng sức lau vết máu bên khóe miệng... Chỉ vì lỡ miệng bình luận thêm một câu về chính sách mới của Liên bang, cậu lại chọc giận La Lập.\" — Trong kỷ nguyên tinh tế nơi quang não và trí tuệ nhân tạo chi phối mọi mặt đời sống, Sở Nam dùng khả năng tính toán siêu việt của quang não để phân tích từng chiêu thức võ đạo, phá giải giới hạn cơ thể và bước lên đỉnh cao Vũ Tôn.",
   "tags": [
     "Vãn Gian Bát Điểm Đáng",
     "Khoa huyễn",

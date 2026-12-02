@@ -15,7 +15,7 @@ export const tuDoSonKhongTruyen = {
   "cover": "/covers/tu-do-son-khong-truyen.jpg",
   "awards": "Tiểu thuyết kỳ ảo giang hồ đặc sắc",
   "description": "Hành trình phiêu lưu kỳ bí của Tư Đồ Sơn Không giữa giang hồ hiểm ác và những bí mật cổ xưa bị chôn vùi.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tư Đồ Sơn Không Truyện\" mở ra thế giới giang hồ kỳ ảo đầy màu sắc của Lý Nghệ Phàm, nơi những ân oán tình thù đan xen cùng các truyền thuyết cổ xưa.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nNhân vật Tư Đồ Sơn Không mang khí chất phóng khoáng, bất kham, từng bước phá giải những cục diện hiểm nghèo. Văn phong mượt mà, giàu chất hành động và không khí cổ phong đậm nét.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLý Nghệ Phàm (李艺凡) là tác giả chuyên viết dòng truyện ký sự giang hồ, kỳ nhân dị sĩ và huyền bí dân gian Trung Quốc thế kỷ XX.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Tôi sinh năm 1943, đúng năm toàn quốc giải phóng thì bắt đầu đi học trường tư thục... Cha tôi trước kia từng là phần tử bang phái, đến năm 1959 bị bắt giam rồi qua đời trong ngục.\" — Với giọng kể tự sự chân thực như một cuốn hồi ký, \"Tư Đồ Sơn Không Truyện\" mở đầu bằng số phận bấp bênh của một đứa trẻ thời loạn, rồi bước ngoặt theo học một vị đạo sĩ bí ẩn. Tác phẩm tái hiện sinh động thế giới giang hồ xưa, những kỳ nhân ẩn dật và triết lý nhân quả sâu sắc.",
   "tags": [
     "Lý Nghệ Phàm",
     "Giang hồ",

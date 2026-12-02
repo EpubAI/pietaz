@@ -3,7 +3,7 @@ export const gaGhenTuongVaNhungTruyenKhac = {
   "title": "GÃ GHEN TUÔNG VÀ NHỮNG TRUYỆN KHÁC",
   "originalTitle": "Sjalusimannen og andre fortellinger (The Jealousy Man)",
   "author": "Jo Nesbø",
-  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
+  "authorBio": "Jo Nesbø (sinh năm 1960) là ông hoàng trinh thám Bắc Âu (Na Uy), cựu nhà báo kinh tế và nhạc sĩ rock. Tác phẩm của ông đã được dịch ra hơn 50 ngôn ngữ với doanh số vượt mốc 55 triệu bản toàn cầu, giành hàng loạt giải thưởng danh giá như Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Edgar Allan Poe.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -15,7 +15,7 @@ export const gaGhenTuongVaNhungTruyenKhac = {
   "cover": "/covers/ga-ghen-tuong-va-nhung-truyen-khac.jpg",
   "awards": "Tuyển tập truyện ngắn trinh thám tâm lý xuất sắc của Jo Nesbø",
   "description": "Tuyển tập những câu chuyện sắc lạnh về lòng đố kỵ, sự phản bội và bản năng sát nhân ẩn sau vẻ ngoài điềm tĩnh của con người.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrong \"Gã Ghen Tuông Và Những Truyện Khác\", Jo Nesbø chứng minh tài năng kể chuyện bậc thầy ở thể loại truyện ngắn, nơi mỗi câu chuyện là một lát cắt sắc bén vào tâm lý tối tăm của con người.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ hòn đảo Hy Lạp đầy nắng nơi một thám tử chuyên điều tra tội ác vì ghen tuông lật tẩy bí mật của hai anh em sinh đôi, đến những chuyến tàu đêm ngập tràn sát khí. Mỗi truyện ngắn đều mang cấu trúc chặt chẽ, cú twist bất ngờ và bầu không khí căng như dây đàn.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrong \"Gã Ghen Tuông Và Những Truyện Khác\" (Sjalusimannen og andre fortellinger), Jo Nesbø chứng minh tài năng kể chuyện bậc thầy ở thể loại truyện ngắn, nơi mỗi câu chuyện là một lát cắt sắc lạnh vào những góc tối thẳm sâu nhất của tâm lý con người.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMở đầu trên chuyến bay rời London với những con số thống kê xác suất lạnh lùng (\"nguy cơ chết vì đau tim ngay trên ghế ngồi còn cao gấp tám lần tai nạn máy bay\"), tuyển tập đưa độc giả đi qua hàng loạt bối cảnh từ hòn đảo Kalymnos đầy nắng của Hy Lạp đến những con phố tối tăm của Oslo.\n\nMỗi truyện ngắn là một bài toán tâm lý về lòng đố kỵ, sự phản bội, nỗi ám ảnh báo thù và bản năng sát nhân ẩn sau vẻ ngoài điềm tĩnh. Với cấu trúc cô đọng, nhịp điệu căng như dây đàn và những cú bẻ lái bất ngờ ở dòng cuối cùng, đây là bữa tiệc trinh thám ngắn gọn nhưng đầy dư vị ám ảnh.",
   "tags": [
     "Jo Nesbø",
     "Truyện ngắn trinh thám",

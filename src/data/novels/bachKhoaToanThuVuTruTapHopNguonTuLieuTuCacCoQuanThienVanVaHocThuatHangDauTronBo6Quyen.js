@@ -3,7 +3,7 @@ export const bachKhoaToanThuVuTruTapHopNguonTuLieuTuCacCoQuanThienVanVaHocThuatH
   "title": "Bách khoa Toàn thư Vũ trụ: Tập hợp nguồn tư liệu từ các cơ quan thiên văn và học thuật hàng đầu (Trọn bộ 6 quyển)",
   "originalTitle": "Bách Khoa Toàn Thư Vũ Trụ (Trọn bộ 6 quyển)",
   "author": "Nirmala Nataraj",
-  "authorBio": "Tổng hợp công trình biên soạn từ các cơ quan thiên văn học, vật lý thiên văn và viện nghiên cứu hàng đầu thế giới.",
+  "authorBio": "Nirmala Nataraj là tác giả sách khoa học thường thức kiêm biên tập viên tại New York, chuyên sâu về vũ trụ học, sinh thái học và sinh học phân tử.",
   "updatedAt": "03/11/2026",
   "categories": [
     "khoa-hoc",
@@ -15,7 +15,7 @@ export const bachKhoaToanThuVuTruTapHopNguonTuLieuTuCacCoQuanThienVanVaHocThuatH
   "cover": "/covers/bach-khoa-toan-thu-vu-tru-tap-hop-nguon-tu-lieu-tu-cac-co-quan-thien-van-va-hoc-thuat-hang-dau-tron-bo-6-quyen.jpg",
   "awards": "Bộ tư liệu khoa học vũ trụ đồ sộ 6 tập",
   "description": "Hành trình khám phá từ Big Bang, hố đen, các thiên hà xa xôi đến công nghệ thám hiểm không gian hiện đại qua nguồn tư liệu thiên văn học chuẩn xác.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM & GIÁ TRỊ HỌC THUẬT ===\n\"Bách Khoa Toàn Thư Vũ Trụ (Trọn bộ 6 quyển)\" là bộ tài liệu khoa học thường thức đồ sộ, tổng hợp tri thức từ các cơ quan thiên văn và học thuật uy tín hàng đầu.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ nguồn gốc vụ nổ Big Bang, cấu trúc các ngôi sao, hố đen siêu khối lượng, vật chất tối cho đến lịch sử chinh phục không gian của nhân loại — tất cả được trình bày mạch lạc, khoa học nhưng vẫn đầy sức gợi mở kỳ vĩ về vị trí nhỏ bé của con người trong vũ trụ bao la.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNirmala Nataraj nổi tiếng với các công trình tổng hợp tư liệu khoa học trực quan từ NASA và các cơ quan thiên văn học hàng đầu thế giới, biến những dữ liệu khô khan thành hành trình khám phá đầy mê hoặc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Bách Khoa Toàn Thư Vũ Trụ (Trọn bộ 6 quyển)\" đưa độc giả đi từ vụ nổ Big Bang khai sinh vạn vật, cấu trúc các ngôi sao, hố đen siêu khối lượng, vật chất tối cho đến lịch sử chinh phục không gian của nhân loại. Mạch lạc, chuẩn xác về mặt học thuật nhưng vẫn đầy sức gợi mở kỳ vĩ về vị trí của con người trong vũ trụ bao la.",
   "tags": [
     "Thiên văn học",
     "Vũ trụ",

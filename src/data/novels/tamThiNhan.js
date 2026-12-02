@@ -15,7 +15,7 @@ export const tamThiNhan = {
   "cover": "/covers/tam-thi-nhan.jpg",
   "awards": "Tiểu thuyết cổ phong giàu chất thơ và bí ẩn",
   "description": "Hành trình đi tìm tung tích nhà thơ bí ẩn và giải mã những vần thơ ẩn chứa bí mật kinh thiên.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tầm Thi Nhân\" kết hợp vẻ đẹp thanh tao của thi ca cổ điển với những nút thắt bí ẩn đầy lôi cuốn.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLạc Lâm Lang (洛琳琅) là nữ tác giả văn học thanh xuân và huyền bí nhẹ nhàng, nổi tiếng với giọng văn giàu chất thơ và hoài niệm.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Mọi chuyện bắt đầu vào một buổi chiều mùa xuân năm ấy, nắng gắt hơn ngày thường một chút... lớp mười một chúng tôi nhận nhiệm vụ ra công viên Bắc dọn vệ sinh tình nguyện.\" — Từ ký ức thanh xuân tươi đẹp nhưng phảng phất nỗi buồn ấy, \"Tầm Thi Nhân\" mở ra hành trình đi tìm tung tích một nhà thơ bí ẩn và giải mã những vần thơ lưu lạc mang theo bí mật của nhiều thế hệ.",
   "tags": [
     "Lạc Lâm Lang",
     "Cổ phong",

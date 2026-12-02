@@ -15,7 +15,7 @@ export const hoSoAnMangDoThi = {
   "cover": "/covers/ho-so-an-mang-do-thi.jpg",
   "awards": "Series Pháp Y Tần Minh nổi tiếng toàn châu Á • Chuyển thể phim truyền hình ăn khách",
   "description": "Những vụ án mạng tàn khốc giữa lòng đô thị hiện đại được bóc tách từng milimet qua con dao giải phẫu lạnh lùng của bác sĩ pháp y Tần Minh.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nPháp Y Tần Minh là cái tên bảo chứng cho dòng tiểu thuyết trinh thám pháp y chân thực nhất Trung Quốc nhờ kinh nghiệm thực chiến nhiều năm tại sở công an.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMỗi vụ án trong \"Hồ Sơ Án Mạng: Đô Thị\" đều dựa trên kiến thức giải phẫu học và hiện trường thực tế chuẩn xác, giúp người đọc trải nghiệm cảm giác hồi hộp nghẹt thở khi từng mảnh ghép tử thi vạch trần bộ mặt thật của hung thủ.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nPháp Y Tần Minh (法医秦明) là bác sĩ pháp y thực thụ và nhà văn trinh thám hình sự bán chạy hàng đầu Trung Quốc, tác giả series cùng tên được chuyển thể thành phim truyền hình ăn khách.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Trong một hang núi, người ta phát hiện một thi thể nam giới. Qua khám nghiệm pháp y, trên đỉnh đầu nạn nhân có cắm một chiếc tua vít, phần thân kim loại cắm ngập hoàn toàn vào trong hộp sọ...\" — Bằng kiến thức giải phẫu học và hiện trường thực tế chuẩn xác, bác sĩ Tần Minh dẫn dắt độc giả đi qua những vụ án mạng tàn khốc giữa lòng đô thị, vạch trần bộ mặt thật của hung thủ.",
   "tags": [
     "Pháp Y Tần Minh",
     "Trinh thám pháp y",

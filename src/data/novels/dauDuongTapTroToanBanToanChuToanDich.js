@@ -15,7 +15,7 @@ export const dauDuongTapTroToanBanToanChuToanDich = {
   "cover": "/covers/dau-duong-tap-tro-toan-ban-toan-chu-toan-dich.jpg",
   "awards": "Kỳ thư ghi chép dị văn, phong tục và thần quái bậc nhất thời Đường",
   "description": "Kho tàng bách khoa cổ đại ghi chép đủ mọi chuyện kỳ lạ từ thần tiên, yêu quái, thảo mộc, y dược đến dị văn bốn phương thời nhà Đường.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐoàn Thành Thức sống vào thế kỷ IX thời Đường, nổi tiếng uyên bác. \"Dậu Dương Tạp Trở\" của ông được coi là nguồn tư liệu quý giá bậc nhất cho văn học, sử học và nghiên cứu văn hóa dân gian Trung Hoa (thậm chí chứa dị bản sớm nhất thế giới của truyện Cô Bé Lọ Lem).\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nBản toàn dịch, toàn chú giúp độc giả hiện đại dễ dàng tiếp cận pho kỳ thư đồ sộ này: vừa kỳ ảo rợn người, vừa giàu giá trị khảo cổ văn hóa.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐoàn Thành Thức (段成式, 803–863) là danh sĩ và nhà sưu tầm dị văn lỗi lạc thời Vãn Đường. \"Dậu Dương Tạp Trở\" được xếp vào hàng kỳ thư ghi chép dị văn, phong tục và thần quái bậc nhất thời Đường (lưu giữ cả dị bản sớm nhất thế giới của truyện Cô Bé Lọ Lem).\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nẤn bản Toàn bản Toàn chú Toàn dịch của Trương Trọng Tài giúp độc giả hiện đại dễ dàng tiếp cận pho kỳ thư đồ sộ này: từ chuyện thần tiên, yêu quái, thảo mộc, y dược đến những phong tục kỳ lạ bốn phương thời nhà Đường.",
   "tags": [
     "Đoàn Thành Thức",
     "Dậu Dương Tạp Trở",

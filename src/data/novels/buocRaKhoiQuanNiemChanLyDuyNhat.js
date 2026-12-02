@@ -15,7 +15,7 @@ export const buocRaKhoiQuanNiemChanLyDuyNhat = {
   "cover": "/covers/buoc-ra-khoi-quan-niem-chan-ly-duy-nhat.jpg",
   "awards": "Tác phẩm Triết học Xuất sắc nhất năm tại Trung Quốc",
   "description": "Cuộc đối thoại sâu sắc về bản chất của chân lý, khoa học, đạo đức và nghệ thuật — giúp con người thoát khỏi tư duy giáo điều độc đoán.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrần Gia Ánh là một trong những nhà tư tưởng uy tín nhất của giới học thuật Trung Quốc hiện đại, nổi tiếng với lối viết triết học sáng rõ, gần gũi với đời sống.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nCuốn sách thách thức niềm tin cố hữu rằng chỉ có một \"chân lý duy nhất\" cho mọi vấn đề. Qua đó, tác giả mở ra không gian đối thoại khoan dung, đa chiều và tỉnh thức hơn cho tư duy hiện đại.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrần Gia Ánh (陈嘉映) là triết gia hàng đầu Trung Quốc đương đại, giáo sư triết học nổi tiếng với các công trình nghiên cứu Heidegger và Wittgenstein.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nQua các cuộc đối thoại, phỏng vấn và diễn giảng sâu sắc, Trần Gia Ánh phân tích bản chất của chân lý, khoa học và đạo đức, giúp người đọc bước ra khỏi tư duy giáo điều \"chỉ có một chân lý duy nhất\" để đón nhận góc nhìn đa chiều, khoan dung và tỉnh thức hơn.",
   "tags": [
     "Trần Gia Ánh",
     "Triết học",

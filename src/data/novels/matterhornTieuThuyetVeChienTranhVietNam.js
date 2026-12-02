@@ -3,7 +3,7 @@ export const matterhornTieuThuyetVeChienTranhVietNam = {
   "title": "Matterhorn: Tiểu thuyết về Chiến tranh Việt Nam",
   "originalTitle": "Matterhorn: A Novel of the Vietnam War",
   "author": "Karl Marlantes",
-  "authorBio": "Karl Marlantes là cựu sĩ quan Thủy quân Lục chiến Hoa Kỳ từng tham chiến tại Việt Nam, dành 30 năm viết và hoàn thiện kiệt tác 'Matterhorn'.",
+  "authorBio": "Karl Marlantes là cựu sĩ quan Thủy quân Lục chiến Hoa Kỳ từng tham chiến tại Việt Nam (được trao tặng Huân chương Chữ thập Hải quân). Ông mất 30 năm viết và hoàn thiện kiệt tác 'Matterhorn'.",
   "updatedAt": "03/11/2026",
   "categories": [
     "lich-su",
@@ -15,7 +15,7 @@ export const matterhornTieuThuyetVeChienTranhVietNam = {
   "cover": "/covers/matterhorn-tieu-thuyet-ve-chien-tranh-viet-nam.jpg",
   "awards": "Best-seller New York Times • Giải thưởng Flaherty-Dunnan cho Tiểu thuyết đầu tay xuất sắc",
   "description": "Bức tranh trần trụi, khốc liệt về những người lính trẻ trên căn cứ hỏa lực Matterhorn giữa rừng rậm mưa gió năm 1969 — nơi kẻ thù lớn nhất đôi khi là sự phi lý của chiến tranh.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nKarl Marlantes là cựu chiến binh Thủy quân Lục chiến Mỹ, được trao tặng nhiều huân chương chiến đấu. Ông mất hơn ba thập kỷ để viết và chỉnh sửa \"Matterhorn\" (2010), tác phẩm ngay lập tức được giới phê bình ca ngợi là một trong những tiểu thuyết chiến tranh vĩ đại nhất thế kỷ 21.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nLấy bối cảnh năm 1969 tại khu vực phi quân sự, câu chuyện theo chân trung úy trẻ Mellas và đại đội Bravo trong nhiệm vụ xây dựng rồi lại bỏ hoang, rồi lại tái chiếm căn cứ hỏa lực Matterhorn. Không tô hồng hay né tránh, Marlantes khắc họa trần trụi nỗi sợ hãi, bùn lầy, bệnh tật, mâu thuẫn sắc tộc và sự phi lý tàn nhẫn của bộ máy chiến tranh.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nKarl Marlantes là cựu chiến binh Thủy quân Lục chiến Mỹ. Sau 30 năm miệt mài viết và chỉnh sửa bản thảo, \"Matterhorn\" (2010) ra đời và lập tức lọt vào danh sách Best-seller của New York Times, đoạt giải Flaherty-Dunnan cho Tiểu thuyết đầu tay xuất sắc nhất và được giới phê bình ca ngợi là tác phẩm hoàn hảo nhất về Chiến tranh Việt Nam.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nLấy bối cảnh năm 1969 tại khu vực rừng núi mưa gió gần vùng phi quân sự, câu chuyện theo chân trung úy trẻ Waino Mellas và đại đội Bravo trong nhiệm vụ xây dựng rồi bỏ hoang, rồi lại phải đổ máu tái chiếm căn cứ hỏa lực Matterhorn. Không tô hồng hay né tránh, Marlantes khắc họa trần trụi nỗi sợ hãi, bùn lầy, bệnh tật, mâu thuẫn sắc tộc và sự phi lý tàn nhẫn của bộ máy chiến tranh.",
   "tags": [
     "Karl Marlantes",
     "Chiến tranh Việt Nam",

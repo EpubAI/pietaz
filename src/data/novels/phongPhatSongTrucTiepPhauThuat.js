@@ -15,7 +15,7 @@ export const phongPhatSongTrucTiepPhauThuat = {
   "cover": "/covers/phong-phat-song-truc-tiep-phau-thuat.jpg",
   "awards": "Top 1 tiểu thuyết Y khoa chuyên ngành được giới bác sĩ và độc giả đánh giá cao",
   "description": "Bác sĩ trẻ Trịnh Nhân sở hữu hệ thống phòng phẫu thuật ảo, từng bước thực hiện những ca mổ cứu người không tưởng và chinh phục đỉnh cao y học.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nChân Hùng Sơ Mặc vốn là bác sĩ ngoại khoa thực thụ, nhờ đó từng ca mổ, từng thao tác khâu nối mạch máu trong truyện đều chuẩn xác đến kinh ngạc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhông chỉ hấp dẫn bởi yếu tố hệ thống, tác phẩm còn tỏa sáng nhờ y đức cao đẹp và tinh thần chiến đấu giành giật sự sống từ tay tử thần trên bàn mổ.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nChân Hùng Sơ Mặc (真熊初墨) là bác sĩ ngoại khoa lâm sàng kiêm đại thần dòng tiểu thuyết y khoa trên Qidian.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đèn không hắt bóng trong phòng mổ sáng chói, lưỡi dao mổ mỏng tang, còn Trịnh Nhân thì đang hoảng loạn.\" — Bắt đầu từ vị trí bác sĩ trẻ đứng nép ở góc phòng mổ không nhìn thấy tia phẫu trường nào, Trịnh Nhân bất ngờ sở hữu hệ thống phòng phẫu thuật ảo. Từng ca mổ cứu người chuẩn xác đến từng milimet mạch máu, kết hợp y đức cao đẹp và tinh thần chiến đấu giành giật sự sống từ tay tử thần.",
   "tags": [
     "Chân Hùng Sơ Mặc",
     "Y khoa",

@@ -3,7 +3,7 @@ export const fyodorDostoevskyConBaoTuHoi18461847CuocDoiQuaThuTuHoiKyVaPheBinh = 
   "title": "Fyodor Dostoevsky — Cơn bão tụ hội (1846–1847): Cuộc đời qua thư từ, hồi ký và phê bình",
   "originalTitle": "Fyodor Dostoevsky: The Gathering Storm (1846–1847)",
   "author": "Thomas Gaiton Marullo",
-  "authorBio": "Công trình nghiên cứu tiểu sử và tư liệu lịch sử văn học Nga đồ sộ, tái hiện chân dung đại văn hào Fyodor Dostoevsky qua thư từ, hồi ký và phê bình đương thời.",
+  "authorBio": "Thomas Gaiton Marullo là Giáo sư Văn học Nga tại Đại học Notre Dame (Hoa Kỳ), học giả hàng đầu thế giới chuyên nghiên cứu tiểu sử Fyodor Dostoevsky và Ivan Bunin.",
   "updatedAt": "03/11/2026",
   "categories": [
     "lich-su",
@@ -15,7 +15,7 @@ export const fyodorDostoevskyConBaoTuHoi18461847CuocDoiQuaThuTuHoiKyVaPheBinh = 
   "cover": "/covers/fyodor-dostoevsky-con-bao-tu-hoi-1846-1847-cuoc-doi-qua-thu-tu-hoi-ky-va-phe-binh.jpg",
   "awards": "Tư liệu nghiên cứu văn học Nga kinh điển",
   "description": "Giai đoạn 1846–1847 đầy bão táp của Dostoevsky: Từ vinh quang chói lọi sau 'Những người nghèo khổ' đến những cơn sóng ngầm tư tưởng trước khi bị bắt đày.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBộ sách là công trình khảo cứu công phu về cuộc đời và sự nghiệp của đại văn hào Nga Fyodor Dostoevsky — một trong những tượng đài vĩ đại nhất của văn học nhân loại.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTập sách ghi lại giai đoạn bản lề 1846–1847 qua hàng loạt bức thư tay, nhật ký, hồi ức của người đương thời và các bài phê bình văn học. Độc giả được chứng kiến một Dostoevsky trẻ tuổi đầy kiêu hãnh, dằn vặt giữa vinh quang ban đầu và những mâu thuẫn tư tưởng sâu sắc tại Saint Petersburg.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nGiáo sư Thomas Gaiton Marullo đã dành nhiều thập kỷ biên soạn bộ công trình ba tập đồ sộ về cuộc đời Fyodor Dostoevsky thông qua thư từ, hồi ký đương thời và các bài phê bình văn học.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTập hai — \"Cơn Bão Tụ Hội (1846–1847)\" — ghi lại giai đoạn bản lề đầy bão táp của đại văn hào Nga: từ vinh quang chói lọi sau thành công của \"Những người nghèo khổ\" đến những cơn sóng ngầm tư tưởng, sự công kích của giới phê bình Saint Petersburg và những dằn vặt nội tâm sâu sắc trước biến cố bị bắt đày Siberia. Một tư liệu vô giá để thấu hiểu tâm hồn vĩ đại của Dostoevsky.",
   "tags": [
     "Dostoevsky",
     "Tiểu sử văn học",

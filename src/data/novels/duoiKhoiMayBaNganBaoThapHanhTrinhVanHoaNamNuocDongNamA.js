@@ -15,7 +15,7 @@ export const duoiKhoiMayBaNganBaoThapHanhTrinhVanHoaNamNuocDongNamA = {
   "cover": "/covers/duoi-khoi-may-ba-ngan-bao-thap-hanh-trinh-van-hoa-nam-nuoc-dong-nam-a.jpg",
   "awards": "Tác phẩm du ký văn hóa Đông Nam Á đặc sắc",
   "description": "Hành trình đi qua 5 quốc gia Đông Nam Á (Myanmar, Thái Lan, Lào, Campuchia, Việt Nam) để giải mã lịch sử Phật giáo, kiến trúc bảo tháp và bản sắc văn hóa khu vực.",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dưới Khói Mây Ba Ngàn Bảo Tháp\" không chỉ là một cuốn nhật ký du lịch thông thường mà là cuộc khảo cứu văn hóa sâu sắc về vùng đất Đông Nam Á qua con mắt của một sử gia hiện đại.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nQuách Kiến Long (郭建龙) là nhà báo, nhà nghiên cứu văn hóa - lịch sử và tác giả du ký uyên bác người Trung Quốc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ khuôn mặt đá khổng lồ tại đền Bayon (Campuchia) đến thánh địa Mỹ Sơn của vương quốc Chăm Pa cổ đại, cuốn sách là hành trình đi qua 5 quốc gia Đông Nam Á (Myanmar, Thái Lan, Lào, Campuchia, Việt Nam) để giải mã lịch sử Phật giáo, kiến trúc bảo tháp và bản sắc văn hóa khu vực.",
   "tags": [
     "Quách Kiến Long",
     "Du ký văn hóa",
