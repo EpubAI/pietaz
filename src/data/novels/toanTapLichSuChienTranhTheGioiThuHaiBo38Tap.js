@@ -1,9 +1,9 @@
 export const toanTapLichSuChienTranhTheGioiThuHaiBo38Tap = {
   "id": "toan-tap-lich-su-chien-tranh-the-gioi-thu-hai-bo-38-tap",
   "title": "Toàn Tập Lịch Sử Chiến Tranh Thế Giới Thứ Hai (Bộ 38 Tập)",
-  "originalTitle": "",
+  "originalTitle": "第二次世界大战全史 (Bộ 38 tập)",
   "author": "Mã Phu",
-  "authorBio": "",
+  "authorBio": "Mã Phu (马夫) là tác giả và nhà nghiên cứu lịch sử quân sự nổi tiếng với bộ biên niên sử đồ sộ về Thế chiến thứ hai.",
   "updatedAt": "03/11/2026",
   "categories": [
     "lich-su",
@@ -13,12 +13,15 @@ export const toanTapLichSuChienTranhTheGioiThuHaiBo38Tap = {
   "wordCount": "311.5 vạn chữ (3,115,266 chữ)",
   "totalChapters": "509 chương (311.5 vạn chữ (3,115,266 chữ))",
   "cover": "/covers/toan-tap-lich-su-chien-tranh-the-gioi-thu-hai-bo-38-tap.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Toàn Tập Lịch Sử Chiến Tranh Thế Giới Thứ Hai (Bộ 38 Tập)' của tác giả Mã Phu — ấn bản tuyển chọn chất lượng cao tại Piepub.net (509 chương (311.5 vạn chữ (3,115,266 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Toàn Tập Lịch Sử Chiến Tranh Thế Giới Thứ Hai (Bộ 38 Tập)\" là một trong những tác phẩm tiêu biểu của Mã Phu, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 509 chương (311.5 vạn chữ (3,115,266 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Bộ sử liệu Thế chiến II quy mô 38 tập toàn diện",
+  "description": "Toàn cảnh cuộc chiến tranh khốc liệt nhất lịch sử nhân loại từ chiến trường châu Âu, Bắc Phi đến Thái Bình Dương qua 38 tập sử liệu chi tiết.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Toàn Tập Lịch Sử Chiến Tranh Thế Giới Thứ Hai (Bộ 38 Tập)\" là công trình đồ sộ tái hiện toàn bộ diễn biến chính trị, ngoại giao và các chiến dịch quân sự lớn của Thế chiến II.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ sự trỗi dậy của chủ nghĩa phát xít, trận Stalingrad, cuộc đổ bộ Normandy đến mặt trận Thái Bình Dương và kết cục sụp đổ của phe Trục — bộ sách cung cấp góc nhìn hệ thống, kịch tính và giàu tư liệu cho độc giả yêu thích lịch sử quân sự.",
   "tags": [
     "Mã Phu",
-    "Lich Su"
+    "Thế chiến II",
+    "Lịch sử quân sự",
+    "Biên niên sử",
+    "Toàn tập"
   ],
   "chapters": [
     {

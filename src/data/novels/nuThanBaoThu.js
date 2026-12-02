@@ -1,9 +1,9 @@
 export const nuThanBaoThu = {
   "id": "nu-than-bao-thu",
   "title": "Nữ Thần Báo Thù",
-  "originalTitle": "",
+  "originalTitle": "Sorgenfri (Nemesis)",
   "author": "Jo Nesbø",
-  "authorBio": "",
+  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,15 @@ export const nuThanBaoThu = {
   "wordCount": "16.7 vạn chữ (167,000 chữ)",
   "totalChapters": "49 chương (16.7 vạn chữ (167,000 chữ))",
   "cover": "/covers/nu-than-bao-thu.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Nữ Thần Báo Thù' của tác giả Jo Nesbø — ấn bản tuyển chọn chất lượng cao tại Piepub.net (49 chương (16.7 vạn chữ (167,000 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Nữ Thần Báo Thù\" là một trong những tác phẩm tiêu biểu của Jo Nesbø, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 49 chương (16.7 vạn chữ (167,000 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Đề cử Giải Edgar Allan Poe cho Tiểu thuyết xuất sắc nhất",
+  "description": "Một vụ cướp ngân hàng kết thúc bằng cái chết của nữ nhân viên, cùng cái chết bí ẩn của người tình cũ ngay sau đêm Harry Hole say bất tỉnh.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Nữ Thần Báo Thù\" (Nemesis) nhận đề cử giải Edgar Allan Poe danh giá tại Mỹ, là tập truyện khẳng định sự trưởng thành vượt bậc về cấu trúc lắt léo của series Harry Hole.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTên cướp ngân hàng lạnh lùng hạ sát giao dịch viên dù cô đã giao nộp tiền đúng hạn. Cùng lúc đó, Harry Hole tỉnh dậy sau cơn say bất tỉnh mà không nhớ gì về đêm hôm trước — đúng lúc người tình cũ Anna được phát hiện chết tại nhà riêng. Bị kẹp giữa hai vụ án, Harry phải tự minh oan cho mình trước khi bàn tay báo thù siết chặt.",
   "tags": [
     "Jo Nesbø",
-    "Trinh Tham"
+    "Harry Hole",
+    "Trinh thám Bắc Âu",
+    "Báo thù",
+    "Cướp ngân hàng"
   ],
   "chapters": [
     {

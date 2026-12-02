@@ -1,9 +1,9 @@
 export const denTruocLucNuaDem = {
   "id": "den-truoc-luc-nua-dem",
   "title": "Đến trước lúc nửa đêm",
-  "originalTitle": "",
+  "originalTitle": "午夜降临前抵达",
   "author": "Lưu Tử Siêu",
-  "authorBio": "",
+  "authorBio": "Lưu Tử Siêu (刘子超) là nhà văn du ký và nhà báo nổi tiếng của Trung Quốc đương đại, tác giả 'Hành trình qua những vùng đất bị lãng quên'.",
   "updatedAt": "03/11/2026",
   "categories": [
     "tan-van",
@@ -13,12 +13,15 @@ export const denTruocLucNuaDem = {
   "wordCount": "9.9 vạn chữ (98,556 chữ)",
   "totalChapters": "15 chương (9.9 vạn chữ (98,556 chữ))",
   "cover": "/covers/den-truoc-luc-nua-dem.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Đến trước lúc nửa đêm' của tác giả Lưu Tử Siêu — ấn bản tuyển chọn chất lượng cao tại Piepub.net (15 chương (9.9 vạn chữ (98,556 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đến trước lúc nửa đêm\" là một trong những tác phẩm tiêu biểu của Lưu Tử Siêu, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 15 chương (9.9 vạn chữ (98,556 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Giải thưởng Du ký Văn học Xuất sắc • Sách hay của năm tại Trung Quốc",
+  "description": "Chuyến hành trình xuyên qua Trung Á bí ẩn (Uzbekistan, Kazakhstan, Kyrgyzstan, Tajikistan) trên con đường tơ lụa cổ xưa đang đổi thay.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLưu Tử Siêu là cây bút du ký văn học hàng đầu thế hệ mới của Trung Quốc, được ví như \"Bruce Chatwin của phương Đông\".\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đến Trước Lúc Nửa Đêm\" là những ghi chép tuyệt đẹp, thấm đẫm nỗi buồn hoài cổ về vùng đất Trung Á — nơi tàn tích Liên Xô cũ giao thoa cùng văn minh Hồi giáo và Con đường Tơ lụa huyền thoại.",
   "tags": [
     "Lưu Tử Siêu",
-    "Tan Van"
+    "Du ký",
+    "Trung Á",
+    "Con đường tơ lụa",
+    "Phi hư cấu"
   ],
   "chapters": [
     {

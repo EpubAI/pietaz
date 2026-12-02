@@ -1,9 +1,9 @@
 export const daHanhHoangTuoc = {
   "id": "da-hanh-hoang-tuoc",
   "title": "Dạ Hành · Hoàng Tước",
-  "originalTitle": "",
+  "originalTitle": "夜行·黄雀",
   "author": "Đằng Bình",
-  "authorBio": "",
+  "authorBio": "Đằng Bình (藤萍) là nữ nhà văn võ hiệp - huyền nghi hàng đầu Trung Quốc, tác giả 'Liên Hoa Lâu' (Cát Tường Văn Liên Hoa Lâu).",
   "updatedAt": "03/11/2026",
   "categories": [
     "ky-ao",
@@ -13,12 +13,14 @@ export const daHanhHoangTuoc = {
   "wordCount": "11.9 vạn chữ (119,036 chữ)",
   "totalChapters": "10 chương (11.9 vạn chữ (119,036 chữ))",
   "cover": "/covers/da-hanh-hoang-tuoc.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Dạ Hành · Hoàng Tước' của tác giả Đằng Bình — ấn bản tuyển chọn chất lượng cao tại Piepub.net (10 chương (11.9 vạn chữ (119,036 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dạ Hành · Hoàng Tước\" là một trong những tác phẩm tiêu biểu của Đằng Bình, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 10 chương (11.9 vạn chữ (119,036 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm huyền nghi cổ phong đặc sắc của Đằng Bình",
+  "description": "Những vụ án kỳ bí trong màn đêm chốn giang hồ, nơi chim hoàng tước ẩn mình chờ đợi kẻ săn mồi sơ hở.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐằng Bình là nữ tác giả nổi danh với phong cách viết cổ phong huyền nghi tinh tế, nổi tiếng nhất với siêu phẩm \"Liên Hoa Lâu\".\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Dạ Hành · Hoàng Tước\" giữ nguyên nét văn uyển chuyển nhưng sắc bén, đan xen các vụ án lắt léo và tâm lý nhân vật sâu sắc.",
   "tags": [
     "Đằng Bình",
-    "Ky Ao"
+    "Huyền nghi",
+    "Cổ phong",
+    "Võ hiệp"
   ],
   "chapters": [
     {

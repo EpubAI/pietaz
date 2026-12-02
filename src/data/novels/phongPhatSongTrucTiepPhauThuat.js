@@ -1,9 +1,9 @@
 export const phongPhatSongTrucTiepPhauThuat = {
   "id": "phong-phat-song-truc-tiep-phau-thuat",
   "title": "Phòng Phát Sóng Trực Tiếp Phẫu Thuật",
-  "originalTitle": "",
+  "originalTitle": "手术直播间 (Phòng Phát Sóng Trực Tiếp Phẫu Thuật)",
   "author": "Chân Hùng Sơ Mặc (真熊初墨)",
-  "authorBio": "",
+  "authorBio": "Chân Hùng Sơ Mặc (真熊初墨) là bác sĩ lâm sàng kiêm đại thần dòng tiểu thuyết y khoa trên Qidian.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,15 @@ export const phongPhatSongTrucTiepPhauThuat = {
   "wordCount": "509.9 vạn chữ (5,099,396 chữ)",
   "totalChapters": "2984 chương (509.9 vạn chữ (5,099,396 chữ))",
   "cover": "/covers/phong-phat-song-truc-tiep-phau-thuat.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Phòng Phát Sóng Trực Tiếp Phẫu Thuật' của tác giả Chân Hùng Sơ Mặc (真熊初墨) — ấn bản tuyển chọn chất lượng cao tại Piepub.net (2984 chương (509.9 vạn chữ (5,099,396 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Phòng Phát Sóng Trực Tiếp Phẫu Thuật\" là một trong những tác phẩm tiêu biểu của Chân Hùng Sơ Mặc (真熊初墨), được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 2984 chương (509.9 vạn chữ (5,099,396 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Top 1 tiểu thuyết Y khoa chuyên ngành được giới bác sĩ và độc giả đánh giá cao",
+  "description": "Bác sĩ trẻ Trịnh Nhân sở hữu hệ thống phòng phẫu thuật ảo, từng bước thực hiện những ca mổ cứu người không tưởng và chinh phục đỉnh cao y học.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nChân Hùng Sơ Mặc vốn là bác sĩ ngoại khoa thực thụ, nhờ đó từng ca mổ, từng thao tác khâu nối mạch máu trong truyện đều chuẩn xác đến kinh ngạc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhông chỉ hấp dẫn bởi yếu tố hệ thống, tác phẩm còn tỏa sáng nhờ y đức cao đẹp và tinh thần chiến đấu giành giật sự sống từ tay tử thần trên bàn mổ.",
   "tags": [
-    "Chân Hùng Sơ Mặc (真熊初墨)",
-    "Trinh Tham"
+    "Chân Hùng Sơ Mặc",
+    "Y khoa",
+    "Phẫu thuật",
+    "Đô thị",
+    "Chuyên ngành"
   ],
   "chapters": [
     {

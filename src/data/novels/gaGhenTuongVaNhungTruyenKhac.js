@@ -1,9 +1,9 @@
 export const gaGhenTuongVaNhungTruyenKhac = {
   "id": "ga-ghen-tuong-va-nhung-truyen-khac",
   "title": "GÃ GHEN TUÔNG VÀ NHỮNG TRUYỆN KHÁC",
-  "originalTitle": "",
+  "originalTitle": "Sjalusimannen og andre fortellinger (The Jealousy Man)",
   "author": "Jo Nesbø",
-  "authorBio": "",
+  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,14 @@ export const gaGhenTuongVaNhungTruyenKhac = {
   "wordCount": "21.2 vạn chữ (212,227 chữ)",
   "totalChapters": "25 chương (21.2 vạn chữ (212,227 chữ))",
   "cover": "/covers/ga-ghen-tuong-va-nhung-truyen-khac.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'GÃ GHEN TUÔNG VÀ NHỮNG TRUYỆN KHÁC' của tác giả Jo Nesbø — ấn bản tuyển chọn chất lượng cao tại Piepub.net (25 chương (21.2 vạn chữ (212,227 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"GÃ GHEN TUÔNG VÀ NHỮNG TRUYỆN KHÁC\" là một trong những tác phẩm tiêu biểu của Jo Nesbø, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 25 chương (21.2 vạn chữ (212,227 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tuyển tập truyện ngắn trinh thám tâm lý xuất sắc của Jo Nesbø",
+  "description": "Tuyển tập những câu chuyện sắc lạnh về lòng đố kỵ, sự phản bội và bản năng sát nhân ẩn sau vẻ ngoài điềm tĩnh của con người.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrong \"Gã Ghen Tuông Và Những Truyện Khác\", Jo Nesbø chứng minh tài năng kể chuyện bậc thầy ở thể loại truyện ngắn, nơi mỗi câu chuyện là một lát cắt sắc bén vào tâm lý tối tăm của con người.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ hòn đảo Hy Lạp đầy nắng nơi một thám tử chuyên điều tra tội ác vì ghen tuông lật tẩy bí mật của hai anh em sinh đôi, đến những chuyến tàu đêm ngập tràn sát khí. Mỗi truyện ngắn đều mang cấu trúc chặt chẽ, cú twist bất ngờ và bầu không khí căng như dây đàn.",
   "tags": [
     "Jo Nesbø",
-    "Trinh Tham"
+    "Truyện ngắn trinh thám",
+    "Tâm lý tội phạm",
+    "Bắc Âu"
   ],
   "chapters": [
     {

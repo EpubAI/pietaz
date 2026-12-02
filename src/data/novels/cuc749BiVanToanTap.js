@@ -1,9 +1,9 @@
 export const cuc749BiVanToanTap = {
   "id": "cuc-749-bi-van-toan-tap",
   "title": "Cục 749 Bí Văn (Toàn tập)",
-  "originalTitle": "",
+  "originalTitle": "749局秘闻 (Toàn tập)",
   "author": "Đương Nhân Bất Nhượng",
-  "authorBio": "",
+  "authorBio": "Đương Nhân Bất Nhượng (当仁不让) là tác giả dòng truyện bí văn, hiện tượng siêu nhiên và Cục 749 huyền thoại.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,14 @@ export const cuc749BiVanToanTap = {
   "wordCount": "141.3 vạn chữ (1,413,064 chữ)",
   "totalChapters": "715 chương (141.3 vạn chữ (1,413,064 chữ))",
   "cover": "/covers/cuc-749-bi-van-toan-tap.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Cục 749 Bí Văn (Toàn tập)' của tác giả Đương Nhân Bất Nhượng — ấn bản tuyển chọn chất lượng cao tại Piepub.net (715 chương (141.3 vạn chữ (1,413,064 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Cục 749 Bí Văn (Toàn tập)\" là một trong những tác phẩm tiêu biểu của Đương Nhân Bất Nhượng, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 715 chương (141.3 vạn chữ (1,413,064 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Series bí văn Cục 749 toàn tập",
+  "description": "Hồ sơ tuyệt mật về Cục 749 — tổ chức nghiên cứu năng lực đặc biệt và các sự kiện siêu nhiên bí ẩn nhất lịch sử hiện đại.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Cục 749 Bí Văn\" khai thác đề tài tổ chức nghiên cứu siêu nhiên có thật trong truyền thuyết đô thị, dẫn dắt người đọc qua hàng loạt sự kiện rợn gáy.",
   "tags": [
     "Đương Nhân Bất Nhượng",
-    "Huyen Bi"
+    "Cục 749",
+    "Huyền bí",
+    "Hồ sơ mật"
   ],
   "chapters": [
     {

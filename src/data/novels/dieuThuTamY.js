@@ -1,9 +1,9 @@
 export const dieuThuTamY = {
   "id": "dieu-thu-tam-y",
   "title": "Diệu Thủ Tâm Y",
-  "originalTitle": "",
+  "originalTitle": "妙手心医",
   "author": "Trần Gia Tam Lang",
-  "authorBio": "",
+  "authorBio": "Trần Gia Tam Lang (陈家三郎) là tác giả dòng truyện y thuật kết hợp tâm lý đô thị.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,14 @@ export const dieuThuTamY = {
   "wordCount": "270.8 vạn chữ (2,708,093 chữ)",
   "totalChapters": "1183 chương (270.8 vạn chữ (2,708,093 chữ))",
   "cover": "/covers/dieu-thu-tam-y.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Diệu Thủ Tâm Y' của tác giả Trần Gia Tam Lang — ấn bản tuyển chọn chất lượng cao tại Piepub.net (1183 chương (270.8 vạn chữ (2,708,093 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Diệu Thủ Tâm Y\" là một trong những tác phẩm tiêu biểu của Trần Gia Tam Lang, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 1183 chương (270.8 vạn chữ (2,708,093 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết y thuật đô thị hấp dẫn",
+  "description": "Bậc thầy y thuật không chỉ chữa lành thân xác mà còn thấu thị và chữa lành những tổn thương tâm lý sâu kín của con người.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Diệu Thủ Tâm Y\" kết hợp y lý cổ truyền với tâm lý học hiện đại, mang đến những câu chuyện nhân văn và cuốn hút.",
   "tags": [
     "Trần Gia Tam Lang",
-    "Hien Thuc"
+    "Y thuật",
+    "Tâm lý",
+    "Đô thị"
   ],
   "chapters": [
     {

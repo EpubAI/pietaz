@@ -1,9 +1,9 @@
 export const ngoiNhaDem = {
   "id": "ngoi-nha-dem",
   "title": "NGÔI NHÀ ĐÊM",
-  "originalTitle": "",
+  "originalTitle": "Natthuset (The Night House)",
   "author": "Jo Nesbø",
-  "authorBio": "",
+  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,15 @@ export const ngoiNhaDem = {
   "wordCount": "7.6 vạn chữ (76,003 chữ)",
   "totalChapters": "30 chương (7.6 vạn chữ (76,003 chữ))",
   "cover": "/covers/ngoi-nha-dem.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'NGÔI NHÀ ĐÊM' của tác giả Jo Nesbø — ấn bản tuyển chọn chất lượng cao tại Piepub.net (30 chương (7.6 vạn chữ (76,003 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"NGÔI NHÀ ĐÊM\" là một trong những tác phẩm tiêu biểu của Jo Nesbø, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 30 chương (7.6 vạn chữ (76,003 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm kinh dị siêu nhiên đột phá của Jo Nesbø (2023)",
+  "description": "Tại thị trấn nhỏ Ballantyne, cậu thiếu niên Richard chứng kiến bạn mình bị chiếc điện thoại công cộng... nuốt chửng vào bóng tối, mở ra cơn ác mộng kinh hoàng.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Ngôi Nhà Đêm\" (The Night House) đánh dấu bước chuyển mình táo bạo của Jo Nesbø từ trinh thám hình sự sang dòng tiểu thuyết kinh dị tâm lý siêu nhiên, lấy cảm hứng từ những bậc thầy như Stephen King.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nSau cái chết của cha mẹ, Richard chuyển đến sống với họ hàng tại thị trấn hẻo lánh Ballantyne. Một trò đùa tai quái bên bốt điện thoại công cộng bỗng hóa thành ác mộng khi người bạn đi cùng bị ống nghe hút vào cõi hư vô. Không một ai tin lời Richard, ngoại trừ Karen — cô bạn cùng lớp kỳ lạ.\n\nJo Nesbø bện chặt nỗi sợ hãi tuổi mới lớn với những tầng lớp ký ức giả tạo, biến \"Ngôi Nhà Đêm\" thành một mê cung tâm lý rợn gáy mà càng đọc, độc giả càng rùng mình nhận ra kẻ đáng sợ nhất không nằm trong bóng tối.",
   "tags": [
     "Jo Nesbø",
-    "Trinh Tham"
+    "Kinh dị siêu nhiên",
+    "Tâm lý",
+    "Bí ẩn",
+    "Ballantyne"
   ],
   "chapters": [
     {

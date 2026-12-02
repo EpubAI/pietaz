@@ -1,9 +1,9 @@
 export const sucManhCuaThoiGian = {
   "id": "suc-manh-cua-thoi-gian",
   "title": "Sức mạnh của thời gian",
-  "originalTitle": "",
+  "originalTitle": "时间的力量",
   "author": "Quách Vi",
-  "authorBio": "",
+  "authorBio": "Quách Vi (郭炜) là tác giả chuyên viết tản văn triết lý và nhận thức cuộc sống.",
   "updatedAt": "03/11/2026",
   "categories": [
     "tan-van",
@@ -13,12 +13,14 @@ export const sucManhCuaThoiGian = {
   "wordCount": "11.2 vạn chữ (111,648 chữ)",
   "totalChapters": "12 chương (11.2 vạn chữ (111,648 chữ))",
   "cover": "/covers/suc-manh-cua-thoi-gian.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Sức mạnh của thời gian' của tác giả Quách Vi — ấn bản tuyển chọn chất lượng cao tại Piepub.net (12 chương (11.2 vạn chữ (111,648 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Sức mạnh của thời gian\" là một trong những tác phẩm tiêu biểu của Quách Vi, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 12 chương (11.2 vạn chữ (111,648 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm tản văn chiêm nghiệm thời gian và trưởng thành",
+  "description": "Những suy ngẫm sâu lắng về giá trị của thời gian, sự kiên nhẫn và cách con người trưởng thành qua từng năm tháng.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Sức Mạnh Của Thời Gian\" là lời nhắc nhở dịu dàng nhưng thấm thía về việc trân trọng từng khoảnh khắc hiện tại và tin vào sự tích lũy bền bỉ theo năm tháng.",
   "tags": [
     "Quách Vi",
-    "Tan Van"
+    "Tản văn",
+    "Triết lý sống",
+    "Thời gian"
   ],
   "chapters": [
     {

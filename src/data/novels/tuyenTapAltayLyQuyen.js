@@ -1,9 +1,9 @@
 export const tuyenTapAltayLyQuyen = {
   "id": "tuyen-tap-altay-ly-quyen",
   "title": "Tuyển tập Altay — Lý Quyên",
-  "originalTitle": "",
+  "originalTitle": "阿勒泰的角落 / 我的阿勒泰 (Tuyển tập Altay)",
   "author": "Lý Quyên",
-  "authorBio": "",
+  "authorBio": "Lý Quyên (李娟) là nữ nhà văn tản văn hàng đầu Trung Quốc đương đại, chủ nhân Giải thưởng Văn học Lỗ Tấn và Giải Văn học Nhân dân.",
   "updatedAt": "03/11/2026",
   "categories": [
     "tan-van",
@@ -13,12 +13,15 @@ export const tuyenTapAltayLyQuyen = {
   "wordCount": "88.9 vạn chữ (889,214 chữ)",
   "totalChapters": "252 chương (88.9 vạn chữ (889,214 chữ))",
   "cover": "/covers/tuyen-tap-altay-ly-quyen.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Tuyển tập Altay — Lý Quyên' của tác giả Lý Quyên — ấn bản tuyển chọn chất lượng cao tại Piepub.net (252 chương (88.9 vạn chữ (889,214 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tuyển tập Altay — Lý Quyên\" là một trong những tác phẩm tiêu biểu của Lý Quyên, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 252 chương (88.9 vạn chữ (889,214 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Giải thưởng Văn học Lỗ Tấn • Chuyển thể thành series phim truyền hình đình đám",
+  "description": "Tuyển tập tản văn thảo nguyên trong trẻo nhất của Lý Quyên về vùng đất Altay hoang sơ, những người du mục Kazakh hào sảng và nhịp sống tự do giữa thiên nhiên.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLý Quyên lớn lên cùng gia đình làm nghề buôn bán nhỏ theo chân người du mục Kazakh ở vùng thảo nguyên Altay, Tân Cương. Giọng văn hồn nhiên, tinh tế và giàu chất thơ của bà đã chinh phục Giải thưởng Văn học Lỗ Tấn danh giá.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Tuyển Tập Altay\" đưa người đọc thoát khỏi đô thị bê tông ngột ngạt để hít thở bầu không khí lồng lộng gió tuyết của miền bắc Tân Cương. Qua con mắt trong veo của Lý Quyên, mọi nhọc nhằn mưu sinh đều hóa thành niềm vui sống thuần khiết, kiên cường và đầy ắp tiếng cười.",
   "tags": [
     "Lý Quyên",
-    "Tan Van"
+    "Altay",
+    "Tản văn thảo nguyên",
+    "Chữa lành",
+    "Giải Lỗ Tấn"
   ],
   "chapters": [
     {

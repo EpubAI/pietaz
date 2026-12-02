@@ -1,9 +1,9 @@
 export const duoiKhoiMayBaNganBaoThapHanhTrinhVanHoaNamNuocDongNamA = {
   "id": "duoi-khoi-may-ba-ngan-bao-thap-hanh-trinh-van-hoa-nam-nuoc-dong-nam-a",
   "title": "Dưới khói mây ba ngàn bảo tháp: Hành trình văn hóa năm nước Đông Nam Á",
-  "originalTitle": "",
+  "originalTitle": "烟云三千塔：东南亚五国文化行记",
   "author": "Quách Kiến Long (郭建龙)",
-  "authorBio": "",
+  "authorBio": "Quách Kiến Long (郭建龙) là nhà báo, nhà nghiên cứu văn hóa - lịch sử và tác giả du ký uyên bác người Trung Quốc.",
   "updatedAt": "03/11/2026",
   "categories": [
     "tan-van",
@@ -13,12 +13,15 @@ export const duoiKhoiMayBaNganBaoThapHanhTrinhVanHoaNamNuocDongNamA = {
   "wordCount": "13.4 vạn chữ (134,466 chữ)",
   "totalChapters": "13 chương (13.4 vạn chữ (134,466 chữ))",
   "cover": "/covers/duoi-khoi-may-ba-ngan-bao-thap-hanh-trinh-van-hoa-nam-nuoc-dong-nam-a.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Dưới khói mây ba ngàn bảo tháp: Hành trình văn hóa năm nước Đông Nam Á' của tác giả Quách Kiến Long (郭建龙) — ấn bản tuyển chọn chất lượng cao tại Piepub.net (13 chương (13.4 vạn chữ (134,466 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dưới khói mây ba ngàn bảo tháp: Hành trình văn hóa năm nước Đông Nam Á\" là một trong những tác phẩm tiêu biểu của Quách Kiến Long (郭建龙), được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 13 chương (13.4 vạn chữ (134,466 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm du ký văn hóa Đông Nam Á đặc sắc",
+  "description": "Hành trình đi qua 5 quốc gia Đông Nam Á (Myanmar, Thái Lan, Lào, Campuchia, Việt Nam) để giải mã lịch sử Phật giáo, kiến trúc bảo tháp và bản sắc văn hóa khu vực.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dưới Khói Mây Ba Ngàn Bảo Tháp\" không chỉ là một cuốn nhật ký du lịch thông thường mà là cuộc khảo cứu văn hóa sâu sắc về vùng đất Đông Nam Á qua con mắt của một sử gia hiện đại.",
   "tags": [
-    "Quách Kiến Long (郭建龙)",
-    "Tan Van"
+    "Quách Kiến Long",
+    "Du ký văn hóa",
+    "Đông Nam Á",
+    "Lịch sử",
+    "Phật giáo"
   ],
   "chapters": [
     {

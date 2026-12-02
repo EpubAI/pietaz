@@ -1,9 +1,9 @@
 export const nganHaDeQuocTronBo15Quyen = {
   "id": "ngan-ha-de-quoc-tron-bo-15-quyen",
   "title": "Ngân Hà Đế Quốc (Trọn bộ 15 quyển)",
-  "originalTitle": "",
+  "originalTitle": "Foundation / Robot / Empire Series (Complete 15-Book Collection)",
   "author": "Isaac Asimov",
-  "authorBio": "",
+  "authorBio": "Isaac Asimov (1920–1992) là một trong 'Tam đại kiện tướng' vĩ đại nhất lịch sử Khoa học Viễn tưởng thế giới, cha đẻ của Ba Định Luật Robot và Tâm lý sử học.",
   "updatedAt": "03/11/2026",
   "categories": [
     "khoa-hoc",
@@ -13,12 +13,15 @@ export const nganHaDeQuocTronBo15Quyen = {
   "wordCount": "209.5 vạn chữ (2,094,846 chữ)",
   "totalChapters": "351 chương (209.5 vạn chữ (2,094,846 chữ))",
   "cover": "/covers/ngan-ha-de-quoc-tron-bo-15-quyen.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Ngân Hà Đế Quốc (Trọn bộ 15 quyển)' của tác giả Isaac Asimov — ấn bản tuyển chọn chất lượng cao tại Piepub.net (351 chương (209.5 vạn chữ (2,094,846 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Ngân Hà Đế Quốc (Trọn bộ 15 quyển)\" là một trong những tác phẩm tiêu biểu của Isaac Asimov, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 351 chương (209.5 vạn chữ (2,094,846 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Giải thưởng Hugo cho Bộ sách hay nhất mọi thời đại (Best All-Time Series)",
+  "description": "Trọn bộ 15 tập sử thi vĩ đại nhất lịch sử Sci-Fi: Từ kỷ nguyên Robot Positronic đến sự sụp đổ của Đế Quốc Ngân Hà và kế hoạch Tâm lý sử học ngàn năm của Hari Seldon.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nIsaac Asimov là tượng đài bất tử của nền văn học Khoa học Viễn tưởng nhân loại. Bộ sử thi liên kết giữa chuỗi *Robot*, *Đế Quốc* và *Foundation (Cơ Sở)* đã giành Giải Hugo danh giá cho \"Bộ sách hay nhất mọi thời đại\".\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTrọn bộ 15 tập mở ra một biên niên sử kéo dài hàng vạn năm của nhân loại ngoài vũ trụ. Bằng trí tuệ siêu việt, Asimov đặt ra những câu hỏi lớn lao về trí tuệ nhân tạo, quy luật thăng trầm của các đế chế và vận mệnh của văn minh loài người.",
   "tags": [
     "Isaac Asimov",
-    "Khoa Hoc"
+    "Ngân Hà Đế Quốc",
+    "Foundation",
+    "Khoa học viễn tưởng",
+    "Giải Hugo"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const nguyenDiaDaoLy = {
   "id": "nguyen-dia-dao-ly",
   "title": "Nguyên Địa Đào Ly",
-  "originalTitle": "",
+  "originalTitle": "原地逃离",
   "author": "Lý Đại Phát",
-  "authorBio": "",
+  "authorBio": "Lý Đại Phát (李大发) là cây bút văn học mạng chuyên viết về hiện thực tâm lý và sinh tồn.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,13 @@ export const nguyenDiaDaoLy = {
   "wordCount": "20.8 vạn chữ (208,452 chữ)",
   "totalChapters": "69 chương (20.8 vạn chữ (208,452 chữ))",
   "cover": "/covers/nguyen-dia-dao-ly.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Nguyên Địa Đào Ly' của tác giả Lý Đại Phát — ấn bản tuyển chọn chất lượng cao tại Piepub.net (69 chương (20.8 vạn chữ (208,452 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Nguyên Địa Đào Ly\" là một trong những tác phẩm tiêu biểu của Lý Đại Phát, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 69 chương (20.8 vạn chữ (208,452 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết tâm lý hiện thực đáng suy ngẫm",
+  "description": "Cuộc giằng xé nội tâm để thoát khỏi những bế tắc vô hình ngay tại nơi mình đang đứng.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Nguyên Địa Đào Ly\" khắc họa chân thực nỗi ngột ngạt của con người hiện đại và khát vọng tự giải phóng bản thân khỏi những khuôn mẫu trói buộc.",
   "tags": [
     "Lý Đại Phát",
-    "Hien Thuc"
+    "Tâm lý",
+    "Hiện thực xã hội"
   ],
   "chapters": [
     {

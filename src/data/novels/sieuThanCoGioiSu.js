@@ -1,9 +1,9 @@
 export const sieuThanCoGioiSu = {
   "id": "sieu-than-co-gioi-su",
   "title": "Siêu Thần Cơ Giới Sư",
-  "originalTitle": "",
+  "originalTitle": "超神机械师 (The Legendary Mechanic)",
   "author": "Tề Bội Giáp",
-  "authorBio": "",
+  "authorBio": "Tề Bội Giáp (齐佩甲) là đại thần dòng khoa huyễn - trò chơi trên Qidian, tác giả siêu phẩm 'Siêu Thần Cơ Giới Sư'.",
   "updatedAt": "03/11/2026",
   "categories": [
     "khoa-hoc",
@@ -13,12 +13,15 @@ export const sieuThanCoGioiSu = {
   "wordCount": "423.6 vạn chữ (4,235,569 chữ)",
   "totalChapters": "1465 chương (423.6 vạn chữ (4,235,569 chữ))",
   "cover": "/covers/sieu-than-co-gioi-su.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Siêu Thần Cơ Giới Sư' của tác giả Tề Bội Giáp — ấn bản tuyển chọn chất lượng cao tại Piepub.net (1465 chương (423.6 vạn chữ (4,235,569 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Siêu Thần Cơ Giới Sư\" là một trong những tác phẩm tiêu biểu của Tề Bội Giáp, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 1465 chương (423.6 vạn chữ (4,235,569 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Top 10 tác phẩm Khoa huyễn kinh điển nhất Qidian • Chuyển thể manhua & donghua đình đám",
+  "description": "Xuyên không vào thế giới game 'Tinh Hải' trước ngày mở server với thân phận NPC cùi bắp, Hàn Tiêu dùng kiến thức tương lai bước lên đỉnh cao Cơ Giới Sư vũ trụ.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTề Bội Giáp đã tạo nên một chuẩn mực mới cho dòng tiểu thuyết khoa huyễn tinh tế kết hợp hệ thống game qua kiệt tác \"Siêu Thần Cơ Giới Sư\".\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nHàn Tiêu — một cao thủ cày thuê — tỉnh dậy trong cơ thể NPC thí nghiệm của thế giới Tinh Hải. Bằng sự điềm tĩnh, mưu trí và khả năng \"cắt lông cừu\" đám người chơi một cách hài hước vô đối, anh từng bước chế tạo quân đoàn cơ giáp, chinh phục các nền văn minh liên sao. Hài hước, hoành tráng và cực kỳ cuốn hút.",
   "tags": [
     "Tề Bội Giáp",
-    "Khoa Hoc"
+    "Khoa huyễn",
+    "Cơ giới sư",
+    "Vũ trụ",
+    "Xuyên không game"
   ],
   "chapters": [
     {

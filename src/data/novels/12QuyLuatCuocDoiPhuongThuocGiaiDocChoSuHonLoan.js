@@ -1,9 +1,9 @@
 export const n12QuyLuatCuocDoiPhuongThuocGiaiDocChoSuHonLoan = {
   "id": "12-quy-luat-cuoc-doi-phuong-thuoc-giai-doc-cho-su-hon-loan",
   "title": "12 Quy Luật Cuộc Đời: Phương Thuốc Giải Độc Cho Sự Hỗn Loạn",
-  "originalTitle": "",
+  "originalTitle": "12 Rules for Life: An Antidote to Chaos",
   "author": "Jordan B. Peterson",
-  "authorBio": "",
+  "authorBio": "Jordan B. Peterson là Giáo sư Tâm lý học lâm sàng tại Đại học Toronto và là một trong những trí thức công chúng có tầm ảnh hưởng lớn nhất thế giới.",
   "updatedAt": "03/11/2026",
   "categories": [
     "triet-hoc",
@@ -13,12 +13,15 @@ export const n12QuyLuatCuocDoiPhuongThuocGiaiDocChoSuHonLoan = {
   "wordCount": "20.4 vạn chữ (204,388 chữ)",
   "totalChapters": "17 chương (20.4 vạn chữ (204,388 chữ))",
   "cover": "/covers/12-quy-luat-cuoc-doi-phuong-thuoc-giai-doc-cho-su-hon-loan.jpg",
-  "awards": "",
-  "description": "Tác phẩm '12 Quy Luật Cuộc Đời: Phương Thuốc Giải Độc Cho Sự Hỗn Loạn' của tác giả Jordan B. Peterson — ấn bản tuyển chọn chất lượng cao tại Piepub.net (17 chương (20.4 vạn chữ (204,388 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"12 Quy Luật Cuộc Đời: Phương Thuốc Giải Độc Cho Sự Hỗn Loạn\" là một trong những tác phẩm tiêu biểu của Jordan B. Peterson, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 17 chương (20.4 vạn chữ (204,388 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Best-seller #1 toàn cầu (hơn 10 triệu bản) • Hiện tượng tâm lý học & triết lý sống",
+  "description": "12 nguyên tắc thực tiễn kết hợp tâm lý học tiến hóa, thần thoại và triết học cổ điển giúp con người đứng vững trước sự hỗn loạn của cuộc đời.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTiến sĩ Jordan B. Peterson nổi tiếng toàn cầu với những bài giảng sâu sắc về tâm lý học nhân cách, thần thoại và trách nhiệm cá nhân.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ quy tắc đầu tiên \"Đứng thẳng, ưỡn vai\" đến \"Vuốt ve một con mèo khi bạn gặp nó trên đường\", cuốn sách không phải là những lời động viên sáo rỗng mà là lời kêu gọi dũng cảm gánh vác trách nhiệm để tìm thấy ý nghĩa giữa cuộc đời đầy khổ đau và hỗn loạn.",
   "tags": [
     "Jordan B. Peterson",
-    "Triet Hoc"
+    "Tâm lý học",
+    "Triết học",
+    "Phát triển bản thân",
+    "12 Quy Luật"
   ],
   "chapters": [
     {

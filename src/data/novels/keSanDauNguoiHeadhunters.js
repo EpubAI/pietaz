@@ -1,9 +1,9 @@
 export const keSanDauNguoiHeadhunters = {
   "id": "ke-san-dau-nguoi-headhunters",
   "title": "Kẻ săn đầu người (Headhunters)",
-  "originalTitle": "",
+  "originalTitle": "Hodejegerne (Headhunters)",
   "author": "Jo Nesbø",
-  "authorBio": "",
+  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,15 @@ export const keSanDauNguoiHeadhunters = {
   "wordCount": "8.8 vạn chữ (87,539 chữ)",
   "totalChapters": "25 chương (8.8 vạn chữ (87,539 chữ))",
   "cover": "/covers/ke-san-dau-nguoi-headhunters.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Kẻ săn đầu người (Headhunters)' của tác giả Jo Nesbø — ấn bản tuyển chọn chất lượng cao tại Piepub.net (25 chương (8.8 vạn chữ (87,539 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Kẻ săn đầu người (Headhunters)\" là một trong những tác phẩm tiêu biểu của Jo Nesbø, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 25 chương (8.8 vạn chữ (87,539 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Chuyển thể thành phim điện ảnh Bắc Âu ăn khách nhất lịch sử Na Uy (đề cử BAFTA)",
+  "description": "Roger Brown — gã săn đầu người kiêm siêu trộm tranh nghệ thuật — vướng vào màn rượt đuổi đẫm máu khi nhắm trúng bức họa vô giá của cựu lính đánh thuê Clas Greve.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nJo Nesbø là biểu tượng số một của dòng văn học trinh thám Bắc Âu (Nordic Noir). Tác phẩm của ông được dịch ra hơn 50 ngôn ngữ với doanh số vượt mốc 55 triệu bản. \"Kẻ Săn Đầu Người\" (Headhunters) là tiểu thuyết độc lập xuất sắc nhất của ông, được chuyển thể thành bộ phim cùng tên nhận đề cử BAFTA.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nRoger Brown có tất cả: một người vợ xinh đẹp, một căn biệt thự sang trọng và danh tiếng của kẻ săn đầu người giỏi nhất Na Uy. Nhưng để duy trì lối sống xa hoa ấy, gã kiêm thêm nghề trộm tranh nghệ thuật. Mọi thứ trượt khỏi tầm kiểm soát khi gã nhắm vào bức tranh Rubens vô giá của Clas Greve — một cựu đặc nhiệm sở hữu thiết bị theo dõi quân sự tối tân.\n\nJo Nesbø đẩy nhịp truyện lên tốc độ xé gió với những cú lật kèo tàn nhẫn, hài hước đen tối và bạo lực trần trụi. Một cuộc đi săn sinh tử mà ở đó, kẻ đi săn bất ngờ biến thành con mồi bị dồn vào chân tường.",
   "tags": [
     "Jo Nesbø",
-    "Trinh Tham"
+    "Trinh thám Bắc Âu",
+    "Headhunters",
+    "Hành động nghẹt thở",
+    "Siêu trộm"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const chuThienDauAnh = {
   "id": "chu-thien-dau-anh",
   "title": "Chư Thiên Đầu Ảnh",
-  "originalTitle": "",
+  "originalTitle": "诸天投影 (Chư Thiên Đầu Ảnh)",
   "author": "Bùi Đồ Cẩu",
-  "authorBio": "",
+  "authorBio": "Bùi Đồ Cẩu (裴屠狗) là tác giả nổi tiếng dòng chư thiên vạn giới trên Qidian.",
   "updatedAt": "03/11/2026",
   "categories": [
     "ky-ao",
@@ -13,12 +13,14 @@ export const chuThienDauAnh = {
   "wordCount": "407.9 vạn chữ (4,078,985 chữ)",
   "totalChapters": "1607 chương (407.9 vạn chữ (4,078,985 chữ))",
   "cover": "/covers/chu-thien-dau-anh.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Chư Thiên Đầu Ảnh' của tác giả Bùi Đồ Cẩu — ấn bản tuyển chọn chất lượng cao tại Piepub.net (1607 chương (407.9 vạn chữ (4,078,985 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Chư Thiên Đầu Ảnh\" là một trong những tác phẩm tiêu biểu của Bùi Đồ Cẩu, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 1607 chương (407.9 vạn chữ (4,078,985 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Siêu phẩm chư thiên lưu kinh điển",
+  "description": "Mang theo năng lực chiếu ảnh xuyên qua chư thiên vạn giới, nhân vật chính thu thập võ học và công pháp từ vô số thế giới để chứng đạo trường sinh.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Chư Thiên Đầu Ảnh\" là một trong những tác phẩm tiêu biểu nhất của dòng chư thiên lưu, với hệ thống thế giới phong phú và màn nâng cấp sức mạnh logic, mãn nhãn.",
   "tags": [
     "Bùi Đồ Cẩu",
-    "Ky Ao"
+    "Chư thiên lưu",
+    "Kỳ ảo",
+    "Tiên hiệp"
   ],
   "chapters": [
     {

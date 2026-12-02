@@ -1,9 +1,9 @@
 export const daiTongSu = {
   "id": "dai-tong-su",
   "title": "Đại Tông Sư",
-  "originalTitle": "",
+  "originalTitle": "大宗师 (Đại Tông Sư)",
   "author": "Xà Tùng Cách",
-  "authorBio": "",
+  "authorBio": "Xà Tòng Cách (蛇从革) — Tác giả nổi tiếng với 'Nghi Xương Quỷ Sự' và các tác phẩm võ hiệp - huyền bí.",
   "updatedAt": "03/11/2026",
   "categories": [
     "tien-hiep",
@@ -13,12 +13,14 @@ export const daiTongSu = {
   "wordCount": "178.1 vạn chữ (1,780,628 chữ)",
   "totalChapters": "498 chương (178.1 vạn chữ (1,780,628 chữ))",
   "cover": "/covers/dai-tong-su.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Đại Tông Sư' của tác giả Xà Tùng Cách — ấn bản tuyển chọn chất lượng cao tại Piepub.net (498 chương (178.1 vạn chữ (1,780,628 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đại Tông Sư\" là một trong những tác phẩm tiêu biểu của Xà Tùng Cách, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 498 chương (178.1 vạn chữ (1,780,628 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết võ hiệp - huyền bí đặc sắc",
+  "description": "Hành trình từ kẻ vô danh bước lên đỉnh cao võ học Đại Tông Sư giữa thời đại biến loạn.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đại Tông Sư\" kết hợp võ học truyền thống với những yếu tố huyền bí dân gian đặc trưng của Xà Tòng Cách.",
   "tags": [
-    "Xà Tùng Cách",
-    "Tien Hiep"
+    "Xà Tòng Cách",
+    "Võ hiệp",
+    "Đại Tông Sư",
+    "Huyền bí"
   ],
   "chapters": [
     {

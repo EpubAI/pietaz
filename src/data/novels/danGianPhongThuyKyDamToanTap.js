@@ -1,9 +1,9 @@
 export const danGianPhongThuyKyDamToanTap = {
   "id": "dan-gian-phong-thuy-ky-dam-toan-tap",
   "title": "Dân Gian Phong Thủy Kỳ Đàm (Toàn Tập)",
-  "originalTitle": "",
+  "originalTitle": "民间风水奇谈 (Toàn tập)",
   "author": "Trương Tự Đạo",
-  "authorBio": "",
+  "authorBio": "Trương Tự Đạo (张自道) là tác giả chuyên viết về phong thủy dân gian và kỳ đàm huyền bí.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,14 @@ export const danGianPhongThuyKyDamToanTap = {
   "wordCount": "468.4 vạn chữ (4,684,469 chữ)",
   "totalChapters": "2159 chương (468.4 vạn chữ (4,684,469 chữ))",
   "cover": "/covers/dan-gian-phong-thuy-ky-dam-toan-tap.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Dân Gian Phong Thủy Kỳ Đàm (Toàn Tập)' của tác giả Trương Tự Đạo — ấn bản tuyển chọn chất lượng cao tại Piepub.net (2159 chương (468.4 vạn chữ (4,684,469 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dân Gian Phong Thủy Kỳ Đàm (Toàn Tập)\" là một trong những tác phẩm tiêu biểu của Trương Tự Đạo, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 2159 chương (468.4 vạn chữ (4,684,469 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tuyển tập phong thủy kỳ đàm toàn tập",
+  "description": "Những câu chuyện kỳ bí về long mạch, mộ phần, hướng nhà và quy luật nhân quả phong thủy lưu truyền trong dân gian.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dân Gian Phong Thủy Kỳ Đàm\" là kho tàng truyện kể hấp dẫn về nghệ thuật phong thủy cổ truyền và những bài học nhân sinh sâu sắc.",
   "tags": [
     "Trương Tự Đạo",
-    "Huyen Bi"
+    "Phong thủy",
+    "Kỳ đàm",
+    "Huyền bí"
   ],
   "chapters": [
     {

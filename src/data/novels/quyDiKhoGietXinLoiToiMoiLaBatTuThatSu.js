@@ -1,9 +1,9 @@
 export const quyDiKhoGietXinLoiToiMoiLaBatTuThatSu = {
   "id": "quy-di-kho-giet-xin-loi-toi-moi-la-bat-tu-that-su",
   "title": "Quỷ Dị Khó Giết? Xin Lỗi, Tôi Mới Là Bất Tử Thật Sự",
-  "originalTitle": "",
+  "originalTitle": "诡异难杀？抱歉，我才是真正的永生者",
   "author": "Lục Cá Hồ Lô",
-  "authorBio": "",
+  "authorBio": "Lục Cá Hồ Lô (六个葫芦) là cây bút nổi bật dòng linh dị - vô hạn lưu hài hước đen tối.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,15 @@ export const quyDiKhoGietXinLoiToiMoiLaBatTuThatSu = {
   "wordCount": "164.6 vạn chữ (1,645,833 chữ)",
   "totalChapters": "984 chương (164.6 vạn chữ (1,645,833 chữ))",
   "cover": "/covers/quy-di-kho-giet-xin-loi-toi-moi-la-bat-tu-that-su.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Quỷ Dị Khó Giết? Xin Lỗi, Tôi Mới Là Bất Tử Thật Sự' của tác giả Lục Cá Hồ Lô — ấn bản tuyển chọn chất lượng cao tại Piepub.net (984 chương (164.6 vạn chữ (1,645,833 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Quỷ Dị Khó Giết? Xin Lỗi, Tôi Mới Là Bất Tử Thật Sự\" là một trong những tác phẩm tiêu biểu của Lục Cá Hồ Lô, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 984 chương (164.6 vạn chữ (1,645,833 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết linh dị vô địch lưu được yêu thích trên Qidian",
+  "description": "Trong thế giới đầy rẫy quỷ dị bất tử khiến nhân loại tuyệt vọng, nhân vật chính mới thực sự là kẻ bất tử chân chính — dùng nắm đấm dạy cho lũ quỷ thế nào là tuyệt vọng.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nMang mô-típ đảo ngược đầy sảng khoái, tác phẩm của Lục Cá Hồ Lô biến nỗi kinh hoàng trước quỷ dị thành sân khấu cho một kẻ bất tử chân chính tung hoành.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhi quy tắc quỷ dị gặp phải kẻ không thể bị giết chết và càng đánh càng mạnh, mọi màn hù dọa kinh dị bỗng trở nên dở khóc dở cười. Nhịp truyện nhanh, giải trí cao và đầy ắp tình tiết bất ngờ.",
   "tags": [
     "Lục Cá Hồ Lô",
-    "Huyen Bi"
+    "Linh dị",
+    "Vô địch lưu",
+    "Bất tử",
+    "Sảng văn"
   ],
   "chapters": [
     {

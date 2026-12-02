@@ -1,9 +1,9 @@
 export const quangQuaiLucLyTrinhThamXa = {
   "id": "quang-quai-luc-ly-trinh-tham-xa",
   "title": "Quang Quái Lục Ly Trinh Thám Xã",
-  "originalTitle": "",
+  "originalTitle": "光怪陆离侦探社",
   "author": "Ngô Tức Chính Đạo",
-  "authorBio": "",
+  "authorBio": "Ngô Tức Chính Đạo (吾即正道) là tác giả chuyên viết trinh thám hài hước pha yếu tố kỳ ảo đô thị.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,14 @@ export const quangQuaiLucLyTrinhThamXa = {
   "wordCount": "248.6 vạn chữ (2,486,404 chữ)",
   "totalChapters": "1471 chương (248.6 vạn chữ (2,486,404 chữ))",
   "cover": "/covers/quang-quai-luc-ly-trinh-tham-xa.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Quang Quái Lục Ly Trinh Thám Xã' của tác giả Ngô Tức Chính Đạo — ấn bản tuyển chọn chất lượng cao tại Piepub.net (1471 chương (248.6 vạn chữ (2,486,404 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Quang Quái Lục Ly Trinh Thám Xã\" là một trong những tác phẩm tiêu biểu của Ngô Tức Chính Đạo, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 1471 chương (248.6 vạn chữ (2,486,404 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết trinh thám kỳ ảo giải trí hấp dẫn",
+  "description": "Văn phòng thám tử kỳ quặc nhất thành phố chuyên giải quyết những vụ án dở khóc dở cười pha lẫn yếu tố siêu nhiên.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Quang Quái Lục Ly Trinh Thám Xã\" mang đến làn gió mới mẻ khi kết hợp phá án trinh thám với những tình huống quái đản, hài hước đầy duyên dáng.",
   "tags": [
     "Ngô Tức Chính Đạo",
-    "Trinh Tham"
+    "Trinh thám",
+    "Kỳ ảo",
+    "Hài hước"
   ],
   "chapters": [
     {

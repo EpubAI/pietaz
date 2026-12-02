@@ -1,9 +1,9 @@
 export const matDanhDTronBo4TapJokerGame = {
   "id": "mat-danh-d-tron-bo-4-tap-joker-game",
   "title": "Mật danh D (Trọn bộ 4 tập) — Joker Game",
-  "originalTitle": "",
+  "originalTitle": "ジョーカー・ゲーム (Joker Game - Complete 4 Volumes)",
   "author": "Yanagi Koji",
-  "authorBio": "",
+  "authorBio": "Yanagi Kōji (柳広司) là nhà văn trinh thám - gián điệp hàng đầu Nhật Bản, chủ nhân Giải thưởng Hiệp hội Nhà văn Trinh thám Nhật Bản.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,15 @@ export const matDanhDTronBo4TapJokerGame = {
   "wordCount": "28.7 vạn chữ (287,028 chữ)",
   "totalChapters": "18 chương (28.7 vạn chữ (287,028 chữ))",
   "cover": "/covers/mat-danh-d-tron-bo-4-tap-joker-game.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Mật danh D (Trọn bộ 4 tập) — Joker Game' của tác giả Yanagi Koji — ấn bản tuyển chọn chất lượng cao tại Piepub.net (18 chương (28.7 vạn chữ (287,028 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Mật danh D (Trọn bộ 4 tập) — Joker Game\" là một trong những tác phẩm tiêu biểu của Yanagi Koji, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 18 chương (28.7 vạn chữ (287,028 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Giải thưởng Hiệp hội Nhà văn Trinh thám Nhật Bản • Giải Eiji Yoshikawa cho Tác giả mới • Chuyển thể anime & live-action đình đám",
+  "description": "Cơ quan D — tổ chức gián điệp bí mật của Lục quân Đế quốc Nhật Bản trước Thế chiến II với tôn chỉ lạnh lùng: 'Không giết, không bị giết, không bị bắt.'",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nYanagi Kōji đã thổi một luồng gió mới vào dòng tiểu thuyết gián điệp Nhật Bản với kiệt tác \"Joker Game\", mang về hai giải thưởng văn học lớn nhất xứ Phù Tang.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTrọn bộ 4 tập xoay quanh những điệp viên ưu tú được Trung tá Yuuki đào tạo tại \"Cơ quan D\". Trong bóng tối của các đại sứ quán tại Tokyo, London, Thượng Hải hay Berlin, họ thực hiện những màn đấu trí tình báo hoàn hảo, lạnh lùng và sắc bén đến từng chi tiết.",
   "tags": [
     "Yanagi Koji",
-    "Trinh Tham"
+    "Joker Game",
+    "Gián điệp",
+    "Trinh thám lịch sử",
+    "Nhật Bản"
   ],
   "chapters": [
     {

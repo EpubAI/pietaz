@@ -1,9 +1,9 @@
 export const vuongQuoc = {
   "id": "vuong-quoc",
   "title": "VƯƠNG QUỐC",
-  "originalTitle": "",
+  "originalTitle": "Kongeriket (The Kingdom)",
   "author": "Jo Nesbø",
-  "authorBio": "",
+  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,15 @@ export const vuongQuoc = {
   "wordCount": "20.4 vạn chữ (204,159 chữ)",
   "totalChapters": "72 chương (20.4 vạn chữ (204,159 chữ))",
   "cover": "/covers/vuong-quoc.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'VƯƠNG QUỐC' của tác giả Jo Nesbø — ấn bản tuyển chọn chất lượng cao tại Piepub.net (72 chương (20.4 vạn chữ (204,159 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"VƯƠNG QUỐC\" là một trong những tác phẩm tiêu biểu của Jo Nesbø, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 72 chương (20.4 vạn chữ (204,159 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Top Best-seller Quốc tế • Tiểu thuyết tâm lý gia đình đen tối xuất sắc nhất của Jo Nesbø",
+  "description": "Hai anh em Roy và Carl tưởng chừng đã chôn vùi bí mật đẫm máu nơi thị trấn núi cao hẻo lánh, cho đến khi Carl trở về cùng người vợ mới và tham vọng xây khách sạn lớn.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nThoát khỏi bóng dáng Harry Hole, \"Vương Quốc\" (The Kingdom) là kiệt tác tâm lý tội phạm độc lập của Jo Nesbø, xoay quanh tình anh em, lòng trung thành mù quáng và những tội ác được che giấu dưới lớp tuyết dày.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nRoy sống lặng lẽ tại trạm xăng nơi thị trấn núi Os, giữ kín bí mật về cái chết của cha mẹ nhiều năm trước. Sự trở về của người em trai Carl cùng tham vọng khuếch trương kinh doanh đã đánh thức sự nghi ngờ của viên cảnh sát địa phương. Jo Nesbø vẽ nên một vở bi kịch gia đình nặng trĩu, nơi tình yêu thương anh em trở thành lời nguyền đẫm máu.",
   "tags": [
     "Jo Nesbø",
-    "Hien Thuc"
+    "Tâm lý tội phạm",
+    "Gia đình",
+    "Bí mật",
+    "Bắc Âu"
   ],
   "chapters": [
     {

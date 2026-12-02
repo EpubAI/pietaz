@@ -1,9 +1,9 @@
 export const thoatKhoiNguyetLuongDa = {
   "id": "thoat-khoi-nguyet-luong-da",
   "title": "Thoát khỏi Nguyệt Lượng Đà",
-  "originalTitle": "",
+  "originalTitle": "逃离月亮沱",
   "author": "Nam Sơn",
-  "authorBio": "",
+  "authorBio": "Nam Sơn (南山) là tác giả dòng truyện hiện thực kỳ bí và phiêu lưu sinh tồn.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,14 @@ export const thoatKhoiNguyetLuongDa = {
   "wordCount": "18.2 vạn chữ (181,858 chữ)",
   "totalChapters": "70 chương (18.2 vạn chữ (181,858 chữ))",
   "cover": "/covers/thoat-khoi-nguyet-luong-da.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Thoát khỏi Nguyệt Lượng Đà' của tác giả Nam Sơn — ấn bản tuyển chọn chất lượng cao tại Piepub.net (70 chương (18.2 vạn chữ (181,858 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Thoát khỏi Nguyệt Lượng Đà\" là một trong những tác phẩm tiêu biểu của Nam Sơn, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 70 chương (18.2 vạn chữ (181,858 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết trinh thám phiêu lưu hấp dẫn",
+  "description": "Cuộc đào thoát nghẹt thở khỏi vùng đất bí ẩn Nguyệt Lượng Đà — nơi ẩn chứa những tập tục quái đản và cái bẫy chết người.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Thoát Khỏi Nguyệt Lượng Đà\" dẫn dắt người đọc vào một không gian khép kín đầy rẫy nguy hiểm và bí mật không lời giải.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừng bước chạy trốn là từng bước lật mở chân tướng rợn người về vùng đất Nguyệt Lượng Đà. Nhịp văn căng thẳng, giàu kịch tính và giữ được sự tò mò đến trang cuối.",
   "tags": [
     "Nam Sơn",
-    "Hien Thuc"
+    "Sinh tồn",
+    "Bí ẩn",
+    "Phiêu lưu"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const nguoiTuyet = {
   "id": "nguoi-tuyet",
   "title": "Người Tuyết",
-  "originalTitle": "",
+  "originalTitle": "Snømannen (The Snowman)",
   "author": "Jo Nesbø",
-  "authorBio": "",
+  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,15 @@ export const nguoiTuyet = {
   "wordCount": "16.7 vạn chữ (167,319 chữ)",
   "totalChapters": "38 chương (16.7 vạn chữ (167,319 chữ))",
   "cover": "/covers/nguoi-tuyet.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Người Tuyết' của tác giả Jo Nesbø — ấn bản tuyển chọn chất lượng cao tại Piepub.net (38 chương (16.7 vạn chữ (167,319 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Người Tuyết\" là một trong những tác phẩm tiêu biểu của Jo Nesbø, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 38 chương (16.7 vạn chữ (167,319 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Top Best-seller New York Times • Chuyển thể thành phim điện ảnh Hollywood (Michael Fassbender đóng chính)",
+  "description": "Mỗi khi trận tuyết đầu mùa rơi xuống, những người phụ nữ có gia đình lại biến mất bí ẩn, để lại trước cửa nhà một người tuyết nhìn thẳng vào phòng ngủ.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Người Tuyết\" (The Snowman) là cuốn tiểu thuyết trinh thám nổi tiếng nhất của Jo Nesbø trên toàn cầu, đứng đầu bảng xếp hạng New York Times và được Hollywood chuyển thể thành phim điện ảnh cùng tên.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhi tuyết đầu mùa phủ trắng Oslo, cậu bé Jonas tỉnh dậy không thấy mẹ đâu, chỉ thấy chiếc khăn quàng cổ màu hồng của mẹ quấn quanh cổ một người tuyết ngoài sân. Thanh tra Harry Hole nhận ra đây là dấu ấn của kẻ sát nhân hàng loạt đầu tiên tại Na Uy — kẻ luôn ra tay đúng ngày tuyết đầu mùa rơi suốt nhiều thập kỷ. Một cuộc đấu trí nghẹt thở, lạnh lẽo đến thấu xương.",
   "tags": [
     "Jo Nesbø",
-    "Trinh Tham"
+    "Harry Hole",
+    "Kẻ sát nhân hàng loạt",
+    "Trinh thám Bắc Âu",
+    "Người Tuyết"
   ],
   "chapters": [
     {

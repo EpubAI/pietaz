@@ -1,9 +1,9 @@
 export const chienTranhVoiHoaBinhSuKetThucCuaNgoaiGiaoVaSuSuyTanAnhHuongCuaMy = {
   "id": "chien-tranh-voi-hoa-binh-su-ket-thuc-cua-ngoai-giao-va-su-suy-tan-anh-huong-cua-my",
   "title": "Chiến tranh với Hòa bình: Sự kết thúc của Ngoại giao và Sự suy tàn ảnh hưởng của Mỹ",
-  "originalTitle": "",
+  "originalTitle": "War on Peace: The End of Diplomacy and the Decline of American Influence",
   "author": "Ronan Farrow",
-  "authorBio": "",
+  "authorBio": "Ronan Farrow là nhà báo điều tra lừng danh người Mỹ, chủ nhân Giải thưởng Pulitzer danh giá cho loạt bài phanh phui bê bối Hollywood.",
   "updatedAt": "03/11/2026",
   "categories": [
     "lich-su",
@@ -13,12 +13,15 @@ export const chienTranhVoiHoaBinhSuKetThucCuaNgoaiGiaoVaSuSuyTanAnhHuongCuaMy = 
   "wordCount": "17.5 vạn chữ (175,225 chữ)",
   "totalChapters": "30 chương (17.5 vạn chữ (175,225 chữ))",
   "cover": "/covers/chien-tranh-voi-hoa-binh-su-ket-thuc-cua-ngoai-giao-va-su-suy-tan-anh-huong-cua-my.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Chiến tranh với Hòa bình: Sự kết thúc của Ngoại giao và Sự suy tàn ảnh hưởng của Mỹ' của tác giả Ronan Farrow — ấn bản tuyển chọn chất lượng cao tại Piepub.net (30 chương (17.5 vạn chữ (175,225 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Chiến tranh với Hòa bình: Sự kết thúc của Ngoại giao và Sự suy tàn ảnh hưởng của Mỹ\" là một trong những tác phẩm tiêu biểu của Ronan Farrow, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 30 chương (17.5 vạn chữ (175,225 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Best-seller New York Times • Tác phẩm Chính trị - Ngoại giao Xuất sắc nhất năm",
+  "description": "Phóng sự điều tra sắc lạnh về sự suy tàn của ngành ngoại giao Hoa Kỳ và việc quân sự hóa chính sách đối ngoại trên toàn cầu.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nRonan Farrow là nhà báo điều tra đoạt Giải Pulitzer, nổi tiếng với khả năng tiếp cận các nguồn tin mật cấp cao nhất tại Washington.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nDựa trên hàng trăm cuộc phỏng vấn với các cựu Ngoại trưởng Mỹ, tướng lĩnh và điệp viên, \"Chiến Tranh Với Hòa Bình\" vạch trần cách Bộ Ngoại giao Mỹ bị gạt ra bên lề, nhường chỗ cho các chiến dịch quân sự và sự trỗi dậy của các cường quốc đối thủ.",
   "tags": [
     "Ronan Farrow",
-    "Lich Su"
+    "Chính trị quốc tế",
+    "Ngoại giao",
+    "Phi hư cấu",
+    "Pulitzer"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const thuMaThuKy = {
   "id": "thu-ma-thu-ky",
   "title": "Thú Ma Thủ Ký",
-  "originalTitle": "",
+  "originalTitle": "狩魔手记 (Hunting Demon Notes)",
   "author": "Yên Vũ Giang Nam",
-  "authorBio": "",
+  "authorBio": "Yên Vũ Giang Nam (烟雨江南) là đại thần kỳ ảo hàng đầu Trung Quốc, tác giả của 'Tiết Độc', 'Tội Ác Chi Thành', 'Vĩnh Dạ Quân Vương'.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,15 @@ export const thuMaThuKy = {
   "wordCount": "166.3 vạn chữ (1,663,494 chữ)",
   "totalChapters": "172 chương (166.3 vạn chữ (1,663,494 chữ))",
   "cover": "/covers/thu-ma-thu-ky.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Thú Ma Thủ Ký' của tác giả Yên Vũ Giang Nam — ấn bản tuyển chọn chất lượng cao tại Piepub.net (172 chương (166.3 vạn chữ (1,663,494 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Thú Ma Thủ Ký\" là một trong những tác phẩm tiêu biểu của Yên Vũ Giang Nam, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 172 chương (166.3 vạn chữ (1,663,494 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Kinh điển kỳ ảo hậu tận thế của văn học mạng Trung Quốc",
+  "description": "Hậu tận thế hạt nhân, quái vật đột biến hoành hành — Tô từ một kẻ săn mồi dưới đáy bùn vùng lên, bước vào cuộc chiến tiến hóa khốc liệt để sinh tồn.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nYên Vũ Giang Nam nổi tiếng với văn phong đậm chất điện ảnh phương Tây, thế giới quan tàn khốc nhưng đầy chiều sâu triết lý về nhân tính.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Thú Ma Thủ Ký\" dựng nên một thế giới hoang tàn sau thảm họa hạt nhân, nơi nhân loại phải đối mặt với bức xạ, dị biến và các tập đoàn quân sự tàn bạo. Nhân vật chính Tô lạnh lùng, quyết đoán, từng bước tiến hóa giữa ranh giới người và thú. Một siêu phẩm kỳ ảo hậu tận thế không thể bỏ qua.",
   "tags": [
     "Yên Vũ Giang Nam",
-    "Huyen Bi"
+    "Kỳ ảo",
+    "Hậu tận thế",
+    "Sinh tồn",
+    "Thú Ma Thủ Ký"
   ],
   "chapters": [
     {

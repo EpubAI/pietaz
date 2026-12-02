@@ -1,9 +1,9 @@
 export const nuoiDayConVuaVanPhuongPhapNuoiDayTheoCotMocPhatTrien06TuoiNheNhangVaHieuQua = {
   "id": "nuoi-day-con-vua-van-phuong-phap-nuoi-day-theo-cot-moc-phat-trien-0-6-tuoi-nhe-nhang-va-hieu-qua",
   "title": "Nuôi dạy con vừa vặn: Phương pháp nuôi dạy theo cột mốc phát triển 0–6 tuổi nhẹ nhàng và hiệu quả",
-  "originalTitle": "",
+  "originalTitle": "恰到好处的养育",
   "author": "Đường Văn",
-  "authorBio": "",
+  "authorBio": "Đường Văn (唐文) là chuyên gia tâm lý phát triển trẻ em và tác giả sách nuôi dạy con khoa học được hàng triệu phụ huynh tin đọc.",
   "updatedAt": "03/11/2026",
   "categories": [
     "triet-hoc",
@@ -13,12 +13,14 @@ export const nuoiDayConVuaVanPhuongPhapNuoiDayTheoCotMocPhatTrien06TuoiNheNhangV
   "wordCount": "10.9 vạn chữ (109,162 chữ)",
   "totalChapters": "9 chương (10.9 vạn chữ (109,162 chữ))",
   "cover": "/covers/nuoi-day-con-vua-van-phuong-phap-nuoi-day-theo-cot-moc-phat-trien-0-6-tuoi-nhe-nhang-va-hieu-qua.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Nuôi dạy con vừa vặn: Phương pháp nuôi dạy theo cột mốc phát triển 0–6 tuổi nhẹ nhàng và hiệu quả' của tác giả Đường Văn — ấn bản tuyển chọn chất lượng cao tại Piepub.net (9 chương (10.9 vạn chữ (109,162 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Nuôi dạy con vừa vặn: Phương pháp nuôi dạy theo cột mốc phát triển 0–6 tuổi nhẹ nhàng và hiệu quả\" là một trong những tác phẩm tiêu biểu của Đường Văn, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 9 chương (10.9 vạn chữ (109,162 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Cẩm nang nuôi dạy con 0–6 tuổi thực tiễn và nhân văn",
+  "description": "Phương pháp nuôi dạy con dựa trên các cột mốc phát triển tự nhiên từ 0 đến 6 tuổi — giúp cha mẹ buông bỏ âu lo, đồng hành cùng con nhẹ nhàng và hiệu quả.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Nuôi Dạy Con Vừa Vặn\" là cuốn cẩm nang khoa học giúp các bậc cha mẹ thấu hiểu tâm sinh lý của trẻ trong giai đoạn vàng 0–6 tuổi.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nThay vì áp đặt những kỳ vọng quá mức, tác giả hướng dẫn phụ huynh cách quan sát từng cột mốc phát triển nhận thức, ngôn ngữ và cảm xúc của trẻ để tương tác \"vừa vặn\" — đủ yêu thương, đủ kỷ luật và đầy tôn trọng.",
   "tags": [
     "Đường Văn",
-    "Triet Hoc"
+    "Nuôi dạy con",
+    "Tâm lý trẻ em",
+    "Giáo dục 0-6 tuổi"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const khongChiCanhGioiToanTapViLaiPhucAm = {
   "id": "khong-chi-canh-gioi-toan-tap-vi-lai-phuc-am",
   "title": "Không Chi Cảnh Giới: Toàn Tập + Vị Lai Phúc Âm",
-  "originalTitle": "",
+  "originalTitle": "空の境界 (Kara no Kyoukai - The Garden of Sinners)",
   "author": "Nasu Kinoko",
-  "authorBio": "",
+  "authorBio": "Nasu Kinoko (奈須きのこ) là nhà văn và nhà biên kịch đại tài người Nhật Bản, đồng sáng lập TYPE-MOON, cha đẻ của Fate/stay night, Tsukihime và Kara no Kyoukai.",
   "updatedAt": "03/11/2026",
   "categories": [
     "ky-ao",
@@ -13,12 +13,15 @@ export const khongChiCanhGioiToanTapViLaiPhucAm = {
   "wordCount": "34.5 vạn chữ (344,659 chữ)",
   "totalChapters": "17 chương (34.5 vạn chữ (344,659 chữ))",
   "cover": "/covers/khong-chi-canh-gioi-toan-tap-vi-lai-phuc-am.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Không Chi Cảnh Giới: Toàn Tập + Vị Lai Phúc Âm' của tác giả Nasu Kinoko — ấn bản tuyển chọn chất lượng cao tại Piepub.net (17 chương (34.5 vạn chữ (344,659 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Không Chi Cảnh Giới: Toàn Tập + Vị Lai Phúc Âm\" là một trong những tác phẩm tiêu biểu của Nasu Kinoko, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 17 chương (34.5 vạn chữ (344,659 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tượng đài Light Novel kỳ ảo đen tối Nhật Bản • Chuyển thể thành loạt phim anime điện ảnh kinh điển của Ufotable",
+  "description": "Cô gái Shiki Ryougi sở hữu 'Trực tử ma nhãn' nhìn thấy cái chết của vạn vật, cùng Mikiya bước vào chuỗi án mạng siêu nhiên đầy triết lý nhân sinh.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNasu Kinoko là kiến trúc sư trưởng của vũ trụ TYPE-MOON lừng danh. \"Không Chi Cảnh Giới\" (Kara no Kyoukai) là tác phẩm đặt nền móng cho toàn bộ thế giới quan pháp thuật và triết học của ông, được Ufotable chuyển thể thành series anime điện ảnh kiệt xuất.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nGồm trọn bộ 7 chương chính truyện cùng ngoại truyện \"Vị Lai Phúc Âm\", tác phẩm kể phi tuyến tính về Ryougi Shiki — thiếu nữ mang hai nhân cách và đôi mắt có thể nhìn thấy \"đường nét của cái chết\" trên mọi vật thể sống lẫn vô tri. Đan xen giữa hành động ma thuật mãn nhãn, án mạng rợn người là những chiêm nghiệm sâu sắc về ranh giới giữa sống và chết, tội lỗi và sự cứu rỗi.",
   "tags": [
     "Nasu Kinoko",
-    "Ky Ao"
+    "Kara no Kyoukai",
+    "TYPE-MOON",
+    "Kỳ ảo đen tối",
+    "Light Novel"
   ],
   "chapters": [
     {

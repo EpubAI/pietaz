@@ -1,9 +1,9 @@
 export const nghiXuongQuySu = {
   "id": "nghi-xuong-quy-su",
   "title": "Nghi Xương Quỷ Sự",
-  "originalTitle": "",
+  "originalTitle": "宜昌鬼事 (Nghi Xương Quỷ Sự)",
   "author": "Xà Tòng Cách",
-  "authorBio": "",
+  "authorBio": "Xà Tòng Cách (蛇从革) là tác giả kỳ cựu của dòng tiểu thuyết linh dị dân gian và ký sự quái đàm Trung Quốc.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,14 @@ export const nghiXuongQuySu = {
   "wordCount": "60.3 vạn chữ (603,251 chữ)",
   "totalChapters": "101 chương (60.3 vạn chữ (603,251 chữ))",
   "cover": "/covers/nghi-xuong-quy-su.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Nghi Xương Quỷ Sự' của tác giả Xà Tòng Cách — ấn bản tuyển chọn chất lượng cao tại Piepub.net (101 chương (60.3 vạn chữ (603,251 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Nghi Xương Quỷ Sự\" là một trong những tác phẩm tiêu biểu của Xà Tòng Cách, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 101 chương (60.3 vạn chữ (603,251 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Series linh dị dân gian kinh điển trên mạng xã hội Trung Quốc",
+  "description": "Những câu chuyện ma quái, truyền thuyết tâm linh rợn người lưu truyền suốt hàng thập kỷ tại vùng đất cổ Nghi Xương bên bờ Trường Giang.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Nghi Xương Quỷ Sự\" của Xà Tòng Cách nổi tiếng nhờ cảm giác chân thực như một cuốn nhật ký điều tra hiện tượng siêu nhiên tại vùng Tam Hiệp — Nghi Xương.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMỗi câu chuyện đều gắn liền với địa danh có thật, phong tục mai táng cổ xưa và những lời đồn đại rợn tóc gáy, tạo nên sức hút ma mị khó cưỡng.",
   "tags": [
     "Xà Tòng Cách",
-    "Huyen Bi"
+    "Linh dị dân gian",
+    "Nghi Xương",
+    "Quái đàm"
   ],
   "chapters": [
     {

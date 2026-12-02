@@ -1,9 +1,9 @@
 export const vanPhongThamTuNgoKyTronBo9Quyen = {
   "id": "van-phong-tham-tu-ngo-ky-tron-bo-9-quyen",
   "title": "Văn phòng Thám tử Ngô Kỵ (Trọn bộ 9 quyển)",
-  "originalTitle": "",
+  "originalTitle": "吴忌侦探事务所 (Bộ 9 quyển)",
   "author": "Ngải Thạch (艾石)",
-  "authorBio": "",
+  "authorBio": "Ngải Thạch (艾石) là cây bút trinh thám - kỳ bí nổi tiếng của văn học mạng Trung Quốc, tác giả series phá án siêu nhiên 'Văn phòng Thám tử Ngô Kỵ'.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,15 @@ export const vanPhongThamTuNgoKyTronBo9Quyen = {
   "wordCount": "74.8 vạn chữ (747,795 chữ)",
   "totalChapters": "331 chương (74.8 vạn chữ (747,795 chữ))",
   "cover": "/covers/van-phong-tham-tu-ngo-ky-tron-bo-9-quyen.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Văn phòng Thám tử Ngô Kỵ (Trọn bộ 9 quyển)' của tác giả Ngải Thạch (艾石) — ấn bản tuyển chọn chất lượng cao tại Piepub.net (331 chương (74.8 vạn chữ (747,795 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Văn phòng Thám tử Ngô Kỵ (Trọn bộ 9 quyển)\" là một trong những tác phẩm tiêu biểu của Ngải Thạch (艾石), được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 331 chương (74.8 vạn chữ (747,795 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Series trinh thám linh dị ăn khách trọn bộ 9 quyển",
+  "description": "Thám tử Ngô Kỵ chuyên tiếp nhận những vụ án quái dị mà cảnh sát bó tay — nơi ranh giới giữa tội ác nhân tính và tà thuật dân gian bị xóa nhòa.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNgải Thạch là tác giả chuyên trị dòng trinh thám huyền nghi kết hợp văn hóa dân gian bí ẩn. Bộ \"Văn phòng Thám tử Ngô Kỵ (Trọn bộ 9 quyển)\" là tác phẩm dài hơi tiêu biểu nhất trong sự nghiệp của ông.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhác với những thám tử cổ điển chỉ dựa vào kính lúp và dấu vân tay, Ngô Kỵ dấn thân vào những vụ án nhuốm màu tâm linh, cổ thuật và truyền thuyết đô thị rợn người. Tuy nhiên, đằng sau lớp sương mù ma quái ấy luôn là những âm mưu đen tối và lòng tham không đáy của con người. Nhịp truyện lôi cuốn, tình tiết dày đặc và giàu kịch tính.",
   "tags": [
-    "Ngải Thạch (艾石)",
-    "Trinh Tham"
+    "Ngải Thạch",
+    "Trinh thám linh dị",
+    "Ngô Kỵ",
+    "Phá án",
+    "Trọn bộ 9 quyển"
   ],
   "chapters": [
     {

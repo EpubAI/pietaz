@@ -1,9 +1,9 @@
 export const tuyenTapTruyenNganAntonChekhov = {
   "id": "tuyen-tap-truyen-ngan-anton-chekhov",
   "title": "Tuyển tập truyện ngắn Anton Chekhov",
-  "originalTitle": "",
+  "originalTitle": "Tuyển Tập Truyện Ngắn Anton Chekhov",
   "author": "Anton Pavlovich Chekhov",
-  "authorBio": "",
+  "authorBio": "Anton Chekhov (1860–1904) là đại văn hào, nhà viết kịch kiệt xuất người Nga, được tôn vinh là bậc thầy vĩ đại nhất của nghệ thuật truyện ngắn hiện đại thế giới.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,14 @@ export const tuyenTapTruyenNganAntonChekhov = {
   "wordCount": "19.2 vạn chữ (191,534 chữ)",
   "totalChapters": "48 chương (19.2 vạn chữ (191,534 chữ))",
   "cover": "/covers/tuyen-tap-truyen-ngan-anton-chekhov.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Tuyển tập truyện ngắn Anton Chekhov' của tác giả Anton Pavlovich Chekhov — ấn bản tuyển chọn chất lượng cao tại Piepub.net (48 chương (19.2 vạn chữ (191,534 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tuyển tập truyện ngắn Anton Chekhov\" là một trong những tác phẩm tiêu biểu của Anton Pavlovich Chekhov, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 48 chương (19.2 vạn chữ (191,534 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Di sản văn học kinh điển nhân loại",
+  "description": "Tuyển tập những kiệt tác truyện ngắn bất hủ của Anton Chekhov: 'Người trong bao', 'Phòng số 6', 'Con chó nhỏ của quý bà'... soi rọi sâu thẳm tâm hồn nước Nga.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nAnton Chekhov (1860–1904), vừa là bác sĩ vừa là nhà văn vĩ đại của nước Nga, đã cách mạng hóa thể loại truyện ngắn thế giới bằng lối viết cô đọng, khách quan, giàu tính bi hài và chiều sâu nhân bản.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ gã Belikov sợ hãi cuộc đời trong \"Người trong bao\" đến bi kịch trí thức trong \"Phòng số 6\" hay nỗi cô đơn dịu dàng ở \"Người đàn bà có con chó nhỏ\", Chekhov không phán xét nhân vật. Ông chỉ đặt trước mắt ta một tấm gương trong suốt, để người đọc tự mỉm cười chua xót và thấu cảm cho kiếp người.",
   "tags": [
-    "Anton Pavlovich Chekhov",
-    "Hien Thuc"
+    "Anton Chekhov",
+    "Văn học Nga",
+    "Truyện ngắn kinh điển",
+    "Hiện thực tâm lý"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const ngoiSaoCuaQuy = {
   "id": "ngoi-sao-cua-quy",
   "title": "Ngôi Sao Của Quỷ",
-  "originalTitle": "",
+  "originalTitle": "Marekors (The Devil's Star)",
   "author": "Jo Nesbø",
-  "authorBio": "",
+  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,15 @@ export const ngoiSaoCuaQuy = {
   "wordCount": "15.2 vạn chữ (151,918 chữ)",
   "totalChapters": "43 chương (15.2 vạn chữ (151,918 chữ))",
   "cover": "/covers/ngoi-sao-cua-quy.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Ngôi Sao Của Quỷ' của tác giả Jo Nesbø — ấn bản tuyển chọn chất lượng cao tại Piepub.net (43 chương (15.2 vạn chữ (151,918 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Ngôi Sao Của Quỷ\" là một trong những tác phẩm tiêu biểu của Jo Nesbø, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 43 chương (15.2 vạn chữ (151,918 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tập 5 Series Harry Hole • Đỉnh cao bộ ba Oslo",
+  "description": "Một kẻ sát nhân hàng loạt chọn nạn nhân theo quy luật ngôi sao năm cánh của quỷ, để lại viên kim cương hình ngôi sao đỏ dưới mí mắt mỗi xác chết.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLà phần kết thúc cho bộ ba tác phẩm Oslo kinh điển (cùng *Chim Cổ Đỏ* và *Nữ Thần Báo Thù*), \"Ngôi Sao Của Quỷ\" đưa Harry Hole vào cuộc đối đầu sinh tử với cả kẻ sát nhân biến thái lẫn đồng nghiệp biến chất ngay trong sở cảnh sát.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nGiữa cái nóng oi ả bất thường của mùa hè Oslo, hàng loạt vụ án mạng kỳ bí xảy ra theo đúng năm đỉnh của ngôi sao năm cánh. Tại mỗi hiện trường, hung thủ chặt một ngón tay nạn nhân và để lại viên kim cương đỏ hình ngôi sao quỷ. Vừa phải chống chọi với chứng nghiện rượu và lệnh sa thải, Harry Hole chỉ còn vài ngày để lật mặt kẻ đứng sau tất cả.",
   "tags": [
     "Jo Nesbø",
-    "Trinh Tham"
+    "Harry Hole",
+    "Trinh thám Bắc Âu",
+    "Án mạng hàng loạt",
+    "Oslo"
   ],
   "chapters": [
     {

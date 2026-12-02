@@ -1,9 +1,9 @@
 export const dongMucTruong = {
   "id": "dong-muc-truong",
   "title": "Đông Mục Trường",
-  "originalTitle": "",
+  "originalTitle": "冬牧场 (Winter Pasture)",
   "author": "Lý Quyên",
-  "authorBio": "",
+  "authorBio": "Lý Quyên (李娟) — Nữ nhà văn tản văn hàng đầu Trung Quốc, chủ nhân Giải thưởng Văn học Lỗ Tấn.",
   "updatedAt": "03/11/2026",
   "categories": [
     "tan-van",
@@ -13,12 +13,15 @@ export const dongMucTruong = {
   "wordCount": "14.3 vạn chữ (143,099 chữ)",
   "totalChapters": "38 chương (14.3 vạn chữ (143,099 chữ))",
   "cover": "/covers/dong-muc-truong.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Đông Mục Trường' của tác giả Lý Quyên — ấn bản tuyển chọn chất lượng cao tại Piepub.net (38 chương (14.3 vạn chữ (143,099 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đông Mục Trường\" là một trong những tác phẩm tiêu biểu của Lý Quyên, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 38 chương (14.3 vạn chữ (143,099 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Giải thưởng Văn học Nhân dân • Tác phẩm phi hư cấu xuất sắc nhất năm",
+  "description": "Bốn tháng mùa đông khắc nghiệt âm ba bốn mươi độ sống cùng gia đình du mục Kazakh trong căn hầm đất giữa sa mạc Gurbantünggüt hoang vu.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐể viết \"Đông Mục Trường\", Lý Quyên đã thực sự bỏ phố lên hoang mạc sống suốt một mùa đông lạnh thấu xương cùng người du mục Kazakh.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhông tô vẽ lãng mạn, cuốn sách ghi lại từng chi tiết chân thực đến gai người của cuộc sống du mục mùa đông: tuyết ngập trời, nước đóng băng, công việc chăn cừu cực nhọc... nhưng vẫn ánh lên niềm lạc quan, sự kiên cường và vẻ đẹp nguyên sơ của con người trước thiên nhiên.",
   "tags": [
     "Lý Quyên",
-    "Tan Van"
+    "Đông Mục Trường",
+    "Tản văn",
+    "Du mục",
+    "Tân Cương"
   ],
   "chapters": [
     {

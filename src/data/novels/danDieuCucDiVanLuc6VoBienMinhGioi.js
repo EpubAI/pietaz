@@ -1,9 +1,9 @@
 export const danDieuCucDiVanLuc6VoBienMinhGioi = {
   "id": "dan-dieu-cuc-di-van-luc-6-vo-bien-minh-gioi",
   "title": "Dân Điều Cục Dị Văn Lục 6: Vô Biên Minh Giới",
-  "originalTitle": "",
+  "originalTitle": "民调局异闻录6：无边冥界",
   "author": "Nhĩ Đông Thủy Thọ",
-  "authorBio": "",
+  "authorBio": "Nhĩ Đông Thủy Thọ (耳东水寿) là tác giả kỳ cựu của series linh dị phá án 'Dân Điều Cục Dị Văn Lục' nổi tiếng khắp châu Á.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,15 @@ export const danDieuCucDiVanLuc6VoBienMinhGioi = {
   "wordCount": "15.3 vạn chữ (153,307 chữ)",
   "totalChapters": "41 chương (15.3 vạn chữ (153,307 chữ))",
   "cover": "/covers/dan-dieu-cuc-di-van-luc-6-vo-bien-minh-gioi.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Dân Điều Cục Dị Văn Lục 6: Vô Biên Minh Giới' của tác giả Nhĩ Đông Thủy Thọ — ấn bản tuyển chọn chất lượng cao tại Piepub.net (41 chương (15.3 vạn chữ (153,307 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dân Điều Cục Dị Văn Lục 6: Vô Biên Minh Giới\" là một trong những tác phẩm tiêu biểu của Nhĩ Đông Thủy Thọ, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 41 chương (15.3 vạn chữ (153,307 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tập 6 Series Dân Điều Cục Dị Văn Lục",
+  "description": "Cuộc thám hiểm đầy hiểm nguy của Cục Điều Tra Dân Sự vào cõi Minh Giới vô biên để ngăn chặn tai họa diệt thế.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nThuộc series kinh điển \"Dân Điều Cục Dị Văn Lục\", tập 6 đưa Thẩm Lạt, Tôn Đức Thắng và Ngô Miễn tiến sâu vào những bí mật kinh thiên của cõi âm.",
   "tags": [
     "Nhĩ Đông Thủy Thọ",
-    "Huyen Bi"
+    "Dân Điều Cục",
+    "Linh dị",
+    "Thám hiểm",
+    "Minh Giới"
   ],
   "chapters": [
     {

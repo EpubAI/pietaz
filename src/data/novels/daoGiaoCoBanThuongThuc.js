@@ -1,9 +1,9 @@
 export const daoGiaoCoBanThuongThuc = {
   "id": "dao-giao-co-ban-thuong-thuc",
   "title": "Đạo Giáo Cơ Bản Thường Thức",
-  "originalTitle": "",
+  "originalTitle": "道教基本常识",
   "author": "Vương Nghị biên soạn",
-  "authorBio": "",
+  "authorBio": "Vương Nghị (王毅) là học giả nghiên cứu tôn giáo và văn hóa truyền thống Trung Hoa.",
   "updatedAt": "03/11/2026",
   "categories": [
     "triet-hoc",
@@ -13,12 +13,15 @@ export const daoGiaoCoBanThuongThuc = {
   "wordCount": "24.2 vạn chữ (241,951 chữ)",
   "totalChapters": "11 chương (24.2 vạn chữ (241,951 chữ))",
   "cover": "/covers/dao-giao-co-ban-thuong-thuc.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Đạo Giáo Cơ Bản Thường Thức' của tác giả Vương Nghị biên soạn — ấn bản tuyển chọn chất lượng cao tại Piepub.net (11 chương (24.2 vạn chữ (241,951 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đạo Giáo Cơ Bản Thường Thức\" là một trong những tác phẩm tiêu biểu của Vương Nghị biên soạn, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 11 chương (24.2 vạn chữ (241,951 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tài liệu nhập môn Đạo giáo phổ thông chuẩn xác",
+  "description": "Hệ thống kiến thức nền tảng dễ hiểu về lịch sử hình thành, kinh điển, thần tiên, phù lục và triết lý dưỡng sinh của Đạo giáo.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đạo Giáo Cơ Bản Thường Thức\" giúp độc giả phân biệt rạch ròi giữa Đạo gia (triết học Lão-Trang) và Đạo giáo (tôn giáo bản địa), đồng thời giải mã các biểu tượng văn hóa Đạo giáo quen thuộc.",
   "tags": [
-    "Vương Nghị biên soạn",
-    "Triet Hoc"
+    "Vương Nghị",
+    "Đạo giáo",
+    "Triết học",
+    "Tôn giáo",
+    "Văn hóa"
   ],
   "chapters": [
     {

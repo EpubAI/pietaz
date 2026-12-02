@@ -1,9 +1,9 @@
 export const moPhongPham = {
   "id": "mo-phong-pham",
   "title": "Mô Phỏng Phạm",
-  "originalTitle": "",
+  "originalTitle": "模倣犯 (Copycat Killer)",
   "author": "Miyabe Miyuki",
-  "authorBio": "",
+  "authorBio": "Miyabe Miyuki (宮部みゆき) là 'Nữ hoàng trinh thám' số một Nhật Bản, chủ nhân hàng loạt giải thưởng Naoki, Edogawa Ranpo và Hiệp hội Nhà văn Trinh thám.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,15 @@ export const moPhongPham = {
   "wordCount": "56.9 vạn chữ (569,311 chữ)",
   "totalChapters": "45 chương (56.9 vạn chữ (569,311 chữ))",
   "cover": "/covers/mo-phong-pham.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Mô Phỏng Phạm' của tác giả Miyabe Miyuki — ấn bản tuyển chọn chất lượng cao tại Piepub.net (45 chương (56.9 vạn chữ (569,311 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Mô Phỏng Phạm\" là một trong những tác phẩm tiêu biểu của Miyabe Miyuki, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 45 chương (56.9 vạn chữ (569,311 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Kiệt tác trinh thám xã hội Nhật Bản • Chuyển thể thành series Netflix & phim điện ảnh",
+  "description": "Hai kẻ sát nhân tàn bạo biến các vụ bắt cóc và giết hại phụ nữ thành trò chơi truyền thông ngạo mạn, thách thức cả cảnh sát lẫn gia đình nạn nhân.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nMiyabe Miyuki là cây bút nữ vĩ đại nhất của văn học trinh thám xã hội Nhật Bản hiện đại. \"Mô Phỏng Phạm\" là tác phẩm đồ sộ và gây ám ảnh sâu sắc nhất trong sự nghiệp của bà.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhông giấu mặt hung thủ từ đầu, Miyabe Miyuki tập trung mổ xẻ tâm lý bệnh hoạn của kẻ gây án, sự bất lực của truyền thông trước tội ác và nỗi đau xé lòng của những người ở lại. Một tượng đài văn học trinh thám nhân văn đầy ám ảnh.",
   "tags": [
     "Miyabe Miyuki",
-    "Trinh Tham"
+    "Mô Phỏng Phạm",
+    "Trinh thám xã hội",
+    "Tâm lý tội phạm",
+    "Nhật Bản"
   ],
   "chapters": [
     {

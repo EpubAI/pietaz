@@ -1,9 +1,9 @@
 export const amDuongDaiLyNhan = {
   "id": "am-duong-dai-ly-nhan",
   "title": "Âm Dương Đại Lý Nhân",
-  "originalTitle": "",
+  "originalTitle": "阴阳代理人 (Âm Dương Đại Lý Nhân)",
   "author": "Ám Tu Lan (暗丶修兰)",
-  "authorBio": "",
+  "authorBio": "Ám Tu Lan (暗修兰) là tác giả nổi tiếng dòng linh dị đô thị và trừ tà.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,14 @@ export const amDuongDaiLyNhan = {
   "wordCount": "525.9 vạn chữ (5,258,738 chữ)",
   "totalChapters": "2266 chương (525.9 vạn chữ (5,258,738 chữ))",
   "cover": "/covers/am-duong-dai-ly-nhan.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Âm Dương Đại Lý Nhân' của tác giả Ám Tu Lan (暗丶修兰) — ấn bản tuyển chọn chất lượng cao tại Piepub.net (2266 chương (525.9 vạn chữ (5,258,738 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Âm Dương Đại Lý Nhân\" là một trong những tác phẩm tiêu biểu của Ám Tu Lan (暗丶修兰), được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 2266 chương (525.9 vạn chữ (5,258,738 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Series linh dị đô thị dài hơi ăn khách",
+  "description": "Người đại diện giữa hai cõi âm dương, chuyên giải quyết những hợp đồng tâm linh và oán linh quấy phá nơi trần thế.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Âm Dương Đại Lý Nhân\" hấp dẫn nhờ những vụ án tâm linh ly kỳ, kết hợp yếu tố đạo thuật dân gian và tình người ấm áp.",
   "tags": [
-    "Ám Tu Lan (暗丶修兰)",
-    "Huyen Bi"
+    "Ám Tu Lan",
+    "Linh dị",
+    "Âm dương",
+    "Đô thị"
   ],
   "chapters": [
     {

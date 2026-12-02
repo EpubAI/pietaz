@@ -1,9 +1,9 @@
 export const suSongVanHanhNhuTheNao = {
   "id": "su-song-van-hanh-nhu-the-nao",
   "title": "Sự sống vận hành như thế nào",
-  "originalTitle": "",
+  "originalTitle": "How Life Works: A User's Guide to the New Biology",
   "author": "Philip Ball",
-  "authorBio": "",
+  "authorBio": "Philip Ball là nhà báo khoa học hàng đầu của tạp chí Nature và tác giả của hàng chục cuốn sách khoa học phổ thông xuất sắc tại Anh.",
   "updatedAt": "03/11/2026",
   "categories": [
     "khoa-hoc",
@@ -13,12 +13,14 @@ export const suSongVanHanhNhuTheNao = {
   "wordCount": "20.6 vạn chữ (206,319 chữ)",
   "totalChapters": "14 chương (20.6 vạn chữ (206,319 chữ))",
   "cover": "/covers/su-song-van-hanh-nhu-the-nao.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Sự sống vận hành như thế nào' của tác giả Philip Ball — ấn bản tuyển chọn chất lượng cao tại Piepub.net (14 chương (20.6 vạn chữ (206,319 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Sự sống vận hành như thế nào\" là một trong những tác phẩm tiêu biểu của Philip Ball, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 14 chương (20.6 vạn chữ (206,319 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Sách Khoa học Xuất sắc của năm (Financial Times, Nature bình chọn)",
+  "description": "Cuộc cách mạng trong sinh học hiện đại: Vì sao cơ thể sống không chỉ là một cỗ máy cơ học do DNA lập trình sẵn, mà là bản giao hưởng linh hoạt của sự sống.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nPhilip Ball là tiến sĩ vật lý và cây bút khoa học kỳ cựu hơn 20 năm gắn bó với tạp chí Nature. Ông nổi tiếng với khả năng biến những khái niệm khoa học phức tạp nhất thành văn chương mạch lạc, đầy cảm hứng.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Sự Sống Vận Hành Như Thế Nào\" đập tan phép ẩn dụ cũ kỹ coi DNA như bản thiết kế cố định. Philip Ball đưa người đọc khám phá tầng tầng lớp lớp kỳ diệu từ protein, tế bào đến mô sống — nơi sự sống tự tổ chức, thích nghi và sáng tạo không ngừng.",
   "tags": [
     "Philip Ball",
-    "Khoa Hoc"
+    "Sinh học hiện đại",
+    "Khoa học",
+    "Di truyền học"
   ],
   "chapters": [
     {

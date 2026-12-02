@@ -1,9 +1,9 @@
 export const cuuLongDaiQuan = {
   "id": "cuu-long-dai-quan",
   "title": "Cửu Long Đài Quan",
-  "originalTitle": "",
+  "originalTitle": "九龙台观",
   "author": "Dư Nguyên Kiệt (余元杰)",
-  "authorBio": "",
+  "authorBio": "Dư Nguyên Kiệt (余元杰) là tác giả dòng huyền bí dân gian và đạo quán cổ.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,14 @@ export const cuuLongDaiQuan = {
   "wordCount": "85.6 vạn chữ (856,307 chữ)",
   "totalChapters": "339 chương (85.6 vạn chữ (856,307 chữ))",
   "cover": "/covers/cuu-long-dai-quan.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Cửu Long Đài Quan' của tác giả Dư Nguyên Kiệt (余元杰) — ấn bản tuyển chọn chất lượng cao tại Piepub.net (339 chương (85.6 vạn chữ (856,307 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Cửu Long Đài Quan\" là một trong những tác phẩm tiêu biểu của Dư Nguyên Kiệt (余元杰), được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 339 chương (85.6 vạn chữ (856,307 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết huyền bí đạo quán đặc sắc",
+  "description": "Những bí mật tâm linh và truyền thuyết cổ xưa ẩn giấu bên trong ngôi đạo quán Cửu Long Đài.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nKhông khí u tịch của đạo quán cổ hòa cùng những câu chuyện linh dị dân gian tạo nên sức hút riêng cho \"Cửu Long Đài Quan\".",
   "tags": [
-    "Dư Nguyên Kiệt (余元杰)",
-    "Hien Thuc"
+    "Dư Nguyên Kiệt",
+    "Huyền bí",
+    "Đạo quán",
+    "Dân gian"
   ],
   "chapters": [
     {

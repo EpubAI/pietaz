@@ -1,9 +1,9 @@
 export const lanhHuyetPhapY = {
   "id": "lanh-huyet-phap-y",
   "title": "Lãnh Huyết Pháp Y",
-  "originalTitle": "",
+  "originalTitle": "冷血法医",
   "author": "Tam Sinh Thạch 3",
-  "authorBio": "",
+  "authorBio": "Tam Sinh Thạch 3 (三生石3) là tác giả dòng trinh thám pháp y và điều tra hình sự.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,14 @@ export const lanhHuyetPhapY = {
   "wordCount": "121.8 vạn chữ (1,217,843 chữ)",
   "totalChapters": "694 chương (121.8 vạn chữ (1,217,843 chữ))",
   "cover": "/covers/lanh-huyet-phap-y.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Lãnh Huyết Pháp Y' của tác giả Tam Sinh Thạch 3 — ấn bản tuyển chọn chất lượng cao tại Piepub.net (694 chương (121.8 vạn chữ (1,217,843 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Lãnh Huyết Pháp Y\" là một trong những tác phẩm tiêu biểu của Tam Sinh Thạch 3, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 694 chương (121.8 vạn chữ (1,217,843 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết trinh thám pháp y kịch tính",
+  "description": "Bác sĩ pháp y lạnh lùng giải mã những vụ án mạng phức tạp nhất từ những dấu vết tưởng như đã bị xóa sạch.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Lãnh Huyết Pháp Y\" kết hợp kiến thức giải phẫu hình sự với nhịp độ điều tra nhanh, mang lại trải nghiệm trinh thám lôi cuốn.",
   "tags": [
     "Tam Sinh Thạch 3",
-    "Trinh Tham"
+    "Pháp y",
+    "Trinh thám",
+    "Hình sự"
   ],
   "chapters": [
     {

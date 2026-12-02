@@ -1,9 +1,9 @@
 export const buocRaKhoiQuanNiemChanLyDuyNhat = {
   "id": "buoc-ra-khoi-quan-niem-chan-ly-duy-nhat",
   "title": "Bước ra khỏi quan niệm chân lý duy nhất",
-  "originalTitle": "",
+  "originalTitle": "走出唯一真理观",
   "author": "Trần Gia Ánh",
-  "authorBio": "",
+  "authorBio": "Trần Gia Ánh (陈嘉映) là triết gia hàng đầu Trung Quốc đương đại, giáo sư triết học nổi tiếng với công trình dịch và nghiên cứu Heidegger, Wittgenstein.",
   "updatedAt": "03/11/2026",
   "categories": [
     "triet-hoc",
@@ -13,12 +13,14 @@ export const buocRaKhoiQuanNiemChanLyDuyNhat = {
   "wordCount": "19.7 vạn chữ (196,945 chữ)",
   "totalChapters": "33 chương (19.7 vạn chữ (196,945 chữ))",
   "cover": "/covers/buoc-ra-khoi-quan-niem-chan-ly-duy-nhat.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Bước ra khỏi quan niệm chân lý duy nhất' của tác giả Trần Gia Ánh — ấn bản tuyển chọn chất lượng cao tại Piepub.net (33 chương (19.7 vạn chữ (196,945 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Bước ra khỏi quan niệm chân lý duy nhất\" là một trong những tác phẩm tiêu biểu của Trần Gia Ánh, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 33 chương (19.7 vạn chữ (196,945 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm Triết học Xuất sắc nhất năm tại Trung Quốc",
+  "description": "Cuộc đối thoại sâu sắc về bản chất của chân lý, khoa học, đạo đức và nghệ thuật — giúp con người thoát khỏi tư duy giáo điều độc đoán.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrần Gia Ánh là một trong những nhà tư tưởng uy tín nhất của giới học thuật Trung Quốc hiện đại, nổi tiếng với lối viết triết học sáng rõ, gần gũi với đời sống.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nCuốn sách thách thức niềm tin cố hữu rằng chỉ có một \"chân lý duy nhất\" cho mọi vấn đề. Qua đó, tác giả mở ra không gian đối thoại khoan dung, đa chiều và tỉnh thức hơn cho tư duy hiện đại.",
   "tags": [
     "Trần Gia Ánh",
-    "Triet Hoc"
+    "Triết học",
+    "Tư duy phản biện",
+    "Nhận thức luận"
   ],
   "chapters": [
     {

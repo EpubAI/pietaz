@@ -1,9 +1,9 @@
 export const luuBach = {
   "id": "luu-bach",
   "title": "Lưu Bạch",
-  "originalTitle": "",
+  "originalTitle": "留白 (Lưu Bạch)",
   "author": "Trình Nhạc Tùng",
-  "authorBio": "",
+  "authorBio": "Trình Nhạc Tùng (程乐松) là học giả triết học và tác giả văn học văn hóa nổi tiếng Trung Quốc.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,14 @@ export const luuBach = {
   "wordCount": "11.1 vạn chữ (111,000 chữ)",
   "totalChapters": "9 chương (11.1 vạn chữ (111,000 chữ))",
   "cover": "/covers/luu-bach.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Lưu Bạch' của tác giả Trình Nhạc Tùng — ấn bản tuyển chọn chất lượng cao tại Piepub.net (9 chương (11.1 vạn chữ (111,000 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Lưu Bạch\" là một trong những tác phẩm tiêu biểu của Trình Nhạc Tùng, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 9 chương (11.1 vạn chữ (111,000 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm tản văn triết lý và mỹ học phương Đông",
+  "description": "Nghệ thuật 'chừa khoảng trắng' trong hội họa, văn chương và cách sống — tìm thấy sự viên mãn trong những điều chưa nói hết.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Lưu Bạch\" bàn về khoảng lặng quý giá giữa cuộc sống ồn ào, kết nối mỹ học cổ điển phương Đông với nghệ thuật sống an nhiên hiện đại.",
   "tags": [
     "Trình Nhạc Tùng",
-    "Hien Thuc"
+    "Mỹ học",
+    "Triết học",
+    "Tản văn"
   ],
   "chapters": [
     {

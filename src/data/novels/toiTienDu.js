@@ -1,9 +1,9 @@
 export const toiTienDu = {
   "id": "toi-tien-du",
   "title": "Tối Tiên Du",
-  "originalTitle": "",
+  "originalTitle": "醉仙游 (Tối Tiên Du)",
   "author": "Hà Tả",
-  "authorBio": "",
+  "authorBio": "Hà Tả (何左) là tác giả kỳ cựu của văn học mạng Trung Quốc với nhiều tác phẩm đa thể loại từ kỳ ảo, trinh thám đến đô thị.",
   "updatedAt": "03/11/2026",
   "categories": [
     "ky-ao",
@@ -13,12 +13,14 @@ export const toiTienDu = {
   "wordCount": "117.4 vạn chữ (1,173,710 chữ)",
   "totalChapters": "438 chương (117.4 vạn chữ (1,173,710 chữ))",
   "cover": "/covers/toi-tien-du.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Tối Tiên Du' của tác giả Hà Tả — ấn bản tuyển chọn chất lượng cao tại Piepub.net (438 chương (117.4 vạn chữ (1,173,710 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tối Tiên Du\" là một trong những tác phẩm tiêu biểu của Hà Tả, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 438 chương (117.4 vạn chữ (1,173,710 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm kỳ ảo cổ phong đặc sắc của Hà Tả",
+  "description": "Cuộc phiêu lưu phóng khoáng giữa cõi tiên phàm, nơi rượu ngon, kiếm sắc và những bí mật tu chân đan xen thành khúc ca tiêu dao.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tối Tiên Du\" thể hiện bút lực vững vàng của Hà Tả khi xây dựng một thế giới tu chân kỳ ảo vừa hào sảng vừa sâu lắng.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhông đi theo lối mòn cày cấp khô khan, tác phẩm chú trọng vào phong vị giang hồ, tâm cảnh tu hành và những mối duyên nợ trớ trêu giữa người và tiên.",
   "tags": [
     "Hà Tả",
-    "Ky Ao"
+    "Tiên hiệp",
+    "Kỳ ảo",
+    "Cổ phong"
   ],
   "chapters": [
     {

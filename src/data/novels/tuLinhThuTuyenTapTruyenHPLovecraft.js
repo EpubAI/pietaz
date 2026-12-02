@@ -1,9 +1,9 @@
 export const tuLinhThuTuyenTapTruyenHPLovecraft = {
   "id": "tu-linh-thu-tuyen-tap-truyen-h-p-lovecraft",
   "title": "Tử Linh Thư: Tuyển Tập Truyện H. P. Lovecraft",
-  "originalTitle": "",
+  "originalTitle": "Necronomicon: The Best Weird Tales of H. P. Lovecraft",
   "author": "H. P. Lovecraft",
-  "authorBio": "",
+  "authorBio": "H. P. Lovecraft (1890–1937) là nhà văn Mỹ vĩ đại, cha đẻ của dòng văn học Kinh dị Vũ trụ (Cosmic Horror) và thần thoại Cthulhu.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,15 @@ export const tuLinhThuTuyenTapTruyenHPLovecraft = {
   "wordCount": "155.9 vạn chữ (1,558,774 chữ)",
   "totalChapters": "156 chương (155.9 vạn chữ (1,558,774 chữ))",
   "cover": "/covers/tu-linh-thu-tuyen-tap-truyen-h-p-lovecraft.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Tử Linh Thư: Tuyển Tập Truyện H. P. Lovecraft' của tác giả H. P. Lovecraft — ấn bản tuyển chọn chất lượng cao tại Piepub.net (156 chương (155.9 vạn chữ (1,558,774 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tử Linh Thư: Tuyển Tập Truyện H. P. Lovecraft\" là một trong những tác phẩm tiêu biểu của H. P. Lovecraft, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 156 chương (155.9 vạn chữ (1,558,774 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Kinh điển văn học kinh dị thế giới • Đặt nền móng cho vũ trụ Cthulhu",
+  "description": "Tuyển tập những kiệt tác kinh dị vũ trụ rợn người nhất của H. P. Lovecraft: Tiếng gọi Cthulhu, Nỗi kinh hoàng Dunwich, Những ngọn núi điên loạn...",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHoward Phillips Lovecraft là tượng đài bất tử của văn học kinh dị phương Tây. Tư tưởng cốt lõi của ông — nỗi sợ hãi nguyên thủy trước những thực thể cổ xưa vượt ngoài nhận thức nhân loại — đã truyền cảm hứng cho hàng loạt tác giả lớn như Stephen King, Neil Gaiman, Guillermo del Toro.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Tử Linh Thư\" quy tụ những câu chuyện ám ảnh nhất về các Cổ Thần ngủ say dưới đáy đại dương hay giữa băng tuyết Nam Cực. Không cần quái vật chém giết tầm thường, Lovecraft đánh thẳng vào nỗi kinh hoàng hiện sinh: con người chỉ là hạt bụi vô nghĩa, và việc khám phá sự thật vũ trụ đồng nghĩa với sự điên loạn.",
   "tags": [
     "H. P. Lovecraft",
-    "Huyen Bi"
+    "Cthulhu",
+    "Cosmic Horror",
+    "Tử Linh Thư",
+    "Kinh dị cổ điển"
   ],
   "chapters": [
     {

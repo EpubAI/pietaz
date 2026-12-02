@@ -1,9 +1,9 @@
 export const phucThu = {
   "id": "phuc-thu",
   "title": "Phúc Thủ",
-  "originalTitle": "",
+  "originalTitle": "福手 (Phúc Thủ)",
   "author": "Hà Tả",
-  "authorBio": "",
+  "authorBio": "Hà Tả (何左) — Tác giả kỳ cựu chuyên viết tiểu thuyết đô thị, y thuật và giang hồ.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,14 @@ export const phucThu = {
   "wordCount": "188.5 vạn chữ (1,884,620 chữ)",
   "totalChapters": "593 chương (188.5 vạn chữ (1,884,620 chữ))",
   "cover": "/covers/phuc-thu.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Phúc Thủ' của tác giả Hà Tả — ấn bản tuyển chọn chất lượng cao tại Piepub.net (593 chương (188.5 vạn chữ (1,884,620 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Phúc Thủ\" là một trong những tác phẩm tiêu biểu của Hà Tả, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 593 chương (188.5 vạn chữ (1,884,620 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết đô thị y thuật hấp dẫn",
+  "description": "Đôi bàn tay thần kỳ mang lại phúc lành và những màn đấu trí chốn đô thị đầy cạm bẫy.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Phúc Thủ\" của Hà Tả kết hợp khéo léo yếu tố y thuật dân gian với những va chạm thực tế chốn đô thị, mang đến câu chuyện lôi cuốn và giàu tính giải trí.",
   "tags": [
     "Hà Tả",
-    "Hien Thuc"
+    "Đô thị",
+    "Y thuật",
+    "Hiện thực"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const huongGiangThanThamPhucNhiTuMaTuTap1 = {
   "id": "huong-giang-than-tham-phuc-nhi-tu-ma-tu-tap-1",
   "title": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư (Tập 1)",
-  "originalTitle": "",
+  "originalTitle": "香江神探福尔摩斯 1 (Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư)",
   "author": "Mạc Lý Tư",
-  "authorBio": "",
+  "authorBio": "Mạc Lý Tư (莫理斯) là nhà văn trinh thám và học giả nổi tiếng tại Hồng Kông, tác giả chuỗi tiểu thuyết phá án lấy cảm hứng từ Sherlock Holmes đặt trong bối cảnh Hồng Kông xưa.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,15 @@ export const huongGiangThanThamPhucNhiTuMaTuTap1 = {
   "wordCount": "12.1 vạn chữ (121,315 chữ)",
   "totalChapters": "12 chương (12.1 vạn chữ (121,315 chữ))",
   "cover": "/covers/huong-giang-than-tham-phuc-nhi-tu-ma-tu-tap-1.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư (Tập 1)' của tác giả Mạc Lý Tư — ấn bản tuyển chọn chất lượng cao tại Piepub.net (12 chương (12.1 vạn chữ (121,315 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư (Tập 1)\" là một trong những tác phẩm tiêu biểu của Mạc Lý Tư, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 12 chương (12.1 vạn chữ (121,315 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Series trinh thám lịch sử Hồng Kông ăn khách bậc nhất • Kết hợp văn hóa Đông - Tây",
+  "description": "Tập 1: Đặt chân vào Hồng Kông đầu thế kỷ 20 đầy biến động, nơi thần thám Phúc Nhĩ và bác sĩ Tự Ma Tư đối mặt với những kỳ án đẫm màu sắc bản địa.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nMạc Lý Tư (莫理斯) là cây bút trinh thám lịch sử tài hoa của Hồng Kông. Ông sáng tạo nên series \"Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư\" — phiên bản đối thoại văn hóa xuất sắc giữa tinh thần suy luận Sherlock Holmes của Arthur Conan Doyle và bối cảnh xã hội Hồng Kông giao thời.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTập 1 mở ra bức tranh Hồng Kông xưa đầy sống động với bến cảng nhộn nhịp, các bang hội ngầm, phong tục tập quán Á Đông và sự giao thoa Đông — Tây. Bằng tư duy logic sắc bén, bộ đôi Phúc Nhĩ và Tự Ma Tư từng bước bóc trần những vụ án hóc búa tưởng chừng nhuốm màu ma quỷ.",
   "tags": [
     "Mạc Lý Tư",
-    "Trinh Tham"
+    "Trinh thám Hồng Kông",
+    "Sherlock Holmes",
+    "Phá án cổ điển",
+    "Tập 1"
   ],
   "chapters": [
     {

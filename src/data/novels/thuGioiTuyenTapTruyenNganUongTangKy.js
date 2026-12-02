@@ -1,9 +1,9 @@
 export const thuGioiTuyenTapTruyenNganUongTangKy = {
   "id": "thu-gioi-tuyen-tap-truyen-ngan-uong-tang-ky",
   "title": "Thụ Giới: Tuyển Tập Truyện Ngắn Uông Tăng Kỳ",
-  "originalTitle": "",
+  "originalTitle": "受戒：汪曾祺短篇小说精选",
   "author": "Uông Tăng Kỳ (汪曾祺)",
-  "authorBio": "",
+  "authorBio": "Uông Tăng Kỳ (汪曾祺, 1920–1997) là bậc thầy truyện ngắn trữ tình và tản văn thế kỷ 20 của Trung Quốc, đệ tử xuất sắc nhất của văn hào Thẩm Tòng Văn.",
   "updatedAt": "03/11/2026",
   "categories": [
     "tan-van",
@@ -13,12 +13,15 @@ export const thuGioiTuyenTapTruyenNganUongTangKy = {
   "wordCount": "21.5 vạn chữ (214,651 chữ)",
   "totalChapters": "34 chương (21.5 vạn chữ (214,651 chữ))",
   "cover": "/covers/thu-gioi-tuyen-tap-truyen-ngan-uong-tang-ky.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Thụ Giới: Tuyển Tập Truyện Ngắn Uông Tăng Kỳ' của tác giả Uông Tăng Kỳ (汪曾祺) — ấn bản tuyển chọn chất lượng cao tại Piepub.net (34 chương (21.5 vạn chữ (214,651 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Thụ Giới: Tuyển Tập Truyện Ngắn Uông Tăng Kỳ\" là một trong những tác phẩm tiêu biểu của Uông Tăng Kỳ (汪曾祺), được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 34 chương (21.5 vạn chữ (214,651 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Kiệt tác truyện ngắn hiện đại Trung Quốc • Đưa vào giảng dạy văn học kinh điển",
+  "description": "Tuyển tập truyện ngắn xuất sắc nhất của Uông Tăng Kỳ với 'Thụ Giới', 'Đại Náo Ký Sự'... khắc họa vẻ đẹp trong trẻo, thuần hậu của đồng quê và con người Giang Nam.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nUông Tăng Kỳ là một trong những nhà văn lớn cuối cùng của dòng văn học tao nhã Trung Hoa thế kỷ 20. Truyện ngắn \"Thụ Giới\" (1980) của ông được coi là mốc son phục hưng văn phong trữ tình, nhân bản sau thời kỳ Cách mạng Văn hóa.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nĐọc \"Thụ Giới\", người đọc bắt gặp mối tình đầu trong sáng như giọt sương mai giữa chú tiểu Minh Hải và cô thôn nữ Tiểu Anh Tử bên đầm sen vùng cao bưu. Không có bi kịch gào thét, văn phong Uông Tăng Kỳ nhẹ nhàng, hóm hỉnh mà thấm đẫm hương vị cuộc sống, tôn vinh vẻ đẹp tự nhiên của nhân tính.",
   "tags": [
-    "Uông Tăng Kỳ (汪曾祺)",
-    "Tan Van"
+    "Uông Tăng Kỳ",
+    "Truyện ngắn kinh điển",
+    "Thụ Giới",
+    "Trữ tình",
+    "Văn học Trung Quốc"
   ],
   "chapters": [
     {

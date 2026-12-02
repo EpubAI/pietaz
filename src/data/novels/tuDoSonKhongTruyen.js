@@ -1,9 +1,9 @@
 export const tuDoSonKhongTruyen = {
   "id": "tu-do-son-khong-truyen",
   "title": "Tư Đồ Sơn Không Truyện",
-  "originalTitle": "",
+  "originalTitle": "司徒山空传",
   "author": "Lý Nghệ Phàm",
-  "authorBio": "",
+  "authorBio": "Lý Nghệ Phàm (李艺凡) là tác giả dòng truyện phiêu lưu, kỳ ảo và giang hồ cổ phong Trung Quốc.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,14 @@ export const tuDoSonKhongTruyen = {
   "wordCount": "74.0 vạn chữ (739,898 chữ)",
   "totalChapters": "323 chương (74.0 vạn chữ (739,898 chữ))",
   "cover": "/covers/tu-do-son-khong-truyen.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Tư Đồ Sơn Không Truyện' của tác giả Lý Nghệ Phàm — ấn bản tuyển chọn chất lượng cao tại Piepub.net (323 chương (74.0 vạn chữ (739,898 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tư Đồ Sơn Không Truyện\" là một trong những tác phẩm tiêu biểu của Lý Nghệ Phàm, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 323 chương (74.0 vạn chữ (739,898 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết kỳ ảo giang hồ đặc sắc",
+  "description": "Hành trình phiêu lưu kỳ bí của Tư Đồ Sơn Không giữa giang hồ hiểm ác và những bí mật cổ xưa bị chôn vùi.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tư Đồ Sơn Không Truyện\" mở ra thế giới giang hồ kỳ ảo đầy màu sắc của Lý Nghệ Phàm, nơi những ân oán tình thù đan xen cùng các truyền thuyết cổ xưa.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nNhân vật Tư Đồ Sơn Không mang khí chất phóng khoáng, bất kham, từng bước phá giải những cục diện hiểm nghèo. Văn phong mượt mà, giàu chất hành động và không khí cổ phong đậm nét.",
   "tags": [
     "Lý Nghệ Phàm",
-    "Hien Thuc"
+    "Giang hồ",
+    "Kỳ ảo",
+    "Phiêu lưu"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const daiTongThanThamChi = {
   "id": "dai-tong-than-tham-chi",
   "title": "Đại Tống Thần Thám Chí",
-  "originalTitle": "",
+  "originalTitle": "大宋神探志",
   "author": "Hưng Bá Thiên",
-  "authorBio": "",
+  "authorBio": "Hưng Bá Thiên (兴霸天) là tác giả chuyên viết tiểu thuyết trinh thám lịch sử thời Tống.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,14 @@ export const daiTongThanThamChi = {
   "wordCount": "197.2 vạn chữ (1,972,093 chữ)",
   "totalChapters": "655 chương (197.2 vạn chữ (1,972,093 chữ))",
   "cover": "/covers/dai-tong-than-tham-chi.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Đại Tống Thần Thám Chí' của tác giả Hưng Bá Thiên — ấn bản tuyển chọn chất lượng cao tại Piepub.net (655 chương (197.2 vạn chữ (1,972,093 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đại Tống Thần Thám Chí\" là một trong những tác phẩm tiêu biểu của Hưng Bá Thiên, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 655 chương (197.2 vạn chữ (1,972,093 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết trinh thám cổ đại đặc sắc",
+  "description": "Bối cảnh Đại Tống phồn hoa nhưng ẩn chứa vô số kỳ án chốn quan trường và dân gian, chờ đợi vị thần thám phá giải.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đại Tống Thần Thám Chí\" tái hiện sinh động xã hội thời Tống cùng những vụ án hóc búa đòi hỏi suy luận sắc bén.",
   "tags": [
     "Hưng Bá Thiên",
-    "Trinh Tham"
+    "Trinh thám cổ đại",
+    "Đại Tống",
+    "Phá án"
   ],
   "chapters": [
     {

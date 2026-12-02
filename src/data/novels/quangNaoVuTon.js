@@ -1,9 +1,9 @@
 export const quangNaoVuTon = {
   "id": "quang-nao-vu-ton",
   "title": "Quang Não Vũ Tôn",
-  "originalTitle": "",
+  "originalTitle": "光脑武尊",
   "author": "Vãn Gian Bát Điểm Đáng",
-  "authorBio": "",
+  "authorBio": "Vãn Gian Bát Điểm Đáng (晚间八点档) là tác giả dòng khoa huyễn kết hợp võ đạo tương lai.",
   "updatedAt": "03/11/2026",
   "categories": [
     "khoa-hoc",
@@ -13,12 +13,14 @@ export const quangNaoVuTon = {
   "wordCount": "323.0 vạn chữ (3,230,327 chữ)",
   "totalChapters": "1781 chương (323.0 vạn chữ (3,230,327 chữ))",
   "cover": "/covers/quang-nao-vu-ton.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Quang Não Vũ Tôn' của tác giả Vãn Gian Bát Điểm Đáng — ấn bản tuyển chọn chất lượng cao tại Piepub.net (1781 chương (323.0 vạn chữ (3,230,327 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Quang Não Vũ Tôn\" là một trong những tác phẩm tiêu biểu của Vãn Gian Bát Điểm Đáng, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 1781 chương (323.0 vạn chữ (3,230,327 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết khoa huyễn võ đạo đặc sắc",
+  "description": "Khi công nghệ quang não siêu việt kết hợp cùng võ đạo cổ truyền giữa kỷ nguyên tinh tế.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Quang Não Vũ Tôn\" xây dựng thế giới tương lai nơi võ học truyền thống được nâng tầm nhờ trí tuệ nhân tạo và quang não, tạo nên những trận chiến mãn nhãn.",
   "tags": [
     "Vãn Gian Bát Điểm Đáng",
-    "Khoa Hoc"
+    "Khoa huyễn",
+    "Võ đạo",
+    "Tương lai"
   ],
   "chapters": [
     {

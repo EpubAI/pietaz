@@ -1,9 +1,9 @@
 export const dorothyCamMatSachDien = {
   "id": "dorothy-cam-mat-sach-dien",
   "title": "Dorothy Cấm Mật Sách Điển",
-  "originalTitle": "",
+  "originalTitle": "桃乐丝的秘密魔典 (Dorothy's Forbidden Grimoire)",
   "author": "Thiên Sử Mạt Nhật",
-  "authorBio": "",
+  "authorBio": "Thiên Sử Mạt Nhật (千史末日) là tác giả dòng kỳ ảo huyền bí phương Tây phong cách Cthulhu - ma pháp.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,15 @@ export const dorothyCamMatSachDien = {
   "wordCount": "302.3 vạn chữ (3,023,136 chữ)",
   "totalChapters": "828 chương (302.3 vạn chữ (3,023,136 chữ))",
   "cover": "/covers/dorothy-cam-mat-sach-dien.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Dorothy Cấm Mật Sách Điển' của tác giả Thiên Sử Mạt Nhật — ấn bản tuyển chọn chất lượng cao tại Piepub.net (828 chương (302.3 vạn chữ (3,023,136 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dorothy Cấm Mật Sách Điển\" là một trong những tác phẩm tiêu biểu của Thiên Sử Mạt Nhật, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 828 chương (302.3 vạn chữ (3,023,136 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết kỳ ảo ma pháp huyền bí được yêu thích",
+  "description": "Cuốn sách phép cấm mật của Dorothy mở ra cánh cổng dẫn đến những tri thức bị cấm đoán và các thực thể cổ xưa ngoài không gian.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dorothy Cấm Mật Sách Điển\" kết hợp nhuần nhuyễn bầu không khí ma pháp cổ điển phương Tây với sự rợn ngợp của thần thoại ngoại lai.",
   "tags": [
     "Thiên Sử Mạt Nhật",
-    "Hien Thuc"
+    "Ma pháp",
+    "Cthulhu",
+    "Kỳ ảo",
+    "Huyền bí"
   ],
   "chapters": [
     {

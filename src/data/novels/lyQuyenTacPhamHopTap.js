@@ -1,9 +1,9 @@
 export const lyQuyenTacPhamHopTap = {
   "id": "ly-quyen-tac-pham-hop-tap",
   "title": "Lý Quyên Tác Phẩm Hợp Tập",
-  "originalTitle": "",
+  "originalTitle": "李娟作品合集 (Lý Quyên Tác Phẩm Hợp Tập)",
   "author": "Lý Quyên",
-  "authorBio": "",
+  "authorBio": "Lý Quyên (李娟) — Nữ nhà văn tản văn hàng đầu Trung Quốc đương đại, chủ nhân Giải thưởng Văn học Lỗ Tấn.",
   "updatedAt": "03/11/2026",
   "categories": [
     "tan-van",
@@ -13,12 +13,15 @@ export const lyQuyenTacPhamHopTap = {
   "wordCount": "98.2 vạn chữ (982,364 chữ)",
   "totalChapters": "380 chương (98.2 vạn chữ (982,364 chữ))",
   "cover": "/covers/ly-quyen-tac-pham-hop-tap.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Lý Quyên Tác Phẩm Hợp Tập' của tác giả Lý Quyên — ấn bản tuyển chọn chất lượng cao tại Piepub.net (380 chương (98.2 vạn chữ (982,364 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Lý Quyên Tác Phẩm Hợp Tập\" là một trong những tác phẩm tiêu biểu của Lý Quyên, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 380 chương (98.2 vạn chữ (982,364 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Hợp tuyển tinh hoa tản văn của Lý Quyên",
+  "description": "Toàn bộ những trang tản văn trong trẻo, giàu sức sống và thấm đẫm phong vị thảo nguyên Tân Cương của nữ nhà văn Lý Quyên.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLý Quyên là tiếng nói độc nhất vô nhị của văn học phi hư cấu Trung Quốc đương đại, đưa vùng đất Altay và người du mục Kazakh bước vào trang văn bằng thứ ngôn ngữ tinh khôi như gió núi.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nHợp tập quy tụ những tác phẩm xuất sắc nhất của bà, là liều thuốc thanh lọc tâm hồn tuyệt vời cho những ai yêu thiên nhiên và sự tự do.",
   "tags": [
     "Lý Quyên",
-    "Tan Van"
+    "Tản văn",
+    "Thảo nguyên",
+    "Giải Lỗ Tấn",
+    "Hợp tập"
   ],
   "chapters": [
     {

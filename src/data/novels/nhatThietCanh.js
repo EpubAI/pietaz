@@ -1,9 +1,9 @@
 export const nhatThietCanh = {
   "id": "nhat-thiet-canh",
   "title": "Nhất Thiết Cảnh",
-  "originalTitle": "",
+  "originalTitle": "一切境",
   "author": "Khánh Sơn",
-  "authorBio": "",
+  "authorBio": "Khánh Sơn (庆山 - An Ni Bảo Bối) là nữ nhà văn hàng đầu Trung Quốc đương đại nổi tiếng với văn phong sâu lắng, thiền vị và chiêm nghiệm nội tâm.",
   "updatedAt": "03/11/2026",
   "categories": [
     "triet-hoc",
@@ -13,12 +13,15 @@ export const nhatThietCanh = {
   "wordCount": "12.9 vạn chữ (129,399 chữ)",
   "totalChapters": "14 chương (12.9 vạn chữ (129,399 chữ))",
   "cover": "/covers/nhat-thiet-canh.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Nhất Thiết Cảnh' của tác giả Khánh Sơn — ấn bản tuyển chọn chất lượng cao tại Piepub.net (14 chương (12.9 vạn chữ (129,399 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Nhất Thiết Cảnh\" là một trong những tác phẩm tiêu biểu của Khánh Sơn, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 14 chương (12.9 vạn chữ (129,399 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm tản văn triết lý sâu sắc của Khánh Sơn",
+  "description": "Những trang viết tĩnh tại về tâm cảnh, sự cô độc, tình yêu và hành trình tìm kiếm tự do tinh thần giữa cõi đời vạn biến.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nKhánh Sơn (từng được biết đến với bút danh An Ni Bảo Bối) là tượng đài văn học thanh xuân và tản văn chiêm nghiệm của Trung Quốc suốt hơn hai thập kỷ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Nhất Thiết Cảnh\" phản ánh độ chín muồi trong tư tưởng của Khánh Sơn: mọi cảnh giới bên ngoài đều bắt nguồn từ tự tâm. Văn phong tinh khiết, sâu thẳm và đầy sức gợi.",
   "tags": [
     "Khánh Sơn",
-    "Triet Hoc"
+    "An Ni Bảo Bối",
+    "Tản văn",
+    "Thiền vị",
+    "Triết lý"
   ],
   "chapters": [
     {

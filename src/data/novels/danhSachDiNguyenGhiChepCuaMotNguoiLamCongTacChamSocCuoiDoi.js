@@ -1,9 +1,9 @@
 export const danhSachDiNguyenGhiChepCuaMotNguoiLamCongTacChamSocCuoiDoi = {
   "id": "danh-sach-di-nguyen-ghi-chep-cua-mot-nguoi-lam-cong-tac-cham-soc-cuoi-doi",
   "title": "Danh sách di nguyện: Ghi chép của một người làm công tác chăm sóc cuối đời",
-  "originalTitle": "",
+  "originalTitle": "遗愿清单：一位临终关怀工作者的手记",
   "author": "Kỷ Từ Ân",
-  "authorBio": "",
+  "authorBio": "Kỷ Từ Ân (纪慈恩) là nhân viên công tác chăm sóc giảm nhẹ cuối đời (Hospice Care) với nhiều năm đồng hành cùng bệnh nhân giai đoạn cuối.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,15 @@ export const danhSachDiNguyenGhiChepCuaMotNguoiLamCongTacChamSocCuoiDoi = {
   "wordCount": "10.7 vạn chữ (107,455 chữ)",
   "totalChapters": "27 chương (10.7 vạn chữ (107,455 chữ))",
   "cover": "/covers/danh-sach-di-nguyen-ghi-chep-cua-mot-nguoi-lam-cong-tac-cham-soc-cuoi-doi.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Danh sách di nguyện: Ghi chép của một người làm công tác chăm sóc cuối đời' của tác giả Kỷ Từ Ân — ấn bản tuyển chọn chất lượng cao tại Piepub.net (27 chương (10.7 vạn chữ (107,455 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Danh sách di nguyện: Ghi chép của một người làm công tác chăm sóc cuối đời\" là một trong những tác phẩm tiêu biểu của Kỷ Từ Ân, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 27 chương (10.7 vạn chữ (107,455 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm phi hư cấu xúc động sâu sắc về ý nghĩa của sự sống và cái chết",
+  "description": "Những ghi chép chân thực, lặng lẽ và đầy nước mắt bên giường bệnh của những người sắp đi hết cuộc đời — để người đang sống biết trân trọng hiện tại hơn.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nCuốn sách là tập hợp những mảnh ghép cuối cùng của hàng chục số phận khác nhau: từ nỗi hối tiếc muộn màng đến sự bình thản mỉm cười trước cửa tử. Một cuốn sách nhẹ nhàng nhưng có sức mạnh đánh thức trái tim vô cùng lớn.",
   "tags": [
     "Kỷ Từ Ân",
-    "Hien Thuc"
+    "Tản văn",
+    "Chăm sóc cuối đời",
+    "Nhân sinh",
+    "Chữa lành"
   ],
   "chapters": [
     {

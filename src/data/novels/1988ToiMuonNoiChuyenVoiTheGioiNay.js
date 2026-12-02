@@ -1,9 +1,9 @@
 export const n1988ToiMuonNoiChuyenVoiTheGioiNay = {
   "id": "1988-toi-muon-noi-chuyen-voi-the-gioi-nay",
   "title": "1988: Tôi muốn nói chuyện với thế giới này",
-  "originalTitle": "",
+  "originalTitle": "1988：我想和这个世界谈谈",
   "author": "Hàn Hàn",
-  "authorBio": "",
+  "authorBio": "Hàn Hàn (韩寒, sinh năm 1982) là nhà văn, tay đua xe chuyên nghiệp và đạo diễn điện ảnh nổi tiếng nhất thế hệ 8x Trung Quốc.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,15 @@ export const n1988ToiMuonNoiChuyenVoiTheGioiNay = {
   "wordCount": "2.9 vạn chữ (28,601 chữ)",
   "totalChapters": "41 chương (2.9 vạn chữ (28,601 chữ))",
   "cover": "/covers/1988-toi-muon-noi-chuyen-voi-the-gioi-nay.jpg",
-  "awards": "",
-  "description": "Tác phẩm '1988: Tôi muốn nói chuyện với thế giới này' của tác giả Hàn Hàn — ấn bản tuyển chọn chất lượng cao tại Piepub.net (41 chương (2.9 vạn chữ (28,601 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"1988: Tôi muốn nói chuyện với thế giới này\" là một trong những tác phẩm tiêu biểu của Hàn Hàn, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 41 chương (2.9 vạn chữ (28,601 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết đường trường bán chạy hàng triệu bản của Hàn Hàn",
+  "description": "Chuyến hành trình xuyên đêm trên chiếc xe 1988 cũ kỹ cùng cô gái điếm Na Na — cuộc đối thoại châm biếm, cô độc nhưng đầy trắc ẩn với thế giới hiện đại.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHàn Hàn là biểu tượng nổi loạn của thanh niên Trung Quốc đầu thế kỷ 21, từng được tạp chí Time bình chọn vào Top 100 nhân vật có ảnh hưởng nhất thế giới.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"1988: Tôi Muốn Nói Chuyện Với Thế Giới Này\" là cuốn tiểu thuyết đường trường (road novel) đậm chất điện ảnh. Giọng văn vừa ngông nghênh, hài hước chua cay, vừa ẩn chứa nỗi buồn sâu thẳm của những kẻ lạc lối giữa xã hội thực dụng.",
   "tags": [
     "Hàn Hàn",
-    "Hien Thuc"
+    "1988",
+    "Hiện thực xã hội",
+    "Văn học 8x",
+    "Road Novel"
   ],
   "chapters": [
     {

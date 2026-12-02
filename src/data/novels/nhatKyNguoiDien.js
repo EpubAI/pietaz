@@ -1,9 +1,9 @@
 export const nhatKyNguoiDien = {
   "id": "nhat-ky-nguoi-dien",
   "title": "Nhật Ký Người Điên",
-  "originalTitle": "",
+  "originalTitle": "狂人日记 (A Madman's Diary)",
   "author": "Lỗ Tấn",
-  "authorBio": "",
+  "authorBio": "Lỗ Tấn (鲁迅, 1881–1936) là đại văn hào vĩ đại nhất của văn học Trung Quốc hiện đại, người đặt nền móng cho phong trào Văn học mới Ngũ Tứ.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,14 @@ export const nhatKyNguoiDien = {
   "wordCount": "0.5 vạn chữ (4,853 chữ)",
   "totalChapters": "9 chương (0.5 vạn chữ (4,853 chữ))",
   "cover": "/covers/nhat-ky-nguoi-dien.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Nhật Ký Người Điên' của tác giả Lỗ Tấn — ấn bản tuyển chọn chất lượng cao tại Piepub.net (9 chương (0.5 vạn chữ (4,853 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Nhật Ký Người Điên\" là một trong những tác phẩm tiêu biểu của Lỗ Tấn, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 9 chương (0.5 vạn chữ (4,853 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm khai sinh văn học Bạch Thoại hiện đại Trung Quốc (1918)",
+  "description": "Bản cáo trạng đanh thép đầu tiên chống lại lễ giáo phong kiến 'ăn thịt người' qua lời tự sự đầy ám ảnh của một người bị coi là điên.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLỗ Tấn là linh hồn của văn học Trung Quốc thế kỷ 20. \"Nhật Ký Người Điên\" (1918) là truyện ngắn viết bằng bạch thoại hiện đại đầu tiên, mở ra kỷ nguyên mới cho văn đàn Trung Hoa.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nQua góc nhìn hoang tưởng của \"người điên\", Lỗ Tấn lật tẩy bộ mặt giả nhân giả nghĩa của xã hội phong kiến hàng ngàn năm: đằng sau hai chữ \"Nhân Nghĩa Đạo Đức\" chỉ là hai chữ \"Ăn Thịt Người\". Ngắn gọn, sắc lạnh và mang sức công phá tư tưởng bất hủ.",
   "tags": [
     "Lỗ Tấn",
-    "Hien Thuc"
+    "Nhật Ký Người Điên",
+    "Văn học kinh điển",
+    "Hiện thực phê phán"
   ],
   "chapters": [
     {

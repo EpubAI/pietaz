@@ -1,9 +1,9 @@
 export const hoSoAnMangLamThanh = {
   "id": "ho-so-an-mang-lam-thanh",
   "title": "Hồ sơ án mạng Lâm Thành",
-  "originalTitle": "",
+  "originalTitle": "临城刑警档案",
   "author": "Tứ Đan Phô",
-  "authorBio": "",
+  "authorBio": "Tứ Đan Phô (四丹铺) là tác giả chuyên viết trinh thám hình sự thực tế.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,14 @@ export const hoSoAnMangLamThanh = {
   "wordCount": "16.1 vạn chữ (161,427 chữ)",
   "totalChapters": "47 chương (16.1 vạn chữ (161,427 chữ))",
   "cover": "/covers/ho-so-an-mang-lam-thanh.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Hồ sơ án mạng Lâm Thành' của tác giả Tứ Đan Phô — ấn bản tuyển chọn chất lượng cao tại Piepub.net (47 chương (16.1 vạn chữ (161,427 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Hồ sơ án mạng Lâm Thành\" là một trong những tác phẩm tiêu biểu của Tứ Đan Phô, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 47 chương (16.1 vạn chữ (161,427 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết hình sự phá án gai góc",
+  "description": "Chuỗi trọng án liên hoàn tại thành phố Lâm Thành thử thách bản lĩnh và trực giác sắc bén của đội trọng án.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Hồ Sơ Án Mạng Lâm Thành\" tái hiện quy trình điều tra phá án chân thực, kịch tính với những màn truy vết tội phạm nghẹt thở.",
   "tags": [
     "Tứ Đan Phô",
-    "Trinh Tham"
+    "Trinh thám",
+    "Hình sự",
+    "Trọng án"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const quaiDamBenhVienTuThucHiepTeDuongDongHoaTrung = {
   "id": "quai-dam-benh-vien-tu-thuc-hiep-te-duong-dong-hoa-trung",
   "title": "Quái Đàm Bệnh Viện Tư Thục Hiệp Tế Đường Đồng Hoa Trung",
-  "originalTitle": "",
+  "originalTitle": "铜华中协济堂私立医院怪谈",
   "author": "Nam Lang",
-  "authorBio": "",
+  "authorBio": "Nam Lang (南琅) là tác giả nổi bật dòng quy tắc quái đàm và kinh dị đô thị.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,14 @@ export const quaiDamBenhVienTuThucHiepTeDuongDongHoaTrung = {
   "wordCount": "14.1 vạn chữ (141,246 chữ)",
   "totalChapters": "40 chương (14.1 vạn chữ (141,246 chữ))",
   "cover": "/covers/quai-dam-benh-vien-tu-thuc-hiep-te-duong-dong-hoa-trung.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Quái Đàm Bệnh Viện Tư Thục Hiệp Tế Đường Đồng Hoa Trung' của tác giả Nam Lang — ấn bản tuyển chọn chất lượng cao tại Piepub.net (40 chương (14.1 vạn chữ (141,246 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Quái Đàm Bệnh Viện Tư Thục Hiệp Tế Đường Đồng Hoa Trung\" là một trong những tác phẩm tiêu biểu của Nam Lang, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 40 chương (14.1 vạn chữ (141,246 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm quái đàm bệnh viện rợn người đặc sắc",
+  "description": "Bệnh viện tư thục Hiệp Tế Đường với những quy tắc trực đêm kỳ quái — chỉ cần làm sai một bước, cái chết sẽ ập xuống ngay lập tức.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Quái Đàm Bệnh Viện Tư Thục Hiệp Tế Đường Đồng Hoa Trung\" tận dụng triệt để không gian bệnh viện lạnh lẽo để tạo nên bầu không khí kinh dị ngột ngạt cùng hệ thống quy tắc sinh tồn đầy cạm bẫy.",
   "tags": [
     "Nam Lang",
-    "Huyen Bi"
+    "Quái đàm",
+    "Quy tắc",
+    "Kinh dị bệnh viện"
   ],
   "chapters": [
     {

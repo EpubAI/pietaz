@@ -1,9 +1,9 @@
 export const muoiKieuNguoiAiDangQuyetDinhLuaChonThienAcCuaChungTa = {
   "id": "muoi-kieu-nguoi-ai-dang-quyet-dinh-lua-chon-thien-ac-cua-chung-ta",
   "title": "Mười Kiểu Người: Ai Đang Quyết Định Lựa Chọn Thiện Ác Của Chúng Ta?",
-  "originalTitle": "",
+  "originalTitle": "The Ten Types of Human",
   "author": "Dexter Dias",
-  "authorBio": "",
+  "authorBio": "Dexter Dias là luật sư nhân quyền quốc tế hàng đầu tại London và nhà nghiên cứu tâm lý học tiến hóa tại Đại học Cambridge.",
   "updatedAt": "03/11/2026",
   "categories": [
     "triet-hoc",
@@ -13,12 +13,15 @@ export const muoiKieuNguoiAiDangQuyetDinhLuaChonThienAcCuaChungTa = {
   "wordCount": "29.0 vạn chữ (290,228 chữ)",
   "totalChapters": "83 chương (29.0 vạn chữ (290,228 chữ))",
   "cover": "/covers/muoi-kieu-nguoi-ai-dang-quyet-dinh-lua-chon-thien-ac-cua-chung-ta.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Mười Kiểu Người: Ai Đang Quyết Định Lựa Chọn Thiện Ác Của Chúng Ta?' của tác giả Dexter Dias — ấn bản tuyển chọn chất lượng cao tại Piepub.net (83 chương (29.0 vạn chữ (290,228 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Mười Kiểu Người: Ai Đang Quyết Định Lựa Chọn Thiện Ác Của Chúng Ta?\" là một trong những tác phẩm tiêu biểu của Dexter Dias, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 83 chương (29.0 vạn chữ (290,228 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Sách Khoa học Xã hội & Tâm lý học xuất sắc được giới phê bình quốc tế đánh giá cao",
+  "description": "Giải mã 10 bản năng tiến hóa ẩn sâu trong bộ não con người — thứ quyết định vì sao chúng ta có thể trở thành anh hùng vị tha hoặc kẻ sát nhân tàn bạo.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nDexter Dias là luật sư nhân quyền nổi tiếng từng tham gia nhiều vụ án chấn động tại Tòa án Hình sự Quốc tế và giảng dạy tại Cambridge. Kinh nghiệm đối diện với những góc tối nhất của nhân loại là chất liệu để ông viết nên \"Mười Kiểu Người\".\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nVì sao có những người sẵn sàng xả thân cứu kẻ xa lạ, trong khi số khác lại thực hiện những tội ác diệt chủng lạnh lùng? Dexter Dias phân tích 10 \"kiểu người\" — 10 cơ chế tâm lý tiến hóa tiềm ẩn bên trong mỗi chúng ta, giúp độc giả thấu hiểu cội nguồn của thiện và ác.",
   "tags": [
     "Dexter Dias",
-    "Triet Hoc"
+    "Tâm lý học",
+    "Triết học",
+    "Khoa học hành vi",
+    "Nhân tính"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const blue = {
   "id": "blue",
   "title": "Blue",
-  "originalTitle": "",
+  "originalTitle": "ブルー (Blue)",
   "author": "Hamanaka Aki",
-  "authorBio": "",
+  "authorBio": "Hamanaka Aki (浜中アキ) là tác giả văn học thanh xuân và tâm lý Nhật Bản.",
   "updatedAt": "03/11/2026",
   "categories": [
     "ngon-tinh",
@@ -13,12 +13,14 @@ export const blue = {
   "wordCount": "15.1 vạn chữ (150,647 chữ)",
   "totalChapters": "53 chương (15.1 vạn chữ (150,647 chữ))",
   "cover": "/covers/blue.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Blue' của tác giả Hamanaka Aki — ấn bản tuyển chọn chất lượng cao tại Piepub.net (53 chương (15.1 vạn chữ (150,647 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Blue\" là một trong những tác phẩm tiêu biểu của Hamanaka Aki, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 53 chương (15.1 vạn chữ (150,647 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết tâm lý thanh xuân tinh tế của Nhật Bản",
+  "description": "Câu chuyện nhẹ nhàng, trong trẻo nhưng phảng phất nỗi buồn man mác về tuổi trẻ, tình bạn và những rung động đầu đời.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Blue\" mang đậm sắc thái văn học Nhật Bản: tinh tế, dịu dàng và giàu cảm xúc nội tâm về những năm tháng thanh xuân không thể quay lại.",
   "tags": [
     "Hamanaka Aki",
-    "Ngon Tinh"
+    "Thanh xuân",
+    "Tâm lý",
+    "Nhật Bản"
   ],
   "chapters": [
     {

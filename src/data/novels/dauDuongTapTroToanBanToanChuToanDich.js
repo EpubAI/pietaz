@@ -1,9 +1,9 @@
 export const dauDuongTapTroToanBanToanChuToanDich = {
   "id": "dau-duong-tap-tro-toan-ban-toan-chu-toan-dich",
   "title": "Dậu Dương Tạp Trở (Toàn bản Toàn chú Toàn dịch)",
-  "originalTitle": "",
+  "originalTitle": "酉阳杂俎 (Youyang Zazu)",
   "author": "Đoàn Thành Thức (Trương Trọng Tài dịch chú)",
-  "authorBio": "",
+  "authorBio": "Đoàn Thành Thức (段成式, 803–863) là danh sĩ và nhà sưu tầm dị văn lỗi lạc thời Vãn Đường.",
   "updatedAt": "03/11/2026",
   "categories": [
     "lich-su",
@@ -13,12 +13,15 @@ export const dauDuongTapTroToanBanToanChuToanDich = {
   "wordCount": "33.5 vạn chữ (335,191 chữ)",
   "totalChapters": "73 chương (33.5 vạn chữ (335,191 chữ))",
   "cover": "/covers/dau-duong-tap-tro-toan-ban-toan-chu-toan-dich.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Dậu Dương Tạp Trở (Toàn bản Toàn chú Toàn dịch)' của tác giả Đoàn Thành Thức (Trương Trọng Tài dịch chú) — ấn bản tuyển chọn chất lượng cao tại Piepub.net (73 chương (33.5 vạn chữ (335,191 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dậu Dương Tạp Trở (Toàn bản Toàn chú Toàn dịch)\" là một trong những tác phẩm tiêu biểu của Đoàn Thành Thức (Trương Trọng Tài dịch chú), được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 73 chương (33.5 vạn chữ (335,191 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Kỳ thư ghi chép dị văn, phong tục và thần quái bậc nhất thời Đường",
+  "description": "Kho tàng bách khoa cổ đại ghi chép đủ mọi chuyện kỳ lạ từ thần tiên, yêu quái, thảo mộc, y dược đến dị văn bốn phương thời nhà Đường.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐoàn Thành Thức sống vào thế kỷ IX thời Đường, nổi tiếng uyên bác. \"Dậu Dương Tạp Trở\" của ông được coi là nguồn tư liệu quý giá bậc nhất cho văn học, sử học và nghiên cứu văn hóa dân gian Trung Hoa (thậm chí chứa dị bản sớm nhất thế giới của truyện Cô Bé Lọ Lem).\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nBản toàn dịch, toàn chú giúp độc giả hiện đại dễ dàng tiếp cận pho kỳ thư đồ sộ này: vừa kỳ ảo rợn người, vừa giàu giá trị khảo cổ văn hóa.",
   "tags": [
-    "Đoàn Thành Thức (Trương Trọng Tài dịch chú)",
-    "Lich Su"
+    "Đoàn Thành Thức",
+    "Dậu Dương Tạp Trở",
+    "Nhà Đường",
+    "Cổ điển",
+    "Dị văn"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const phuongChu = {
   "id": "phuong-chu",
   "title": "Phương Chu",
-  "originalTitle": "",
+  "originalTitle": "方舟 (Hakobune / The Ark)",
   "author": "Yūki Haruo (夕木春央)",
-  "authorBio": "",
+  "authorBio": "Yūki Haruo (夕木春央) là nhà văn trinh thám Honkaku thế hệ mới xuất sắc của Nhật Bản.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,15 @@ export const phuongChu = {
   "wordCount": "8.1 vạn chữ (81,207 chữ)",
   "totalChapters": "7 chương (8.1 vạn chữ (81,207 chữ))",
   "cover": "/covers/phuong-chu.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Phương Chu' của tác giả Yūki Haruo (夕木春央) — ấn bản tuyển chọn chất lượng cao tại Piepub.net (7 chương (8.1 vạn chữ (81,207 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Phương Chu\" là một trong những tác phẩm tiêu biểu của Yūki Haruo (夕木春央), được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 7 chương (8.1 vạn chữ (81,207 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Quán quân Bảng xếp hạng Trinh thám Tuần san Bunshun & Honkaku Mystery Best 10 (2023)",
+  "description": "Chín người bị mắc kẹt trong căn hầm ngầm ngập nước sau động đất. Để thoát ra, một người phải hy sinh ở lại vận hành cần gạt — và ngay lúc đó, án mạng xảy ra!",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nYūki Haruo gây chấn động văn đàn trinh thám Nhật Bản năm 2022–2023 khi \"Phương Chu\" (The Ark) càn quét vị trí số 1 trên hầu hết các bảng xếp hạng trinh thám uy tín nhất xứ Phù Tang.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nNhóm bạn trẻ bị nhốt trong công trình ngầm \"Phương Chu\" giữa rừng sâu sau một trận động đất. Nước đang dâng lên từng giờ. Lối thoát duy nhất đòi hỏi phải có một người ở lại hy sinh. Khi mọi người còn đang tranh cãi xem ai là kẻ phải chết, một vụ giết người tàn bạo nổ ra ngay trong hầm tối. Với cú lật kèo cuối truyện được đánh giá là tàn nhẫn và xuất sắc bậc nhất thập kỷ, \"Phương Chu\" là kiệt tác Honkaku không thể bỏ lỡ.",
   "tags": [
-    "Yūki Haruo (夕木春央)",
-    "Trinh Tham"
+    "Yūki Haruo",
+    "Phương Chu",
+    "Honkaku",
+    "Phòng kín",
+    "Cú twist chấn động"
   ],
   "chapters": [
     {

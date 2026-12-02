@@ -1,9 +1,9 @@
 export const daoSiDaTruongKiem = {
   "id": "dao-si-da-truong-kiem",
   "title": "Đạo Sĩ Dạ Trượng Kiếm",
-  "originalTitle": "",
+  "originalTitle": "道士夜杖剑",
   "author": "Thân Vẫn Chỉ Tiêm",
-  "authorBio": "",
+  "authorBio": "Thân Vẫn Chỉ Tiêm (亲吻指尖) là tác giả chuyên viết tiên hiệp cổ phong và trảm yêu trừ ma.",
   "updatedAt": "03/11/2026",
   "categories": [
     "tien-hiep",
@@ -13,12 +13,15 @@ export const daoSiDaTruongKiem = {
   "wordCount": "127.2 vạn chữ (1,272,217 chữ)",
   "totalChapters": "451 chương (127.2 vạn chữ (1,272,217 chữ))",
   "cover": "/covers/dao-si-da-truong-kiem.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Đạo Sĩ Dạ Trượng Kiếm' của tác giả Thân Vẫn Chỉ Tiêm — ấn bản tuyển chọn chất lượng cao tại Piepub.net (451 chương (127.2 vạn chữ (1,272,217 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đạo Sĩ Dạ Trượng Kiếm\" là một trong những tác phẩm tiêu biểu của Thân Vẫn Chỉ Tiêm, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 451 chương (127.2 vạn chữ (1,272,217 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết tiên hiệp trừ ma đặc sắc",
+  "description": "Vị đạo sĩ chống gậy đeo kiếm đi khắp nhân gian trong đêm tối, trảm yêu trừ ma và giữ gìn đạo tâm giữa hồng trần cuồn cuộn.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đạo Sĩ Dạ Trượng Kiếm\" mang đậm phong vị tiên hiệp cổ điển, đề cao khí tiết trượng nghĩa của người tu đạo.",
   "tags": [
     "Thân Vẫn Chỉ Tiêm",
-    "Tien Hiep"
+    "Tiên hiệp",
+    "Đạo sĩ",
+    "Trừ ma",
+    "Cổ phong"
   ],
   "chapters": [
     {

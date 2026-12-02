@@ -1,9 +1,9 @@
 export const matterhornTieuThuyetVeChienTranhVietNam = {
   "id": "matterhorn-tieu-thuyet-ve-chien-tranh-viet-nam",
   "title": "Matterhorn: Tiểu thuyết về Chiến tranh Việt Nam",
-  "originalTitle": "",
+  "originalTitle": "Matterhorn: A Novel of the Vietnam War",
   "author": "Karl Marlantes",
-  "authorBio": "",
+  "authorBio": "Karl Marlantes là cựu sĩ quan Thủy quân Lục chiến Hoa Kỳ từng tham chiến tại Việt Nam, dành 30 năm viết và hoàn thiện kiệt tác 'Matterhorn'.",
   "updatedAt": "03/11/2026",
   "categories": [
     "lich-su",
@@ -13,12 +13,15 @@ export const matterhornTieuThuyetVeChienTranhVietNam = {
   "wordCount": "28.0 vạn chữ (279,895 chữ)",
   "totalChapters": "28 chương (28.0 vạn chữ (279,895 chữ))",
   "cover": "/covers/matterhorn-tieu-thuyet-ve-chien-tranh-viet-nam.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Matterhorn: Tiểu thuyết về Chiến tranh Việt Nam' của tác giả Karl Marlantes — ấn bản tuyển chọn chất lượng cao tại Piepub.net (28 chương (28.0 vạn chữ (279,895 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Matterhorn: Tiểu thuyết về Chiến tranh Việt Nam\" là một trong những tác phẩm tiêu biểu của Karl Marlantes, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 28 chương (28.0 vạn chữ (279,895 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Best-seller New York Times • Giải thưởng Flaherty-Dunnan cho Tiểu thuyết đầu tay xuất sắc",
+  "description": "Bức tranh trần trụi, khốc liệt về những người lính trẻ trên căn cứ hỏa lực Matterhorn giữa rừng rậm mưa gió năm 1969 — nơi kẻ thù lớn nhất đôi khi là sự phi lý của chiến tranh.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nKarl Marlantes là cựu chiến binh Thủy quân Lục chiến Mỹ, được trao tặng nhiều huân chương chiến đấu. Ông mất hơn ba thập kỷ để viết và chỉnh sửa \"Matterhorn\" (2010), tác phẩm ngay lập tức được giới phê bình ca ngợi là một trong những tiểu thuyết chiến tranh vĩ đại nhất thế kỷ 21.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nLấy bối cảnh năm 1969 tại khu vực phi quân sự, câu chuyện theo chân trung úy trẻ Mellas và đại đội Bravo trong nhiệm vụ xây dựng rồi lại bỏ hoang, rồi lại tái chiếm căn cứ hỏa lực Matterhorn. Không tô hồng hay né tránh, Marlantes khắc họa trần trụi nỗi sợ hãi, bùn lầy, bệnh tật, mâu thuẫn sắc tộc và sự phi lý tàn nhẫn của bộ máy chiến tranh.",
   "tags": [
     "Karl Marlantes",
-    "Lich Su"
+    "Chiến tranh Việt Nam",
+    "Tiểu thuyết lịch sử",
+    "Quân sự",
+    "Kinh điển"
   ],
   "chapters": [
     {

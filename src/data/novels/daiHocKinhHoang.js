@@ -1,9 +1,9 @@
 export const daiHocKinhHoang = {
   "id": "dai-hoc-kinh-hoang",
   "title": "Đại Học Kinh Hoàng",
-  "originalTitle": "",
+  "originalTitle": "惊悚大学 (Đại Học Kinh Hoàng)",
   "author": "Đại Tống Phúc Hồng Phường",
-  "authorBio": "",
+  "authorBio": "Đại Tống Phúc Hồng Phường (大宋福红坊) là tác giả dòng kinh dị sinh tồn học đường.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,14 @@ export const daiHocKinhHoang = {
   "wordCount": "312.9 vạn chữ (3,128,586 chữ)",
   "totalChapters": "1276 chương (312.9 vạn chữ (3,128,586 chữ))",
   "cover": "/covers/dai-hoc-kinh-hoang.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Đại Học Kinh Hoàng' của tác giả Đại Tống Phúc Hồng Phường — ấn bản tuyển chọn chất lượng cao tại Piepub.net (1276 chương (312.9 vạn chữ (3,128,586 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đại Học Kinh Hoàng\" là một trong những tác phẩm tiêu biểu của Đại Tống Phúc Hồng Phường, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 1276 chương (312.9 vạn chữ (3,128,586 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết kinh dị học đường kịch tính",
+  "description": "Ngôi trường đại học bị nguyền rủa với những quy tắc sinh tồn đẫm máu — nơi sinh viên phải thi cử bằng chính mạng sống của mình.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đại Học Kinh Hoàng\" kết hợp không khí giảng đường quen thuộc với những màn sinh tồn rợn người, tạo nên sức hút căng thẳng liên tục.",
   "tags": [
-    "Đại Tống Phúc Hồng Phường",
-    "Huyen Bi"
+    "Kinh dị",
+    "Học đường",
+    "Sinh tồn",
+    "Quy tắc quái đàm"
   ],
   "chapters": [
     {

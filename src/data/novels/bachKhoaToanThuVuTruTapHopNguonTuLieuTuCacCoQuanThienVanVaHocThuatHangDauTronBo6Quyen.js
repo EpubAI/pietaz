@@ -1,9 +1,9 @@
 export const bachKhoaToanThuVuTruTapHopNguonTuLieuTuCacCoQuanThienVanVaHocThuatHangDauTronBo6Quyen = {
   "id": "bach-khoa-toan-thu-vu-tru-tap-hop-nguon-tu-lieu-tu-cac-co-quan-thien-van-va-hoc-thuat-hang-dau-tron-bo-6-quyen",
   "title": "Bách khoa Toàn thư Vũ trụ: Tập hợp nguồn tư liệu từ các cơ quan thiên văn và học thuật hàng đầu (Trọn bộ 6 quyển)",
-  "originalTitle": "",
+  "originalTitle": "Bách Khoa Toàn Thư Vũ Trụ (Trọn bộ 6 quyển)",
   "author": "Nirmala Nataraj",
-  "authorBio": "",
+  "authorBio": "Tổng hợp công trình biên soạn từ các cơ quan thiên văn học, vật lý thiên văn và viện nghiên cứu hàng đầu thế giới.",
   "updatedAt": "03/11/2026",
   "categories": [
     "khoa-hoc",
@@ -13,12 +13,15 @@ export const bachKhoaToanThuVuTruTapHopNguonTuLieuTuCacCoQuanThienVanVaHocThuatH
   "wordCount": "34.4 vạn chữ (343,965 chữ)",
   "totalChapters": "74 chương (34.4 vạn chữ (343,965 chữ))",
   "cover": "/covers/bach-khoa-toan-thu-vu-tru-tap-hop-nguon-tu-lieu-tu-cac-co-quan-thien-van-va-hoc-thuat-hang-dau-tron-bo-6-quyen.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Bách khoa Toàn thư Vũ trụ: Tập hợp nguồn tư liệu từ các cơ quan thiên văn và học thuật hàng đầu (Trọn bộ 6 quyển)' của tác giả Nirmala Nataraj — ấn bản tuyển chọn chất lượng cao tại Piepub.net (74 chương (34.4 vạn chữ (343,965 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Bách khoa Toàn thư Vũ trụ: Tập hợp nguồn tư liệu từ các cơ quan thiên văn và học thuật hàng đầu (Trọn bộ 6 quyển)\" là một trong những tác phẩm tiêu biểu của Nirmala Nataraj, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 74 chương (34.4 vạn chữ (343,965 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Bộ tư liệu khoa học vũ trụ đồ sộ 6 tập",
+  "description": "Hành trình khám phá từ Big Bang, hố đen, các thiên hà xa xôi đến công nghệ thám hiểm không gian hiện đại qua nguồn tư liệu thiên văn học chuẩn xác.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM & GIÁ TRỊ HỌC THUẬT ===\n\"Bách Khoa Toàn Thư Vũ Trụ (Trọn bộ 6 quyển)\" là bộ tài liệu khoa học thường thức đồ sộ, tổng hợp tri thức từ các cơ quan thiên văn và học thuật uy tín hàng đầu.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTừ nguồn gốc vụ nổ Big Bang, cấu trúc các ngôi sao, hố đen siêu khối lượng, vật chất tối cho đến lịch sử chinh phục không gian của nhân loại — tất cả được trình bày mạch lạc, khoa học nhưng vẫn đầy sức gợi mở kỳ vĩ về vị trí nhỏ bé của con người trong vũ trụ bao la.",
   "tags": [
-    "Nirmala Nataraj",
-    "Khoa Hoc"
+    "Thiên văn học",
+    "Vũ trụ",
+    "Khoa học",
+    "Bách khoa toàn thư",
+    "NASA"
   ],
   "chapters": [
     {

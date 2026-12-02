@@ -1,9 +1,9 @@
 export const danGianQuyVanThucLucChiAmDuongTienSinh = {
   "id": "dan-gian-quy-van-thuc-luc-chi-am-duong-tien-sinh",
   "title": "Dân Gian Quỷ Văn Thực Lục Chi Âm Dương Tiên Sinh",
-  "originalTitle": "",
+  "originalTitle": "民间鬼闻实录之阴阳先生",
   "author": "La Tiều Sâm (罗樵森)",
-  "authorBio": "",
+  "authorBio": "La Tiều Sâm (罗樵森) là tác giả nổi tiếng dòng linh dị dân gian Trung Quốc.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,14 @@ export const danGianQuyVanThucLucChiAmDuongTienSinh = {
   "wordCount": "199.3 vạn chữ (1,993,478 chữ)",
   "totalChapters": "1065 chương (199.3 vạn chữ (1,993,478 chữ))",
   "cover": "/covers/dan-gian-quy-van-thuc-luc-chi-am-duong-tien-sinh.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Dân Gian Quỷ Văn Thực Lục Chi Âm Dương Tiên Sinh' của tác giả La Tiều Sâm (罗樵森) — ấn bản tuyển chọn chất lượng cao tại Piepub.net (1065 chương (199.3 vạn chữ (1,993,478 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dân Gian Quỷ Văn Thực Lục Chi Âm Dương Tiên Sinh\" là một trong những tác phẩm tiêu biểu của La Tiều Sâm (罗樵森), được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 1065 chương (199.3 vạn chữ (1,993,478 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Series Dân Gian Quỷ Văn Thực Lục được yêu thích",
+  "description": "Những câu chuyện trừ tà, xem phong thủy và chạm trán quỷ dị chân thực của một vị Âm Dương Tiên Sinh hành tẩu chốn nhân gian.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nTác phẩm tái hiện sinh động văn hóa dân gian, các nghi thức trừ tà và những câu chuyện nhân quả rợn người.",
   "tags": [
-    "La Tiều Sâm (罗樵森)",
-    "Huyen Bi"
+    "La Tiều Sâm",
+    "Âm Dương Tiên Sinh",
+    "Linh dị dân gian",
+    "Huyền bí"
   ],
   "chapters": [
     {

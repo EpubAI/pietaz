@@ -1,9 +1,9 @@
 export const fyodorDostoevskyKhoiNguyen18211845CuocDoiQuaThuTuHoiKyVaPheBinh = {
   "id": "fyodor-dostoevsky-khoi-nguyen-1821-1845-cuoc-doi-qua-thu-tu-hoi-ky-va-phe-binh",
   "title": "Fyodor Dostoevsky — Khởi nguyên (1821–1845): Cuộc đời qua thư từ, hồi ký và phê bình",
-  "originalTitle": "",
+  "originalTitle": "Fyodor Dostoevsky: In the Beginning (1821–1845)",
   "author": "Thomas Gaiton Marullo",
-  "authorBio": "",
+  "authorBio": "Tư liệu tiểu sử khảo cứu toàn diện về tuổi thơ, gia đình và những năm tháng hình thành nhân cách của đại văn hào Fyodor Dostoevsky.",
   "updatedAt": "03/11/2026",
   "categories": [
     "lich-su",
@@ -13,12 +13,14 @@ export const fyodorDostoevskyKhoiNguyen18211845CuocDoiQuaThuTuHoiKyVaPheBinh = {
   "wordCount": "15.4 vạn chữ (154,157 chữ)",
   "totalChapters": "25 chương (15.4 vạn chữ (154,157 chữ))",
   "cover": "/covers/fyodor-dostoevsky-khoi-nguyen-1821-1845-cuoc-doi-qua-thu-tu-hoi-ky-va-phe-binh.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Fyodor Dostoevsky — Khởi nguyên (1821–1845): Cuộc đời qua thư từ, hồi ký và phê bình' của tác giả Thomas Gaiton Marullo — ấn bản tuyển chọn chất lượng cao tại Piepub.net (25 chương (15.4 vạn chữ (154,157 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Fyodor Dostoevsky — Khởi nguyên (1821–1845): Cuộc đời qua thư từ, hồi ký và phê bình\" là một trong những tác phẩm tiêu biểu của Thomas Gaiton Marullo, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 25 chương (15.4 vạn chữ (154,157 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Công trình nghiên cứu tiểu sử Dostoevsky kinh điển",
+  "description": "Hành trình từ cậu bé Fyodor lớn lên tại bệnh viện người nghèo ở Moscow đến khi hoàn thành tiểu thuyết đầu tay chấn động 'Những người nghèo khổ'.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nTập sách tái hiện 24 năm đầu đời đầy biến động của Dostoevsky qua thư từ gia đình và hồi ký của những người thân cận, giải mã nguồn gốc của nỗi trắc ẩn sâu sắc trong văn chương ông.",
   "tags": [
-    "Thomas Gaiton Marullo",
-    "Lich Su"
+    "Dostoevsky",
+    "Tiểu sử văn học",
+    "Văn học Nga",
+    "Lịch sử"
   ],
   "chapters": [
     {

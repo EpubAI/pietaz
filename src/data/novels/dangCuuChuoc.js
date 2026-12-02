@@ -1,9 +1,9 @@
 export const dangCuuChuoc = {
   "id": "dang-cuu-chuoc",
   "title": "Đấng Cứu Chuộc",
-  "originalTitle": "",
+  "originalTitle": "Frelseren (The Redeemer)",
   "author": "Jo Nesbø",
-  "authorBio": "",
+  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,15 @@ export const dangCuuChuoc = {
   "wordCount": "17.0 vạn chữ (170,299 chữ)",
   "totalChapters": "35 chương (17.0 vạn chữ (170,299 chữ))",
   "cover": "/covers/dang-cuu-chuoc.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Đấng Cứu Chuộc' của tác giả Jo Nesbø — ấn bản tuyển chọn chất lượng cao tại Piepub.net (35 chương (17.0 vạn chữ (170,299 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đấng Cứu Chuộc\" là một trong những tác phẩm tiêu biểu của Jo Nesbø, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 35 chương (17.0 vạn chữ (170,299 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tập 6 Series Harry Hole • Best-seller quốc tế",
+  "description": "Giữa mùa Giáng Sinh lạnh giá ở Oslo, một sát thủ chuyên nghiệp từ Croatia thực hiện vụ ám sát công khai giữa đám đông và biến mất không dấu vết trước mắt Harry Hole.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLà tập thứ 6 trong series kinh điển về thanh tra Harry Hole, \"Đấng Cứu Chuộc\" (The Redeemer) tiếp tục khẳng định tài năng bậc thầy của Jo Nesbø trong việc lồng ghép lịch sử chiến tranh đẫm máu vùng Balkan vào không khí lạnh lẽo của trinh thám Bắc Âu.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nGiữa đêm nhạc từ thiện của Cứu Thế Quân tại quảng trường Oslo tuyết rơi trắng xóa, một phát súng vang lên hạ gục người chỉ huy ngay trước mắt hàng trăm nhân chứng. Hung thủ là \"Kẻ Cứu Chuộc\" — tên sát thủ bí ẩn mang theo quá khứ chiến tranh đẫm máu từ Vukovar.\n\nHarry Hole phải lao vào cuộc truy đuổi xuyên biên giới đầy rẫy âm mưu chính trị, sự phản bội và những vết thương chiến tranh chưa bao giờ khép miệng. Càng tiến gần sự thật, Harry càng nhận ra ranh giới giữa kẻ thủ ác và nạn nhân mong manh hơn bao giờ hết.",
   "tags": [
     "Jo Nesbø",
-    "Trinh Tham"
+    "Harry Hole",
+    "Trinh thám Bắc Âu",
+    "Oslo",
+    "Sát thủ"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const hanhTrinhThoiGianSauUnderlandADeepTimeJourney = {
   "id": "hanh-trinh-thoi-gian-sau-underland-a-deep-time-journey",
   "title": "Hành Trình Thời Gian Sâu (Underland: A Deep Time Journey)",
-  "originalTitle": "",
+  "originalTitle": "Underland: A Deep Time Journey",
   "author": "Robert Macfarlane",
-  "authorBio": "",
+  "authorBio": "Robert Macfarlane là giáo sư văn học tại Đại học Cambridge và nhà văn viết về thiên nhiên — địa chất xuất sắc bậc nhất nước Anh.",
   "updatedAt": "03/11/2026",
   "categories": [
     "tan-van",
@@ -13,12 +13,15 @@ export const hanhTrinhThoiGianSauUnderlandADeepTimeJourney = {
   "wordCount": "17.4 vạn chữ (173,669 chữ)",
   "totalChapters": "20 chương (17.4 vạn chữ (173,669 chữ))",
   "cover": "/covers/hanh-trinh-thoi-gian-sau-underland-a-deep-time-journey.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Hành Trình Thời Gian Sâu (Underland: A Deep Time Journey)' của tác giả Robert Macfarlane — ấn bản tuyển chọn chất lượng cao tại Piepub.net (20 chương (17.4 vạn chữ (173,669 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Hành Trình Thời Gian Sâu (Underland: A Deep Time Journey)\" là một trong những tác phẩm tiêu biểu của Robert Macfarlane, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 20 chương (17.4 vạn chữ (173,669 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Giải thưởng Wainwright • Sách hay nhất năm của The New York Times, The Guardian, Economist",
+  "description": "Chuyến thám hiểm kỳ vĩ xuống thế giới ngầm dưới lòng đất: từ hang động tiền sử, hầm mộ Paris, sông ngầm Karst đến kho lưu trữ rác thải hạt nhân ngàn năm.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nRobert Macfarlane là bậc thầy của dòng văn học du ký — thiên nhiên (Nature Writing) đương đại. \"Underland\" là kiệt tác đỉnh cao của ông, đoạt hàng loạt giải thưởng văn học danh giá tại Anh và Mỹ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMacfarlane đưa chúng ta rời khỏi bề mặt trái đất quen thuộc để bước vào \"Thời gian sâu\" (Deep Time) dưới lòng đất — nơi lưu giữ ký ức địa chất hàng triệu năm và những dấu vết tương lai của kỷ Nhân Sinh. Một áng văn xuôi tráng lệ, giàu chất thơ và đầy ám ảnh.",
   "tags": [
     "Robert Macfarlane",
-    "Tan Van"
+    "Underland",
+    "Phi hư cấu",
+    "Thiên nhiên",
+    "Địa chất"
   ],
   "chapters": [
     {

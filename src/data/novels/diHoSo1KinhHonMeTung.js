@@ -1,9 +1,9 @@
 export const diHoSo1KinhHonMeTung = {
   "id": "di-ho-so-1-kinh-hon-me-tung",
   "title": "Dị Hồ Sơ 1: Kinh Hồn Mê Tung",
-  "originalTitle": "",
+  "originalTitle": "异档案1：惊魂迷踪",
   "author": "Sưu Dị Giả",
-  "authorBio": "",
+  "authorBio": "Sưu Dị Giả (搜异者) là tác giả chuyên viết hồ sơ kỳ bí và trinh thám siêu nhiên.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,14 @@ export const diHoSo1KinhHonMeTung = {
   "wordCount": "13.0 vạn chữ (130,105 chữ)",
   "totalChapters": "34 chương (13.0 vạn chữ (130,105 chữ))",
   "cover": "/covers/di-ho-so-1-kinh-hon-me-tung.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Dị Hồ Sơ 1: Kinh Hồn Mê Tung' của tác giả Sưu Dị Giả — ấn bản tuyển chọn chất lượng cao tại Piepub.net (34 chương (13.0 vạn chữ (130,105 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dị Hồ Sơ 1: Kinh Hồn Mê Tung\" là một trong những tác phẩm tiêu biểu của Sưu Dị Giả, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 34 chương (13.0 vạn chữ (130,105 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Series Dị Hồ Sơ kỳ bí hấp dẫn",
+  "description": "Tập 1 mở ra những hồ sơ mật ghi chép các sự kiện siêu nhiên không thể giải thích bằng khoa học thông thường.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dị Hồ Sơ 1: Kinh Hồn Mê Tung\" dẫn dắt người đọc khám phá những vụ án kỳ dị bị niêm phong trong kho lưu trữ bí mật.",
   "tags": [
     "Sưu Dị Giả",
-    "Huyen Bi"
+    "Huyền bí",
+    "Hồ sơ mật",
+    "Kinh dị"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const duaConCuaSuongMuTronBo6CuonChinhTruyenAmpNgoaiTruyen = {
   "id": "dua-con-cua-suong-mu-tron-bo-6-cuon-chinh-truyen-amp-ngoai-truyen",
   "title": "Đứa Con Của Sương Mù — Trọn Bộ 6 Cuốn (Chính Truyện &amp; Ngoại Truyện)",
-  "originalTitle": "",
+  "originalTitle": "Mistborn Series (Complete 6 Books: Era 1 & Era 2 + Secret History)",
   "author": "Brandon Sanderson",
-  "authorBio": "",
+  "authorBio": "Brandon Sanderson là 'Ông hoàng Fantasy hiện đại' người Mỹ, tác giả của The Stormlight Archive, Mistborn và người hoàn thành bộ Bánh Xe Thời Gian.",
   "updatedAt": "03/11/2026",
   "categories": [
     "ky-ao",
@@ -13,12 +13,15 @@ export const duaConCuaSuongMuTronBo6CuonChinhTruyenAmpNgoaiTruyen = {
   "wordCount": "140.4 vạn chữ (1,403,618 chữ)",
   "totalChapters": "281 chương (140.4 vạn chữ (1,403,618 chữ))",
   "cover": "/covers/dua-con-cua-suong-mu-tron-bo-6-cuon-chinh-truyen-amp-ngoai-truyen.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Đứa Con Của Sương Mù — Trọn Bộ 6 Cuốn (Chính Truyện &amp; Ngoại Truyện)' của tác giả Brandon Sanderson — ấn bản tuyển chọn chất lượng cao tại Piepub.net (281 chương (140.4 vạn chữ (1,403,618 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Đứa Con Của Sương Mù — Trọn Bộ 6 Cuốn (Chính Truyện &amp; Ngoại Truyện)\" là một trong những tác phẩm tiêu biểu của Brandon Sanderson, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 281 chương (140.4 vạn chữ (1,403,618 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Top Fantasy kinh điển thế giới • Bán hơn 40 triệu bản toàn cầu",
+  "description": "Thế giới nơi tro bụi rơi từ bầu trời và Chúa Tể Tối Cao thống trị suốt ngàn năm — cô gái trộm cắp Vin phát hiện mình là Mistborn, người mang sức mạnh nuốt kim loại để chiến đấu.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBrandon Sanderson là tiểu thuyết gia kỳ ảo (Epic Fantasy) vĩ đại nhất thế hệ hiện đại, nổi tiếng với nghệ thuật xây dựng hệ thống phép thuật (Hard Magic System) chặt chẽ và những cú twist lịch sử chấn động.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTrọn bộ 6 cuốn \"Đứa Con Của Sương Mù\" (Mistborn) đưa người đọc vào vũ trụ Cosmere hùng vĩ với hệ thống phép thuật Allomancy độc đáo bậc nhất: nuốt các loại kim loại để thi triển năng lực siêu phàm. Một kiệt tác về cách mạng, niềm tin và số phận.",
   "tags": [
     "Brandon Sanderson",
-    "Ky Ao"
+    "Mistborn",
+    "Fantasy kinh điển",
+    "Kỳ ảo",
+    "Allomancy"
   ],
   "chapters": [
     {

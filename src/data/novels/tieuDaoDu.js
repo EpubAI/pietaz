@@ -1,9 +1,9 @@
 export const tieuDaoDu = {
   "id": "tieu-dao-du",
   "title": "Tiêu Dao Du",
-  "originalTitle": "",
+  "originalTitle": "逍遥游 (Tiêu Dao Du)",
   "author": "Ban Vũ",
-  "authorBio": "",
+  "authorBio": "Ban Vũ (班宇, sinh năm 1986 tại Thẩm Dương) là đại diện kiệt xuất của làn sóng 'Phục hưng văn học Đông Bắc' đương đại Trung Quốc.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,15 @@ export const tieuDaoDu = {
   "wordCount": "11.2 vạn chữ (111,802 chữ)",
   "totalChapters": "8 chương (11.2 vạn chữ (111,802 chữ))",
   "cover": "/covers/tieu-dao-du.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Tiêu Dao Du' của tác giả Ban Vũ — ấn bản tuyển chọn chất lượng cao tại Piepub.net (8 chương (11.2 vạn chữ (111,802 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tiêu Dao Du\" là một trong những tác phẩm tiêu biểu của Ban Vũ, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 8 chương (11.2 vạn chữ (111,802 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm tiêu biểu của làn sóng Văn học Đông Bắc mới • Được chuyển thể điện ảnh",
+  "description": "Bức tranh hiện thực trầm buồn mà kiên cường về những công nhân mất việc nơi thành phố công nghiệp Thẩm Dương lạnh giá hậu cải cách.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBan Vũ là một trong \"Tam kiệt văn học Đông Bắc\" (cùng Song Tuyết Đào, Trịnh Chấp), nổi danh với văn phong lạnh lùng, trầm mặc nhưng ấm áp tình người về vùng đất công nghiệp cũ kỹ Đông Bắc Trung Quốc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Tiêu Dao Du\" khắc họa số phận của những con người bình dân bị bỏ lại phía sau cơn lốc chuyển đổi kinh tế ở Thẩm Dương. Giữa tuyết trắng và những nhà máy hoang tàn, họ vẫn tìm cách giữ lấy phẩm giá, tình thân và chút hài hước chua chát để bước tiếp.",
   "tags": [
     "Ban Vũ",
-    "Hien Thuc"
+    "Văn học Đông Bắc",
+    "Hiện thực xã hội",
+    "Thẩm Dương",
+    "Truyện vừa"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const tuyenTap6TacPhamKinhDienCuaErichMariaRemarque = {
   "id": "tuyen-tap-6-tac-pham-kinh-dien-cua-erich-maria-remarque",
   "title": "Tuyển tập 6 tác phẩm kinh điển của Erich Maria Remarque",
-  "originalTitle": "",
+  "originalTitle": "Tuyển tập 6 kiệt tác của Erich Maria Remarque",
   "author": "Erich Maria Remarque",
-  "authorBio": "",
+  "authorBio": "Erich Maria Remarque (1898–1970) là nhà văn Đức lừng danh thế giới, tiếng nói phản chiến vĩ đại của thế hệ mất mát sau Thế chiến I & II.",
   "updatedAt": "03/11/2026",
   "categories": [
     "lich-su",
@@ -13,12 +13,15 @@ export const tuyenTap6TacPhamKinhDienCuaErichMariaRemarque = {
   "wordCount": "93.7 vạn chữ (937,055 chữ)",
   "totalChapters": "138 chương (93.7 vạn chữ (937,055 chữ))",
   "cover": "/covers/tuyen-tap-6-tac-pham-kinh-dien-cua-erich-maria-remarque.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Tuyển tập 6 tác phẩm kinh điển của Erich Maria Remarque' của tác giả Erich Maria Remarque — ấn bản tuyển chọn chất lượng cao tại Piepub.net (138 chương (93.7 vạn chữ (937,055 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tuyển tập 6 tác phẩm kinh điển của Erich Maria Remarque\" là một trong những tác phẩm tiêu biểu của Erich Maria Remarque, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 138 chương (93.7 vạn chữ (937,055 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "6 kiệt tác phản chiến và nhân văn bất hủ của văn học Đức thế kỷ 20",
+  "description": "Hợp tuyển 6 tiểu thuyết kinh điển của Remarque (Phía Tây Không Có Gì Lạ, Khải Hoàn Môn, Ba Người Bạn...) — bản cáo trạng đẫm máu về chiến tranh và khát vọng sống.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nErich Maria Remarque từng trực tiếp tham chiến trong Thế chiến I và bị thương nặng. Trải nghiệm địa ngục nơi chiến hào đã giúp ông viết nên \"Phía Tây Không Có Gì Lạ\" — một trong những tiểu thuyết phản chiến vĩ đại nhất mọi thời đại.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTuyển tập 6 tác phẩm kinh điển này tái hiện trọn vẹn bi kịch của \"thế hệ bị hủy diệt\" giữa hai cuộc Thế chiến. Dù viết về bom đạn, lưu vong hay cái chết, trang văn của Remarque vẫn rực sáng tình đồng đội, tình yêu mãnh liệt như trong \"Khải Hoàn Môn\" và lòng trắc ẩn sâu thẳm dành cho thân phận con người.",
   "tags": [
     "Erich Maria Remarque",
-    "Lich Su"
+    "Phía Tây Không Có Gì Lạ",
+    "Khải Hoàn Môn",
+    "Phản chiến",
+    "Kinh điển"
   ],
   "chapters": [
     {

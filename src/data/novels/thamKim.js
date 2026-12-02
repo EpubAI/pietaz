@@ -1,9 +1,9 @@
 export const thamKim = {
   "id": "tham-kim",
   "title": "Thám Kim",
-  "originalTitle": "",
+  "originalTitle": "探金",
   "author": "Yên Thư (烟书)",
-  "authorBio": "",
+  "authorBio": "Yên Thư (燕书) là tác giả dòng truyện trinh thám - hiện thực và thám hiểm.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,14 @@ export const thamKim = {
   "wordCount": "15.3 vạn chữ (153,144 chữ)",
   "totalChapters": "18 chương (15.3 vạn chữ (153,144 chữ))",
   "cover": "/covers/tham-kim.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Thám Kim' của tác giả Yên Thư (烟书) — ấn bản tuyển chọn chất lượng cao tại Piepub.net (18 chương (15.3 vạn chữ (153,144 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Thám Kim\" là một trong những tác phẩm tiêu biểu của Yên Thư (烟书), được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 18 chương (15.3 vạn chữ (153,144 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm trinh thám thám hiểm hấp dẫn",
+  "description": "Hành trình lần theo dấu vết kho báu và những vụ án mạng bí ẩn ẩn giấu đằng sau ánh hào quang của vàng bạc.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Thám Kim\" khai thác lòng tham con người trước cám dỗ của kho báu, dẫn dắt độc giả qua những màn đấu trí và điều tra gay cấn.",
   "tags": [
-    "Yên Thư (烟书)",
-    "Hien Thuc"
+    "Yên Thư",
+    "Trinh thám",
+    "Thám hiểm",
+    "Bí ẩn"
   ],
   "chapters": [
     {

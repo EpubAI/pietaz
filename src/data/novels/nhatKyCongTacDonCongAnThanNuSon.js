@@ -1,9 +1,9 @@
 export const nhatKyCongTacDonCongAnThanNuSon = {
   "id": "nhat-ky-cong-tac-don-cong-an-than-nu-son",
   "title": "Nhật Ký Công Tác Đồn Công An Thần Nữ Sơn",
-  "originalTitle": "",
+  "originalTitle": "神女山派出所工作日志",
   "author": "Phí Nhận (沸刃)",
-  "authorBio": "",
+  "authorBio": "Phí Nhận (费刃) là tác giả chuyên viết về đề tài cảnh sát cơ sở và hiện thực đời sống vùng núi Trung Quốc.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,14 @@ export const nhatKyCongTacDonCongAnThanNuSon = {
   "wordCount": "38.6 vạn chữ (385,860 chữ)",
   "totalChapters": "108 chương (38.6 vạn chữ (385,860 chữ))",
   "cover": "/covers/nhat-ky-cong-tac-don-cong-an-than-nu-son.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Nhật Ký Công Tác Đồn Công An Thần Nữ Sơn' của tác giả Phí Nhận (沸刃) — ấn bản tuyển chọn chất lượng cao tại Piepub.net (108 chương (38.6 vạn chữ (385,860 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Nhật Ký Công Tác Đồn Công An Thần Nữ Sơn\" là một trong những tác phẩm tiêu biểu của Phí Nhận (沸刃), được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 108 chương (38.6 vạn chữ (385,860 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm hiện thực đời sống cảnh sát cơ sở được yêu thích",
+  "description": "Những câu chuyện chân thực, dở khóc dở cười nhưng thấm đẫm tình người của các chiến sĩ công an cắm chốt tại đồn vùng núi hẻo lánh Thần Nữ Sơn.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Nhật Ký Công Tác Đồn Công An Thần Nữ Sơn\" của Phí Nhận mang đến góc nhìn cận cảnh, mộc mạc về công việc thường nhật của lực lượng công an nơi vùng núi sâu.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhông có những màn đấu súng Hollywood, cuốn sách là chuỗi vụ việc nhỏ nhặt đời thường: mất gà, tranh chấp đất đai, giải cứu người lạc núi, hòa giải mâu thuẫn gia đình... Qua ngòi bút hóm hỉnh và ấm áp, hình ảnh người chiến sĩ cơ sở hiện lên gần gũi, chân thành và đầy trách nhiệm.",
   "tags": [
-    "Phí Nhận (沸刃)",
-    "Hien Thuc"
+    "Phí Nhận",
+    "Hiện thực xã hội",
+    "Cảnh sát cơ sở",
+    "Đời thường"
   ],
   "chapters": [
     {

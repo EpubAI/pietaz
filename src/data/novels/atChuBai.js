@@ -1,9 +1,9 @@
 export const atChuBai = {
   "id": "at-chu-bai",
   "title": "Át Chủ Bài",
-  "originalTitle": "",
+  "originalTitle": "王牌 (Át Chủ Bài)",
   "author": "Hà Tả",
-  "authorBio": "",
+  "authorBio": "Hà Tả (何左) — Tác giả kỳ cựu của dòng tiểu thuyết đô thị và đấu trí.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,14 @@ export const atChuBai = {
   "wordCount": "209.7 vạn chữ (2,097,494 chữ)",
   "totalChapters": "848 chương (209.7 vạn chữ (2,097,494 chữ))",
   "cover": "/covers/at-chu-bai.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Át Chủ Bài' của tác giả Hà Tả — ấn bản tuyển chọn chất lượng cao tại Piepub.net (848 chương (209.7 vạn chữ (2,097,494 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Át Chủ Bài\" là một trong những tác phẩm tiêu biểu của Hà Tả, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 848 chương (209.7 vạn chữ (2,097,494 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết đô thị đấu trí hấp dẫn",
+  "description": "Những màn đấu trí cân não nơi thương trường và xã hội hiện đại, nơi kẻ nắm giữ quân bài tẩy cuối cùng sẽ là người chiến thắng.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Át Chủ Bài\" tiếp tục khẳng định phong cách kể chuyện chắc tay, nhiều tình tiết bất ngờ của Hà Tả.",
   "tags": [
     "Hà Tả",
-    "Hien Thuc"
+    "Đô thị",
+    "Đấu trí",
+    "Hiện thực"
   ],
   "chapters": [
     {

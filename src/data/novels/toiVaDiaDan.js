@@ -1,9 +1,9 @@
 export const toiVaDiaDan = {
   "id": "toi-va-dia-dan",
   "title": "Tôi và Địa Đàn",
-  "originalTitle": "",
+  "originalTitle": "我与地坛 (Me and the Temple of Earth)",
   "author": "Sử Thiết Sinh",
-  "authorBio": "",
+  "authorBio": "Sử Thiết Sinh (史铁生, 1951–2010) là nhà văn, nhà tư tưởng kiệt xuất của Trung Quốc đương đại, chủ nhân Giải thưởng Văn học Lỗ Tấn.",
   "updatedAt": "03/11/2026",
   "categories": [
     "tan-van",
@@ -13,12 +13,15 @@ export const toiVaDiaDan = {
   "wordCount": "11.1 vạn chữ (110,927 chữ)",
   "totalChapters": "17 chương (11.1 vạn chữ (110,927 chữ))",
   "cover": "/covers/toi-va-dia-dan.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Tôi và Địa Đàn' của tác giả Sử Thiết Sinh — ấn bản tuyển chọn chất lượng cao tại Piepub.net (17 chương (11.1 vạn chữ (110,927 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tôi và Địa Đàn\" là một trong những tác phẩm tiêu biểu của Sử Thiết Sinh, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 17 chương (11.1 vạn chữ (110,927 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Giải thưởng Văn học Lỗ Tấn • Một trong những áng tản văn hay nhất Trung Quốc thế kỷ 20",
+  "description": "Những dòng tự sự đẫm nước mắt và ánh sáng trí tuệ của Sử Thiết Sinh tại công viên Địa Đàn hoang vắng — nơi ông đối diện với đôi chân liệt và tìm ra ý nghĩa sự sống.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNăm 21 tuổi, Sử Thiết Sinh bị liệt hai chân vĩnh viễn. Trong tuyệt vọng cùng cực, ông tìm đến văn chương và trở thành một trong những tâm hồn cao đẹp, sâu sắc nhất văn đàn Trung Quốc hiện đại.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Tôi và Địa Đàn\" là áng tản văn bất hủ viết về những ngày tháng Sử Thiết Sinh tự đẩy xe lăn vào khu vườn cổ Địa Đàn để trốn chạy cái nhìn thương hại của thế gian, và về tình yêu thầm lặng đến xé lòng của người mẹ. Tác phẩm không chỉ là khúc tự sự vượt lên nghịch cảnh, mà còn là bản chiêm nghiệm triết học sâu thẳm về cái chết, sự sống và tình mẫu tử thiêng liêng.",
   "tags": [
     "Sử Thiết Sinh",
-    "Tan Van"
+    "Tôi và Địa Đàn",
+    "Tản văn kinh điển",
+    "Triết lý sống",
+    "Chữa lành"
   ],
   "chapters": [
     {

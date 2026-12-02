@@ -1,9 +1,9 @@
 export const taTuDiaNgucDenNamSinhTuNhanGian = {
   "id": "ta-tu-dia-nguc-den-nam-sinh-tu-nhan-gian",
   "title": "Ta Từ Địa Ngục Đến, Nắm Sinh Tử Nhân Gian",
-  "originalTitle": "",
+  "originalTitle": "我从地狱来，掌人间生死",
   "author": "Vân Hội Tiếu (云会笑)",
-  "authorBio": "",
+  "authorBio": "Vân Hội Tiếu (云会笑) là tác giả dòng truyện huyền bí đô thị và sảng văn linh dị.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,14 @@ export const taTuDiaNgucDenNamSinhTuNhanGian = {
   "wordCount": "109.8 vạn chữ (1,098,144 chữ)",
   "totalChapters": "598 chương (109.8 vạn chữ (1,098,144 chữ))",
   "cover": "/covers/ta-tu-dia-nguc-den-nam-sinh-tu-nhan-gian.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Ta Từ Địa Ngục Đến, Nắm Sinh Tử Nhân Gian' của tác giả Vân Hội Tiếu (云会笑) — ấn bản tuyển chọn chất lượng cao tại Piepub.net (598 chương (109.8 vạn chữ (1,098,144 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Ta Từ Địa Ngục Đến, Nắm Sinh Tử Nhân Gian\" là một trong những tác phẩm tiêu biểu của Vân Hội Tiếu (云会笑), được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 598 chương (109.8 vạn chữ (1,098,144 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết huyền bí đô thị lôi cuốn",
+  "description": "Trở về từ cõi địa ngục với quyền năng phán xét sinh tử, nhân vật chính quét sạch mọi thế lực tà ác và bất công nơi nhân gian.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nNhịp truyện nhanh, tình tiết sảng khoái cùng yếu tố huyền bí nhân quả tạo nên sức hút đặc trưng cho \"Ta Từ Địa Ngục Đến, Nắm Sinh Tử Nhân Gian\".",
   "tags": [
-    "Vân Hội Tiếu (云会笑)",
-    "Hien Thuc"
+    "Vân Hội Tiếu",
+    "Huyền bí",
+    "Đô thị dị năng",
+    "Địa ngục"
   ],
   "chapters": [
     {

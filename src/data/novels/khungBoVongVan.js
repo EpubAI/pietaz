@@ -1,9 +1,9 @@
 export const khungBoVongVan = {
   "id": "khung-bo-vong-van",
   "title": "Khủng Bố Võng Văn",
-  "originalTitle": "",
+  "originalTitle": "恐怖网文 (Khủng Bố Võng Văn)",
   "author": "Thuần Khiết Đích Tiểu Long",
-  "authorBio": "",
+  "authorBio": "Thuần Khiết Đích Tiểu Long (纯洁滴小龙) — Đại thần dòng linh dị kinh dị trên Qidian.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,13 @@ export const khungBoVongVan = {
   "wordCount": "234.6 vạn chữ (2,346,332 chữ)",
   "totalChapters": "982 chương (234.6 vạn chữ (2,346,332 chữ))",
   "cover": "/covers/khung-bo-vong-van.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Khủng Bố Võng Văn' của tác giả Thuần Khiết Đích Tiểu Long — ấn bản tuyển chọn chất lượng cao tại Piepub.net (982 chương (234.6 vạn chữ (2,346,332 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Khủng Bố Võng Văn\" là một trong những tác phẩm tiêu biểu của Thuần Khiết Đích Tiểu Long, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 982 chương (234.6 vạn chữ (2,346,332 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm mở màn phong cách kinh dị phá cách của Thuần Khiết Đích Tiểu Long",
+  "description": "Khi những tình tiết kinh dị viết trong tiểu thuyết mạng bỗng trở thành sự thật ngoài đời thực, tác giả phải tự mình đối mặt với cơn ác mộng do chính tay mình tạo ra.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nÝ tưởng meta độc đáo kết hợp bầu không khí rợn người giúp \"Khủng Bố Võng Văn\" trở thành tác phẩm kinh dị giải trí cực kỳ cuốn hút.",
   "tags": [
     "Thuần Khiết Đích Tiểu Long",
-    "Huyen Bi"
+    "Kinh dị",
+    "Linh dị đô thị"
   ],
   "chapters": [
     {

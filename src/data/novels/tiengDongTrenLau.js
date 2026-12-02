@@ -1,9 +1,9 @@
 export const tiengDongTrenLau = {
   "id": "tieng-dong-tren-lau",
   "title": "Tiếng Động Trên Lầu",
-  "originalTitle": "",
+  "originalTitle": "楼上的动静",
   "author": "Đông Môn Đại Vi",
-  "authorBio": "",
+  "authorBio": "Đông Môn Đại Vi (东门大维) là cây bút trinh thám - huyền nghi đô thị sắc sảo của văn học mạng Trung Quốc.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,14 @@ export const tiengDongTrenLau = {
   "wordCount": "2.2 vạn chữ (22,182 chữ)",
   "totalChapters": "1 chương (2.2 vạn chữ (22,182 chữ))",
   "cover": "/covers/tieng-dong-tren-lau.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Tiếng Động Trên Lầu' của tác giả Đông Môn Đại Vi — ấn bản tuyển chọn chất lượng cao tại Piepub.net (1 chương (2.2 vạn chữ (22,182 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tiếng Động Trên Lầu\" là một trong những tác phẩm tiêu biểu của Đông Môn Đại Vi, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 1 chương (2.2 vạn chữ (22,182 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết huyền nghi đô thị lôi cuốn",
+  "description": "Những âm thanh kỳ quái vọng xuống từ căn hộ tầng trên lúc nửa đêm kéo nhân vật chính vào một bí ẩn rợn người ngay giữa khu chung cư tưởng chừng yên bình.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tiếng Động Trên Lầu\" khai thác nỗi ám ảnh rất đỗi đời thường của cư dân đô thị hiện đại: tiếng bước chân, tiếng kéo đồ lúc nửa đêm từ căn hộ tầng trên vốn đang bỏ trống.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nVới nhịp điệu căng thẳng và nghệ thuật dẫn dắt nghi vấn khéo léo, Đông Môn Đại Vi biến không gian chung cư chật hẹp thành một mê cung của sự nghi kỵ, bí mật quá khứ và những cú lật mặt bất ngờ.",
   "tags": [
     "Đông Môn Đại Vi",
-    "Hien Thuc"
+    "Huyền nghi",
+    "Trinh thám đô thị",
+    "Bí ẩn"
   ],
   "chapters": [
     {

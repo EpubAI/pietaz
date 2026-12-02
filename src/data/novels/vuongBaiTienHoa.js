@@ -1,9 +1,9 @@
 export const vuongBaiTienHoa = {
   "id": "vuong-bai-tien-hoa",
   "title": "Vương Bài Tiến Hóa",
-  "originalTitle": "",
+  "originalTitle": "王牌进化 (Quyển Thổ)",
   "author": "Quyển Thổ",
-  "authorBio": "",
+  "authorBio": "Quyển Thổ (卷土) là đại thần khai sáng dòng văn học 'Vô hạn lưu số liệu hóa' trên Qidian, tác giả của Vương Bài Tiến Hóa và Tối Chung Tiến Hóa.",
   "updatedAt": "03/11/2026",
   "categories": [
     "ky-ao",
@@ -13,12 +13,15 @@ export const vuongBaiTienHoa = {
   "wordCount": "306.3 vạn chữ (3,062,626 chữ)",
   "totalChapters": "1216 chương (306.3 vạn chữ (3,062,626 chữ))",
   "cover": "/covers/vuong-bai-tien-hoa.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Vương Bài Tiến Hóa' của tác giả Quyển Thổ — ấn bản tuyển chọn chất lượng cao tại Piepub.net (1216 chương (306.3 vạn chữ (3,062,626 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Vương Bài Tiến Hóa\" là một trong những tác phẩm tiêu biểu của Quyển Thổ, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 1216 chương (306.3 vạn chữ (3,062,626 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tượng đài dòng Vô hạn lưu trên Qidian • Khai sinh chuẩn mực chiến đấu số liệu",
+  "description": "Bước vào thế giới ác mộng của các trò chơi arcade kinh điển, Phương Lâm dùng trí tuệ tàn nhẫn và tính toán chi li để sinh tồn và tiến hóa.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nQuyển Thổ là một trong những tác giả có sức ảnh hưởng lớn nhất lịch sử văn học mạng Trung Quốc ở mảng vô hạn lưu. \"Vương Bài Tiến Hóa\" đã thiết lập nên hệ thống thuộc tính, trang bị và đấu trí kinh điển cho hàng ngàn tác phẩm hậu bối.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhông dựa vào may mắn hay sức mạnh vô lý, Phương Lâm chiến thắng bằng bộ óc phân tích lạnh lùng, tận dụng từng kẽ hở của quy tắc không gian ác mộng. Những trận chiến trong thế giới Tam Quốc, Quyền Hoàng... kịch tính đến nghẹt thở.",
   "tags": [
     "Quyển Thổ",
-    "Ky Ao"
+    "Vô hạn lưu",
+    "Kỳ ảo",
+    "Số liệu hóa",
+    "Sinh tồn"
   ],
   "chapters": [
     {

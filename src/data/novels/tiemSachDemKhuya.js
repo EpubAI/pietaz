@@ -1,9 +1,9 @@
 export const tiemSachDemKhuya = {
   "id": "tiem-sach-dem-khuya",
   "title": "Tiệm Sách Đêm Khuya",
-  "originalTitle": "",
+  "originalTitle": "深夜书屋 (Tiệm Sách Đêm Khuya)",
   "author": "Thuần Khiết Đích Tiểu Long",
-  "authorBio": "",
+  "authorBio": "Thuần Khiết Đích Tiểu Long (纯洁滴小龙) là đại thần dòng linh dị - trinh thám hàng đầu trên Qidian, tác giả của 'Khủng Bố Võng Văn', 'Tiệm Sách Đêm Khuya'.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,14 @@ export const tiemSachDemKhuya = {
   "wordCount": "287.6 vạn chữ (2,875,797 chữ)",
   "totalChapters": "1167 chương (287.6 vạn chữ (2,875,797 chữ))",
   "cover": "/covers/tiem-sach-dem-khuya.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Tiệm Sách Đêm Khuya' của tác giả Thuần Khiết Đích Tiểu Long — ấn bản tuyển chọn chất lượng cao tại Piepub.net (1167 chương (287.6 vạn chữ (2,875,797 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tiệm Sách Đêm Khuya\" là một trong những tác phẩm tiêu biểu của Thuần Khiết Đích Tiểu Long, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 1167 chương (287.6 vạn chữ (2,875,797 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Siêu phẩm linh dị đô thị đứng đầu bảng xếp hạng Qidian",
+  "description": "Tiệm sách chỉ mở cửa lúc nửa đêm đón tiếp cả người sống lẫn vong hồn — nơi mỗi cuốn sách là một câu chuyện nhân quả rợn người.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nThuần Khiết Đích Tiểu Long là bậc thầy kể chuyện kinh dị đô thị, nổi tiếng với khả năng tạo dựng không khí ma mị nhưng vẫn đan xen nét hài hước đen tối và chiều sâu nhân tính.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nChâu Trạch — một bác sĩ nội trú mang bí mật kinh hoàng — mở một tiệm sách kỳ lạ chỉ sáng đèn vào lúc nửa đêm. Từng vị khách ghé thăm đều mang theo những chấp niệm, tội ác và oán hận từ cõi âm. Một tác phẩm linh dị đỉnh cao, vừa rợn gáy vừa thấm thía.",
   "tags": [
     "Thuần Khiết Đích Tiểu Long",
-    "Huyen Bi"
+    "Linh dị",
+    "Tiệm sách đêm khuya",
+    "Kinh dị đô thị"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const biNang = {
   "id": "bi-nang",
   "title": "Bì Nang",
-  "originalTitle": "",
+  "originalTitle": "皮囊 (Bì Nang)",
   "author": "Thái Sùng Đạt",
-  "authorBio": "",
+  "authorBio": "Thái Sùng Đạt (蔡崇达) là nhà báo, nhà văn nổi tiếng Trung Quốc; tác phẩm 'Bì Nang' do Lưu Đức Hoa và Hàn Hàn đồng tiến cử.",
   "updatedAt": "03/11/2026",
   "categories": [
     "tan-van",
@@ -13,12 +13,15 @@ export const biNang = {
   "wordCount": "8.4 vạn chữ (84,459 chữ)",
   "totalChapters": "17 chương (8.4 vạn chữ (84,459 chữ))",
   "cover": "/covers/bi-nang.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Bì Nang' của tác giả Thái Sùng Đạt — ấn bản tuyển chọn chất lượng cao tại Piepub.net (17 chương (8.4 vạn chữ (84,459 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Bì Nang\" là một trong những tác phẩm tiêu biểu của Thái Sùng Đạt, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 17 chương (8.4 vạn chữ (84,459 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Best-seller hơn 4 triệu bản tại Trung Quốc • Giải thưởng Sách Hay Nhất Năm",
+  "description": "Tập tản văn tự truyện đẫm nước mắt về quê hương Mân Nam, người cha bị liệt, người mẹ kiên cường và hành trình đi tìm linh hồn ẩn sau 'túi da' thể xác.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nThái Sùng Đạt là cây bút phi hư cấu xuất sắc của Trung Quốc. Cuốn \"Bì Nang\" (2014) đã tạo nên cơn sốt xuất bản chưa từng có với hơn 4 triệu bản in.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Túi da (bì nang) là thứ ta dùng để chứa đựng linh hồn, nhưng đừng để nó trở thành gánh nặng.\" Qua những câu chuyện chân thực đến xé lòng về người bà A Thái, người cha bệnh tật và những người bạn tuổi thơ nơi làng chài, tác giả chạm tới nỗi đau và vẻ đẹp kiên cường của kiếp người.",
   "tags": [
     "Thái Sùng Đạt",
-    "Tan Van"
+    "Bì Nang",
+    "Tản văn",
+    "Gia đình",
+    "Mân Nam"
   ],
   "chapters": [
     {

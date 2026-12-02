@@ -1,9 +1,9 @@
 export const taCoMeTung = {
   "id": "ta-co-me-tung",
   "title": "Tà Cổ Mê Tung",
-  "originalTitle": "",
+  "originalTitle": "邪蛊迷踪",
   "author": "Phong Vũ Tàn Vân",
-  "authorBio": "",
+  "authorBio": "Phong Vũ Tàn Vân (风雨残云) là tác giả chuyên viết tiểu thuyết linh dị dân gian và cổ thuật Miêu Cương.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,15 @@ export const taCoMeTung = {
   "wordCount": "22.2 vạn chữ (222,428 chữ)",
   "totalChapters": "22 chương (22.2 vạn chữ (222,428 chữ))",
   "cover": "/covers/ta-co-me-tung.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Tà Cổ Mê Tung' của tác giả Phong Vũ Tàn Vân — ấn bản tuyển chọn chất lượng cao tại Piepub.net (22 chương (22.2 vạn chữ (222,428 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tà Cổ Mê Tung\" là một trong những tác phẩm tiêu biểu của Phong Vũ Tàn Vân, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 22 chương (22.2 vạn chữ (222,428 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết linh dị cổ thuật Miêu Cương lôi cuốn",
+  "description": "Những bí ẩn rợn người về cổ trùng Miêu Cương, lời nguyền truyền kiếp và cuộc điều tra đẫm máu nơi rừng sâu núi thẳm.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tà Cổ Mê Tung\" đưa người đọc vào vùng đất Miêu Cương huyền bí với những truyền thuyết về hạ cổ, giải độc và những oán hận ngàn năm.",
   "tags": [
     "Phong Vũ Tàn Vân",
-    "Huyen Bi"
+    "Linh dị",
+    "Cổ thuật",
+    "Miêu Cương",
+    "Huyền bí"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const damHienThanhMauLaGietChoNguoiXem = {
   "id": "dam-hien-thanh-mau-la-giet-cho-nguoi-xem",
   "title": "Dám Hiện Thanh Máu Là Giết Cho Ngươi Xem",
-  "originalTitle": "",
+  "originalTitle": "敢亮血条就杀给你看",
   "author": "Vĩ Ngã Vô Tửu",
-  "authorBio": "",
+  "authorBio": "Vĩ Ngã Vô Tửu (唯我无酒) là tác giả dòng kỳ ảo vô địch lưu.",
   "updatedAt": "03/11/2026",
   "categories": [
     "ky-ao",
@@ -13,12 +13,14 @@ export const damHienThanhMauLaGietChoNguoiXem = {
   "wordCount": "83.6 vạn chữ (836,363 chữ)",
   "totalChapters": "220 chương (83.6 vạn chữ (836,363 chữ))",
   "cover": "/covers/dam-hien-thanh-mau-la-giet-cho-nguoi-xem.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Dám Hiện Thanh Máu Là Giết Cho Ngươi Xem' của tác giả Vĩ Ngã Vô Tửu — ấn bản tuyển chọn chất lượng cao tại Piepub.net (220 chương (83.6 vạn chữ (836,363 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dám Hiện Thanh Máu Là Giết Cho Ngươi Xem\" là một trong những tác phẩm tiêu biểu của Vĩ Ngã Vô Tửu, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 220 chương (83.6 vạn chữ (836,363 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết kỳ ảo sảng văn được yêu thích",
+  "description": "Chỉ cần mục tiêu hiện thanh máu, bất kể là thần linh hay ma vương đều có thể bị chém gục dưới lưỡi đao của nhân vật chính.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nNhịp truyện dồn dập, chiến đấu mãn nhãn và mô-típ \"hiện thanh máu là giết được\" tạo nên sức giải trí cực cao cho tác phẩm.",
   "tags": [
     "Vĩ Ngã Vô Tửu",
-    "Ky Ao"
+    "Kỳ ảo",
+    "Vô địch lưu",
+    "Sảng văn"
   ],
   "chapters": [
     {

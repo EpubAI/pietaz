@@ -1,9 +1,9 @@
 export const phaMieuHuuThanTien = {
   "id": "pha-mieu-huu-than-tien",
   "title": "Phá Miếu Hữu Thần Tiên",
-  "originalTitle": "",
+  "originalTitle": "破庙有神仙",
   "author": "Tuyết Mãn Lâm Trung",
-  "authorBio": "",
+  "authorBio": "Tuyết Mãn Lâm Trung (雪满林中) là tác giả dòng truyện cổ phong huyền bí và tiên hiệp dân gian.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,14 @@ export const phaMieuHuuThanTien = {
   "wordCount": "259.7 vạn chữ (2,596,900 chữ)",
   "totalChapters": "1572 chương (259.7 vạn chữ (2,596,900 chữ))",
   "cover": "/covers/pha-mieu-huu-than-tien.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Phá Miếu Hữu Thần Tiên' của tác giả Tuyết Mãn Lâm Trung — ấn bản tuyển chọn chất lượng cao tại Piepub.net (1572 chương (259.7 vạn chữ (2,596,900 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Phá Miếu Hữu Thần Tiên\" là một trong những tác phẩm tiêu biểu của Tuyết Mãn Lâm Trung, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 1572 chương (259.7 vạn chữ (2,596,900 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết cổ phong huyền bí nhẹ nhàng sâu lắng",
+  "description": "Ngôi miếu hoang đổ nát nơi thâm sơn cùng cốc lại cất giữ vị thần tiên bị thế gian lãng quên cùng những câu chuyện nhân quả ấm áp.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Phá Miếu Hữu Thần Tiên\" mang phong vị cổ điển nhẹ nhàng, kể về duyên phận kỳ lạ giữa phàm nhân và vị thần sa cơ nơi ngôi miếu cũ.",
   "tags": [
     "Tuyết Mãn Lâm Trung",
-    "Huyen Bi"
+    "Cổ phong",
+    "Tiên hiệp",
+    "Huyền bí"
   ],
   "chapters": [
     {

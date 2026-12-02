@@ -1,9 +1,9 @@
 export const thoatKhoiThuVien = {
   "id": "thoat-khoi-thu-vien",
   "title": "Thoát Khỏi Thư Viện",
-  "originalTitle": "",
+  "originalTitle": "逃离图书馆",
   "author": "Điệp Chi Linh (蝶之灵)",
-  "authorBio": "",
+  "authorBio": "Điệp Chi Linh (蝶之灵) là tác giả nổi tiếng của văn học mạng Trung Quốc với các tác phẩm vô hạn lưu và tình cảm đô thị.",
   "updatedAt": "03/11/2026",
   "categories": [
     "ngon-tinh",
@@ -13,12 +13,14 @@ export const thoatKhoiThuVien = {
   "wordCount": "97.2 vạn chữ (971,825 chữ)",
   "totalChapters": "331 chương (97.2 vạn chữ (971,825 chữ))",
   "cover": "/covers/thoat-khoi-thu-vien.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Thoát Khỏi Thư Viện' của tác giả Điệp Chi Linh (蝶之灵) — ấn bản tuyển chọn chất lượng cao tại Piepub.net (331 chương (97.2 vạn chữ (971,825 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Thoát Khỏi Thư Viện\" là một trong những tác phẩm tiêu biểu của Điệp Chi Linh (蝶之灵), được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 331 chương (97.2 vạn chữ (971,825 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm giải đố sinh tồn vô hạn lưu được yêu thích",
+  "description": "Bị mắc kẹt trong thư viện quỷ dị với những quy tắc chết người, nhóm nhân vật chính phải giải mã các cuốn sách để tìm đường sống.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Thoát Khỏi Thư Viện\" kết hợp khéo léo yếu tố giải đố trí tuệ với không khí sinh tồn nghẹt thở trong không gian thư viện khép kín.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMỗi tầng sách là một phó bản đầy cạm bẫy. Tác phẩm hấp dẫn nhờ sự phối hợp ăn ý giữa các nhân vật, logic phá giải quy tắc chặt chẽ và những màn lật ngược tình thế ngoạn mục.",
   "tags": [
-    "Điệp Chi Linh (蝶之灵)",
-    "Ngon Tinh"
+    "Điệp Chi Linh",
+    "Vô hạn lưu",
+    "Giải đố",
+    "Sinh tồn"
   ],
   "chapters": [
     {

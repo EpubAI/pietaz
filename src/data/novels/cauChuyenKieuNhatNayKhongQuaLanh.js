@@ -1,9 +1,9 @@
 export const cauChuyenKieuNhatNayKhongQuaLanh = {
   "id": "cau-chuyen-kieu-nhat-nay-khong-qua-lanh",
   "title": "Câu Chuyện Kiểu Nhật Này Không Quá Lạnh",
-  "originalTitle": "",
+  "originalTitle": "这届日本故事不太冷",
   "author": "Hòa Phong Ngộ Nguyệt",
-  "authorBio": "",
+  "authorBio": "Hòa Phong Ngộ Nguyệt (和风遇月) là tác giả chuyên viết tiểu thuyết nhẹ nhàng phong cách Nhật Bản.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,14 @@ export const cauChuyenKieuNhatNayKhongQuaLanh = {
   "wordCount": "146.8 vạn chữ (1,467,792 chữ)",
   "totalChapters": "523 chương (146.8 vạn chữ (1,467,792 chữ))",
   "cover": "/covers/cau-chuyen-kieu-nhat-nay-khong-qua-lanh.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Câu Chuyện Kiểu Nhật Này Không Quá Lạnh' của tác giả Hòa Phong Ngộ Nguyệt — ấn bản tuyển chọn chất lượng cao tại Piepub.net (523 chương (146.8 vạn chữ (1,467,792 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Câu Chuyện Kiểu Nhật Này Không Quá Lạnh\" là một trong những tác phẩm tiêu biểu của Hòa Phong Ngộ Nguyệt, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 523 chương (146.8 vạn chữ (1,467,792 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm đời thường nhẹ nhàng phong cách Nhật",
+  "description": "Những câu chuyện nhỏ bé, ấm áp và hài hước mang phong vị đời sống Nhật Bản đương đại.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nCuốn sách mang đến những phút giây thư giãn nhẹ nhàng với góc nhìn dí dỏm về văn hóa và con người Nhật Bản.",
   "tags": [
     "Hòa Phong Ngộ Nguyệt",
-    "Hien Thuc"
+    "Đời thường",
+    "Nhật Bản",
+    "Chữa lành"
   ],
   "chapters": [
     {

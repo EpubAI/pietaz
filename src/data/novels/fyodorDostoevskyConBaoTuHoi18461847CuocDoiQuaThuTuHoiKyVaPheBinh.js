@@ -1,9 +1,9 @@
 export const fyodorDostoevskyConBaoTuHoi18461847CuocDoiQuaThuTuHoiKyVaPheBinh = {
   "id": "fyodor-dostoevsky-con-bao-tu-hoi-1846-1847-cuoc-doi-qua-thu-tu-hoi-ky-va-phe-binh",
   "title": "Fyodor Dostoevsky — Cơn bão tụ hội (1846–1847): Cuộc đời qua thư từ, hồi ký và phê bình",
-  "originalTitle": "",
+  "originalTitle": "Fyodor Dostoevsky: The Gathering Storm (1846–1847)",
   "author": "Thomas Gaiton Marullo",
-  "authorBio": "",
+  "authorBio": "Công trình nghiên cứu tiểu sử và tư liệu lịch sử văn học Nga đồ sộ, tái hiện chân dung đại văn hào Fyodor Dostoevsky qua thư từ, hồi ký và phê bình đương thời.",
   "updatedAt": "03/11/2026",
   "categories": [
     "lich-su",
@@ -13,12 +13,15 @@ export const fyodorDostoevskyConBaoTuHoi18461847CuocDoiQuaThuTuHoiKyVaPheBinh = 
   "wordCount": "12.9 vạn chữ (128,575 chữ)",
   "totalChapters": "23 chương (12.9 vạn chữ (128,575 chữ))",
   "cover": "/covers/fyodor-dostoevsky-con-bao-tu-hoi-1846-1847-cuoc-doi-qua-thu-tu-hoi-ky-va-phe-binh.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Fyodor Dostoevsky — Cơn bão tụ hội (1846–1847): Cuộc đời qua thư từ, hồi ký và phê bình' của tác giả Thomas Gaiton Marullo — ấn bản tuyển chọn chất lượng cao tại Piepub.net (23 chương (12.9 vạn chữ (128,575 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Fyodor Dostoevsky — Cơn bão tụ hội (1846–1847): Cuộc đời qua thư từ, hồi ký và phê bình\" là một trong những tác phẩm tiêu biểu của Thomas Gaiton Marullo, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 23 chương (12.9 vạn chữ (128,575 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tư liệu nghiên cứu văn học Nga kinh điển",
+  "description": "Giai đoạn 1846–1847 đầy bão táp của Dostoevsky: Từ vinh quang chói lọi sau 'Những người nghèo khổ' đến những cơn sóng ngầm tư tưởng trước khi bị bắt đày.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBộ sách là công trình khảo cứu công phu về cuộc đời và sự nghiệp của đại văn hào Nga Fyodor Dostoevsky — một trong những tượng đài vĩ đại nhất của văn học nhân loại.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTập sách ghi lại giai đoạn bản lề 1846–1847 qua hàng loạt bức thư tay, nhật ký, hồi ức của người đương thời và các bài phê bình văn học. Độc giả được chứng kiến một Dostoevsky trẻ tuổi đầy kiêu hãnh, dằn vặt giữa vinh quang ban đầu và những mâu thuẫn tư tưởng sâu sắc tại Saint Petersburg.",
   "tags": [
-    "Thomas Gaiton Marullo",
-    "Lich Su"
+    "Dostoevsky",
+    "Tiểu sử văn học",
+    "Văn học Nga",
+    "Lịch sử",
+    "Phê bình"
   ],
   "chapters": [
     {

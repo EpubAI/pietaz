@@ -1,9 +1,9 @@
 export const sieuPhamTuongSu = {
   "id": "sieu-pham-tuong-su",
   "title": "Siêu Phẩm Tướng Sư",
-  "originalTitle": "",
+  "originalTitle": "超品相师 (Siêu Phẩm Tướng Sư)",
   "author": "Cửu Đăng Hòa Thiện",
-  "authorBio": "",
+  "authorBio": "Cửu Đăng Hòa Thiện (九灯和善) là tác giả nổi tiếng dòng huyền học, phong thủy và tướng số đô thị.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,15 @@ export const sieuPhamTuongSu = {
   "wordCount": "756.5 vạn chữ (7,564,512 chữ)",
   "totalChapters": "3245 chương (756.5 vạn chữ (7,564,512 chữ))",
   "cover": "/covers/sieu-pham-tuong-su.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Siêu Phẩm Tướng Sư' của tác giả Cửu Đăng Hòa Thiện — ấn bản tuyển chọn chất lượng cao tại Piepub.net (3245 chương (756.5 vạn chữ (7,564,512 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Siêu Phẩm Tướng Sư\" là một trong những tác phẩm tiêu biểu của Cửu Đăng Hòa Thiện, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 3245 chương (756.5 vạn chữ (7,564,512 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Siêu phẩm huyền học phong thủy đô thị nhiều triệu lượt đọc",
+  "description": "Sở hữu nhãn lực nhìn thấu vận mệnh và phong thủy long mạch, nhân vật chính từng bước hóa giải sát cục và tung hoành chốn đô thị.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Siêu Phẩm Tướng Sư\" kết hợp kiến thức phong thủy, tướng thuật cổ truyền với nhịp điệu đô thị hiện đại, tạo nên câu chuyện giải trí lôi cuốn và đậm màu sắc huyền bí.",
   "tags": [
     "Cửu Đăng Hòa Thiện",
-    "Huyen Bi"
+    "Phong thủy",
+    "Tướng số",
+    "Huyền bí",
+    "Đô thị"
   ],
   "chapters": [
     {

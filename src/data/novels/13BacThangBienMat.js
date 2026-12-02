@@ -1,9 +1,9 @@
 export const n13BacThangBienMat = {
   "id": "13-bac-thang-bien-mat",
   "title": "13 Bậc Thang Biến Mất",
-  "originalTitle": "",
+  "originalTitle": "13階段 (Jūsan Kaidan / 13 Steps)",
   "author": "Takano Kazuaki",
-  "authorBio": "",
+  "authorBio": "Takano Kazuaki (高野和明) là nhà văn trinh thám - xã hội lỗi lạc Nhật Bản, chủ nhân Giải thưởng Edogawa Ranpo và Giải thưởng Hiệp hội Nhà văn Trinh thám Nhật Bản.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,15 @@ export const n13BacThangBienMat = {
   "wordCount": "11.2 vạn chữ (112,439 chữ)",
   "totalChapters": "9 chương (11.2 vạn chữ (112,439 chữ))",
   "cover": "/covers/13-bac-thang-bien-mat.jpg",
-  "awards": "",
-  "description": "Tác phẩm '13 Bậc Thang Biến Mất' của tác giả Takano Kazuaki — ấn bản tuyển chọn chất lượng cao tại Piepub.net (9 chương (11.2 vạn chữ (112,439 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"13 Bậc Thang Biến Mất\" là một trong những tác phẩm tiêu biểu của Takano Kazuaki, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 9 chương (11.2 vạn chữ (112,439 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Giải thưởng Edogawa Ranpo lần thứ 47 (2001) • Kiệt tác trinh thám phản ánh án tử hình",
+  "description": "Chỉ còn vài ngày trước khi tử tù bị đưa lên 13 bậc thang giá treo cổ, hai người đàn ông chạy đua với thời gian để tìm bằng chứng minh oan cho một người mất trí nhớ.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTakano Kazuaki đã giành Giải Edogawa Ranpo danh giá ngay với tác phẩm đầu tay \"13 Bậc Thang Biến Mất\" (2001), gây tiếng vang lớn trong dư luận Nhật Bản về vấn đề án tử hình.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMột quản giáo trại giam và một cựu tù nhân trẻ tuổi hợp tác điều tra lại vụ án mạng xảy ra 10 năm trước để cứu một tử tù không còn nhớ mình có giết người hay không. Nhịp truyện nghẹt thở từng giờ, nhân văn sâu sắc và cú kết đầy ám ảnh.",
   "tags": [
     "Takano Kazuaki",
-    "Trinh Tham"
+    "Giải Edogawa Ranpo",
+    "Trinh thám xã hội",
+    "13 bậc thang",
+    "Nhật Bản"
   ],
   "chapters": [
     {

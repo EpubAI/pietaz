@@ -1,9 +1,9 @@
 export const huongGiangThanThamPhucNhiTuMaTu3QuyenThoTrongLai = {
   "id": "huong-giang-than-tham-phuc-nhi-tu-ma-tu-3-quyen-tho-trong-lai",
   "title": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 3: Quyển Thổ Trọng Lai",
-  "originalTitle": "",
+  "originalTitle": "香江神探福尔摩斯 3：卷土重来",
   "author": "Mạc Lý Tư",
-  "authorBio": "",
+  "authorBio": "Mạc Lý Tư (莫理斯) — Nhà văn trinh thám lịch sử nổi tiếng Hồng Kông.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,14 @@ export const huongGiangThanThamPhucNhiTuMaTu3QuyenThoTrongLai = {
   "wordCount": "14.3 vạn chữ (142,747 chữ)",
   "totalChapters": "8 chương (14.3 vạn chữ (142,747 chữ))",
   "cover": "/covers/huong-giang-than-tham-phuc-nhi-tu-ma-tu-3-quyen-tho-trong-lai.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 3: Quyển Thổ Trọng Lai' của tác giả Mạc Lý Tư — ấn bản tuyển chọn chất lượng cao tại Piepub.net (8 chương (14.3 vạn chữ (142,747 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 3: Quyển Thổ Trọng Lai\" là một trong những tác phẩm tiêu biểu của Mạc Lý Tư, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 8 chương (14.3 vạn chữ (142,747 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tập 3 Series Hương Giang Thần Thám",
+  "description": "Tập 3: Thế lực bóng tối trỗi dậy mạnh mẽ hơn bao giờ hết, buộc thần thám Phúc Nhĩ phải dốc toàn lực giải mã âm mưu kinh thiên.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Quyển Thổ Trọng Lai\" là tập thứ 3 trong bộ tiểu thuyết trinh thám lịch sử đặc sắc của Mạc Lý Tư, hoàn thiện bức tranh phá án kinh điển nơi cảng Hương Giang.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhi những bóng ma quá khứ tưởng đã bị chôn vùi bất ngờ quay trở lại báo thù, thành phố cảng chìm trong bầu không khí căng thẳng tột độ. Suy luận sắc bén, nhịp truyện dồn dập và đậm chất điện ảnh Hồng Kông xưa.",
   "tags": [
     "Mạc Lý Tư",
-    "Trinh Tham"
+    "Trinh thám Hồng Kông",
+    "Phá án",
+    "Tập 3"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const tacCanh = {
   "id": "tac-canh",
   "title": "Tặc Cảnh",
-  "originalTitle": "",
+  "originalTitle": "贼警",
   "author": "Hà Tả",
-  "authorBio": "",
+  "authorBio": "Hà Tả (何左) — Cây bút kỳ cựu của dòng tiểu thuyết hình sự và đô thị Trung Quốc.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,14 @@ export const tacCanh = {
   "wordCount": "168.8 vạn chữ (1,687,619 chữ)",
   "totalChapters": "586 chương (168.8 vạn chữ (1,687,619 chữ))",
   "cover": "/covers/tac-canh.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Tặc Cảnh' của tác giả Hà Tả — ấn bản tuyển chọn chất lượng cao tại Piepub.net (586 chương (168.8 vạn chữ (1,687,619 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tặc Cảnh\" là một trong những tác phẩm tiêu biểu của Hà Tả, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 586 chương (168.8 vạn chữ (1,687,619 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết hình sự phá án thực tế hấp dẫn",
+  "description": "Cuộc đấu trí căng thẳng giữa lực lượng cảnh sát hình sự và những băng nhóm trộm cắp chuyên nghiệp tinh vi bậc nhất.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tặc Cảnh\" khắc họa chân thực thế giới ngầm của giới đạo chích và những màn truy bắt nghẹt thở của lực lượng cảnh sát. Tình tiết chặt chẽ, thực tế và lôi cuốn.",
   "tags": [
     "Hà Tả",
-    "Trinh Tham"
+    "Trinh thám",
+    "Hình sự",
+    "Đấu trí"
   ],
   "chapters": [
     {

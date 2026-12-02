@@ -1,9 +1,9 @@
 export const tamThiNhan = {
   "id": "tam-thi-nhan",
   "title": "Tầm Thi Nhân",
-  "originalTitle": "",
+  "originalTitle": "寻诗人",
   "author": "Lạc Lâm Lang",
-  "authorBio": "",
+  "authorBio": "Lạc Lâm Lang (洛琳琅) là tác giả văn học cổ phong và trinh thám lịch sử.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,14 @@ export const tamThiNhan = {
   "wordCount": "324.3 vạn chữ (3,242,997 chữ)",
   "totalChapters": "1969 chương (324.3 vạn chữ (3,242,997 chữ))",
   "cover": "/covers/tam-thi-nhan.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Tầm Thi Nhân' của tác giả Lạc Lâm Lang — ấn bản tuyển chọn chất lượng cao tại Piepub.net (1969 chương (324.3 vạn chữ (3,242,997 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tầm Thi Nhân\" là một trong những tác phẩm tiêu biểu của Lạc Lâm Lang, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 1969 chương (324.3 vạn chữ (3,242,997 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết cổ phong giàu chất thơ và bí ẩn",
+  "description": "Hành trình đi tìm tung tích nhà thơ bí ẩn và giải mã những vần thơ ẩn chứa bí mật kinh thiên.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Tầm Thi Nhân\" kết hợp vẻ đẹp thanh tao của thi ca cổ điển với những nút thắt bí ẩn đầy lôi cuốn.",
   "tags": [
     "Lạc Lâm Lang",
-    "Hien Thuc"
+    "Cổ phong",
+    "Thơ ca",
+    "Bí ẩn"
   ],
   "chapters": [
     {

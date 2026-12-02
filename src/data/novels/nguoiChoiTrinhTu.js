@@ -1,9 +1,9 @@
 export const nguoiChoiTrinhTu = {
   "id": "nguoi-choi-trinh-tu",
   "title": "Người Chơi Trình Tự",
-  "originalTitle": "",
+  "originalTitle": "序列玩家",
   "author": "Đạp Lãng Tầm Chu",
-  "authorBio": "",
+  "authorBio": "Đạp Lãng Tầm Chu (踏浪寻舟) là tác giả dòng kỳ ảo - siêu năng lực trình tự nổi bật.",
   "updatedAt": "03/11/2026",
   "categories": [
     "ky-ao",
@@ -13,12 +13,14 @@ export const nguoiChoiTrinhTu = {
   "wordCount": "298.6 vạn chữ (2,986,419 chữ)",
   "totalChapters": "1506 chương (298.6 vạn chữ (2,986,419 chữ))",
   "cover": "/covers/nguoi-choi-trinh-tu.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Người Chơi Trình Tự' của tác giả Đạp Lãng Tầm Chu — ấn bản tuyển chọn chất lượng cao tại Piepub.net (1506 chương (298.6 vạn chữ (2,986,419 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Người Chơi Trình Tự\" là một trong những tác phẩm tiêu biểu của Đạp Lãng Tầm Chu, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 1506 chương (298.6 vạn chữ (2,986,419 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết kỳ ảo trình tự lôi cuốn",
+  "description": "Thế giới nơi con người thăng tiến qua các con đường Trình Tự siêu phàm — và kẻ nắm giữ quy luật sẽ làm chủ cuộc chơi.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Người Chơi Trình Tự\" xây dựng hệ thống sức mạnh chặt chẽ, đan xen những màn đấu trí và phiêu lưu kỳ ảo hấp dẫn.",
   "tags": [
     "Đạp Lãng Tầm Chu",
-    "Ky Ao"
+    "Kỳ ảo",
+    "Trình tự",
+    "Siêu năng lực"
   ],
   "chapters": [
     {

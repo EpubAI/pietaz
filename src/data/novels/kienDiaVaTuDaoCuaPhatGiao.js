@@ -1,9 +1,9 @@
 export const kienDiaVaTuDaoCuaPhatGiao = {
   "id": "kien-dia-va-tu-dao-cua-phat-giao",
   "title": "Kiến Địa Và Tu Đạo Của Phật Giáo",
-  "originalTitle": "",
+  "originalTitle": "The View and the Path (Kiến Địa Và Tu Đạo)",
   "author": "Dzongsar Jamyang Khyentse Rinpoche",
-  "authorBio": "",
+  "authorBio": "Dzongsar Jamyang Khyentse Rinpoche là vị Lạt-ma nổi tiếng của Phật giáo Tây Tạng và đạo diễn điện ảnh tài danh, tác giả cuốn 'Điều gì khiến bạn không phải là Phật tử'.",
   "updatedAt": "03/11/2026",
   "categories": [
     "triet-hoc",
@@ -13,12 +13,15 @@ export const kienDiaVaTuDaoCuaPhatGiao = {
   "wordCount": "7.0 vạn chữ (69,860 chữ)",
   "totalChapters": "22 chương (7.0 vạn chữ (69,860 chữ))",
   "cover": "/covers/kien-dia-va-tu-dao-cua-phat-giao.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Kiến Địa Và Tu Đạo Của Phật Giáo' của tác giả Dzongsar Jamyang Khyentse Rinpoche — ấn bản tuyển chọn chất lượng cao tại Piepub.net (22 chương (7.0 vạn chữ (69,860 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Kiến Địa Và Tu Đạo Của Phật Giáo\" là một trong những tác phẩm tiêu biểu của Dzongsar Jamyang Khyentse Rinpoche, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 22 chương (7.0 vạn chữ (69,860 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm khai thị Phật học sâu sắc và hiện đại",
+  "description": "Những bài giảng sắc bén, hài hước và phá chấp của Dzongsar Khyentse Rinpoche về Chánh kiến (Kiến địa) và con đường thực hành tu tập (Tu đạo) giữa đời thường.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nDzongsar Jamyang Khyentse Rinpoche là một trong những bậc thầy Phật giáo Kim Cương Thừa có tầm ảnh hưởng lớn nhất thế giới đương đại, nổi tiếng với cách giảng pháp thẳng thắn, hiện đại và đầy trí tuệ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nCuốn sách giúp người đọc phân biệt rạch ròi giữa hình thức tôn giáo bề ngoài và bản chất cốt lõi của Đạo Phật: nhận thức đúng đắn về thực tại vô thường và áp dụng vào từng hành động hàng ngày.",
   "tags": [
-    "Dzongsar Jamyang Khyentse Rinpoche",
-    "Triet Hoc"
+    "Dzongsar Khyentse Rinpoche",
+    "Phật giáo",
+    "Triết học",
+    "Tu tập",
+    "Tâm linh"
   ],
   "chapters": [
     {

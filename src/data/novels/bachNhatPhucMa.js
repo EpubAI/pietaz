@@ -1,9 +1,9 @@
 export const bachNhatPhucMa = {
   "id": "bach-nhat-phuc-ma",
   "title": "Bách Nhật Phục Ma",
-  "originalTitle": "",
+  "originalTitle": "百日伏魔 (Bách Nhật Phục Ma)",
   "author": "Nam Sơn Cựu Tàng",
-  "authorBio": "",
+  "authorBio": "Nam Sơn Cựu Tàng (南山旧藏) là tác giả dòng tiên hiệp - trừ ma cổ phong.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,14 @@ export const bachNhatPhucMa = {
   "wordCount": "193.0 vạn chữ (1,929,679 chữ)",
   "totalChapters": "700 chương (193.0 vạn chữ (1,929,679 chữ))",
   "cover": "/covers/bach-nhat-phuc-ma.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Bách Nhật Phục Ma' của tác giả Nam Sơn Cựu Tàng — ấn bản tuyển chọn chất lượng cao tại Piepub.net (700 chương (193.0 vạn chữ (1,929,679 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Bách Nhật Phục Ma\" là một trong những tác phẩm tiêu biểu của Nam Sơn Cựu Tàng, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 700 chương (193.0 vạn chữ (1,929,679 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết tiên hiệp trừ ma kịch tính",
+  "description": "Cuộc chiến một trăm ngày trảm yêu trừ ma đầy cam go của các tu sĩ chính đạo.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Bách Nhật Phục Ma\" mang đến không khí chiến đấu dồn dập, pháp thuật đa dạng và tinh thần hiệp nghĩa cổ điển.",
   "tags": [
     "Nam Sơn Cựu Tàng",
-    "Huyen Bi"
+    "Tiên hiệp",
+    "Trừ ma",
+    "Cổ phong"
   ],
   "chapters": [
     {

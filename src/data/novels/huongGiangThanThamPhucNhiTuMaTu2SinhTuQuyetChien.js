@@ -1,9 +1,9 @@
 export const huongGiangThanThamPhucNhiTuMaTu2SinhTuQuyetChien = {
   "id": "huong-giang-than-tham-phuc-nhi-tu-ma-tu-2-sinh-tu-quyet-chien",
   "title": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 2: Sinh Tử Quyết Chiến",
-  "originalTitle": "",
+  "originalTitle": "香江神探福尔摩斯 2：生死决战",
   "author": "Mạc Lý Tư",
-  "authorBio": "",
+  "authorBio": "Mạc Lý Tư (莫理斯) — Tác giả hàng đầu dòng trinh thám lịch sử Hồng Kông.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,14 @@ export const huongGiangThanThamPhucNhiTuMaTu2SinhTuQuyetChien = {
   "wordCount": "14.5 vạn chữ (145,311 chữ)",
   "totalChapters": "9 chương (14.5 vạn chữ (145,311 chữ))",
   "cover": "/covers/huong-giang-than-tham-phuc-nhi-tu-ma-tu-2-sinh-tu-quyet-chien.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 2: Sinh Tử Quyết Chiến' của tác giả Mạc Lý Tư — ấn bản tuyển chọn chất lượng cao tại Piepub.net (9 chương (14.5 vạn chữ (145,311 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 2: Sinh Tử Quyết Chiến\" là một trong những tác phẩm tiêu biểu của Mạc Lý Tư, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 9 chương (14.5 vạn chữ (145,311 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tập 2 Series Hương Giang Thần Thám",
+  "description": "Tập 2: Cuộc đối đầu sinh tử giữa thần thám Phúc Nhĩ và mạng lưới tội phạm ngầm tinh vi bậc nhất cảng Hương Giang.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTiếp nối thành công của tập 1, Mạc Lý Tư nâng tầm quy mô các vụ án trong \"Sinh Tử Quyết Chiến\", đưa người đọc đi sâu hơn vào thế giới ngầm phức tạp của Hồng Kông đầu thế kỷ XX.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nKhông còn là những vụ án đơn lẻ, tập 2 đẩy Phúc Nhĩ và Tự Ma Tư vào một trận quyết chiến thực sự với kẻ thù giấu mặt ngang tài ngang sức. Từng manh mối lịch sử, mật mã và tâm lý tội phạm được cài cắm khéo léo, tạo nên sức hút không thể rời mắt.",
   "tags": [
     "Mạc Lý Tư",
-    "Trinh Tham"
+    "Trinh thám Hồng Kông",
+    "Phá án",
+    "Tập 2"
   ],
   "chapters": [
     {

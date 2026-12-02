@@ -1,9 +1,9 @@
 export const longTocTronBo7Tap = {
   "id": "long-toc-tron-bo-7-tap",
   "title": "Long Tộc (Trọn Bộ 7 Tập)",
-  "originalTitle": "",
+  "originalTitle": "龙族 (Dragon Raja - Trọn bộ 7 tập)",
   "author": "Giang Nam",
-  "authorBio": "",
+  "authorBio": "Giang Nam (江南, sinh năm 1977) là nhà văn kỳ ảo hàng đầu Trung Quốc, nhiều năm liên tiếp đứng đầu bảng xếp hạng Nhà văn giàu nhất Trung Quốc với series 'Long Tộc'.",
   "updatedAt": "03/11/2026",
   "categories": [
     "ky-ao",
@@ -13,12 +13,16 @@ export const longTocTronBo7Tap = {
   "wordCount": "353.1 vạn chữ (3,531,232 chữ)",
   "totalChapters": "236 chương (353.1 vạn chữ (3,531,232 chữ))",
   "cover": "/covers/long-toc-tron-bo-7-tap.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Long Tộc (Trọn Bộ 7 Tập)' của tác giả Giang Nam — ấn bản tuyển chọn chất lượng cao tại Piepub.net (236 chương (353.1 vạn chữ (3,531,232 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Long Tộc (Trọn Bộ 7 Tập)\" là một trong những tác phẩm tiêu biểu của Giang Nam, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 236 chương (353.1 vạn chữ (3,531,232 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Hiện tượng văn học kỳ ảo thanh xuân bán chạy hàng chục triệu bản tại Trung Quốc",
+  "description": "Cậu học sinh bình thường Lộ Minh Phi bất ngờ nhận được thư mời nhập học từ Học viện Kassel bí ẩn — nơi đào tạo những kẻ săn rồng mang huyết thống Long Tộc.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nGiang Nam (tác giả của *Cửu Châu Phiêu Miểu Lục*, *Long Tộc*) là tượng đài của dòng văn học kỳ ảo thanh xuân Trung Quốc. Bộ \"Long Tộc\" đã bán ra hàng chục triệu bản, chuyển thể thành game và anime đình đám.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nLộ Minh Phi — một thiếu niên tầm thường, nhút nhát — bỗng bước chân vào Học viện Kassel và phát hiện thế giới loài người vốn được bảo vệ bởi những chiến binh mang dòng máu rồng. Pha trộn hoàn hảo giữa thần thoại Long Tộc hùng tráng, những trận chiến Ngôn Linh mãn nhãn và nỗi cô đơn, khát vọng trưởng thành của tuổi trẻ.",
   "tags": [
     "Giang Nam",
-    "Ky Ao"
+    "Long Tộc",
+    "Dragon Raja",
+    "Kỳ ảo",
+    "Thanh xuân",
+    "Học viện"
   ],
   "chapters": [
     {

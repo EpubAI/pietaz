@@ -1,9 +1,9 @@
 export const hoSoAnMangDoThi = {
   "id": "ho-so-an-mang-do-thi",
   "title": "Hồ sơ án mạng: Đô Thị",
-  "originalTitle": "",
+  "originalTitle": "都市夜归人 / Pháp Y Tần Minh Series",
   "author": "Pháp y Tần Minh",
-  "authorBio": "",
+  "authorBio": "Pháp Y Tần Minh (法医秦明) là bác sĩ pháp y thực thụ và nhà văn trinh thám hình sự bán chạy hàng đầu Trung Quốc.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,14 @@ export const hoSoAnMangDoThi = {
   "wordCount": "11.2 vạn chữ (111,912 chữ)",
   "totalChapters": "17 chương (11.2 vạn chữ (111,912 chữ))",
   "cover": "/covers/ho-so-an-mang-do-thi.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Hồ sơ án mạng: Đô Thị' của tác giả Pháp y Tần Minh — ấn bản tuyển chọn chất lượng cao tại Piepub.net (17 chương (11.2 vạn chữ (111,912 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Hồ sơ án mạng: Đô Thị\" là một trong những tác phẩm tiêu biểu của Pháp y Tần Minh, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 17 chương (11.2 vạn chữ (111,912 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Series Pháp Y Tần Minh nổi tiếng toàn châu Á • Chuyển thể phim truyền hình ăn khách",
+  "description": "Những vụ án mạng tàn khốc giữa lòng đô thị hiện đại được bóc tách từng milimet qua con dao giải phẫu lạnh lùng của bác sĩ pháp y Tần Minh.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nPháp Y Tần Minh là cái tên bảo chứng cho dòng tiểu thuyết trinh thám pháp y chân thực nhất Trung Quốc nhờ kinh nghiệm thực chiến nhiều năm tại sở công an.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nMỗi vụ án trong \"Hồ Sơ Án Mạng: Đô Thị\" đều dựa trên kiến thức giải phẫu học và hiện trường thực tế chuẩn xác, giúp người đọc trải nghiệm cảm giác hồi hộp nghẹt thở khi từng mảnh ghép tử thi vạch trần bộ mặt thật của hung thủ.",
   "tags": [
-    "Pháp y Tần Minh",
-    "Trinh Tham"
+    "Pháp Y Tần Minh",
+    "Trinh thám pháp y",
+    "Hình sự",
+    "Án mạng đô thị"
   ],
   "chapters": [
     {

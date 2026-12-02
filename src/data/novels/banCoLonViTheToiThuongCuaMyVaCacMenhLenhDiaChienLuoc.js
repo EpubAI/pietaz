@@ -1,9 +1,9 @@
 export const banCoLonViTheToiThuongCuaMyVaCacMenhLenhDiaChienLuoc = {
   "id": "ban-co-lon-vi-the-toi-thuong-cua-my-va-cac-menh-lenh-dia-chien-luoc",
   "title": "Bàn Cờ Lớn: Vị Thế Tối Thượng Của Mỹ Và Các Mệnh Lệnh Địa Chiến Lược",
-  "originalTitle": "",
+  "originalTitle": "The Grand Chessboard: American Primacy and Its Geostrategic Imperatives",
   "author": "Zbigniew Brzezinski",
-  "authorBio": "",
+  "authorBio": "Zbigniew Brzezinski (1928–2017) là Cố vấn An ninh Quốc gia Hoa Kỳ dưới thời Tổng thống Jimmy Carter và là một trong những nhà địa chính trị vĩ đại nhất thế kỷ 20.",
   "updatedAt": "03/11/2026",
   "categories": [
     "lich-su",
@@ -13,12 +13,14 @@ export const banCoLonViTheToiThuongCuaMyVaCacMenhLenhDiaChienLuoc = {
   "wordCount": "10.3 vạn chữ (103,004 chữ)",
   "totalChapters": "10 chương (10.3 vạn chữ (103,004 chữ))",
   "cover": "/covers/ban-co-lon-vi-the-toi-thuong-cua-my-va-cac-menh-lenh-dia-chien-luoc.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Bàn Cờ Lớn: Vị Thế Tối Thượng Của Mỹ Và Các Mệnh Lệnh Địa Chiến Lược' của tác giả Zbigniew Brzezinski — ấn bản tuyển chọn chất lượng cao tại Piepub.net (10 chương (10.3 vạn chữ (103,004 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Bàn Cờ Lớn: Vị Thế Tối Thượng Của Mỹ Và Các Mệnh Lệnh Địa Chiến Lược\" là một trong những tác phẩm tiêu biểu của Zbigniew Brzezinski, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 10 chương (10.3 vạn chữ (103,004 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Kinh điển Địa chính trị học toàn cầu • Sách gối đầu giường của các nhà hoạch định chiến lược",
+  "description": "Phân tích sắc bén về 'Bàn cờ Lớn' lục địa Á-Âu — nơi quyết định quyền lực tối thượng toàn cầu của Hoa Kỳ trong thế kỷ 21.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nZbigniew Brzezinski là bộ óc chiến lược hàng đầu của nước Mỹ trong thời kỳ Chiến tranh Lạnh và hậu Chiến tranh Lạnh.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nXuất bản lần đầu năm 1997 nhưng đến nay vẫn giữ nguyên giá trị dự báo đáng kinh ngạc, \"Bàn Cờ Lớn\" giải mã tường tận bàn cờ quyền lực tại Đông Âu, Trung Á, Trung Đông và Đông Á — nơi mọi cường quốc đều phải tính toán từng nước đi sinh tử.",
   "tags": [
     "Zbigniew Brzezinski",
-    "Lich Su"
+    "Địa chính trị",
+    "Lịch sử",
+    "Chiến lược toàn cầu"
   ],
   "chapters": [
     {

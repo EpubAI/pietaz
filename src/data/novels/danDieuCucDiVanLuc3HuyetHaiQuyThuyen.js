@@ -1,9 +1,9 @@
 export const danDieuCucDiVanLuc3HuyetHaiQuyThuyen = {
   "id": "dan-dieu-cuc-di-van-luc-3-huyet-hai-quy-thuyen",
   "title": "Dân Điều Cục Dị Văn Lục 3: Huyết Hải Quỷ Thuyền",
-  "originalTitle": "",
+  "originalTitle": "民调局异闻录3：血海鬼船",
   "author": "Nhĩ Đông Thủy Thọ",
-  "authorBio": "",
+  "authorBio": "Nhĩ Đông Thủy Thọ (耳东水寿) — Tác giả series linh dị 'Dân Điều Cục Dị Văn Lục'.",
   "updatedAt": "03/11/2026",
   "categories": [
     "huyen-bi",
@@ -13,12 +13,14 @@ export const danDieuCucDiVanLuc3HuyetHaiQuyThuyen = {
   "wordCount": "17.8 vạn chữ (178,190 chữ)",
   "totalChapters": "50 chương (17.8 vạn chữ (178,190 chữ))",
   "cover": "/covers/dan-dieu-cuc-di-van-luc-3-huyet-hai-quy-thuyen.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Dân Điều Cục Dị Văn Lục 3: Huyết Hải Quỷ Thuyền' của tác giả Nhĩ Đông Thủy Thọ — ấn bản tuyển chọn chất lượng cao tại Piepub.net (50 chương (17.8 vạn chữ (178,190 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Dân Điều Cục Dị Văn Lục 3: Huyết Hải Quỷ Thuyền\" là một trong những tác phẩm tiêu biểu của Nhĩ Đông Thủy Thọ, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 50 chương (17.8 vạn chữ (178,190 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tập 3 Series Dân Điều Cục Dị Văn Lục",
+  "description": "Con tàu ma trôi dạt giữa biển máu và cuộc chạm trán sinh tử của đội điều tra đặc biệt với thế lực tà ác cổ xưa.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\nTập 3 đẩy không khí kinh dị lên cao trào trên đại dương mênh mông với những bí ẩn rợn người về con tàu ma.",
   "tags": [
     "Nhĩ Đông Thủy Thọ",
-    "Huyen Bi"
+    "Dân Điều Cục",
+    "Linh dị",
+    "Huyết Hải Quỷ Thuyền"
   ],
   "chapters": [
     {

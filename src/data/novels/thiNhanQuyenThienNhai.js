@@ -1,9 +1,9 @@
 export const thiNhanQuyenThienNhai = {
   "id": "thi-nhan-quyen-thien-nhai",
   "title": "Thi Nhãn Quyện Thiên Nhai",
-  "originalTitle": "",
+  "originalTitle": "诗眼倦天涯 (Thi Nhãn Quyện Thiên Nhai)",
   "author": "Từ Hạo Phong",
-  "authorBio": "",
+  "authorBio": "Từ Hạo Phong (徐皓峰) là đạo diễn, nhà biên kịch và tiểu thuyết gia võ hiệp hiện đại hàng đầu Trung Quốc (tác giả Nhất Đại Tông Sư, Sư Phụ, Đạo Sĩ Hạ Sơn).",
   "updatedAt": "03/11/2026",
   "categories": [
     "tien-hiep",
@@ -13,12 +13,15 @@ export const thiNhanQuyenThienNhai = {
   "wordCount": "4.8 vạn chữ (48,065 chữ)",
   "totalChapters": "19 chương (4.8 vạn chữ (48,065 chữ))",
   "cover": "/covers/thi-nhan-quyen-thien-nhai.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Thi Nhãn Quyện Thiên Nhai' của tác giả Từ Hạo Phong — ấn bản tuyển chọn chất lượng cao tại Piepub.net (19 chương (4.8 vạn chữ (48,065 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Thi Nhãn Quyện Thiên Nhai\" là một trong những tác phẩm tiêu biểu của Từ Hạo Phong, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 19 chương (4.8 vạn chữ (48,065 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tác phẩm võ hiệp văn học xuất sắc • Đậm chất điện ảnh và triết lý võ đạo",
+  "description": "Bức tranh giang hồ cuối thời Nguyên mạt Minh sơ đầy bụi bặm, nơi kiếm khách không chỉ so tài cao thấp bằng đao kiếm mà còn bằng thơ ca và nhân cách.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTừ Hạo Phong nổi danh với dòng \"Võ hiệp hiện thực\" (không bay lượn thần thánh hóa, chú trọng thực chiến, quy tắc giang hồ và chiều sâu văn hóa). Ông là biên kịch của kiệt tác \"Nhất Đại Tông Sư\" (Vương Gia Vệ).\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nLấy bối cảnh cuối triều Nguyên đầy nhiễu nhương, \"Thi Nhãn Quyện Thiên Nhai\" kể về những cuộc quyết đấu sinh tử của các cao thủ võ lâm ẩn mình giữa thế tục. Không khí trầm mặc, cô độc, những chiêu thức võ học thực chiến sắc lạnh hòa quyện cùng chất thơ cổ điển tạo nên một tác phẩm võ hiệp độc đáo có một không hai.",
   "tags": [
     "Từ Hạo Phong",
-    "Tien Hiep"
+    "Võ hiệp",
+    "Cổ phong",
+    "Kiếm khách",
+    "Võ đạo"
   ],
   "chapters": [
     {

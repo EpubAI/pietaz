@@ -1,9 +1,9 @@
 export const viThanh = {
   "id": "vi-thanh",
   "title": "Vi Thành",
-  "originalTitle": "",
+  "originalTitle": "围城 (Fortress Besieged)",
   "author": "Tiền Chung Thư",
-  "authorBio": "",
+  "authorBio": "Tiền Chung Thư (钱钟书, 1910–1998) là học giả uyên bác, nhà văn trào phúng vĩ đại bậc nhất Trung Quốc thế kỷ 20.",
   "updatedAt": "03/11/2026",
   "categories": [
     "hien-thuc",
@@ -13,12 +13,15 @@ export const viThanh = {
   "wordCount": "20.0 vạn chữ (199,955 chữ)",
   "totalChapters": "15 chương (20.0 vạn chữ (199,955 chữ))",
   "cover": "/covers/vi-thanh.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Vi Thành' của tác giả Tiền Chung Thư — ấn bản tuyển chọn chất lượng cao tại Piepub.net (15 chương (20.0 vạn chữ (199,955 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Vi Thành\" là một trong những tác phẩm tiêu biểu của Tiền Chung Thư, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 15 chương (20.0 vạn chữ (199,955 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Xếp vị trí số 1 trong Top 100 tiểu thuyết Trung Quốc hay nhất thế kỷ 20 (do Asia Weekly bình chọn)",
+  "description": "Kiệt tác trào phúng bất hủ: 'Hôn nhân giống như một tòa thành bị bao vây, kẻ ở ngoài muốn xông vào, người ở trong lại muốn thoát ra.'",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTiền Chung Thư là bậc đại sư quốc học uyên bác tinh thông Đông Tây kim cổ. Tiểu thuyết duy nhất của ông — \"Vi Thành\" (1947) — được giới phê bình tôn vinh là \"Tân Nho Lâm Ngoại Sử\" và đứng đầu danh sách những tiểu thuyết Trung Quốc vĩ đại nhất thế kỷ 20.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTheo chân Phương Hồng Tiệm — anh chàng du học sinh lỡ dở mua bằng tiến sĩ giả trở về nước thời kháng chiến — \"Vi Thành\" phơi bày bộ mặt giả tạo, háo danh của giới trí thức và những bi hài trong hôn nhân, sự nghiệp. Ngòi bút của Tiền Chung Thư sắc như dao cạo, ví von tài tình đến kinh ngạc, khiến người đọc cười nghiêng ngả rồi bỗng chạnh lòng trước cái \"thành vây\" vô hình của cuộc đời.",
   "tags": [
     "Tiền Chung Thư",
-    "Hien Thuc"
+    "Vi Thành",
+    "Trào phúng kinh điển",
+    "Hiện thực xã hội",
+    "Thế kỷ 20"
   ],
   "chapters": [
     {

@@ -1,9 +1,9 @@
 export const phapYTuThiPhongGiaiPhauToanTap3Cuon = {
   "id": "phap-y-tu-thi-phong-giai-phau-toan-tap-3-cuon",
   "title": "Pháp y · Tử thi · Phòng Giải phẫu (Toàn tập 3 cuốn)",
-  "originalTitle": "",
+  "originalTitle": "Forensics, Cadavers, and the Autopsy Room (Complete 3-Volume Set)",
   "author": "Douglas P. Lyle",
-  "authorBio": "",
+  "authorBio": "Douglas P. Lyle (D. P. Lyle) là bác sĩ tim mạch và chuyên gia tư vấn pháp y hàng đầu cho nhiều nhà văn trinh thám và series truyền hình Mỹ (Law & Order, CSI: Miami).",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,15 @@ export const phapYTuThiPhongGiaiPhauToanTap3Cuon = {
   "wordCount": "33.5 vạn chữ (334,941 chữ)",
   "totalChapters": "231 chương (33.5 vạn chữ (334,941 chữ))",
   "cover": "/covers/phap-y-tu-thi-phong-giai-phau-toan-tap-3-cuon.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Pháp y · Tử thi · Phòng Giải phẫu (Toàn tập 3 cuốn)' của tác giả Douglas P. Lyle — ấn bản tuyển chọn chất lượng cao tại Piepub.net (231 chương (33.5 vạn chữ (334,941 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Pháp y · Tử thi · Phòng Giải phẫu (Toàn tập 3 cuốn)\" là một trong những tác phẩm tiêu biểu của Douglas P. Lyle, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 231 chương (33.5 vạn chữ (334,941 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Cẩm nang Pháp y kinh điển dành cho giới viết trinh thám & độc giả yêu khoa học hình sự",
+  "description": "Trọn bộ 3 cuốn bóc trần mọi bí mật của khoa học pháp y, phòng giải phẫu tử thi, vết máu, độc chất và cách tử thi 'lên tiếng' vạch mặt hung thủ.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTiến sĩ Y khoa Douglas P. Lyle là cố vấn pháp y lừng danh của Hollywood và hàng trăm tiểu thuyết gia trinh thám New York Times.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nBộ 3 cuốn \"Pháp Y · Tử Thi · Phòng Giải Phẫu\" giải đáp hàng trăm câu hỏi rợn người nhưng cực kỳ khoa học: Làm sao xác định chính xác thời điểm tử vong? Các loại chất độc để lại dấu vết gì? Đạn bắn ở cự ly gần khác xa thế nào? Một cuốn bách khoa toàn thư sống động và hấp dẫn bậc nhất về thế giới pháp y.",
   "tags": [
     "Douglas P. Lyle",
-    "Trinh Tham"
+    "Pháp y",
+    "Khoa học hình sự",
+    "Giải phẫu",
+    "Trinh thám"
   ],
   "chapters": [
     {

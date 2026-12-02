@@ -1,9 +1,9 @@
 export const chimCoDo = {
   "id": "chim-co-do",
   "title": "Chim Cổ Đỏ",
-  "originalTitle": "",
+  "originalTitle": "Rødstrupe (The Redbreast)",
   "author": "Jo Nesbø",
-  "authorBio": "",
+  "authorBio": "Ông hoàng trinh thám Bắc Âu (Na Uy), tác giả loạt tiểu thuyết Harry Hole bán hơn 55 triệu bản trên toàn cầu, chủ nhân Giải Riverton, Giải Chìa Khóa Thủy Tinh và đề cử Dagger.",
   "updatedAt": "03/11/2026",
   "categories": [
     "trinh-tham",
@@ -13,12 +13,15 @@ export const chimCoDo = {
   "wordCount": "16.8 vạn chữ (167,641 chữ)",
   "totalChapters": "104 chương (16.8 vạn chữ (167,641 chữ))",
   "cover": "/covers/chim-co-do.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Chim Cổ Đỏ' của tác giả Jo Nesbø — ấn bản tuyển chọn chất lượng cao tại Piepub.net (104 chương (16.8 vạn chữ (167,641 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Chim Cổ Đỏ\" là một trong những tác phẩm tiêu biểu của Jo Nesbø, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 104 chương (16.8 vạn chữ (167,641 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Giải thưởng Sách Hay Nhất Mọi Thời Đại của Na Uy • Đề cử Dagger Quốc tế",
+  "description": "Khẩu súng trường bắn tỉa hiếm hoi từ Thế chiến II xuất hiện tại Oslo kéo Harry Hole vào âm mưu ám sát Thái tử gắn liền với quá khứ phát xít bị chôn vùi.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Chim Cổ Đỏ\" (The Redbreast) được độc giả Na Uy bình chọn là \"Tiểu thuyết trinh thám Na Uy hay nhất mọi thời đại\", đưa tên tuổi Jo Nesbø và thanh tra Harry Hole lên bản đồ văn học thế giới.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nHai dòng thời gian đan xen: chiến trường Leningrad đẫm máu năm 1942 của những người lính Na Uy tham gia đội quân SS và thành phố Oslo hiện đại. Khi một khẩu súng trường Mauser cực hiếm được tuồn vào Na Uy, Harry Hole lần theo dấu vết của một kẻ báo thù mang mật danh \"Hoàng tử\". Một kiệt tác về lịch sử, lòng trung thành và sự chuộc tội.",
   "tags": [
     "Jo Nesbø",
-    "Trinh Tham"
+    "Harry Hole",
+    "Trinh thám Bắc Âu",
+    "Thế chiến II",
+    "Kinh điển"
   ],
   "chapters": [
     {

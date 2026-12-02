@@ -1,9 +1,9 @@
 export const yeuEmNhuYeuSinhMenh = {
   "id": "yeu-em-nhu-yeu-sinh-menh",
   "title": "Yêu Em Như Yêu Sinh Mệnh",
-  "originalTitle": "",
+  "originalTitle": "爱你就像爱生命",
   "author": "Vương Tiểu Ba",
-  "authorBio": "",
+  "authorBio": "Vương Tiểu Ba (王小波, 1952–1997) là nhà văn tự do, triết gia và cây bút tiểu luận lừng danh của văn học Trung Quốc đương đại.",
   "updatedAt": "03/11/2026",
   "categories": [
     "ngon-tinh",
@@ -13,12 +13,15 @@ export const yeuEmNhuYeuSinhMenh = {
   "wordCount": "13.1 vạn chữ (131,376 chữ)",
   "totalChapters": "134 chương (13.1 vạn chữ (131,376 chữ))",
   "cover": "/covers/yeu-em-nhu-yeu-sinh-menh.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Yêu Em Như Yêu Sinh Mệnh' của tác giả Vương Tiểu Ba — ấn bản tuyển chọn chất lượng cao tại Piepub.net (134 chương (13.1 vạn chữ (131,376 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Yêu Em Như Yêu Sinh Mệnh\" là một trong những tác phẩm tiêu biểu của Vương Tiểu Ba, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 134 chương (13.1 vạn chữ (131,376 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tuyển tập thư tình kinh điển nhất văn học Trung Quốc hiện đại",
+  "description": "Tập hợp những bức thư tình chân thành, hóm hỉnh và lãng mạn tuyệt đối của Vương Tiểu Ba gửi cho người vợ Lý Ngân Hà — minh chứng cho tình yêu trí tuệ và thuần khiết.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nVương Tiểu Ba là hiện tượng văn học độc đáo của Trung Quốc hậu hiện đại, nổi tiếng với tư duy tự do, giọng văn hài hước thâm thúy và tinh thần phản kháng giáo điều.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Yêu Em Như Yêu Sinh Mệnh\" là tuyển tập thư từ giữa Vương Tiểu Ba và nhà xã hội học Lý Ngân Hà. Không sáo rỗng ngôn tình, những lá thư tràn ngập sự chân thành đến ngây ngô, trí tuệ sắc sảo và lời tỏ tình bất hủ: \"Chào em, anh là Vương Tiểu Ba... Anh muốn yêu em như yêu sinh mệnh.\" Một kiệt tác về tình yêu và sự đồng điệu tâm hồn.",
   "tags": [
     "Vương Tiểu Ba",
-    "Ngon Tinh"
+    "Thư tình",
+    "Lý Ngân Hà",
+    "Tình cảm",
+    "Kinh điển"
   ],
   "chapters": [
     {

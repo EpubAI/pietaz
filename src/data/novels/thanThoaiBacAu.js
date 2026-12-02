@@ -1,9 +1,9 @@
 export const thanThoaiBacAu = {
   "id": "than-thoai-bac-au",
   "title": "Thần Thoại Bắc Âu",
-  "originalTitle": "",
+  "originalTitle": "北欧神话 (Thần Thoại Bắc Âu)",
   "author": "Mao Thuẫn (茅盾)",
-  "authorBio": "",
+  "authorBio": "Mao Thuẫn (茅盾, 1896–1981) là đại văn hào, học giả và nhà nghiên cứu thần thoại học lỗi lạc của Trung Quốc thế kỷ 20.",
   "updatedAt": "03/11/2026",
   "categories": [
     "ky-ao",
@@ -13,12 +13,15 @@ export const thanThoaiBacAu = {
   "wordCount": "5.3 vạn chữ (52,990 chữ)",
   "totalChapters": "24 chương (5.3 vạn chữ (52,990 chữ))",
   "cover": "/covers/than-thoai-bac-au.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Thần Thoại Bắc Âu' của tác giả Mao Thuẫn (茅盾) — ấn bản tuyển chọn chất lượng cao tại Piepub.net (24 chương (5.3 vạn chữ (52,990 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Thần Thoại Bắc Âu\" là một trong những tác phẩm tiêu biểu của Mao Thuẫn (茅盾), được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 24 chương (5.3 vạn chữ (52,990 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Công trình nghiên cứu và kể lại Thần thoại Bắc Âu kinh điển bằng tiếng Hoa",
+  "description": "Khám phá thế giới hùng tráng của Odin, Thor, Loki, cây thế giới Yggdrasil và trận chiến tận thế Ragnarok qua ngòi bút uyên bác của đại văn hào Mao Thuẫn.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nMao Thuẫn (Thẩm Nhạn Băng) là một trong những nhà văn, học giả vĩ đại nhất Trung Quốc hiện đại (tên ông được đặt cho Giải thưởng Văn học Mao Thuẫn danh giá).\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nVới văn phong trang trọng, giàu chất sử thi nhưng vô cùng dễ tiếp cận, Mao Thuẫn tái hiện trọn vẹn hệ thống Thần thoại Bắc Âu từ thuở hồng hoang khai thiên lập địa, những cuộc phiêu lưu của các vị thần Asgard cho đến hoàng hôn của chư thần (Ragnarok).",
   "tags": [
-    "Mao Thuẫn (茅盾)",
-    "Ky Ao"
+    "Mao Thuẫn",
+    "Thần thoại Bắc Âu",
+    "Odin",
+    "Ragnarok",
+    "Kỳ ảo"
   ],
   "chapters": [
     {

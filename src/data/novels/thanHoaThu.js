@@ -1,9 +1,9 @@
 export const thanHoaThu = {
   "id": "than-hoa-thu",
   "title": "Thần Hỏa Thư",
-  "originalTitle": "",
+  "originalTitle": "神火书",
   "author": "Bất Minh Nhãn",
-  "authorBio": "",
+  "authorBio": "Bất Minh Nhãn (不明眼) là tác giả chuyên viết tiểu thuyết kỳ ảo, thám hiểm bí ẩn và cổ vật.",
   "updatedAt": "03/11/2026",
   "categories": [
     "ky-ao",
@@ -13,12 +13,14 @@ export const thanHoaThu = {
   "wordCount": "37.7 vạn chữ (376,956 chữ)",
   "totalChapters": "124 chương (37.7 vạn chữ (376,956 chữ))",
   "cover": "/covers/than-hoa-thu.jpg",
-  "awards": "",
-  "description": "Tác phẩm 'Thần Hỏa Thư' của tác giả Bất Minh Nhãn — ấn bản tuyển chọn chất lượng cao tại Piepub.net (124 chương (37.7 vạn chữ (376,956 chữ))).",
-  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Thần Hỏa Thư\" là một trong những tác phẩm tiêu biểu của Bất Minh Nhãn, được biên tập và chuẩn hóa ấn bản điện tử tại Piepub.net với quy mô 124 chương (37.7 vạn chữ (376,956 chữ)).\n\nTác phẩm mang đến trải nghiệm đọc mượt mà, văn phong trau chuốt và giữ trọn tinh thần nguyên tác.",
+  "awards": "Tiểu thuyết kỳ ảo thám hiểm đặc sắc",
+  "description": "Cuốn sách cổ mang tên Thần Hỏa Thư đánh thức những bí mật ngàn năm, kéo nhân vật chính vào cuộc truy tìm kho báu và thế lực siêu nhiên.",
+  "extendedReview": "=== GIỚI THIỆU TÁC PHẨM ===\n\"Thần Hỏa Thư\" mang đậm màu sắc thám hiểm kỳ bí, nơi lịch sử cổ đại giao thoa với những năng lực siêu nhiên khó lường.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nCốt truyện lôi cuốn với hàng loạt manh mối cổ thư, mật thất và những cuộc đụng độ nảy lửa giữa các phe phái săn tìm bí bảo.",
   "tags": [
     "Bất Minh Nhãn",
-    "Ky Ao"
+    "Kỳ ảo",
+    "Thám hiểm",
+    "Bí ẩn"
   ],
   "chapters": [
     {
