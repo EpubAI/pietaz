@@ -24,6 +24,54 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
+  "phat-thanh-kinh-di": {
+    price: 200000,
+    priceDisplay: "200.000 đ",
+    rawWordCount: 2503162,
+    rawWordCountFormatted: "2,503,162 từ · 1070 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 3A (2.0M – 2.7M chữ)",
+  },
+  "mao-son-quy-vuong": {
+    price: 610000,
+    priceDisplay: "610.000 đ",
+    rawWordCount: 7072481,
+    rawWordCountFormatted: "7,072,481 từ · 4297 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 3H (7.0M – 8.0M chữ)",
+  },
+  "mot-cau-ngan-ngu-do-so-va-dat-gia": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 92694,
+    rawWordCountFormatted: "92,694 từ · 17 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
+  "moi-lien-he-mau-mu": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 141709,
+    rawWordCountFormatted: "141,709 từ · 46 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
+  "mat-troi-luc-nua-dem": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 61093,
+    rawWordCountFormatted: "61,093 từ · 17 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
+  "macbeth": {
+    price: 70000,
+    priceDisplay: "70.000 đ",
+    rawWordCount: 189972,
+    rawWordCountFormatted: "189,972 từ · 44 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1B (150k – 300k chữ)",
+  },
   "nguoi-phu-nu-trong-thu-vien-the-woman-in-the-library": {
     price: 50000,
     priceDisplay: "50.000 đ",

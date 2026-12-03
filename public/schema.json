@@ -7,11 +7,107 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 287,
+    "numberOfItems": 293,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Phát Thanh Kinh Dị",
+          "alternateName": "恐怖广播 (Kongbu Guangbo)",
+          "author": {
+            "@type": "Person",
+            "name": "Thuần Khiết Đích Tiểu Long"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "name": "Mao Sơn Quỷ Vương",
+          "alternateName": "茅山鬼王 (Maoshan Guiwang)",
+          "author": {
+            "@type": "Person",
+            "name": "Tử Mộng U Long"
+          },
+          "inLanguage": "vi",
+          "description": "Mười tám năm sống trên núi Huyền Môn hầu hạ lão sư phụ, chàng đạo sĩ trẻ Cát Vũ lần đầu xuống núi nhập thế giữa nắng trưa 35 độ ở Giang Thành trong bộ sơ mi trắng, giày vải đen, vai đeo tay nải cũ và miệng ngậm cọng cỏ đuôi chó. Vừa đặt chân xuống phố đã đụng ngay tiệm quan tài do hồ yêu mở trá hình, Cát Vũ bước vào Đại học Giang Thành và khai mở hành trình trừ yêu diệt quỷ, khuấy đảo cả giới tu hành linh dị kéo dài hơn 4.200 chương.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Book",
+          "name": "Một câu ngạn ngữ đồ sộ và đắt giá",
+          "alternateName": "一则庞大而昂贵的谚语 (Yize Pangda Er Anggui De Yanyu)",
+          "author": {
+            "@type": "Person",
+            "name": "Diêm Liên Khoa"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Book",
+          "name": "Mối liên hệ máu mủ",
+          "alternateName": "Blood Ties (Kongen av Os)",
+          "author": {
+            "@type": "Person",
+            "name": "Jo Nesbø"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Book",
+          "name": "Mặt trời lúc nửa đêm",
+          "alternateName": "Midnight Sun (Mere blod)",
+          "author": {
+            "@type": "Person",
+            "name": "Jo Nesbø"
+          },
+          "inLanguage": "vi",
+          "description": "Phản bội tên trùm ma túy tàn bạo nhất Oslo mang biệt danh 'Ngư Phủ', gã sát thủ bất đắc dĩ Jon Hansen chạy trốn lên tận miền cực bắc Finnmark hoang vu của Na Uy — nơi mặt trời mùa hè không bao giờ lặn. Ẩn náu trong túp lều săn bắn biệt lập giữa vùng đất của những tín đồ sùng đạo khắc nghiệt, Jon gặp mẹ con Lea và cậu bé Knut — và nhận ra ngay cả nơi tận cùng thế giới, quá khứ vẫn đang tìm đến đòi nợ máu.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "Book",
+          "name": "Macbeth",
+          "alternateName": "Macbeth",
+          "author": {
+            "@type": "Person",
+            "name": "Jo Nesbø"
+          },
+          "inLanguage": "vi",
+          "description": "Giữa một thị trấn công nghiệp thập niên 1970 quanh năm chìm trong mưa lạnh, tham nhũng và thứ ma túy mang tên Brew, đội trưởng đội đặc nhiệm cảnh sát Macbeth — kẻ từng chìm trong nghiện ngập và mang đầy vết sẹo quá khứ — lập chiến công đẫm máu bảo vệ Tân Cảnh sát trưởng Duncan. Nhưng một lời tiên tri từ trùm ma túy Hecate cùng tham vọng rực cháy của người tình Lady đã đẩy gã bước lên nấc thang quyền lực nhuốm đầy máu và hoang tưởng.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
         "item": {
           "@type": "Book",
           "name": "Người Phụ Nữ Trong Thư Viện",
@@ -27,7 +123,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 8,
         "item": {
           "@type": "Book",
           "name": "Ngôi Nhà Cuối Cùng Trên Phố Needless",
@@ -43,7 +139,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 9,
         "item": {
           "@type": "Book",
           "name": "22 Vụ Sát Hại Madison May",
@@ -59,7 +155,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 10,
         "item": {
           "@type": "Book",
           "name": "Ác Quỷ Đưa Ngươi Về Nhà",
@@ -75,7 +171,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 11,
         "item": {
           "@type": "Book",
           "name": "Tám Vụ Án Hoàn Hảo",
@@ -91,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "Kẻ Đáng Phải Chết",
@@ -107,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "Lần Cuối Tôi Nói Dối",
@@ -123,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "Cốt Truyện",
@@ -139,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Ác quỷ và Làn nước tối",
@@ -155,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "Trở Lại Làng Chài Nhỏ Năm 1982",
@@ -171,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập xuất sắc nhất của Greg Egan",
@@ -187,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "Tên lửa dây cót",
@@ -203,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Zendegi",
@@ -219,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Ánh rực cháy",
@@ -235,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Bậc Thang Schild",
@@ -251,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Luminous",
@@ -267,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Diaspora",
@@ -283,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Tiên đề",
@@ -299,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Cách ly",
@@ -315,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Vụ án mạng cuối cùng nơi tận thế",
@@ -331,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Bảy cái chết của Evelyn Hardcastle",
@@ -347,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Cha Mẹ Làm Phép Trừ, Con Trẻ Làm Phép Cộng",
@@ -363,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Thích Khách Chi Vương",
@@ -379,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Chị Gái Tôi Là Đại Minh Tinh",
@@ -395,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Cửu Bả Đao Toàn Hệ Liệt",
@@ -411,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Bạch Tiên Dũng Tiểu Thuyết Toàn Tập (Trọn bộ 5 quyển)",
@@ -427,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 27,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Trò Chơi Này Cũng Quá Chân Thực Rồi",
@@ -443,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Triều Dương Cảnh Sự",
@@ -459,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Lão Binh Tân Cảnh",
@@ -470,102 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Từ miền biên viễn Vân Nam mây phủ trở về vùng duyên hải Hoàng Hải trong đêm đông âm ba bốn độ, cựu lính biên phòng Hàn Hân còn chưa kịp mua áo ấm đã lập tức dính vào một vụ báo án dở khóc dở cười khi khống chế nhầm nhân viên hiệp quản đô thị. Bước vào thời khắc lịch sử 'biên phòng chuyển chế độ', người lính già từng quen đánh án ma túy nay khoác lên mình bộ cảnh phục địa phương để bắt đầu hành trình hoàn toàn mới.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 30,
-        "item": {
-          "@type": "Book",
-          "name": "Tuyển tập Toàn tập Dư Hoa (Bộ 13 tập)",
-          "alternateName": "余华作品全集（13册）(Yu Hua Zuopin Quanji)",
-          "author": {
-            "@type": "Person",
-            "name": "Dư Hoa"
-          },
-          "inLanguage": "vi",
-          "description": "Từ lời tựa năm 1993 viết về bài dân ca Mỹ 'Ông lão da đen' khai sinh nên kiệt tác Phải sống cho đến hành trình hơn ba thập kỷ cầm bút với 242 chương và hơn 1,12 triệu chữ, bộ toàn tập 13 quyển của Dư Hoa mở ra toàn bộ vũ trụ văn chương lạnh lẽo mà bao dung — nơi con người đi qua tận cùng khổ ải vẫn nhẫn nại đối đãi dịu dàng với thế gian.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 31,
-        "item": {
-          "@type": "Book",
-          "name": "Tiểu Trấn Kỳ Đàm",
-          "alternateName": "小镇奇谈 (Xiaozhen Qitan)",
-          "author": {
-            "@type": "Person",
-            "name": "Thất Nguyệt"
-          },
-          "inLanguage": "vi",
-          "description": "Năm 1999, tại thị trấn công nghiệp Hán Vượng ẩn sâu nơi chân núi Tứ Xuyên dọc tuyến đường Đại Kiện chuyên chở thiết bị chiến lược, cậu học sinh lớp 8 Vương Thụy đón một bạn chuyển trường kỳ lạ tên Lưu Tử Kỳ ngay trước kỳ nghỉ lễ 1/5. Từ những lời thì thầm về 'tấn công hạt nhân' đến vụ mất tích bí ẩn của bạn bè và sinh vật trong suốt 'Dị Khách', nhóm thiếu niên phát hiện dòng thời gian của cả thị trấn dường như đang bị mắc kẹt.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 32,
-        "item": {
-          "@type": "Book",
-          "name": "Án tử",
-          "alternateName": "The Sentence Is Death",
-          "author": {
-            "@type": "Person",
-            "name": "Anthony Horowitz"
-          },
-          "inLanguage": "vi",
-          "description": "\\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 33,
-        "item": {
-          "@type": "Book",
-          "name": "Ngôn từ là án mạng",
-          "alternateName": "The Word Is Murder",
-          "author": {
-            "@type": "Person",
-            "name": "Anthony Horowitz"
-          },
-          "inLanguage": "vi",
-          "description": "Hơn 11 giờ một sáng xuân nắng ráo ở London, bà Diana Cowper bước vào nhà tang lễ đường Fulham để tự tay lên kế hoạch cho đám tang của chính mình — rồi chỉ sáu tiếng sau, bà bị siết cổ đến chết ngay tại nhà riêng bằng sợi dây buộc rèm đỏ thẫm. Cựu thanh tra tai tiếng Daniel Hawthorne kéo nhà văn Anthony Horowitz vào cuộc điều tra với một giao kèo kỳ quặc: theo sát ông ta phá án và viết thành sách.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 34,
-        "item": {
-          "@type": "Book",
-          "name": "Án mạng hoa nguyệt",
-          "alternateName": "Moonflower Murders",
-          "author": {
-            "@type": "Person",
-            "name": "Anthony Horowitz"
-          },
-          "inLanguage": "vi",
-          "description": "Rời bỏ ngành xuất bản London đầy sóng gió, Susan Ryeland đang chật vật điều hành khách sạn nhỏ Polydorus bên bờ biển đảo Crete thì bất ngờ đón vợ chồng Lawrence và Pauline Treherne từ nước Anh tìm tới. Con gái họ biến mất ngay sau khi đọc lại cuốn tiểu thuyết cũ của Alan Conway — và tin rằng manh mối về một vụ án mạng oan khuất tám năm trước tại khách sạn Branlow Hall đang ẩn giấu giữa những trang sách về thám tử Atticus Pünd.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Án mạng chim ác là",
-          "alternateName": "Magpie Murders",
-          "author": {
-            "@type": "Person",
-            "name": "Anthony Horowitz"
-          },
-          "inLanguage": "vi",
-          "description": "Một buổi tối tháng Tám mưa quất rào rào ở Crouch End, London, biên tập viên Susan Ryeland mở rượu vang và bắt đầu đọc bản thảo Án Mạng Chim Ác Là — tập thứ chín trong loạt truyện trinh thám ăn khách về thám tử Atticus Pünd của nhà văn khó tính Alan Conway. Nhưng đúng khoảnh khắc chân tướng sắp lộ diện, những chương cuối cùng bỗng biến mất không dấu vết — và ngoài đời thực, Alan Conway cũng vừa bỏ mạng đầy bí ẩn.",
           "url": "https://piepub.net"
         }
       }

@@ -1,3 +1,9 @@
+import { phatThanhKinhDi } from './novels/phatThanhKinhDi';
+import { maoSonQuyVuong } from './novels/maoSonQuyVuong';
+import { motCauNganNguDoSoVaDatGia } from './novels/motCauNganNguDoSoVaDatGia';
+import { moiLienHeMauMu } from './novels/moiLienHeMauMu';
+import { matTroiLucNuaDem } from './novels/matTroiLucNuaDem';
+import { macbeth } from './novels/macbeth';
 import { nguoiPhuNuTrongThuVienTheWomanInTheLibrary } from './novels/nguoiPhuNuTrongThuVienTheWomanInTheLibrary';
 import { ngoiNhaCuoiCungTrenPhoNeedlessTheLastHouseOnNeedlessStreet } from './novels/ngoiNhaCuoiCungTrenPhoNeedlessTheLastHouseOnNeedlessStreet';
 import { haiMuoiHaiVuSatHaiMadisonMay } from './novels/haiMuoiHaiVuSatHaiMadisonMay';
@@ -288,6 +294,12 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  phatThanhKinhDi,
+  maoSonQuyVuong,
+  motCauNganNguDoSoVaDatGia,
+  moiLienHeMauMu,
+  matTroiLucNuaDem,
+  macbeth,
   nguoiPhuNuTrongThuVienTheWomanInTheLibrary,
   ngoiNhaCuoiCungTrenPhoNeedlessTheLastHouseOnNeedlessStreet,
   haiMuoiHaiVuSatHaiMadisonMay,
