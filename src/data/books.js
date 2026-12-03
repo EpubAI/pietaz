@@ -1,3 +1,12 @@
+import { nguoiPhuNuTrongThuVienTheWomanInTheLibrary } from './novels/nguoiPhuNuTrongThuVienTheWomanInTheLibrary';
+import { ngoiNhaCuoiCungTrenPhoNeedlessTheLastHouseOnNeedlessStreet } from './novels/ngoiNhaCuoiCungTrenPhoNeedlessTheLastHouseOnNeedlessStreet';
+import { haiMuoiHaiVuSatHaiMadisonMay } from './novels/haiMuoiHaiVuSatHaiMadisonMay';
+import { acQuyDuaNguoiVeNhaTheDevilTakesYouHome } from './novels/acQuyDuaNguoiVeNhaTheDevilTakesYouHome';
+import { tamVuAnHoanHaoEightPerfectMurders } from './novels/tamVuAnHoanHaoEightPerfectMurders';
+import { keDangPhaiChetTheKindWorthKilling } from './novels/keDangPhaiChetTheKindWorthKilling';
+import { lanCuoiToiNoiDoiTheLastTimeILied } from './novels/lanCuoiToiNoiDoiTheLastTimeILied';
+import { cotTruyenThePlot } from './novels/cotTruyenThePlot';
+import { acQuyVaLanNuocToi } from './novels/acQuyVaLanNuocToi';
 import { troLaiLangChaiNhoNam1982NhatBoiBangNinhMongThuyPiepubNet } from './novels/troLaiLangChaiNhoNam1982NhatBoiBangNinhMongThuyPiepubNet';
 import { tuyenTapXuatSacNhatCuaGregEganGregEganPiepubNet } from './novels/tuyenTapXuatSacNhatCuaGregEganGregEganPiepubNet';
 import { tenLuaDayCotTheClockworkRocketGregEganPiepubNet } from './novels/tenLuaDayCotTheClockworkRocketGregEganPiepubNet';
@@ -279,6 +288,15 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  nguoiPhuNuTrongThuVienTheWomanInTheLibrary,
+  ngoiNhaCuoiCungTrenPhoNeedlessTheLastHouseOnNeedlessStreet,
+  haiMuoiHaiVuSatHaiMadisonMay,
+  acQuyDuaNguoiVeNhaTheDevilTakesYouHome,
+  tamVuAnHoanHaoEightPerfectMurders,
+  keDangPhaiChetTheKindWorthKilling,
+  lanCuoiToiNoiDoiTheLastTimeILied,
+  cotTruyenThePlot,
+  acQuyVaLanNuocToi,
   troLaiLangChaiNhoNam1982NhatBoiBangNinhMongThuyPiepubNet,
   tuyenTapXuatSacNhatCuaGregEganGregEganPiepubNet,
   tenLuaDayCotTheClockworkRocketGregEganPiepubNet,

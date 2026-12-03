@@ -7,11 +7,155 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 278,
+    "numberOfItems": 287,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Người Phụ Nữ Trong Thư Viện",
+          "alternateName": "The Woman in the Library",
+          "author": {
+            "@type": "Person",
+            "name": "Sulari Gentill"
+          },
+          "inLanguage": "vi",
+          "description": "Giữa sự tĩnh lặng tráng lệ của Phòng đọc Bates Hall tại Thư viện Công cộng Boston, một tiếng thét xé lòng đột ngột vang lên, khiến bốn người xa lạ ngồi cùng bàn — Winifred, Cain, Marigold và Whit — bị phong tỏa bên trong cùng một vụ án mạng. Nhưng đó mới chỉ là bản thảo tiểu thuyết mà nữ nhà văn Úc Hannah Tigone đang gửi từng chương cho người bạn đọc thử ở Boston — một người hâm mộ kỳ lạ càng lúc càng giống chính kẻ sát nhân trong truyện.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "name": "Ngôi Nhà Cuối Cùng Trên Phố Needless",
+          "alternateName": "The Last House on Needless Street",
+          "author": {
+            "@type": "Person",
+            "name": "Catriona Ward"
+          },
+          "inLanguage": "vi",
+          "description": "Trong căn nhà đóng kín ván gỗ ở cuối phố Needless, Ted Bannerman sống cô độc cùng cô con gái tuổi teen Lauren và con mèo cái Olivia thích đọc Kinh Thánh và nhìn thấy những sợi dây ký ức màu vàng óng. Mười một năm sau vụ mất tích bí ẩn của 'Bé Gái Cầm Que Kem' bên hồ, một người phụ nữ mới dọn đến ngôi nhà kế bên với quyết tâm trả thù — nhưng sự thật ẩn sau những bức tường đóng ván kia còn kinh hoàng và đau đớn hơn bất kỳ ai có thể tưởng tượng.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Book",
+          "name": "22 Vụ Sát Hại Madison May",
+          "alternateName": "The 22 Murders of Madison May",
+          "author": {
+            "@type": "Person",
+            "name": "Max Barry"
+          },
+          "inLanguage": "vi",
+          "description": "Madison May là một nữ nhân viên môi giới bất động sản trẻ tuổi bình thường — cho đến ngày một gã sát nhân bí ẩn bước vào ngôi nhà bỏ trống cô đang rao bán, thì thầm 'Anh yêu em' rồi sát hại cô tàn nhẫn. Khi nữ phóng viên Felicity Staples lần theo dấu vết vụ án, cô bàng hoàng phát hiện kẻ sát nhân có khả năng nhảy xuyên qua các thực tại song song — và hắn đang săn lùng, giết hại từng phiên bản Madison May ở mọi vũ trụ.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Book",
+          "name": "Ác Quỷ Đưa Ngươi Về Nhà",
+          "alternateName": "The Devil Takes You Home",
+          "author": {
+            "@type": "Person",
+            "name": "Gabino Iglesias"
+          },
+          "inLanguage": "vi",
+          "description": "Mọi thứ bắt đầu từ ba tiếng lạnh buốt của nữ bác sĩ: 'Bệnh bạch cầu.' Khi cô con gái bốn tuổi Anita mắc ung thư máu còn hóa đơn y tế đẩy gia đình vào vực thẳm nợ nần, người cha tuyệt vọng Mario buộc phải nhận làm sát thủ thuê — và rồi dấn thân vào phi vụ cướp tiền băng đảng ma túy xuyên qua sa mạc biên giới Texas – Mexico, nơi bóng tối không chỉ có súng đạn mà còn có những thế lực siêu nhiên khát máu đang chờ sẵn.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Book",
+          "name": "Tám Vụ Án Hoàn Hảo",
+          "alternateName": "Eight Perfect Murders",
+          "author": {
+            "@type": "Person",
+            "name": "Peter Swanson"
+          },
+          "inLanguage": "vi",
+          "description": "Giữa trận bão tuyết vắng tanh tại hiệu sách trinh thám Old Devils ở Boston, chủ tiệm Malcolm Kershaw bất ngờ đón một nữ đặc vụ FBI bước vào cửa. Nhiều năm trước, anh từng viết bài blog liệt kê 'Tám vụ án mạng hoàn hảo nhất trong văn học trinh thám' — và nay có một kẻ sát nhân ngoài đời thực đang lần lượt tái hiện từng vụ án trong danh sách ấy, với mối liên hệ rùng rợn hướng thẳng về chính Malcolm.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "Book",
+          "name": "Kẻ Đáng Phải Chết",
+          "alternateName": "The Kind Worth Killing",
+          "author": {
+            "@type": "Person",
+            "name": "Peter Swanson"
+          },
+          "inLanguage": "vi",
+          "description": "Trong phòng chờ hạng thương gia sân bay Heathrow giữa đêm chờ chuyến bay về Boston, doanh nhân giàu có Ted Severson làm quen với người phụ nữ tóc đỏ bí ẩn Lily Kintner và buột miệng nói đùa rằng anh muốn giết cô vợ ngoại tình Miranda của mình. Thay vì kinh hãi, Lily mỉm cười lạnh lùng đề nghị giúp anh lên kế hoạch — bởi theo cô, trên đời này thực sự có những kẻ đáng phải chết.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "item": {
+          "@type": "Book",
+          "name": "Lần Cuối Tôi Nói Dối",
+          "alternateName": "The Last Time I Lied",
+          "author": {
+            "@type": "Person",
+            "name": "Riley Sager"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "item": {
+          "@type": "Book",
+          "name": "Cốt Truyện",
+          "alternateName": "The Plot",
+          "author": {
+            "@type": "Person",
+            "name": "Jean Hanff Korelitz"
+          },
+          "inLanguage": "vi",
+          "description": "Nhà văn hết thời Jacob Finch Bonner phải lê thân đi dạy viết văn tại một chương trình thạc sĩ hẻo lánh — cho đến khi một học viên ngạo mạn tiết lộ cho anh một cốt truyện xuất sắc đến mức chắc chắn sẽ thành bom tấn toàn cầu. Nhiều năm sau, biết tin cậu học viên kia đã chết mà chưa kịp viết sách, Jake quyết định đánh cắp cốt truyện ấy và bước lên đỉnh cao danh vọng — cho đến ngày hộp thư anh nhận được tin nhắn lạnh gáy: 'Anh là kẻ trộm.'",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "item": {
+          "@type": "Book",
+          "name": "Ác quỷ và Làn nước tối",
+          "alternateName": "The Devil and the Dark Water",
+          "author": {
+            "@type": "Person",
+            "name": "Stuart Turton"
+          },
+          "inLanguage": "vi",
+          "description": "Năm 1634, trên hải trình kéo dài tám tháng từ Batavia về Amsterdam của con tàu buôn Đông Ấn Saardam, thám tử lừng danh Samuel Pipps bị xiềng xích giam dưới hầm tàu chờ ngày hành quyết. Khi lời nguyền của ác quỷ Già Tom giáng xuống giữa đại dương mênh mông — biểu tượng bí ẩn xuất hiện trên cánh buồm, gia súc chết thảm và những giọng thì thầm hứa hẹn phép màu — cận vệ trung thành Arent Hayes buộc phải thay bạn phá giải vụ án bất khả thi trước khi cả con tàu chìm vào bóng tối.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
         "item": {
           "@type": "Book",
           "name": "Trở Lại Làng Chài Nhỏ Năm 1982",
@@ -27,7 +171,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 11,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập xuất sắc nhất của Greg Egan",
@@ -43,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "Tên lửa dây cót",
@@ -59,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "Zendegi",
@@ -75,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "Ánh rực cháy",
@@ -91,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Bậc Thang Schild",
@@ -107,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "Luminous",
@@ -123,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "Diaspora",
@@ -139,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "Tiên đề",
@@ -155,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Cách ly",
@@ -171,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Vụ án mạng cuối cùng nơi tận thế",
@@ -187,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Bảy cái chết của Evelyn Hardcastle",
@@ -203,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Cha Mẹ Làm Phép Trừ, Con Trẻ Làm Phép Cộng",
@@ -219,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Thích Khách Chi Vương",
@@ -235,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Chị Gái Tôi Là Đại Minh Tinh",
@@ -251,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Cửu Bả Đao Toàn Hệ Liệt",
@@ -267,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Bạch Tiên Dũng Tiểu Thuyết Toàn Tập (Trọn bộ 5 quyển)",
@@ -283,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Trò Chơi Này Cũng Quá Chân Thực Rồi",
@@ -299,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Triều Dương Cảnh Sự",
@@ -315,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Lão Binh Tân Cảnh",
@@ -331,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập Toàn tập Dư Hoa (Bộ 13 tập)",
@@ -347,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Tiểu Trấn Kỳ Đàm",
@@ -363,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Án tử",
@@ -379,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Ngôn từ là án mạng",
@@ -395,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Án mạng hoa nguyệt",
@@ -411,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Án mạng chim ác là",
@@ -422,150 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Một buổi tối tháng Tám mưa quất rào rào ở Crouch End, London, biên tập viên Susan Ryeland mở rượu vang và bắt đầu đọc bản thảo Án Mạng Chim Ác Là — tập thứ chín trong loạt truyện trinh thám ăn khách về thám tử Atticus Pünd của nhà văn khó tính Alan Conway. Nhưng đúng khoảnh khắc chân tướng sắp lộ diện, những chương cuối cùng bỗng biến mất không dấu vết — và ngoài đời thực, Alan Conway cũng vừa bỏ mạng đầy bí ẩn.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 27,
-        "item": {
-          "@type": "Book",
-          "name": "Câu hỏi chí mạng",
-          "alternateName": "The Killer Question",
-          "author": {
-            "@type": "Person",
-            "name": "Janice Hallett"
-          },
-          "inLanguage": "vi",
-          "description": "Tháng 10 năm 2024, Dominic Eastwood gửi email tới Netflix chào bán ý tưởng phim tài liệu về vụ án kéo dài nhiều năm tại quán rượu quê The Case is Altered của cô chú mình là Sue và Mal Eastwood. Mọi chuyện bắt đầu từ đêm đố vui ngày 1 tháng 9 năm 2019, một tin nhắn từ số lạ hỏi 'Mấy giờ bắt đầu?', một đội chơi quá xuất sắc — và một thi thể trôi dạt dưới lòng sông.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 28,
-        "item": {
-          "@type": "Book",
-          "name": "Giám khảo",
-          "alternateName": "The Examiner",
-          "author": {
-            "@type": "Person",
-            "name": "Janice Hallett"
-          },
-          "inLanguage": "vi",
-          "description": "Giám khảo ngoài Ben Sketcher không tài nào chấm nổi điểm tốt nghiệp cho khóa Thạc sĩ Nghệ thuật Đa phương tiện tại Đại học Royal Hastings niên khóa 2023–2024. Hoặc một tội ác kinh hoàng đã diễn ra ngay trong giảng đường và bị che giấu tinh vi, hoặc đúng như cảnh sát khẳng định, chẳng có chuyện gì xảy ra cả — câu trả lời nằm trong tập hồ sơ nhóm chat và bài luận trước mắt bạn.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 29,
-        "item": {
-          "@type": "Book",
-          "name": "Bí ẩn các thiên thần Alperton",
-          "alternateName": "The Mysterious Case of the Alperton Angels",
-          "author": {
-            "@type": "Person",
-            "name": "Janice Hallett"
-          },
-          "inLanguage": "vi",
-          "description": "Chán ngấy những cuốn sách true-crime rập khuôn, nữ tác giả Amanda Bailey lao vào điều tra vụ án giáo phái Alperton Angels rúng động hai mươi năm trước — nơi một đứa trẻ từng được tôn xưng là phản-Kitô nay đã tròn mười tám tuổi. Nhưng giữa đống băng phỏng vấn, tin nhắn WhatsApp và cuộc đua khốc liệt với đối thủ truyền kiếp Oliver Menzies, ai mới thực sự là kẻ viết lại lịch sử?",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 30,
-        "item": {
-          "@type": "Book",
-          "name": "Mật mã Twyford",
-          "alternateName": "The Twyford Code",
-          "author": {
-            "@type": "Person",
-            "name": "Janice Hallett"
-          },
-          "inLanguage": "vi",
-          "description": "Một chiếc iPhone 4 trống rỗng của người mất tích lại ẩn chứa hàng trăm tệp ghi âm mã hóa trải dài nhiều tháng, được chuyển ngữ qua phần mềm DecipherIt™ đầy những ký hiệu đứt quãng. Lần theo giọng nói của cựu tù nhân Steven Smith đi tìm mật mã bí mật trong sách thiếu nhi của nữ văn sĩ Edith Twyford, bạn sẽ chạm vào một âm mưu kéo dài từ Thế chiến II.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 31,
-        "item": {
-          "@type": "Book",
-          "name": "Lời khẩn cầu",
-          "alternateName": "The Appeal",
-          "author": {
-            "@type": "Person",
-            "name": "Janice Hallett"
-          },
-          "inLanguage": "vi",
-          "description": "Không một lời dẫn chuyện, chỉ có xấp email, tin nhắn và mẩu báo cắt được luật sư kỳ cựu Roderick Tanner thả xuống bàn hai cộng sự trẻ Olufemi Hassan và Charlotte Holroyd. Ẩn sau chiến dịch gây quỹ cứu bé gái mắc bệnh nan y của đoàn kịch nghiệp dư The Fairway Players ở thị trấn Lockwood là một vụ án mạng tàn độc — và kẻ đang ngồi tù có thể hoàn toàn vô tội.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 32,
-        "item": {
-          "@type": "Book",
-          "name": "Kẻ săn đầu người (Headhunters)",
-          "alternateName": "Hodejegerne (Headhunters)",
-          "author": {
-            "@type": "Person",
-            "name": "Jo Nesbø"
-          },
-          "inLanguage": "vi",
-          "description": "Roger Brown — gã săn đầu người kiêm siêu trộm tranh nghệ thuật — vướng vào màn rượt đuổi đẫm máu khi nhắm trúng bức họa Rubens vô giá của cựu lính đánh thuê Clas Greve. Từ kẻ đi săn kiêu ngạo, gã bị đẩy xuống tận cùng bùn nhơ để sinh tồn.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 33,
-        "item": {
-          "@type": "Book",
-          "name": "Đấng Cứu Chuộc",
-          "alternateName": "Frelseren (The Redeemer)",
-          "author": {
-            "@type": "Person",
-            "name": "Jo Nesbø"
-          },
-          "inLanguage": "vi",
-          "description": "Giữa mùa Giáng Sinh lạnh giá ở Oslo, một sát thủ chuyên nghiệp từ Croatia thực hiện vụ ám sát công khai giữa đám đông và biến mất không dấu vết. Thanh tra Harry Hole phải lao vào cuộc truy đuổi xuyên biên giới đầy rẫy âm mưu và những vết thương chiến tranh.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 34,
-        "item": {
-          "@type": "Book",
-          "name": "NGÔI NHÀ ĐÊM",
-          "alternateName": "Natthuset (The Night House)",
-          "author": {
-            "@type": "Person",
-            "name": "Jo Nesbø"
-          },
-          "inLanguage": "vi",
-          "description": "Tại thị trấn nhỏ Ballantyne, cậu thiếu niên Richard chứng kiến bạn mình bị chiếc điện thoại công cộng nuốt chửng vào bóng tối sau một trò đùa tai quái. Không một ai tin lời cậu, mở ra cơn ác mộng kinh dị tâm lý rợn người.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "GÃ GHEN TUÔNG VÀ NHỮNG TRUYỆN KHÁC",
-          "alternateName": "Sjalusimannen og andre fortellinger (The Jealousy Man)",
-          "author": {
-            "@type": "Person",
-            "name": "Jo Nesbø"
-          },
-          "inLanguage": "vi",
-          "description": "Tuyển tập những câu chuyện sắc lạnh về lòng đố kỵ, sự phản bội và bản năng sát nhân ẩn sau vẻ ngoài điềm tĩnh của con người — từ hòn đảo Hy Lạp đầy nắng đến những chuyến tàu đêm Oslo.",
           "url": "https://piepub.net"
         }
       }
