@@ -7,11 +7,27 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 277,
+    "numberOfItems": 278,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Trở Lại Làng Chài Nhỏ Năm 1982",
+          "alternateName": "重回1982小渔村 (Chonghui 1982 Xiao Yucun)",
+          "author": {
+            "@type": "Person",
+            "name": "Nhất Bôi Băng Ninh Mông Thủy"
+          },
+          "inLanguage": "vi",
+          "description": "Ở tuổi 65, lão thuyền công Diệp Diệu Đông trượt chân rớt xuống biển giữa đêm rồi bàng hoàng mở mắt thấy mình quay ngược bốn mươi năm về làng chài ven biển năm 1982 ở tuổi 25. Đứng nép góc nhà ngậm cọng rơm nhìn hai ông bác mặt dày kéo tới đập bàn đòi chia tiền mẻ cá đù vàng của cha, gã thanh niên từng chỉ biết ăn chơi lêu lổng năm nào quyết tâm làm lại cuộc đời — từ những buổi lội bãi triều mò cua bắt ốc đến hành trình đóng tàu ra khơi làm giàu và bù đắp cho vợ con.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập xuất sắc nhất của Greg Egan",
@@ -27,7 +43,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 3,
         "item": {
           "@type": "Book",
           "name": "Tên lửa dây cót",
@@ -43,7 +59,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 4,
         "item": {
           "@type": "Book",
           "name": "Zendegi",
@@ -59,7 +75,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 5,
         "item": {
           "@type": "Book",
           "name": "Ánh rực cháy",
@@ -75,7 +91,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 6,
         "item": {
           "@type": "Book",
           "name": "Bậc Thang Schild",
@@ -91,7 +107,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 7,
         "item": {
           "@type": "Book",
           "name": "Luminous",
@@ -107,7 +123,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 8,
         "item": {
           "@type": "Book",
           "name": "Diaspora",
@@ -123,7 +139,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 9,
         "item": {
           "@type": "Book",
           "name": "Tiên đề",
@@ -139,7 +155,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 10,
         "item": {
           "@type": "Book",
           "name": "Cách ly",
@@ -155,7 +171,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 11,
         "item": {
           "@type": "Book",
           "name": "Vụ án mạng cuối cùng nơi tận thế",
@@ -171,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "Bảy cái chết của Evelyn Hardcastle",
@@ -187,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "Cha Mẹ Làm Phép Trừ, Con Trẻ Làm Phép Cộng",
@@ -203,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "Thích Khách Chi Vương",
@@ -219,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Chị Gái Tôi Là Đại Minh Tinh",
@@ -235,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "Cửu Bả Đao Toàn Hệ Liệt",
@@ -251,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "Bạch Tiên Dũng Tiểu Thuyết Toàn Tập (Trọn bộ 5 quyển)",
@@ -267,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "Trò Chơi Này Cũng Quá Chân Thực Rồi",
@@ -283,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Triều Dương Cảnh Sự",
@@ -299,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Lão Binh Tân Cảnh",
@@ -315,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập Toàn tập Dư Hoa (Bộ 13 tập)",
@@ -331,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Tiểu Trấn Kỳ Đàm",
@@ -347,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Án tử",
@@ -363,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Ngôn từ là án mạng",
@@ -379,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Án mạng hoa nguyệt",
@@ -395,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Án mạng chim ác là",
@@ -411,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Câu hỏi chí mạng",
@@ -427,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 27,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Giám khảo",
@@ -443,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Bí ẩn các thiên thần Alperton",
@@ -459,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Mật mã Twyford",
@@ -475,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 30,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Lời khẩn cầu",
@@ -491,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 31,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Kẻ săn đầu người (Headhunters)",
@@ -507,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 32,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Đấng Cứu Chuộc",
@@ -523,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 33,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "NGÔI NHÀ ĐÊM",
@@ -539,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 34,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "GÃ GHEN TUÔNG VÀ NHỮNG TRUYỆN KHÁC",
@@ -550,22 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Tuyển tập những câu chuyện sắc lạnh về lòng đố kỵ, sự phản bội và bản năng sát nhân ẩn sau vẻ ngoài điềm tĩnh của con người — từ hòn đảo Hy Lạp đầy nắng đến những chuyến tàu đêm Oslo.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Chim Cổ Đỏ",
-          "alternateName": "Rødstrupe (The Redbreast)",
-          "author": {
-            "@type": "Person",
-            "name": "Jo Nesbø"
-          },
-          "inLanguage": "vi",
-          "description": "Khẩu súng trường bắn tỉa hiếm hoi từ Thế chiến II xuất hiện tại Oslo kéo thanh tra Harry Hole vào âm mưu ám sát Thái tử gắn liền với quá khứ phát xít bị chôn vùi suốt nửa thế kỷ.",
           "url": "https://piepub.net"
         }
       }

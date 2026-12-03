@@ -24,6 +24,14 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
+  "tro-lai-lang-chai-nho-nam-1982-nhat-boi-bang-ninh-mong-thuy-piepub-net": {
+    price: 540000,
+    priceDisplay: "540.000 đ",
+    rawWordCount: 6939591,
+    rawWordCountFormatted: "6,939,591 từ · 2017 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 3G (6.0M – 7.0M chữ)",
+  },
   "tuyen-tap-xuat-sac-nhat-cua-greg-egan-greg-egan-piepub-net": {
     price: 80000,
     priceDisplay: "80.000 đ",

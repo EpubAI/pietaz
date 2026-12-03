@@ -1,3 +1,4 @@
+import { troLaiLangChaiNhoNam1982NhatBoiBangNinhMongThuyPiepubNet } from './novels/troLaiLangChaiNhoNam1982NhatBoiBangNinhMongThuyPiepubNet';
 import { tuyenTapXuatSacNhatCuaGregEganGregEganPiepubNet } from './novels/tuyenTapXuatSacNhatCuaGregEganGregEganPiepubNet';
 import { tenLuaDayCotTheClockworkRocketGregEganPiepubNet } from './novels/tenLuaDayCotTheClockworkRocketGregEganPiepubNet';
 import { zendegiGregEganPiepubNet } from './novels/zendegiGregEganPiepubNet';
@@ -278,6 +279,7 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  troLaiLangChaiNhoNam1982NhatBoiBangNinhMongThuyPiepubNet,
   tuyenTapXuatSacNhatCuaGregEganGregEganPiepubNet,
   tenLuaDayCotTheClockworkRocketGregEganPiepubNet,
   zendegiGregEganPiepubNet,
