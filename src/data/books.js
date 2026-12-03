@@ -1,3 +1,5 @@
+import { vuAnMangCuoiCungNoiTanTheTheLastMurderAtTheEndOfTheWorldStuartTurtonPiepubNet } from './novels/vuAnMangCuoiCungNoiTanTheTheLastMurderAtTheEndOfTheWorldStuartTurtonPiepubNet';
+import { bayCaiChetCuaEvelynHardcastleTheSevenDeathsOfEvelynHardcastleStuartTurtonPiepubNet } from './novels/bayCaiChetCuaEvelynHardcastleTheSevenDeathsOfEvelynHardcastleStuartTurtonPiepubNet';
 import { chaMeLamPhepTruConTreLamPhepCongNhamNhuMauPiepubNet } from './novels/chaMeLamPhepTruConTreLamPhepCongNhamNhuMauPiepubNet';
 import { thichKhachChiVuongDapTuyetChanNhanPiepubNet } from './novels/thichKhachChiVuongDapTuyetChanNhanPiepubNet';
 import { chiGaiToiLaDaiMinhTinhMaiBaoTieuLangQuanPiepibNet } from './novels/chiGaiToiLaDaiMinhTinhMaiBaoTieuLangQuanPiepibNet';
@@ -267,6 +269,8 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  vuAnMangCuoiCungNoiTanTheTheLastMurderAtTheEndOfTheWorldStuartTurtonPiepubNet,
+  bayCaiChetCuaEvelynHardcastleTheSevenDeathsOfEvelynHardcastleStuartTurtonPiepubNet,
   chaMeLamPhepTruConTreLamPhepCongNhamNhuMauPiepubNet,
   thichKhachChiVuongDapTuyetChanNhanPiepubNet,
   chiGaiToiLaDaiMinhTinhMaiBaoTieuLangQuanPiepibNet,

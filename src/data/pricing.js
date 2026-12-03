@@ -24,6 +24,22 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
+  "vu-an-mang-cuoi-cung-noi-tan-the-the-last-murder-at-the-end-of-the-world-stuart-turton-piepub-net": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 118135,
+    rawWordCountFormatted: "118,135 từ · 78 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
+  "bay-cai-chet-cua-evelyn-hardcastle-the-seven-deaths-of-evelyn-hardcastle-stuart-turton-piepub-net": {
+    price: 70000,
+    priceDisplay: "70.000 đ",
+    rawWordCount: 175545,
+    rawWordCountFormatted: "175,545 từ · 58 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1B (150k – 300k chữ)",
+  },
   "cha-me-lam-phep-tru-con-tre-lam-phep-cong-nham-nhu-mau-piepub-net": {
     price: 50000,
     priceDisplay: "50.000 đ",
