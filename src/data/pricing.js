@@ -24,6 +24,14 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
+  "tro-choi-nay-cung-qua-chan-thuc-roi-than-tinh-ll-piepub-net": {
+    price: 470000,
+    priceDisplay: "470.000 đ",
+    rawWordCount: 5326774,
+    rawWordCountFormatted: "5,326,774 từ · 1073 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 3F (5.0M – 6.0M chữ)",
+  },
   "trieu-duong-canh-su-trac-muc-nhan-piepub-net": {
     price: 180000,
     priceDisplay: "180.000 đ",

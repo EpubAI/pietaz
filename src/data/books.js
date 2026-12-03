@@ -1,3 +1,4 @@
+import { troChoiNayCungQuaChanThucRoiThanTinhLlPiepubNet } from './novels/troChoiNayCungQuaChanThucRoiThanTinhLlPiepubNet';
 import { trieuDuongCanhSuTracMucNhanPiepubNet } from './novels/trieuDuongCanhSuTracMucNhanPiepubNet';
 import { laoBinhTanCanhTracMucNhanPiepubNet } from './novels/laoBinhTanCanhTracMucNhanPiepubNet';
 import { tuyenTapToanTapDuHoaBo13TapDuHoaPiepubNet } from './novels/tuyenTapToanTapDuHoaBo13TapDuHoaPiepubNet';
@@ -261,6 +262,7 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  troChoiNayCungQuaChanThucRoiThanTinhLlPiepubNet,
   trieuDuongCanhSuTracMucNhanPiepubNet,
   laoBinhTanCanhTracMucNhanPiepubNet,
   tuyenTapToanTapDuHoaBo13TapDuHoaPiepubNet,

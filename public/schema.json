@@ -7,11 +7,27 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 260,
+    "numberOfItems": 261,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Trò Chơi Này Cũng Quá Chân Thực Rồi",
+          "alternateName": "这游戏也太真实了 (Zhe Youxi Ye Tai Zhenshi Le)",
+          "author": {
+            "@type": "Person",
+            "name": "Thần Tinh LL"
+          },
+          "inLanguage": "vi",
+          "description": "Vừa lên chức trưởng nhóm bán hàng ở tuổi 26, Sở Quang bất ngờ xuyên tới thế giới hậu tận thế hoang tàn và trở thành người quản lý Khu trú ẩn số 404 — tài sản mở đầu vỏn vẹn một phong bánh quy nén 100g và ba cây kẹo mút. Để sống sót giữa bầy dị chủng và các thế lực cướp bóc, hắn đóng gói cả phế thổ thành tựa game thực tế ảo 100%, triệu hồi đám game thủ 'CLB Ngưu Mã' từ Địa Cầu sang làm cu-li chặt gỗ, đốt gạch và điên cuồng cày cuốc thay mình.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
         "item": {
           "@type": "Book",
           "name": "Triều Dương Cảnh Sự",
@@ -27,7 +43,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 3,
         "item": {
           "@type": "Book",
           "name": "Lão Binh Tân Cảnh",
@@ -43,7 +59,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 4,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập Toàn tập Dư Hoa (Bộ 13 tập)",
@@ -59,7 +75,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 5,
         "item": {
           "@type": "Book",
           "name": "Tiểu Trấn Kỳ Đàm",
@@ -75,7 +91,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 6,
         "item": {
           "@type": "Book",
           "name": "Án tử",
@@ -91,7 +107,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 7,
         "item": {
           "@type": "Book",
           "name": "Ngôn từ là án mạng",
@@ -107,7 +123,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 8,
         "item": {
           "@type": "Book",
           "name": "Án mạng hoa nguyệt",
@@ -123,7 +139,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 9,
         "item": {
           "@type": "Book",
           "name": "Án mạng chim ác là",
@@ -139,7 +155,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 10,
         "item": {
           "@type": "Book",
           "name": "Câu hỏi chí mạng",
@@ -155,7 +171,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 11,
         "item": {
           "@type": "Book",
           "name": "Giám khảo",
@@ -171,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "Bí ẩn các thiên thần Alperton",
@@ -187,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "Mật mã Twyford",
@@ -203,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "Lời khẩn cầu",
@@ -219,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Kẻ săn đầu người (Headhunters)",
@@ -235,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "Đấng Cứu Chuộc",
@@ -251,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "NGÔI NHÀ ĐÊM",
@@ -267,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "GÃ GHEN TUÔNG VÀ NHỮNG TRUYỆN KHÁC",
@@ -283,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Chim Cổ Đỏ",
@@ -299,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Người Tuyết",
@@ -315,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Ngôi Sao Của Quỷ",
@@ -331,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Nữ Thần Báo Thù",
@@ -347,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "VƯƠNG QUỐC",
@@ -363,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư (Tập 1)",
@@ -379,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 2: Sinh Tử Quyết Chiến",
@@ -395,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 3: Quyển Thổ Trọng Lai",
@@ -411,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Fyodor Dostoevsky — Cơn bão tụ hội (1846–1847): Cuộc đời qua thư từ, hồi ký và phê bình",
@@ -427,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 27,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Bách khoa Toàn thư Vũ trụ: Tập hợp nguồn tư liệu từ các cơ quan thiên văn và học thuật hàng đầu (Trọn bộ 6 quyển)",
@@ -443,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Không Chi Cảnh Giới: Toàn Tập + Vị Lai Phúc Âm",
@@ -459,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Mười Kiểu Người: Ai Đang Quyết Định Lựa Chọn Thiện Ác Của Chúng Ta?",
@@ -475,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 30,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Thi Nhãn Quyện Thiên Nhai",
@@ -491,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 31,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Nhật Ký Công Tác Đồn Công An Thần Nữ Sơn",
@@ -507,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 32,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Tiếng Động Trên Lầu",
@@ -523,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 33,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Thụ Giới: Tuyển Tập Truyện Ngắn Uông Tăng Kỳ",
@@ -539,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 34,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Toàn Tập Lịch Sử Chiến Tranh Thế Giới Thứ Hai (Bộ 38 Tập)",
@@ -550,22 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Toàn cảnh cuộc chiến tranh khốc liệt nhất lịch sử nhân loại từ chiến trường châu Âu, Bắc Phi đến Thái Bình Dương qua 38 tập sử liệu chi tiết của nhà nghiên cứu Mã Phu.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Long Tộc (Trọn Bộ 7 Tập)",
-          "alternateName": "龙族 (Dragon Raja - Trọn bộ 7 tập)",
-          "author": {
-            "@type": "Person",
-            "name": "Giang Nam"
-          },
-          "inLanguage": "vi",
-          "description": "Cậu học sinh tầm thường Lộ Minh Phi bất ngờ nhận được thư mời nhập học từ Học viện Kassel bí ẩn — nơi đào tạo những chiến binh mang huyết thống Long Tộc chiến đấu chống lại các vị Long Vương cổ xưa.",
           "url": "https://piepub.net"
         }
       }
