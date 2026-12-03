@@ -7,11 +7,155 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 268,
+    "numberOfItems": 277,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Tuyển tập xuất sắc nhất của Greg Egan",
+          "alternateName": "The Best of Greg Egan",
+          "author": {
+            "@type": "Person",
+            "name": "Greg Egan"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "name": "Tên lửa dây cót",
+          "alternateName": "The Clockwork Rocket",
+          "author": {
+            "@type": "Person",
+            "name": "Greg Egan"
+          },
+          "inLanguage": "vi",
+          "description": "Chuyện gì sẽ xảy ra nếu ta chỉ đổi đúng một dấu trừ thành dấu cộng trong phương trình không-thời gian của Einstein? Trong thế giới của cô bé Yalda — nơi con người biến đổi hình dạng cơ thể linh hoạt, ánh sáng không có tốc độ giới hạn và phát ra ánh sáng lại tạo thêm năng lượng — những 'ngôi sao đau thương' từ vũ trụ ngược chiều thời gian đang lao tới đe dọa hủy diệt quê hương, buộc nhân loại ở đó phải phóng một con tàu thế hệ vào hư không để tìm cách sống sót.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Book",
+          "name": "Zendegi",
+          "alternateName": "Zendegi",
+          "author": {
+            "@type": "Person",
+            "name": "Greg Egan"
+          },
+          "inLanguage": "vi",
+          "description": "Tại Tehran trong tương lai gần, nhà báo người Úc Martin Seymour chứng kiến cuộc cách mạng chính trị bùng nổ từ một bức ảnh điện thoại, trong khi nhà khoa học thần kinh người Iran lưu vong Nasim Golestani trở về quê hương thiết kế thế giới thực tế ảo mang tên Zendegi. Mười lăm năm sau, khi bi kịch ập xuống gia đình nhỏ của Martin, ông tìm đến Nasim với một thỉnh cầu tuyệt vọng: liệu công nghệ mô phỏng nhân cách có thể thay cha ở lại bên cậu con trai nhỏ?",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Book",
+          "name": "Ánh rực cháy",
+          "alternateName": "Incandescence",
+          "author": {
+            "@type": "Person",
+            "name": "Greg Egan"
+          },
+          "inLanguage": "vi",
+          "description": "Hai tuyến truyện song song cách nhau hàng triệu năm ánh sáng và hàng kỷ nguyên tiến hóa: một bên là Rakesh, công dân bất tử của nền văn minh Hợp Nhất đi tìm dấu vết hậu duệ thất lạc của DNA ở lõi thiên hà; bên kia là Roi và Zak, hai sinh vật sống trong mê cung đường hầm đá của 'Khối Vỡ' đang quay quanh một hố đen — buộc phải tự tay tái phát minh ra thuyết tương đối rộng từ con số không trước khi thế giới của họ bị xé nát.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Book",
+          "name": "Bậc Thang Schild",
+          "alternateName": "Schild's Ladder",
+          "author": {
+            "@type": "Person",
+            "name": "Greg Egan"
+          },
+          "inLanguage": "vi",
+          "description": "Hai mươi nghìn năm trong tương lai, tại trạm thí nghiệm quanh ngôi sao Mimosa, nhà vật lý Cass thực hiện phép thử thuyết Đồ thị Lượng tử của Sarumpaet — và vô tình tạo ra một vùng 'chân không mới' giãn nở với vận tốc bằng nửa tốc độ ánh sáng, nuốt chửng mọi ngôi sao và hành tinh trên đường đi. Sáu trăm năm sau, trên con tàu Rindler chạy song song sát rìa vùng hủy diệt ấy, nhân loại chia làm hai phe: kẻ muốn tiêu diệt nó để cứu vũ trụ, và kẻ muốn bảo vệ một vũ trụ mới đang sinh sôi bên trong.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "Book",
+          "name": "Luminous",
+          "alternateName": "Luminous",
+          "author": {
+            "@type": "Person",
+            "name": "Greg Egan"
+          },
+          "inLanguage": "vi",
+          "description": "Từ vùng rừng biến đổi gen rộng 50.000 km² mang tên 'Tổ Trộm Cướp' giữa lòng Amazon trong Trấu Bay, cho đến phát hiện làm rung chuyển nền tảng số học nhân loại khi hai nhà toán học tìm ra một 'khuyết tật' thực sự trong logic toán học ở Luminous. Tuyển tập thứ hai của Greg Egan là bữa tiệc trí tuệ táo bạo bậc nhất về công nghệ sinh học, di truyền và bản chất của chân lý.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "item": {
+          "@type": "Book",
+          "name": "Diaspora",
+          "alternateName": "Diaspora",
+          "author": {
+            "@type": "Person",
+            "name": "Greg Egan"
+          },
+          "inLanguage": "vi",
+          "description": "Năm 2975, nhân loại đã phân hóa thành ba nhánh: con người bằng xương bằng thịt trên Trái Đất, những Gleisner trong cơ thể robot, và các công dân phần mềm bất tử sống trong những thành bang kỹ thuật số (polis). Bắt đầu từ sự ra đời của một 'trẻ mồ côi' thuần túy phần mềm mang tên Yatima tại polis Konishi, Diaspora mở ra cuộc đại di cư vĩ đại nhất lịch sử khoa học viễn tưởng — vượt qua cả giới hạn không gian ba chiều để tìm kiếm câu trả lời cho sự tồn tại.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "item": {
+          "@type": "Book",
+          "name": "Tiên đề",
+          "alternateName": "Axiomatic",
+          "author": {
+            "@type": "Person",
+            "name": "Greg Egan"
+          },
+          "inLanguage": "vi",
+          "description": "Một sát thủ chuyên nhảy vào xoáy nhiễu vô hạn của các thế giới song song để thanh trừng kẻ nghiện thuốc bẻ cong thực tại; một người đàn ông tại quảng trường Martin Place đã đọc trước nhật ký cuộc đời mình từ tương lai cách 100 năm ánh sáng; hay viên thuốc 'tiên đề' cài thẳng niềm tin đạo đức vào não bộ. 18 truyện ngắn sắc như dao mổ trong Tiên đề là đỉnh cao tư duy của Greg Egan về bản ngã, ký ức và giới hạn của nhân tính.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "item": {
+          "@type": "Book",
+          "name": "Cách ly",
+          "alternateName": "Quarantine",
+          "author": {
+            "@type": "Person",
+            "name": "Greg Egan"
+          },
+          "inLanguage": "vi",
+          "description": "Năm 2068, toàn bộ Hệ Mặt Trời đột ngột bị bao bọc bởi một 'Bong bóng' đen kịt cắt đứt mọi ánh sao từ vũ trụ bên ngoài. Thám tử tư Nick Stavrianos — người sống sót qua thế giới mod thần kinh CypherClerk — nhận một cuộc gọi lúc nửa đêm để truy tìm nữ bệnh nhân tâm thần mất tích khỏi căn phòng khóa kín, và bất ngờ chạm tới bí mật kinh hoàng nhất của cơ học lượng tử.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
         "item": {
           "@type": "Book",
           "name": "Vụ án mạng cuối cùng nơi tận thế",
@@ -27,7 +171,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 11,
         "item": {
           "@type": "Book",
           "name": "Bảy cái chết của Evelyn Hardcastle",
@@ -43,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "Cha Mẹ Làm Phép Trừ, Con Trẻ Làm Phép Cộng",
@@ -59,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "Thích Khách Chi Vương",
@@ -75,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "Chị Gái Tôi Là Đại Minh Tinh",
@@ -91,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Cửu Bả Đao Toàn Hệ Liệt",
@@ -107,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "Bạch Tiên Dũng Tiểu Thuyết Toàn Tập (Trọn bộ 5 quyển)",
@@ -123,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "Trò Chơi Này Cũng Quá Chân Thực Rồi",
@@ -139,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "Triều Dương Cảnh Sự",
@@ -155,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Lão Binh Tân Cảnh",
@@ -171,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập Toàn tập Dư Hoa (Bộ 13 tập)",
@@ -187,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Tiểu Trấn Kỳ Đàm",
@@ -203,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Án tử",
@@ -219,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Ngôn từ là án mạng",
@@ -235,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Án mạng hoa nguyệt",
@@ -251,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Án mạng chim ác là",
@@ -267,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Câu hỏi chí mạng",
@@ -283,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Giám khảo",
@@ -299,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Bí ẩn các thiên thần Alperton",
@@ -315,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Mật mã Twyford",
@@ -331,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Lời khẩn cầu",
@@ -347,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Kẻ săn đầu người (Headhunters)",
@@ -363,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Đấng Cứu Chuộc",
@@ -379,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "NGÔI NHÀ ĐÊM",
@@ -395,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "GÃ GHEN TUÔNG VÀ NHỮNG TRUYỆN KHÁC",
@@ -411,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Chim Cổ Đỏ",
@@ -422,150 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Khẩu súng trường bắn tỉa hiếm hoi từ Thế chiến II xuất hiện tại Oslo kéo thanh tra Harry Hole vào âm mưu ám sát Thái tử gắn liền với quá khứ phát xít bị chôn vùi suốt nửa thế kỷ.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 27,
-        "item": {
-          "@type": "Book",
-          "name": "Người Tuyết",
-          "alternateName": "Snømannen (The Snowman)",
-          "author": {
-            "@type": "Person",
-            "name": "Jo Nesbø"
-          },
-          "inLanguage": "vi",
-          "description": "Mỗi khi trận tuyết đầu mùa rơi xuống Oslo, những người phụ nữ có gia đình lại biến mất bí ẩn, để lại trước cửa nhà một người tuyết nhìn thẳng vào phòng ngủ. Harry Hole đối đầu kẻ sát nhân hàng loạt đầu tiên của Na Uy.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 28,
-        "item": {
-          "@type": "Book",
-          "name": "Ngôi Sao Của Quỷ",
-          "alternateName": "Marekors (The Devil's Star)",
-          "author": {
-            "@type": "Person",
-            "name": "Jo Nesbø"
-          },
-          "inLanguage": "vi",
-          "description": "Giữa mùa hè oi ả ở Oslo, kẻ sát nhân hàng loạt chọn nạn nhân theo quy luật ngôi sao năm cánh của quỷ, để lại viên kim cương đỏ dưới mí mắt mỗi xác chết. Harry Hole vừa truy hung thủ vừa đối mặt đồng nghiệp biến chất.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 29,
-        "item": {
-          "@type": "Book",
-          "name": "Nữ Thần Báo Thù",
-          "alternateName": "Sorgenfri (Nemesis)",
-          "author": {
-            "@type": "Person",
-            "name": "Jo Nesbø"
-          },
-          "inLanguage": "vi",
-          "description": "Tên cướp ngân hàng lạnh lùng hạ sát nữ giao dịch viên đúng 25 giây sau khi đếm ngược, cùng lúc người tình cũ của Harry Hole chết bí ẩn sau đêm anh say bất tỉnh. Bị kẹp giữa hai vụ án, Harry phải tự minh oan.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 30,
-        "item": {
-          "@type": "Book",
-          "name": "VƯƠNG QUỐC",
-          "alternateName": "Kongeriket (The Kingdom)",
-          "author": {
-            "@type": "Person",
-            "name": "Jo Nesbø"
-          },
-          "inLanguage": "vi",
-          "description": "Hai anh em Roy và Carl tưởng chừng đã chôn vùi bí mật đẫm máu nơi thị trấn núi cao hẻo lánh, cho đến khi Carl trở về cùng người vợ mới và tham vọng xây khách sạn lớn đánh thức mọi nghi ngờ.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 31,
-        "item": {
-          "@type": "Book",
-          "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư (Tập 1)",
-          "alternateName": "香江神探福尔摩斯 1 (Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư)",
-          "author": {
-            "@type": "Person",
-            "name": "Mạc Lý Tư"
-          },
-          "inLanguage": "vi",
-          "description": "Đặt chân vào Hồng Kông đầu thế kỷ XX đầy biến động, nơi thần thám Phúc Nhĩ và bác sĩ Tự Ma Tư đối mặt với những kỳ án đẫm màu sắc bản địa, kết hợp tư duy suy luận phương Tây và văn hóa Hương Cảng xưa.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 32,
-        "item": {
-          "@type": "Book",
-          "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 2: Sinh Tử Quyết Chiến",
-          "alternateName": "香江神探福尔摩斯 2：生死决战",
-          "author": {
-            "@type": "Person",
-            "name": "Mạc Lý Tư"
-          },
-          "inLanguage": "vi",
-          "description": "Tập 2: Cuộc đối đầu sinh tử giữa thần thám Phúc Nhĩ và mạng lưới tội phạm ngầm tinh vi bậc nhất cảng Hương Giang — nơi từng manh mối lịch sử và mật mã cổ điển dẫn tới trận quyết chiến sống còn.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 33,
-        "item": {
-          "@type": "Book",
-          "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 3: Quyển Thổ Trọng Lai",
-          "alternateName": "香江神探福尔摩斯 3：卷土重来",
-          "author": {
-            "@type": "Person",
-            "name": "Mạc Lý Tư"
-          },
-          "inLanguage": "vi",
-          "description": "Tập 3: Thế lực bóng tối trỗi dậy mạnh mẽ hơn bao giờ hết, buộc thần thám Phúc Nhĩ và bác sĩ Tự Ma Tư phải dốc toàn lực giải mã âm mưu kinh thiên giữa lòng Hương Cảng cổ.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 34,
-        "item": {
-          "@type": "Book",
-          "name": "Fyodor Dostoevsky — Cơn bão tụ hội (1846–1847): Cuộc đời qua thư từ, hồi ký và phê bình",
-          "alternateName": "Fyodor Dostoevsky: The Gathering Storm (1846–1847)",
-          "author": {
-            "@type": "Person",
-            "name": "Thomas Gaiton Marullo"
-          },
-          "inLanguage": "vi",
-          "description": "Giai đoạn 1846–1847 đầy bão táp của đại văn hào Nga Dostoevsky: từ vinh quang chói lọi sau 'Những người nghèo khổ' đến những cơn sóng ngầm tư tưởng và sự công kích dữ dội của giới phê bình Saint Petersburg.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Bách khoa Toàn thư Vũ trụ: Tập hợp nguồn tư liệu từ các cơ quan thiên văn và học thuật hàng đầu (Trọn bộ 6 quyển)",
-          "alternateName": "Bách Khoa Toàn Thư Vũ Trụ (Trọn bộ 6 quyển)",
-          "author": {
-            "@type": "Person",
-            "name": "Nirmala Nataraj"
-          },
-          "inLanguage": "vi",
-          "description": "Hành trình khám phá từ vụ nổ Big Bang, hố đen siêu khối lượng, các thiên hà xa xôi đến công nghệ thám hiểm không gian hiện đại qua nguồn tư liệu chuẩn xác từ NASA và các cơ quan thiên văn hàng đầu.",
           "url": "https://piepub.net"
         }
       }

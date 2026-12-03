@@ -1,3 +1,12 @@
+import { tuyenTapXuatSacNhatCuaGregEganGregEganPiepubNet } from './novels/tuyenTapXuatSacNhatCuaGregEganGregEganPiepubNet';
+import { tenLuaDayCotTheClockworkRocketGregEganPiepubNet } from './novels/tenLuaDayCotTheClockworkRocketGregEganPiepubNet';
+import { zendegiGregEganPiepubNet } from './novels/zendegiGregEganPiepubNet';
+import { anhRucChayIncandescenceGregEganPiepubNet } from './novels/anhRucChayIncandescenceGregEganPiepubNet';
+import { bacThangSchildSchildSLadder } from './novels/bacThangSchildSchildSLadder';
+import { luminousGregEganPiepubNet } from './novels/luminousGregEganPiepubNet';
+import { diasporaGregEganPiepubNet } from './novels/diasporaGregEganPiepubNet';
+import { axiomaticGregEgan } from './novels/axiomaticGregEgan';
+import { cachLyQuarantineGregEganPiepubNet } from './novels/cachLyQuarantineGregEganPiepubNet';
 import { vuAnMangCuoiCungNoiTanTheTheLastMurderAtTheEndOfTheWorldStuartTurtonPiepubNet } from './novels/vuAnMangCuoiCungNoiTanTheTheLastMurderAtTheEndOfTheWorldStuartTurtonPiepubNet';
 import { bayCaiChetCuaEvelynHardcastleTheSevenDeathsOfEvelynHardcastleStuartTurtonPiepubNet } from './novels/bayCaiChetCuaEvelynHardcastleTheSevenDeathsOfEvelynHardcastleStuartTurtonPiepubNet';
 import { chaMeLamPhepTruConTreLamPhepCongNhamNhuMauPiepubNet } from './novels/chaMeLamPhepTruConTreLamPhepCongNhamNhuMauPiepubNet';
@@ -269,6 +278,15 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  tuyenTapXuatSacNhatCuaGregEganGregEganPiepubNet,
+  tenLuaDayCotTheClockworkRocketGregEganPiepubNet,
+  zendegiGregEganPiepubNet,
+  anhRucChayIncandescenceGregEganPiepubNet,
+  bacThangSchildSchildSLadder,
+  luminousGregEganPiepubNet,
+  diasporaGregEganPiepubNet,
+  axiomaticGregEgan,
+  cachLyQuarantineGregEganPiepubNet,
   vuAnMangCuoiCungNoiTanTheTheLastMurderAtTheEndOfTheWorldStuartTurtonPiepubNet,
   bayCaiChetCuaEvelynHardcastleTheSevenDeathsOfEvelynHardcastleStuartTurtonPiepubNet,
   chaMeLamPhepTruConTreLamPhepCongNhamNhuMauPiepubNet,
