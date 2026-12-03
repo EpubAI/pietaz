@@ -1,3 +1,7 @@
+import { anTuAnthonyHorowitzPiepubNet } from './novels/anTuAnthonyHorowitzPiepubNet';
+import { ngonTuLaAnMangAnthonyHorowitzPiepubNet } from './novels/ngonTuLaAnMangAnthonyHorowitzPiepubNet';
+import { anMangHoaNguyetAnthonyHorowitzPiepubNet } from './novels/anMangHoaNguyetAnthonyHorowitzPiepubNet';
+import { anMangChimAcLaAnthonyHorowitzPiepubNet } from './novels/anMangChimAcLaAnthonyHorowitzPiepubNet';
 import { cauHoiChiMangTheKillerQuestionJaniceHallettPiepubNet } from './novels/cauHoiChiMangTheKillerQuestionJaniceHallettPiepubNet';
 import { giamKhaoTheExaminerJaniceHallettPiepubNet } from './novels/giamKhaoTheExaminerJaniceHallettPiepubNet';
 import { biAnCacThienThanAlpertonTheMysteriousCaseOfTheAlpertonAngelsJaniceHallettPiepubNet } from './novels/biAnCacThienThanAlpertonTheMysteriousCaseOfTheAlpertonAngelsJaniceHallettPiepubNet';
@@ -253,6 +257,10 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  anTuAnthonyHorowitzPiepubNet,
+  ngonTuLaAnMangAnthonyHorowitzPiepubNet,
+  anMangHoaNguyetAnthonyHorowitzPiepubNet,
+  anMangChimAcLaAnthonyHorowitzPiepubNet,
   cauHoiChiMangTheKillerQuestionJaniceHallettPiepubNet,
   giamKhaoTheExaminerJaniceHallettPiepubNet,
   biAnCacThienThanAlpertonTheMysteriousCaseOfTheAlpertonAngelsJaniceHallettPiepubNet,

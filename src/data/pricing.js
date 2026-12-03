@@ -24,6 +24,38 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
+  "an-tu-anthony-horowitz-piepub-net": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 110975,
+    rawWordCountFormatted: "110,975 từ · 27 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
+  "ngon-tu-la-an-mang-anthony-horowitz-piepub-net": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 118152,
+    rawWordCountFormatted: "118,152 từ · 27 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
+  "an-mang-hoa-nguyet-anthony-horowitz-piepub-net": {
+    price: 70000,
+    priceDisplay: "70.000 đ",
+    rawWordCount: 202937,
+    rawWordCountFormatted: "202,937 từ · 57 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1B (150k – 300k chữ)",
+  },
+  "an-mang-chim-ac-la-anthony-horowitz-piepub-net": {
+    price: 70000,
+    priceDisplay: "70.000 đ",
+    rawWordCount: 185862,
+    rawWordCountFormatted: "185,862 từ · 83 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1B (150k – 300k chữ)",
+  },
   "cau-hoi-chi-mang-the-killer-question-janice-hallett-piepub-net": {
     price: 50000,
     priceDisplay: "50.000 đ",

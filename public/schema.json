@@ -7,11 +7,75 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 252,
+    "numberOfItems": 256,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Án tử",
+          "alternateName": "The Sentence Is Death",
+          "author": {
+            "@type": "Person",
+            "name": "Anthony Horowitz"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "name": "Ngôn từ là án mạng",
+          "alternateName": "The Word Is Murder",
+          "author": {
+            "@type": "Person",
+            "name": "Anthony Horowitz"
+          },
+          "inLanguage": "vi",
+          "description": "Hơn 11 giờ một sáng xuân nắng ráo ở London, bà Diana Cowper bước vào nhà tang lễ đường Fulham để tự tay lên kế hoạch cho đám tang của chính mình — rồi chỉ sáu tiếng sau, bà bị siết cổ đến chết ngay tại nhà riêng bằng sợi dây buộc rèm đỏ thẫm. Cựu thanh tra tai tiếng Daniel Hawthorne kéo nhà văn Anthony Horowitz vào cuộc điều tra với một giao kèo kỳ quặc: theo sát ông ta phá án và viết thành sách.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Book",
+          "name": "Án mạng hoa nguyệt",
+          "alternateName": "Moonflower Murders",
+          "author": {
+            "@type": "Person",
+            "name": "Anthony Horowitz"
+          },
+          "inLanguage": "vi",
+          "description": "Rời bỏ ngành xuất bản London đầy sóng gió, Susan Ryeland đang chật vật điều hành khách sạn nhỏ Polydorus bên bờ biển đảo Crete thì bất ngờ đón vợ chồng Lawrence và Pauline Treherne từ nước Anh tìm tới. Con gái họ biến mất ngay sau khi đọc lại cuốn tiểu thuyết cũ của Alan Conway — và tin rằng manh mối về một vụ án mạng oan khuất tám năm trước tại khách sạn Branlow Hall đang ẩn giấu giữa những trang sách về thám tử Atticus Pünd.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Book",
+          "name": "Án mạng chim ác là",
+          "alternateName": "Magpie Murders",
+          "author": {
+            "@type": "Person",
+            "name": "Anthony Horowitz"
+          },
+          "inLanguage": "vi",
+          "description": "Một buổi tối tháng Tám mưa quất rào rào ở Crouch End, London, biên tập viên Susan Ryeland mở rượu vang và bắt đầu đọc bản thảo Án Mạng Chim Ác Là — tập thứ chín trong loạt truyện trinh thám ăn khách về thám tử Atticus Pünd của nhà văn khó tính Alan Conway. Nhưng đúng khoảnh khắc chân tướng sắp lộ diện, những chương cuối cùng bỗng biến mất không dấu vết — và ngoài đời thực, Alan Conway cũng vừa bỏ mạng đầy bí ẩn.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
         "item": {
           "@type": "Book",
           "name": "Câu hỏi chí mạng",
@@ -27,7 +91,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 6,
         "item": {
           "@type": "Book",
           "name": "Giám khảo",
@@ -43,7 +107,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 7,
         "item": {
           "@type": "Book",
           "name": "Bí ẩn các thiên thần Alperton",
@@ -59,7 +123,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 8,
         "item": {
           "@type": "Book",
           "name": "Mật mã Twyford",
@@ -75,7 +139,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 9,
         "item": {
           "@type": "Book",
           "name": "Lời khẩn cầu",
@@ -91,7 +155,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 10,
         "item": {
           "@type": "Book",
           "name": "Kẻ săn đầu người (Headhunters)",
@@ -107,7 +171,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 11,
         "item": {
           "@type": "Book",
           "name": "Đấng Cứu Chuộc",
@@ -123,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "NGÔI NHÀ ĐÊM",
@@ -139,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "GÃ GHEN TUÔNG VÀ NHỮNG TRUYỆN KHÁC",
@@ -155,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "Chim Cổ Đỏ",
@@ -171,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Người Tuyết",
@@ -187,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "Ngôi Sao Của Quỷ",
@@ -203,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "Nữ Thần Báo Thù",
@@ -219,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "VƯƠNG QUỐC",
@@ -235,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư (Tập 1)",
@@ -251,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 2: Sinh Tử Quyết Chiến",
@@ -267,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 3: Quyển Thổ Trọng Lai",
@@ -283,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Fyodor Dostoevsky — Cơn bão tụ hội (1846–1847): Cuộc đời qua thư từ, hồi ký và phê bình",
@@ -299,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Bách khoa Toàn thư Vũ trụ: Tập hợp nguồn tư liệu từ các cơ quan thiên văn và học thuật hàng đầu (Trọn bộ 6 quyển)",
@@ -315,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Không Chi Cảnh Giới: Toàn Tập + Vị Lai Phúc Âm",
@@ -331,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Mười Kiểu Người: Ai Đang Quyết Định Lựa Chọn Thiện Ác Của Chúng Ta?",
@@ -347,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Thi Nhãn Quyện Thiên Nhai",
@@ -363,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Nhật Ký Công Tác Đồn Công An Thần Nữ Sơn",
@@ -379,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Tiếng Động Trên Lầu",
@@ -395,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Thụ Giới: Tuyển Tập Truyện Ngắn Uông Tăng Kỳ",
@@ -411,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Toàn Tập Lịch Sử Chiến Tranh Thế Giới Thứ Hai (Bộ 38 Tập)",
@@ -427,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 27,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Long Tộc (Trọn Bộ 7 Tập)",
@@ -443,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập truyện ngắn Anton Chekhov",
@@ -459,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Yêu Em Như Yêu Sinh Mệnh",
@@ -475,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 30,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Vi Thành",
@@ -491,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 31,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Tử Linh Thư: Tuyển Tập Truyện H. P. Lovecraft",
@@ -502,70 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Tuyển tập những kiệt tác kinh dị vũ trụ (Cosmic Horror) rợn người nhất của H. P. Lovecraft: Tiếng gọi Cthulhu, Nỗi kinh hoàng Dunwich, Những ngọn núi điên loạn...",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 32,
-        "item": {
-          "@type": "Book",
-          "name": "Tuyển tập 6 tác phẩm kinh điển của Erich Maria Remarque",
-          "alternateName": "Tuyển tập 6 kiệt tác của Erich Maria Remarque",
-          "author": {
-            "@type": "Person",
-            "name": "Erich Maria Remarque"
-          },
-          "inLanguage": "vi",
-          "description": "Hợp tuyển 6 kiệt tác phản chiến và nhân văn vĩ đại nhất của Erich Maria Remarque (Phía Tây Không Có Gì Lạ, Khải Hoàn Môn, Ba Người Bạn...) — bản cáo trạng đẫm máu về chiến tranh và khát vọng sống.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 33,
-        "item": {
-          "@type": "Book",
-          "name": "Tôi và Địa Đàn",
-          "alternateName": "我与地坛 (Me and the Temple of Earth)",
-          "author": {
-            "@type": "Person",
-            "name": "Sử Thiết Sinh"
-          },
-          "inLanguage": "vi",
-          "description": "Những dòng tự sự đẫm nước mắt và ánh sáng trí tuệ của Sử Thiết Sinh tại khu vườn cổ Địa Đàn hoang vắng — nơi ông đối diện với đôi chân liệt và tìm ra ý nghĩa sự sống.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 34,
-        "item": {
-          "@type": "Book",
-          "name": "Tuyển tập Altay — Lý Quyên",
-          "alternateName": "阿勒泰的角落 / 我的阿勒泰 (Tuyển tập Altay)",
-          "author": {
-            "@type": "Person",
-            "name": "Lý Quyên"
-          },
-          "inLanguage": "vi",
-          "description": "Tuyển tập tản văn thảo nguyên trong trẻo nhất của Lý Quyên về vùng đất Altay hoang sơ, những người du mục Kazakh hào sảng và nhịp sống tự do giữa thiên nhiên Tân Cương.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Văn phòng Thám tử Ngô Kỵ (Trọn bộ 9 quyển)",
-          "alternateName": "吴忌侦探事务所 (Bộ 9 quyển)",
-          "author": {
-            "@type": "Person",
-            "name": "Ngải Thạch (艾石)"
-          },
-          "inLanguage": "vi",
-          "description": "Ngô Kỵ — cựu cảnh sát hình sự 33 tuổi chuyển sang làm thám tử tư tại thành phố Tích An giăng đầy sương mù thu, chuyên tiếp nhận những vụ án quái dị và án mạng liên hoàn.",
           "url": "https://piepub.net"
         }
       }
