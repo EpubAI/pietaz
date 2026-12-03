@@ -24,6 +24,38 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
+  "trieu-duong-canh-su-trac-muc-nhan-piepub-net": {
+    price: 180000,
+    priceDisplay: "180.000 đ",
+    rawWordCount: 1746733,
+    rawWordCountFormatted: "1,746,733 từ · 818 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 2J (1.5M – 1.75M chữ)",
+  },
+  "lao-binh-tan-canh-trac-muc-nhan-piepub-net": {
+    price: 180000,
+    priceDisplay: "180.000 đ",
+    rawWordCount: 1721019,
+    rawWordCountFormatted: "1,721,019 từ · 610 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 2J (1.5M – 1.75M chữ)",
+  },
+  "tuyen-tap-toan-tap-du-hoa-bo-13-tap-du-hoa-piepub-net": {
+    price: 150000,
+    priceDisplay: "150.000 đ",
+    rawWordCount: 1127943,
+    rawWordCountFormatted: "1,127,943 từ · 242 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 2H (1.0M – 1.25M chữ)",
+  },
+  "tieu-tran-ky-dam-that-nguyet-piepub-net": {
+    price: 70000,
+    priceDisplay: "70.000 đ",
+    rawWordCount: 205221,
+    rawWordCountFormatted: "205,221 từ · 35 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1B (150k – 300k chữ)",
+  },
   "an-tu-anthony-horowitz-piepub-net": {
     price: 50000,
     priceDisplay: "50.000 đ",

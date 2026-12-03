@@ -1,3 +1,7 @@
+import { trieuDuongCanhSuTracMucNhanPiepubNet } from './novels/trieuDuongCanhSuTracMucNhanPiepubNet';
+import { laoBinhTanCanhTracMucNhanPiepubNet } from './novels/laoBinhTanCanhTracMucNhanPiepubNet';
+import { tuyenTapToanTapDuHoaBo13TapDuHoaPiepubNet } from './novels/tuyenTapToanTapDuHoaBo13TapDuHoaPiepubNet';
+import { tieuTranKyDamThatNguyetPiepubNet } from './novels/tieuTranKyDamThatNguyetPiepubNet';
 import { anTuAnthonyHorowitzPiepubNet } from './novels/anTuAnthonyHorowitzPiepubNet';
 import { ngonTuLaAnMangAnthonyHorowitzPiepubNet } from './novels/ngonTuLaAnMangAnthonyHorowitzPiepubNet';
 import { anMangHoaNguyetAnthonyHorowitzPiepubNet } from './novels/anMangHoaNguyetAnthonyHorowitzPiepubNet';
@@ -257,6 +261,10 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  trieuDuongCanhSuTracMucNhanPiepubNet,
+  laoBinhTanCanhTracMucNhanPiepubNet,
+  tuyenTapToanTapDuHoaBo13TapDuHoaPiepubNet,
+  tieuTranKyDamThatNguyetPiepubNet,
   anTuAnthonyHorowitzPiepubNet,
   ngonTuLaAnMangAnthonyHorowitzPiepubNet,
   anMangHoaNguyetAnthonyHorowitzPiepubNet,

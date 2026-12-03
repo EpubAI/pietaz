@@ -7,11 +7,75 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 256,
+    "numberOfItems": 260,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Triều Dương Cảnh Sự",
+          "alternateName": "朝阳警事 (Chaoyang Jingshi)",
+          "author": {
+            "@type": "Person",
+            "name": "Trác Mục Nhàn"
+          },
+          "inLanguage": "vi",
+          "description": "Giữa cái nắng 38 độ như xửng hấp của thành phố Yến Dương đầu tháng Bảy, cảnh sát khu vực trẻ tuổi Hàn Triều Dương vừa chạy xe máy điện chở bà cụ lạc đường gọi 110, vừa run rẩy đối diện cơn thịnh nộ của đồn trưởng vì tội 'lén đi đánh đàn thuê ở quán cà phê'. Từ một công chức trẻ loay hoay nơi đồn công an phường, cậu từng bước dựa vào mạng lưới 'quần chúng nhân dân' lợi hại bậc nhất để phá giải hàng loạt vụ án hóc búa.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "name": "Lão Binh Tân Cảnh",
+          "alternateName": "老兵新警 (Laobing Xinjing)",
+          "author": {
+            "@type": "Person",
+            "name": "Trác Mục Nhàn"
+          },
+          "inLanguage": "vi",
+          "description": "Từ miền biên viễn Vân Nam mây phủ trở về vùng duyên hải Hoàng Hải trong đêm đông âm ba bốn độ, cựu lính biên phòng Hàn Hân còn chưa kịp mua áo ấm đã lập tức dính vào một vụ báo án dở khóc dở cười khi khống chế nhầm nhân viên hiệp quản đô thị. Bước vào thời khắc lịch sử 'biên phòng chuyển chế độ', người lính già từng quen đánh án ma túy nay khoác lên mình bộ cảnh phục địa phương để bắt đầu hành trình hoàn toàn mới.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Book",
+          "name": "Tuyển tập Toàn tập Dư Hoa (Bộ 13 tập)",
+          "alternateName": "余华作品全集（13册）(Yu Hua Zuopin Quanji)",
+          "author": {
+            "@type": "Person",
+            "name": "Dư Hoa"
+          },
+          "inLanguage": "vi",
+          "description": "Từ lời tựa năm 1993 viết về bài dân ca Mỹ 'Ông lão da đen' khai sinh nên kiệt tác Phải sống cho đến hành trình hơn ba thập kỷ cầm bút với 242 chương và hơn 1,12 triệu chữ, bộ toàn tập 13 quyển của Dư Hoa mở ra toàn bộ vũ trụ văn chương lạnh lẽo mà bao dung — nơi con người đi qua tận cùng khổ ải vẫn nhẫn nại đối đãi dịu dàng với thế gian.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Book",
+          "name": "Tiểu Trấn Kỳ Đàm",
+          "alternateName": "小镇奇谈 (Xiaozhen Qitan)",
+          "author": {
+            "@type": "Person",
+            "name": "Thất Nguyệt"
+          },
+          "inLanguage": "vi",
+          "description": "Năm 1999, tại thị trấn công nghiệp Hán Vượng ẩn sâu nơi chân núi Tứ Xuyên dọc tuyến đường Đại Kiện chuyên chở thiết bị chiến lược, cậu học sinh lớp 8 Vương Thụy đón một bạn chuyển trường kỳ lạ tên Lưu Tử Kỳ ngay trước kỳ nghỉ lễ 1/5. Từ những lời thì thầm về 'tấn công hạt nhân' đến vụ mất tích bí ẩn của bạn bè và sinh vật trong suốt 'Dị Khách', nhóm thiếu niên phát hiện dòng thời gian của cả thị trấn dường như đang bị mắc kẹt.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
         "item": {
           "@type": "Book",
           "name": "Án tử",
@@ -27,7 +91,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 6,
         "item": {
           "@type": "Book",
           "name": "Ngôn từ là án mạng",
@@ -43,7 +107,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 7,
         "item": {
           "@type": "Book",
           "name": "Án mạng hoa nguyệt",
@@ -59,7 +123,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 8,
         "item": {
           "@type": "Book",
           "name": "Án mạng chim ác là",
@@ -75,7 +139,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 9,
         "item": {
           "@type": "Book",
           "name": "Câu hỏi chí mạng",
@@ -91,7 +155,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 10,
         "item": {
           "@type": "Book",
           "name": "Giám khảo",
@@ -107,7 +171,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 11,
         "item": {
           "@type": "Book",
           "name": "Bí ẩn các thiên thần Alperton",
@@ -123,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "Mật mã Twyford",
@@ -139,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "Lời khẩn cầu",
@@ -155,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "Kẻ săn đầu người (Headhunters)",
@@ -171,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Đấng Cứu Chuộc",
@@ -187,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "NGÔI NHÀ ĐÊM",
@@ -203,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "GÃ GHEN TUÔNG VÀ NHỮNG TRUYỆN KHÁC",
@@ -219,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "Chim Cổ Đỏ",
@@ -235,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Người Tuyết",
@@ -251,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Ngôi Sao Của Quỷ",
@@ -267,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Nữ Thần Báo Thù",
@@ -283,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "VƯƠNG QUỐC",
@@ -299,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư (Tập 1)",
@@ -315,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 2: Sinh Tử Quyết Chiến",
@@ -331,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 3: Quyển Thổ Trọng Lai",
@@ -347,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Fyodor Dostoevsky — Cơn bão tụ hội (1846–1847): Cuộc đời qua thư từ, hồi ký và phê bình",
@@ -363,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Bách khoa Toàn thư Vũ trụ: Tập hợp nguồn tư liệu từ các cơ quan thiên văn và học thuật hàng đầu (Trọn bộ 6 quyển)",
@@ -379,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Không Chi Cảnh Giới: Toàn Tập + Vị Lai Phúc Âm",
@@ -395,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Mười Kiểu Người: Ai Đang Quyết Định Lựa Chọn Thiện Ác Của Chúng Ta?",
@@ -411,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Thi Nhãn Quyện Thiên Nhai",
@@ -427,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 27,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Nhật Ký Công Tác Đồn Công An Thần Nữ Sơn",
@@ -443,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Tiếng Động Trên Lầu",
@@ -459,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Thụ Giới: Tuyển Tập Truyện Ngắn Uông Tăng Kỳ",
@@ -475,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 30,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Toàn Tập Lịch Sử Chiến Tranh Thế Giới Thứ Hai (Bộ 38 Tập)",
@@ -491,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 31,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Long Tộc (Trọn Bộ 7 Tập)",
@@ -502,70 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Cậu học sinh tầm thường Lộ Minh Phi bất ngờ nhận được thư mời nhập học từ Học viện Kassel bí ẩn — nơi đào tạo những chiến binh mang huyết thống Long Tộc chiến đấu chống lại các vị Long Vương cổ xưa.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 32,
-        "item": {
-          "@type": "Book",
-          "name": "Tuyển tập truyện ngắn Anton Chekhov",
-          "alternateName": "Tuyển Tập Truyện Ngắn Anton Chekhov",
-          "author": {
-            "@type": "Person",
-            "name": "Anton Pavlovich Chekhov"
-          },
-          "inLanguage": "vi",
-          "description": "Tuyển tập những kiệt tác truyện ngắn bất hủ của đại văn hào Nga Anton Chekhov: 'Người trong bao', 'Phòng số 6', 'Con chó nhỏ của quý bà'... soi rọi sâu thẳm tâm hồn nước Nga.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 33,
-        "item": {
-          "@type": "Book",
-          "name": "Yêu Em Như Yêu Sinh Mệnh",
-          "alternateName": "爱你就像爱生命",
-          "author": {
-            "@type": "Person",
-            "name": "Vương Tiểu Ba"
-          },
-          "inLanguage": "vi",
-          "description": "Tập hợp những bức thư tình viết trên giấy khuông nhạc chân thành, hóm hỉnh và lãng mạn tuyệt đối của Vương Tiểu Ba gửi cho người vợ Lý Ngân Hà — minh chứng cho tình yêu trí tuệ và thuần khiết.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 34,
-        "item": {
-          "@type": "Book",
-          "name": "Vi Thành",
-          "alternateName": "围城 (Fortress Besieged)",
-          "author": {
-            "@type": "Person",
-            "name": "Tiền Chung Thư"
-          },
-          "inLanguage": "vi",
-          "description": "Kiệt tác trào phúng bất hủ đứng đầu Top 100 tiểu thuyết Trung Quốc thế kỷ 20: 'Hôn nhân giống như một tòa thành bị bao vây, kẻ ở ngoài muốn xông vào, người ở trong lại muốn thoát ra.'",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Tử Linh Thư: Tuyển Tập Truyện H. P. Lovecraft",
-          "alternateName": "Necronomicon: The Best Weird Tales of H. P. Lovecraft",
-          "author": {
-            "@type": "Person",
-            "name": "H. P. Lovecraft"
-          },
-          "inLanguage": "vi",
-          "description": "Tuyển tập những kiệt tác kinh dị vũ trụ (Cosmic Horror) rợn người nhất của H. P. Lovecraft: Tiếng gọi Cthulhu, Nỗi kinh hoàng Dunwich, Những ngọn núi điên loạn...",
           "url": "https://piepub.net"
         }
       }
