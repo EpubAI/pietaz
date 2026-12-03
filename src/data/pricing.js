@@ -24,6 +24,46 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
+  "cau-hoi-chi-mang-the-killer-question-janice-hallett-piepub-net": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 126679,
+    rawWordCountFormatted: "126,679 từ · 18 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
+  "giam-khao-the-examiner-janice-hallett-piepub-net": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 136568,
+    rawWordCountFormatted: "136,568 từ · 70 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
+  "bi-an-cac-thien-than-alperton-the-mysterious-case-of-the-alperton-angels-janice-hallett-piepub-net": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 132876,
+    rawWordCountFormatted: "132,876 từ · 9 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
+  "mat-ma-twyford-the-twyford-code-janice-hallett-piepub-net": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 125381,
+    rawWordCountFormatted: "125,381 từ · 14 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
+  "loi-khan-cau-the-appeal-janice-hallett-piepub-net": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 140143,
+    rawWordCountFormatted: "140,143 từ · 10 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
   "ke-san-dau-nguoi-headhunters": {
     price: 50000,
     priceDisplay: "50.000 đ",

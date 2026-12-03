@@ -1,3 +1,8 @@
+import { cauHoiChiMangTheKillerQuestionJaniceHallettPiepubNet } from './novels/cauHoiChiMangTheKillerQuestionJaniceHallettPiepubNet';
+import { giamKhaoTheExaminerJaniceHallettPiepubNet } from './novels/giamKhaoTheExaminerJaniceHallettPiepubNet';
+import { biAnCacThienThanAlpertonTheMysteriousCaseOfTheAlpertonAngelsJaniceHallettPiepubNet } from './novels/biAnCacThienThanAlpertonTheMysteriousCaseOfTheAlpertonAngelsJaniceHallettPiepubNet';
+import { matMaTwyfordTheTwyfordCodeJaniceHallettPiepubNet } from './novels/matMaTwyfordTheTwyfordCodeJaniceHallettPiepubNet';
+import { loiKhanCauTheAppealJaniceHallettPiepubNet } from './novels/loiKhanCauTheAppealJaniceHallettPiepubNet';
 import { keSanDauNguoiHeadhunters } from './novels/keSanDauNguoiHeadhunters';
 import { dangCuuChuoc } from './novels/dangCuuChuoc';
 import { ngoiNhaDem } from './novels/ngoiNhaDem';
@@ -248,6 +253,11 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  cauHoiChiMangTheKillerQuestionJaniceHallettPiepubNet,
+  giamKhaoTheExaminerJaniceHallettPiepubNet,
+  biAnCacThienThanAlpertonTheMysteriousCaseOfTheAlpertonAngelsJaniceHallettPiepubNet,
+  matMaTwyfordTheTwyfordCodeJaniceHallettPiepubNet,
+  loiKhanCauTheAppealJaniceHallettPiepubNet,
   keSanDauNguoiHeadhunters,
   dangCuuChuoc,
   ngoiNhaDem,

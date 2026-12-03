@@ -7,11 +7,91 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 247,
+    "numberOfItems": 252,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Câu hỏi chí mạng",
+          "alternateName": "The Killer Question",
+          "author": {
+            "@type": "Person",
+            "name": "Janice Hallett"
+          },
+          "inLanguage": "vi",
+          "description": "Tháng 10 năm 2024, Dominic Eastwood gửi email tới Netflix chào bán ý tưởng phim tài liệu về vụ án kéo dài nhiều năm tại quán rượu quê The Case is Altered của cô chú mình là Sue và Mal Eastwood. Mọi chuyện bắt đầu từ đêm đố vui ngày 1 tháng 9 năm 2019, một tin nhắn từ số lạ hỏi 'Mấy giờ bắt đầu?', một đội chơi quá xuất sắc — và một thi thể trôi dạt dưới lòng sông.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "name": "Giám khảo",
+          "alternateName": "The Examiner",
+          "author": {
+            "@type": "Person",
+            "name": "Janice Hallett"
+          },
+          "inLanguage": "vi",
+          "description": "Giám khảo ngoài Ben Sketcher không tài nào chấm nổi điểm tốt nghiệp cho khóa Thạc sĩ Nghệ thuật Đa phương tiện tại Đại học Royal Hastings niên khóa 2023–2024. Hoặc một tội ác kinh hoàng đã diễn ra ngay trong giảng đường và bị che giấu tinh vi, hoặc đúng như cảnh sát khẳng định, chẳng có chuyện gì xảy ra cả — câu trả lời nằm trong tập hồ sơ nhóm chat và bài luận trước mắt bạn.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Book",
+          "name": "Bí ẩn các thiên thần Alperton",
+          "alternateName": "The Mysterious Case of the Alperton Angels",
+          "author": {
+            "@type": "Person",
+            "name": "Janice Hallett"
+          },
+          "inLanguage": "vi",
+          "description": "Chán ngấy những cuốn sách true-crime rập khuôn, nữ tác giả Amanda Bailey lao vào điều tra vụ án giáo phái Alperton Angels rúng động hai mươi năm trước — nơi một đứa trẻ từng được tôn xưng là phản-Kitô nay đã tròn mười tám tuổi. Nhưng giữa đống băng phỏng vấn, tin nhắn WhatsApp và cuộc đua khốc liệt với đối thủ truyền kiếp Oliver Menzies, ai mới thực sự là kẻ viết lại lịch sử?",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Book",
+          "name": "Mật mã Twyford",
+          "alternateName": "The Twyford Code",
+          "author": {
+            "@type": "Person",
+            "name": "Janice Hallett"
+          },
+          "inLanguage": "vi",
+          "description": "Một chiếc iPhone 4 trống rỗng của người mất tích lại ẩn chứa hàng trăm tệp ghi âm mã hóa trải dài nhiều tháng, được chuyển ngữ qua phần mềm DecipherIt™ đầy những ký hiệu đứt quãng. Lần theo giọng nói của cựu tù nhân Steven Smith đi tìm mật mã bí mật trong sách thiếu nhi của nữ văn sĩ Edith Twyford, bạn sẽ chạm vào một âm mưu kéo dài từ Thế chiến II.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Book",
+          "name": "Lời khẩn cầu",
+          "alternateName": "The Appeal",
+          "author": {
+            "@type": "Person",
+            "name": "Janice Hallett"
+          },
+          "inLanguage": "vi",
+          "description": "Không một lời dẫn chuyện, chỉ có xấp email, tin nhắn và mẩu báo cắt được luật sư kỳ cựu Roderick Tanner thả xuống bàn hai cộng sự trẻ Olufemi Hassan và Charlotte Holroyd. Ẩn sau chiến dịch gây quỹ cứu bé gái mắc bệnh nan y của đoàn kịch nghiệp dư The Fairway Players ở thị trấn Lockwood là một vụ án mạng tàn độc — và kẻ đang ngồi tù có thể hoàn toàn vô tội.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
         "item": {
           "@type": "Book",
           "name": "Kẻ săn đầu người (Headhunters)",
@@ -27,7 +107,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 7,
         "item": {
           "@type": "Book",
           "name": "Đấng Cứu Chuộc",
@@ -43,7 +123,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 8,
         "item": {
           "@type": "Book",
           "name": "NGÔI NHÀ ĐÊM",
@@ -59,7 +139,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 9,
         "item": {
           "@type": "Book",
           "name": "GÃ GHEN TUÔNG VÀ NHỮNG TRUYỆN KHÁC",
@@ -75,7 +155,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 10,
         "item": {
           "@type": "Book",
           "name": "Chim Cổ Đỏ",
@@ -91,7 +171,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 11,
         "item": {
           "@type": "Book",
           "name": "Người Tuyết",
@@ -107,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "Ngôi Sao Của Quỷ",
@@ -123,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "Nữ Thần Báo Thù",
@@ -139,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "VƯƠNG QUỐC",
@@ -155,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư (Tập 1)",
@@ -171,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 2: Sinh Tử Quyết Chiến",
@@ -187,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 3: Quyển Thổ Trọng Lai",
@@ -203,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "Fyodor Dostoevsky — Cơn bão tụ hội (1846–1847): Cuộc đời qua thư từ, hồi ký và phê bình",
@@ -219,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Bách khoa Toàn thư Vũ trụ: Tập hợp nguồn tư liệu từ các cơ quan thiên văn và học thuật hàng đầu (Trọn bộ 6 quyển)",
@@ -235,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Không Chi Cảnh Giới: Toàn Tập + Vị Lai Phúc Âm",
@@ -251,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Mười Kiểu Người: Ai Đang Quyết Định Lựa Chọn Thiện Ác Của Chúng Ta?",
@@ -267,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Thi Nhãn Quyện Thiên Nhai",
@@ -283,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Nhật Ký Công Tác Đồn Công An Thần Nữ Sơn",
@@ -299,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Tiếng Động Trên Lầu",
@@ -315,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Thụ Giới: Tuyển Tập Truyện Ngắn Uông Tăng Kỳ",
@@ -331,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Toàn Tập Lịch Sử Chiến Tranh Thế Giới Thứ Hai (Bộ 38 Tập)",
@@ -347,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Long Tộc (Trọn Bộ 7 Tập)",
@@ -363,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập truyện ngắn Anton Chekhov",
@@ -379,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Yêu Em Như Yêu Sinh Mệnh",
@@ -395,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Vi Thành",
@@ -411,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Tử Linh Thư: Tuyển Tập Truyện H. P. Lovecraft",
@@ -427,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 27,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập 6 tác phẩm kinh điển của Erich Maria Remarque",
@@ -443,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Tôi và Địa Đàn",
@@ -459,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập Altay — Lý Quyên",
@@ -475,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 30,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Văn phòng Thám tử Ngô Kỵ (Trọn bộ 9 quyển)",
@@ -486,86 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Ngô Kỵ — cựu cảnh sát hình sự 33 tuổi chuyển sang làm thám tử tư tại thành phố Tích An giăng đầy sương mù thu, chuyên tiếp nhận những vụ án quái dị và án mạng liên hoàn.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 31,
-        "item": {
-          "@type": "Book",
-          "name": "Tiêu Dao Du",
-          "alternateName": "逍遥游 (Tiêu Dao Du)",
-          "author": {
-            "@type": "Person",
-            "name": "Ban Vũ"
-          },
-          "inLanguage": "vi",
-          "description": "Bức tranh hiện thực trầm buồn mà kiên cường về những con người bình dân bị bỏ lại phía sau cơn lốc chuyển đổi kinh tế nơi thành phố công nghiệp Thẩm Dương lạnh giá.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 32,
-        "item": {
-          "@type": "Book",
-          "name": "Tư Đồ Sơn Không Truyện",
-          "alternateName": "司徒山空传",
-          "author": {
-            "@type": "Person",
-            "name": "Lý Nghệ Phàm"
-          },
-          "inLanguage": "vi",
-          "description": "Sinh năm 1943, cha mất trong ngục năm 1959, cậu bé thời loạn bước vào con đường theo học một vị đạo sĩ bí ẩn — mở ra thiên ký sự giang hồ đầy kỳ nhân dị sĩ.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 33,
-        "item": {
-          "@type": "Book",
-          "name": "Quỷ Dị Khó Giết? Xin Lỗi, Tôi Mới Là Bất Tử Thật Sự",
-          "alternateName": "诡异难杀？抱歉，我才是真正的永生者",
-          "author": {
-            "@type": "Person",
-            "name": "Lục Cá Hồ Lô"
-          },
-          "inLanguage": "vi",
-          "description": "Tuyệt đối đừng để chúng biết cậu có thể nhìn thấy! Trong thế giới đầy rẫy quỷ dị bất tử, nhân vật chính sở hữu khả năng hồi sinh vô hạn và nhìn thấu mọi quân bài tẩy.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 34,
-        "item": {
-          "@type": "Book",
-          "name": "Tối Tiên Du",
-          "alternateName": "醉仙游 (Tối Tiên Du)",
-          "author": {
-            "@type": "Person",
-            "name": "Hà Tả"
-          },
-          "inLanguage": "vi",
-          "description": "Đêm khuya trong cổ trạch có cỗ quan tài, ngoài sân có hai gốc cây hòe. Giữa hai gốc hòe kê một chiếc bàn, hướng đông ngồi một con ma già, hướng tây ngồi một thiếu niên...",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Thoát khỏi Nguyệt Lượng Đà",
-          "alternateName": "逃离月亮沱",
-          "author": {
-            "@type": "Person",
-            "name": "Nam Sơn"
-          },
-          "inLanguage": "vi",
-          "description": "Mở màn bằng chương đầu 'Mang thai bảy năm' đầy ám ảnh, cuộc đào thoát nghẹt thở khỏi vùng đất Nguyệt Lượng Đà nơi ẩn chứa những tập tục quái đản và cái bẫy chết người.",
           "url": "https://piepub.net"
         }
       }
