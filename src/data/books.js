@@ -1,3 +1,8 @@
+import { chaMeLamPhepTruConTreLamPhepCongNhamNhuMauPiepubNet } from './novels/chaMeLamPhepTruConTreLamPhepCongNhamNhuMauPiepubNet';
+import { thichKhachChiVuongDapTuyetChanNhanPiepubNet } from './novels/thichKhachChiVuongDapTuyetChanNhanPiepubNet';
+import { chiGaiToiLaDaiMinhTinhMaiBaoTieuLangQuanPiepibNet } from './novels/chiGaiToiLaDaiMinhTinhMaiBaoTieuLangQuanPiepibNet';
+import { cuuBaDaoToanHeLietCuuBaDaoPiepubNet } from './novels/cuuBaDaoToanHeLietCuuBaDaoPiepubNet';
+import { bachTienDungTieuThuyetToanTapTronBo5QuyenBachTienDungPiepubNet } from './novels/bachTienDungTieuThuyetToanTapTronBo5QuyenBachTienDungPiepubNet';
 import { troChoiNayCungQuaChanThucRoiThanTinhLlPiepubNet } from './novels/troChoiNayCungQuaChanThucRoiThanTinhLlPiepubNet';
 import { trieuDuongCanhSuTracMucNhanPiepubNet } from './novels/trieuDuongCanhSuTracMucNhanPiepubNet';
 import { laoBinhTanCanhTracMucNhanPiepubNet } from './novels/laoBinhTanCanhTracMucNhanPiepubNet';
@@ -262,6 +267,11 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  chaMeLamPhepTruConTreLamPhepCongNhamNhuMauPiepubNet,
+  thichKhachChiVuongDapTuyetChanNhanPiepubNet,
+  chiGaiToiLaDaiMinhTinhMaiBaoTieuLangQuanPiepibNet,
+  cuuBaDaoToanHeLietCuuBaDaoPiepubNet,
+  bachTienDungTieuThuyetToanTapTronBo5QuyenBachTienDungPiepubNet,
   troChoiNayCungQuaChanThucRoiThanTinhLlPiepubNet,
   trieuDuongCanhSuTracMucNhanPiepubNet,
   laoBinhTanCanhTracMucNhanPiepubNet,

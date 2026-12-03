@@ -24,6 +24,46 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
+  "cha-me-lam-phep-tru-con-tre-lam-phep-cong-nham-nhu-mau-piepub-net": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 41406,
+    rawWordCountFormatted: "41,406 từ · 9 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
+  "thich-khach-chi-vuong-dap-tuyet-chan-nhan-piepub-net": {
+    price: 200000,
+    priceDisplay: "200.000 đ",
+    rawWordCount: 2558254,
+    rawWordCountFormatted: "2,558,254 từ · 785 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 3A (2.0M – 2.7M chữ)",
+  },
+  "chi-gai-toi-la-dai-minh-tinh-mai-bao-tieu-lang-quan-piepib-net": {
+    price: 200000,
+    priceDisplay: "200.000 đ",
+    rawWordCount: 2103610,
+    rawWordCountFormatted: "2,103,610 từ · 813 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 3A (2.0M – 2.7M chữ)",
+  },
+  "cuu-ba-dao-toan-he-liet-cuu-ba-dao-piepub-net": {
+    price: 200000,
+    priceDisplay: "200.000 đ",
+    rawWordCount: 2390831,
+    rawWordCountFormatted: "2,390,831 từ · 1174 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 3A (2.0M – 2.7M chữ)",
+  },
+  "bach-tien-dung-tieu-thuyet-toan-tap-tron-bo-5-quyen-bach-tien-dung-piepub-net": {
+    price: 110000,
+    priceDisplay: "110.000 đ",
+    rawWordCount: 631820,
+    rawWordCountFormatted: "631,820 từ · 93 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 2D (600k – 700k chữ)",
+  },
   "tro-choi-nay-cung-qua-chan-thuc-roi-than-tinh-ll-piepub-net": {
     price: 470000,
     priceDisplay: "470.000 đ",

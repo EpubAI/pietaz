@@ -7,11 +7,91 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 261,
+    "numberOfItems": 266,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Cha Mẹ Làm Phép Trừ, Con Trẻ Làm Phép Cộng",
+          "alternateName": "减法家长，加法孩子 (Jianfa Jiazhang, Jiafa Haizi)",
+          "author": {
+            "@type": "Person",
+            "name": "Nhậm Nhữ Mậu"
+          },
+          "inLanguage": "vi",
+          "description": "Con lề mề thiếu tự chủ, bướng bỉnh chống đối, bất ổn cảm xúc hay sống khép kín? Ngay từ lời mở đầu, chuyên gia giáo dục Nhậm Nhữ Mậu chỉ thẳng vào vòng luẩn quẩn 'càng lo âu càng can thiệp, càng can thiệp lại càng lo âu' của phụ huynh hiện đại. Cuốn sách mang đến phương pháp đối nghịch đầy tỉnh thức: cha mẹ học cách làm 'phép trừ' — giảm kỳ vọng, kiểm soát, lo âu và bao biện — để con trẻ tự mình làm 'phép cộng' cho sự trưởng thành.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "name": "Thích Khách Chi Vương",
+          "alternateName": "刺客之王 (Cike Zhi Wang)",
+          "author": {
+            "@type": "Person",
+            "name": "Đạp Tuyết Chân Nhân"
+          },
+          "inLanguage": "vi",
+          "description": "Trong căn cứ huấn luyện sát thủ ngầm lạnh lẽo dưới lòng Bắc Côn Băng Nguyên thuộc Hành Tinh Phi Mã, đúng ngày sinh nhật 18 tuổi của mã số 088 — Cao Huyền — lão sư phụ Nguyên Lực cấp 7 Hứa Huy đặt lên bàn chiếc bánh kem giấy, chẳng hề hay biết đệ tử mình đã trọng sinh từ ba ngày trước. Với thanh kỳ vật Trảm Thần Kiếm 'thấy máu tất chết' trộm được từ kim khố, Cao Huyền mở màn hành trình trở thành vị thích khách vừa cẩn trọng vừa điên cuồng bậc nhất tinh hà.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Book",
+          "name": "Chị Gái Tôi Là Đại Minh Tinh",
+          "alternateName": "我的姐姐是大明星 (Wo De Jiejie Shi Da Mingxing)",
+          "author": {
+            "@type": "Person",
+            "name": "Mại Báo Tiểu Lang Quân"
+          },
+          "inLanguage": "vi",
+          "description": "Tỉnh dậy sau cơn say vì bị hội bạn thân của chị gái chuốc rượu, Tần Trạch còn chưa kịp tỉnh táo đã nghe tiếng gõ cửa giục giã của bà chị đại minh tinh lười biếng Tần Bảo Bảo mặc đồ ngủ hình gấu: \\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Book",
+          "name": "Cửu Bả Đao Toàn Hệ Liệt",
+          "alternateName": "九把刀全系列 (Jiu Ba Dao Quan Xilie)",
+          "author": {
+            "@type": "Person",
+            "name": "Cửu Bả Đao"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Book",
+          "name": "Bạch Tiên Dũng Tiểu Thuyết Toàn Tập (Trọn bộ 5 quyển)",
+          "alternateName": "白先勇小说全集（全5册）(Bai Xianyong Xiaoshuo Quanji)",
+          "author": {
+            "@type": "Person",
+            "name": "Bạch Tiên Dũng"
+          },
+          "inLanguage": "vi",
+          "description": "Từ buổi chiều nắng gắt chói lòa khi cậu thiếu niên Lý Thanh chân trần chạy thục mạng khỏi con ngõ nhỏ trước nòng súng ngắn và tiếng gào bi phẫn của người cha trong Nghiệt Tử, đến những mảnh đời lưu lạc mang đầy hoài niệm cố quốc trong Đài Bắc Nhân và Nữu Ước Khách — trọn bộ 5 quyển tiểu thuyết toàn tập của Bạch Tiên Dũng là đỉnh cao bi tráng của văn học Hoa ngữ hiện đại.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
         "item": {
           "@type": "Book",
           "name": "Trò Chơi Này Cũng Quá Chân Thực Rồi",
@@ -27,7 +107,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 7,
         "item": {
           "@type": "Book",
           "name": "Triều Dương Cảnh Sự",
@@ -43,7 +123,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 8,
         "item": {
           "@type": "Book",
           "name": "Lão Binh Tân Cảnh",
@@ -59,7 +139,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 9,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập Toàn tập Dư Hoa (Bộ 13 tập)",
@@ -75,7 +155,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 10,
         "item": {
           "@type": "Book",
           "name": "Tiểu Trấn Kỳ Đàm",
@@ -91,7 +171,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 11,
         "item": {
           "@type": "Book",
           "name": "Án tử",
@@ -107,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "Ngôn từ là án mạng",
@@ -123,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "Án mạng hoa nguyệt",
@@ -139,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "Án mạng chim ác là",
@@ -155,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Câu hỏi chí mạng",
@@ -171,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "Giám khảo",
@@ -187,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "Bí ẩn các thiên thần Alperton",
@@ -203,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "Mật mã Twyford",
@@ -219,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Lời khẩn cầu",
@@ -235,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Kẻ săn đầu người (Headhunters)",
@@ -251,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Đấng Cứu Chuộc",
@@ -267,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "NGÔI NHÀ ĐÊM",
@@ -283,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "GÃ GHEN TUÔNG VÀ NHỮNG TRUYỆN KHÁC",
@@ -299,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Chim Cổ Đỏ",
@@ -315,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Người Tuyết",
@@ -331,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Ngôi Sao Của Quỷ",
@@ -347,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Nữ Thần Báo Thù",
@@ -363,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "VƯƠNG QUỐC",
@@ -379,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư (Tập 1)",
@@ -395,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 2: Sinh Tử Quyết Chiến",
@@ -411,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Hương Giang Thần Thám Phúc Nhĩ, Tự Ma Tư 3: Quyển Thổ Trọng Lai",
@@ -427,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 27,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Fyodor Dostoevsky — Cơn bão tụ hội (1846–1847): Cuộc đời qua thư từ, hồi ký và phê bình",
@@ -443,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Bách khoa Toàn thư Vũ trụ: Tập hợp nguồn tư liệu từ các cơ quan thiên văn và học thuật hàng đầu (Trọn bộ 6 quyển)",
@@ -459,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Không Chi Cảnh Giới: Toàn Tập + Vị Lai Phúc Âm",
@@ -475,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 30,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Mười Kiểu Người: Ai Đang Quyết Định Lựa Chọn Thiện Ác Của Chúng Ta?",
@@ -486,86 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Giải mã 10 bản năng tiến hóa ẩn sâu trong bộ não con người — thứ quyết định vì sao chúng ta có thể trở thành anh hùng vị tha sẵn sàng xả thân hoặc kẻ sát nhân tàn bạo lạnh lùng.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 31,
-        "item": {
-          "@type": "Book",
-          "name": "Thi Nhãn Quyện Thiên Nhai",
-          "alternateName": "诗眼倦天涯 (Thi Nhãn Quyện Thiên Nhai)",
-          "author": {
-            "@type": "Person",
-            "name": "Từ Hạo Phong"
-          },
-          "inLanguage": "vi",
-          "description": "Bức tranh giang hồ cuối thời Nguyên mạt Minh sơ đầy bụi bặm, nơi kiếm khách không chỉ so tài cao thấp bằng đao kiếm thực chiến mà còn bằng thơ ca, khí tiết và nhân cách.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 32,
-        "item": {
-          "@type": "Book",
-          "name": "Nhật Ký Công Tác Đồn Công An Thần Nữ Sơn",
-          "alternateName": "神女山派出所工作日志",
-          "author": {
-            "@type": "Person",
-            "name": "Phí Nhận (沸刃)"
-          },
-          "inLanguage": "vi",
-          "description": "Những câu chuyện chân thực, dở khóc dở cười nhưng thấm đẫm tình người của nữ cảnh sát mới vào nghề Tiền Việt và đồng đội cắm chốt tại Đồn Công an vùng núi hẻo lánh Thần Nữ Sơn.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 33,
-        "item": {
-          "@type": "Book",
-          "name": "Tiếng Động Trên Lầu",
-          "alternateName": "楼上的动静",
-          "author": {
-            "@type": "Person",
-            "name": "Đông Môn Đại Vi"
-          },
-          "inLanguage": "vi",
-          "description": "Mùa đông năm ấy, Hà Tú Vân mua căn hộ tầng 5 tòa 74 khu Vạn Hoa Đô Hội kẹp giữa bệnh viện và miếu Thành Hoàng. Ngay sau đó, những âm thanh kỳ quái liên tục vọng xuống từ tầng trên lúc nửa đêm.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 34,
-        "item": {
-          "@type": "Book",
-          "name": "Thụ Giới: Tuyển Tập Truyện Ngắn Uông Tăng Kỳ",
-          "alternateName": "受戒：汪曾祺短篇小说精选",
-          "author": {
-            "@type": "Person",
-            "name": "Uông Tăng Kỳ (汪曾祺)"
-          },
-          "inLanguage": "vi",
-          "description": "Tuyển tập truyện ngắn xuất sắc nhất của Uông Tăng Kỳ với 'Thụ Giới', 'Đại Náo Ký Sự'... khắc họa vẻ đẹp trong trẻo, thuần hậu của đồng quê Giang Nam và mối tình đầu thuần khiết.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Toàn Tập Lịch Sử Chiến Tranh Thế Giới Thứ Hai (Bộ 38 Tập)",
-          "alternateName": "第二次世界大战全史 (Bộ 38 tập)",
-          "author": {
-            "@type": "Person",
-            "name": "Mã Phu"
-          },
-          "inLanguage": "vi",
-          "description": "Toàn cảnh cuộc chiến tranh khốc liệt nhất lịch sử nhân loại từ chiến trường châu Âu, Bắc Phi đến Thái Bình Dương qua 38 tập sử liệu chi tiết của nhà nghiên cứu Mã Phu.",
           "url": "https://piepub.net"
         }
       }
