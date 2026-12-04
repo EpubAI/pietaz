@@ -1,3 +1,31 @@
+import { dungDocTieuThuyetTrongGioHocCuuBaDaoPiepubNet } from './novels/dungDocTieuThuyetTrongGioHocCuuBaDaoPiepubNet';
+import { dungNuongXucXichTrongGioHocCuuBaDaoPiepubNet } from './novels/dungNuongXucXichTrongGioHocCuuBaDaoPiepubNet';
+import { tinhChuanKhongCauCuuBaDaoPiepubNet } from './novels/tinhChuanKhongCauCuuBaDaoPiepubNet';
+import { daoToiNgucMaTinhThuongNguyetPiepubNet } from './novels/daoToiNgucMaTinhThuongNguyetPiepubNet';
+import { daiHaVuongHauNhatTichYenVuPiepubNet } from './novels/daiHaVuongHauNhatTichYenVuPiepubNet';
+import { daoBatNgu } from './novels/daoBatNgu';
+import { amLuuCuuHaKyAnLiepYDuongPiepubNet } from './novels/amLuuCuuHaKyAnLiepYDuongPiepubNet';
+import { vongLinhThu } from './novels/vongLinhThu';
+import { tanMatTruongKiemCoDocMachKhachPiepubNet } from './novels/tanMatTruongKiemCoDocMachKhachPiepubNet';
+import { truongSinhChiDiChanNguLaoNhanPiepubNet } from './novels/truongSinhChiDiChanNguLaoNhanPiepubNet';
+import { trenLanSuongMu } from './novels/trenLanSuongMu';
+import { thuTichNguY } from './novels/thuTichNguY';
+import { thanhNangThiY15BoHauTruyenLoBanXichPiepubNet } from './novels/thanhNangThiY15BoHauTruyenLoBanXichPiepubNet';
+import { quyDiMatTheKhaiCucTuCheBachUcMinhTeMaBinhPiepubNet } from './novels/quyDiMatTheKhaiCucTuCheBachUcMinhTeMaBinhPiepubNet';
+import { quyDaoChiChu } from './novels/quyDaoChiChu';
+import { nhatPhamTuTien } from './novels/nhatPhamTuTien';
+import { nhatKiemPhaKhaiSinhTuLoThanBiHienPiepubNet } from './novels/nhatKiemPhaKhaiSinhTuLoThanBiHienPiepubNet';
+import { nhanTaiDongKinhPhapNoiCuongDoTrucDiepCaoPiepubNet } from './novels/nhanTaiDongKinhPhapNoiCuongDoTrucDiepCaoPiepubNet';
+import { amSat1905ToanTap } from './novels/amSat1905ToanTap';
+import { matMaChungNamSonBo12 } from './novels/matMaChungNamSonBo12';
+import { maThuatGiangHoDuongTuPhuongPiepubNet } from './novels/maThuatGiangHoDuongTuPhuongPiepubNet';
+import { lanLonMatTheMotMinhThanhTien } from './novels/lanLonMatTheMotMinhThanhTien';
+import { kinhKyVangSinhKhuyetPiepubNet } from './novels/kinhKyVangSinhKhuyetPiepubNet';
+import { khungBoPhienTruongHaoAmDiaCauDuPiepubNet } from './novels/khungBoPhienTruongHaoAmDiaCauDuPiepubNet';
+import { hongHoangDieuTraVienDichNamPiepubNet } from './novels/hongHoangDieuTraVienDichNamPiepubNet';
+import { lenhTruyNaKinhHoang } from './novels/lenhTruyNaKinhHoang';
+import { cucCuKhungBoDanChiNhatTieuGianPiepubNet } from './novels/cucCuKhungBoDanChiNhatTieuGianPiepubNet';
+import { chiQuaiThuKimSacMatLyHoaPiepubNet } from './novels/chiQuaiThuKimSacMatLyHoaPiepubNet';
 import { phatThanhKinhDi } from './novels/phatThanhKinhDi';
 import { maoSonQuyVuong } from './novels/maoSonQuyVuong';
 import { motCauNganNguDoSoVaDatGia } from './novels/motCauNganNguDoSoVaDatGia';
@@ -294,6 +322,34 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  dungDocTieuThuyetTrongGioHocCuuBaDaoPiepubNet,
+  dungNuongXucXichTrongGioHocCuuBaDaoPiepubNet,
+  tinhChuanKhongCauCuuBaDaoPiepubNet,
+  daoToiNgucMaTinhThuongNguyetPiepubNet,
+  daiHaVuongHauNhatTichYenVuPiepubNet,
+  daoBatNgu,
+  amLuuCuuHaKyAnLiepYDuongPiepubNet,
+  vongLinhThu,
+  tanMatTruongKiemCoDocMachKhachPiepubNet,
+  truongSinhChiDiChanNguLaoNhanPiepubNet,
+  trenLanSuongMu,
+  thuTichNguY,
+  thanhNangThiY15BoHauTruyenLoBanXichPiepubNet,
+  quyDiMatTheKhaiCucTuCheBachUcMinhTeMaBinhPiepubNet,
+  quyDaoChiChu,
+  nhatPhamTuTien,
+  nhatKiemPhaKhaiSinhTuLoThanBiHienPiepubNet,
+  nhanTaiDongKinhPhapNoiCuongDoTrucDiepCaoPiepubNet,
+  amSat1905ToanTap,
+  matMaChungNamSonBo12,
+  maThuatGiangHoDuongTuPhuongPiepubNet,
+  lanLonMatTheMotMinhThanhTien,
+  kinhKyVangSinhKhuyetPiepubNet,
+  khungBoPhienTruongHaoAmDiaCauDuPiepubNet,
+  hongHoangDieuTraVienDichNamPiepubNet,
+  lenhTruyNaKinhHoang,
+  cucCuKhungBoDanChiNhatTieuGianPiepubNet,
+  chiQuaiThuKimSacMatLyHoaPiepubNet,
   phatThanhKinhDi,
   maoSonQuyVuong,
   motCauNganNguDoSoVaDatGia,

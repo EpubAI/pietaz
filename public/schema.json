@@ -7,11 +7,459 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 293,
+    "numberOfItems": 321,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Đừng Đọc Tiểu Thuyết Trong Giờ Học",
+          "alternateName": "上课不要看小说 (Shangke Buyao Kan Xiaoshuo)",
+          "author": {
+            "@type": "Person",
+            "name": "Cửu Bả Đao"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "name": "Đừng Nướng Xúc Xích Trong Giờ Học",
+          "alternateName": "上课不要烤香肠 (Shangke Buyao Kao Xiangchang)",
+          "author": {
+            "@type": "Person",
+            "name": "Cửu Bả Đao"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Book",
+          "name": "Tinh Chuẩn Khống Cầu",
+          "alternateName": "精准的失控 (Jingzhun De Shikong)",
+          "author": {
+            "@type": "Person",
+            "name": "Cửu Bả Đao"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Book",
+          "name": "Đảo Tội Ngục",
+          "alternateName": "罪狱岛 (Zuiyu Dao)",
+          "author": {
+            "@type": "Person",
+            "name": "Ma Tính Thương Nguyệt"
+          },
+          "inLanguage": "vi",
+          "description": "Hậu chiến tranh hạt nhân, hai mươi siêu tập đoàn và AI lập nên Chính Phủ Toàn Cầu kiểm soát nhân loại. Bị ép làm kẻ thế mạng cho giới quyền quý lại không có tiền nộp 'phí ngồi tù', tù nhân số hiệu HA99674748 Cao Tân bị chiến hạm áp giải lưu đày ra Đảo Tội Ngục mười năm — hòn đảo không pháp luật nơi tù nhân phải chém giết trong các đấu trường trò chơi làm trò tiêu khiển cho giới thượng lưu.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Book",
+          "name": "Đại Hạ Vương Hầu",
+          "alternateName": "大夏王侯 (Daxia Wanghou)",
+          "author": {
+            "@type": "Person",
+            "name": "Nhất Tịch Yên Vũ"
+          },
+          "inLanguage": "vi",
+          "description": "Hoàng cung Đại Hạ uy chấn Thần Châu suốt một ngàn năm đang ở đỉnh cao hưng thịnh tột bậc — nhưng trong mắt kẻ có tâm, cực thịnh lại chính là điềm báo của cơn bão sụp đổ. Khởi đầu bằng cảnh huống éo le 'xuyên về cổ đại làm thái giám' ngay chốn thâm cung hiểm ác, nhân vật chính từng bước vượt qua vòng xoáy quyền mưu, đoạt binh quyền và bước lên ngôi vị Vương Hầu giữa thời cuộc đại biến.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "Book",
+          "name": "Đao Bất Ngữ",
+          "alternateName": "刀不语 (Dao Buyu)",
+          "author": {
+            "@type": "Person",
+            "name": "Lazy"
+          },
+          "inLanguage": "vi",
+          "description": "Mùa đông năm Nhuận Triều thứ 211, phân đàn Quỷ Kiến Sầu ở Ứng Thiên Phủ bị tàn sát sạch hơn trăm mạng không chừa một mống, đến cả cao thủ Thiên tự hào Lâm Giang cũng bỏ mạng. Khi Cẩm Y Vệ khoác phi ngư phục quỳ bẩm báo giữa Tướng phủ kinh thành, tại một dịch trạm ngoài thành Gia Định Châu, Tứ Xuyên, một kẻ ăn mày lặng lẽ vác đao bước vào vòng xoáy máu của giang hồ.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "item": {
+          "@type": "Book",
+          "name": "Ám Lưu: Cửu Hà Kỳ Án",
+          "alternateName": "暗流：九河奇案 (Anliu: Jiuhe Qian)",
+          "author": {
+            "@type": "Person",
+            "name": "Liệp Y Dương"
+          },
+          "inLanguage": "vi",
+          "description": "Đêm Nguyên Tiêu năm Dân Quốc thứ tư trên sông Hải Hà rực rỡ đèn hoa của đất Thiên Tân Vệ, lão ngư dân Trần Mãn Thương vớt lên từ dòng nước đen lạnh một thi thể mặc bào đỏ kỳ dị. Dưới cơn mưa phùn gió lạnh bên lều khám nghiệm sơ sài, nữ pháp y trẻ tuổi bước ra đối diện vị cảnh trưởng cũ kỹ — mở màn cho chuỗi 'Cửu Hà Kỳ Án' ẩn giấu bao dòng chảy ngầm đẫm máu.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "item": {
+          "@type": "Book",
+          "name": "Vong Linh Thư",
+          "alternateName": "亡灵书 (Wangling Shu)",
+          "author": {
+            "@type": "Person",
+            "name": "Nguyệt Hạ Tang"
+          },
+          "inLanguage": "vi",
+          "description": "Lên thành phố lớn xa lạ tìm việc và nhận dạy một lớp luyện thi toàn nữ sinh, thầy giáo trẻ Đoạn Lâm dần nhận ra những điều bất thường rợn tóc gáy: căn phòng học yên ắng kỳ lạ, mùi hôi thoang thoảng trong không khí và lời cảnh báo thì thầm của một nữ sinh. Cho đến khoảnh khắc nhìn vào tấm gương lớn trong lớp, anh chết lặng khi thấy cả căn phòng chỉ có duy nhất một học trò ngồi đó — vậy những người còn lại là ai?",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "item": {
+          "@type": "Book",
+          "name": "Tấn Mạt Trường Kiếm",
+          "alternateName": "晋末长剑 (Jinmo Changjian)",
+          "author": {
+            "@type": "Person",
+            "name": "Cô Độc Mạch Khách"
+          },
+          "inLanguage": "vi",
+          "description": "Cuối thời Tây Tấn, giữa cơn bão Loạn Bát Vương và đêm trước thảm họa Ngũ Hồ Loạn Hoa, Tả Tư mã Lưu Hiệp đứng bên trường đình cổ đạo nhìn gần năm trăm tân binh quân hộ đang ngấu nghiến ăn cơm kê lẫn vỏ trấu và cát sỏi trong những chiếc bát gỗ đen sì. Từ một đội quân ô hợp giữa thời đại sụp đổ tăm tối nhất lịch sử Trung Hoa, thanh trường kiếm định loạn an bang bắt đầu được rèn giũa bằng máu và sắt.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "item": {
+          "@type": "Book",
+          "name": "Trường Sinh Chí Dị",
+          "alternateName": "长生志异 (Changsheng Zhiyi)",
+          "author": {
+            "@type": "Person",
+            "name": "Chân Ngu Lão Nhân"
+          },
+          "inLanguage": "vi",
+          "description": "Chạng vạng mưa dầm tại phố Thái Thị thuộc huyện Tầm Tiên của Trường Sinh Thiên Triều, hơn chục phạm nhân đeo gông xiềng bị áp giải ra pháp trường hành quyết rồi treo thủ cấp lên cây 'Chiêu Hồn Can'. Khai cục ngay tại pháp trường Thái Thị Khẩu giữa khí tượng loạn thế mạt pháp, một hành trình tu luyện đầy quỷ dị, tiên thần hỗn tạp và bí mật trường sinh đẫm máu chính thức bắt đầu.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "item": {
+          "@type": "Book",
+          "name": "Trên Làn Sương Mù",
+          "alternateName": "迷雾之上 (Miwu Zhi Shang)",
+          "author": {
+            "@type": "Person",
+            "name": "Bạc Tình Thư Sinh"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "item": {
+          "@type": "Book",
+          "name": "Thủ Tịch Ngự Y",
+          "alternateName": "首席御医 / 首席医官 (Shouxi Yuyi)",
+          "author": {
+            "@type": "Person",
+            "name": "Ngân Hà Cửu Thiên"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "item": {
+          "@type": "Book",
+          "name": "Thanh Nang Thi Y (1–5 Bộ + Hậu Truyện)",
+          "alternateName": "青囊尸衣 (Qingnang Shiyi)",
+          "author": {
+            "@type": "Person",
+            "name": "Lỗ Ban Xích"
+          },
+          "inLanguage": "vi",
+          "description": "Năm Kiến An thứ 13 (208), trong tử lao thành Hứa Xương đêm mưa tầm tã, thần y Hoa Đà trao tập 'Thanh Nang Thư' cho viên cai ngục; hơn nghìn năm sau, quân sư Lưu Bá Ôn để lại kỳ thư phong thủy 'Thi Y Kinh'. Hai bộ kỳ thư thất truyền tái xuất thế gian đã tạo nên một kỳ tài y đạo – phong thủy cái thế và châm ngòi cho cơn sóng gió tranh đoạt kéo dài xuyên suốt 5 bộ chính cùng Hậu Truyện.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 14,
+        "item": {
+          "@type": "Book",
+          "name": "Quỷ Dị Mạt Thế: Khai Cục Tự Chế Bách Ức Minh Tệ",
+          "alternateName": "诡异末世：开局自制百亿冥币 (Guiyi Moshi: Kaiju Zizhi Baiyi Mingbi)",
+          "author": {
+            "@type": "Person",
+            "name": "Ma Binh"
+          },
+          "inLanguage": "vi",
+          "description": "Trọng sinh về đúng ngày đầu tiên quỷ dị giáng lâm trong căn nhà trọ cũ nát, ngoài hành lang vàng vọt là gã 'Quỷ Giao Hàng' miệng xé toạc mang tai đầy răng nhọn đang gõ cửa đòi kích hoạt Quy Tắc Tử Vong. Thay vì run sợ cầu xin, nhân vật chính bình tĩnh mang ra kho 'bách ức minh tệ' tự chế — biến mạt thế kinh dị thành sân chơi của kẻ giàu nhất cõi âm!",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 15,
+        "item": {
+          "@type": "Book",
+          "name": "Quỷ Đạo Chi Chủ",
+          "alternateName": "诡道之主 (Guidao Zhi Zhu)",
+          "author": {
+            "@type": "Person",
+            "name": "Bất Phóng Tâm Du Điều"
+          },
+          "inLanguage": "vi",
+          "description": "Giữa thung lũng đá hoang vu gió bấc gào thét như dao cắt, 'tên đầu bếp yếu ớt' Dư Tử Thanh rụt cổ trong tấm áo choàng đen khâu vá cẩu thả đi theo đoàn chăn dê. Nào ngờ ngay khoảnh khắc cường nhân nhảy ra cướp bóc, khí huyết trong người hắn bùng nổ như sông lớn chảy xiết, một đòn chém gục kẻ địch — mở màn hành trình bước lên ngôi vị Quỷ Đạo Chi Chủ giữa thế giới yêu ma quỷ dị hoành hành.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 16,
+        "item": {
+          "@type": "Book",
+          "name": "Nhất Phẩm Tu Tiên",
+          "alternateName": "一品修仙 (Yipin Xiuxian)",
+          "author": {
+            "@type": "Person",
+            "name": "Bất Phóng Tâm Du Điều"
+          },
+          "inLanguage": "vi",
+          "description": "Giữa một thế giới tiên đạo cực thịnh nơi độn quang tu sĩ lướt ngang bầu trời như sao băng, chàng chủ Tiệm Tạp Hóa Giải Ưu tên Tần Dương chỉ có thể ngồi xổm trước cửa tiệm vẽ phù triện cơ bản bằng bút lông Tam Vĩ Lang. Thế nhưng từ một miếng 'ngọc hàm' huyết ngọc quý hiếm kiếm được trong chuyến ra thành hạ táng, hành trình tu tiên quái chiêu nhưng cực kỳ bá đạo của hắn chính thức mở ra.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 17,
+        "item": {
+          "@type": "Book",
+          "name": "Nhất Kiếm Phá Khai Sinh Tử Lộ",
+          "alternateName": "一剑破开生死路 (Yijian Pokai Shengsilu)",
+          "author": {
+            "@type": "Person",
+            "name": "Thần Bí Hiên"
+          },
+          "inLanguage": "vi",
+          "description": "Tiết Đại Hàn năm Quý Tỵ, trận tuyết dày đè sập gần ba phần mười nhà tranh ven sông Tần Hà. Trong căn lều đổ nát ấy, một đứa trẻ sơ sinh cất tiếng khóc chào đời rồi đột ngột im bặt — bởi bên trong là linh hồn mang trọn vẹn ký ức ba kiếp của Tô Triệt, kẻ bị cừu nhân tàn sát và quyết tâm dùng một thanh kiếm mở ra con đường sinh tử giữa thế giới tu chân khắc nghiệt.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 18,
+        "item": {
+          "@type": "Book",
+          "name": "Nhân Tại Đông Kinh, Pháp Nội Cuồng Đồ",
+          "alternateName": "人在东京，法内狂徒 (Ren Zai Dongjing, Fanei Kuangtu)",
+          "author": {
+            "@type": "Person",
+            "name": "Trúc Diệp Cao"
+          },
+          "inLanguage": "vi",
+          "description": "Tỉnh dậy trong một tầng hầm đầy tiếng la hét bằng tiếng Nhật, Hứa Thiên Trạch bàng hoàng phát hiện mình xuyên vào thân xác Aoyama Hidenobu — một cảnh sát trẻ tại Tokyo vừa đột nhập thất bại và lập công cứu sống con gái của Đồn trưởng Shinjuku. Giữa thế giới ngầm Yakuza và những quy tắc ngột ngạt của Sở Cảnh sát Thủ đô, một 'kẻ cuồng đồ trong khuôn khổ pháp luật' chính thức bắt đầu con đường thăng tiến điên cuồng.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 19,
+        "item": {
+          "@type": "Book",
+          "name": "Ám Sát 1905 Toàn Tập",
+          "alternateName": "暗杀1905 (Ansha 1905)",
+          "author": {
+            "@type": "Person",
+            "name": "Vu Đồng"
+          },
+          "inLanguage": "vi",
+          "description": "Năm 1905 — thời khắc giao thời bão táp cuối triều Thanh khi những vụ ám sát chính trị làm rung chuyển khắp đất nước. Trên con đường đêm về huyện Thanh Tuyền, Hồ Khách kinh ngạc phát hiện bốn bộ hài cốt trong nghĩa trang phủ Hành Châu đều là xương chậu nam giới chứ không phải hai nam hai nữ như hồ sơ ghi chép — mở màn cho vụ thảm án diệt môn phủ Tuần phủ và bí mật đẫm máu quanh thanh Ngư Trường Kiếm.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 20,
+        "item": {
+          "@type": "Book",
+          "name": "Mật mã Chung Nam Sơn (Bộ 1–2)",
+          "alternateName": "终南山密码 (Zhongnanshan Mima)",
+          "author": {
+            "@type": "Person",
+            "name": "Vu Đồng"
+          },
+          "inLanguage": "vi",
+          "description": "Ba người hái thuốc tiến vào Tây Đà Dụ trong dãy Chung Nam Sơn rồi bỏ mạng theo ba cực hình rùng rợn hệt như mô tả trong bức cổ họa 'Địa Ngục Biến Tướng Đồ' của Ngô Đạo Tử. Giữa tiếng chuông đồng ngân vang rợn người từ cỗ quan tài đồng xanh trong Tam Tổ Điện và sự biến mất bí ẩn của Hoạt Tử Nhân, những mật mã ẩn giấu suốt nghìn năm nơi thánh địa ẩn sĩ Chung Nam Sơn dần lộ diện.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 21,
+        "item": {
+          "@type": "Book",
+          "name": "Ma Thuật Giang Hồ",
+          "alternateName": "魔术江湖 (Moshu Jianghu)",
+          "author": {
+            "@type": "Person",
+            "name": "Đường Tứ Phương"
+          },
+          "inLanguage": "vi",
+          "description": "Từ pháp trường Thái Thị Khẩu mùa thu năm 1940 khi cả môn phái Đơn Nghĩa Đường hiên ngang chịu xử trảm dưới nòng súng quân Nhật, câu chuyện nhảy vọt tới khu dân cư cũ thành Nam năm 1993, nơi cậu học sinh lớp 8 gầy gò La Tứ Lưỡng đứng xem đám đàn ông phì phèo thuốc lá đánh bài — và vô tình bước chân vào thế giới bí ẩn của những bậc thầy ảo thuật giang hồ và 'thiên môn' thất truyền.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 22,
+        "item": {
+          "@type": "Book",
+          "name": "Lăn Lộn Mạt Thế, Một Mình Thành Tiên",
+          "alternateName": "混在末日，独自成仙 (Hun Zai Mori, Duzi Chengxian)",
+          "author": {
+            "@type": "Person",
+            "name": "Ngôn Quy Chính Truyện"
+          },
+          "inLanguage": "vi",
+          "description": "Tu sĩ Đại Thừa kỳ Vương Cơ Huyền độ kiếp thất bại, tàn hồn bất ngờ xuyên tới một tinh cầu xanh đang lay lắt sau Đại Tai Biến bởi lũ quái vật Nhận Thú — nơi không hề có dấu vết tiên nhân nhưng 'cơ quan thuật' (khoa học kỹ thuật) lại phát triển kỳ dị. Nhập vào thân xác chàng thanh niên dân thường bậc 3 vừa tự sát mang tên Mục Lương, vị đại lão tu tiên bắt đầu hành trình một mình trọng tu giữa thế giới cơ giáp và phế thổ mạt thế.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 23,
+        "item": {
+          "@type": "Book",
+          "name": "Kính Kỵ",
+          "alternateName": "敬忌 (Jingji)",
+          "author": {
+            "@type": "Person",
+            "name": "Vãng Sinh Khuyết"
+          },
+          "inLanguage": "vi",
+          "description": "Năm Trưng Tuyên lịch thứ hai mươi, Thiên tử tròn năm mươi đại thọ mở ân khoa đại xá thiên hạ, sĩ tử khắp nơi nô nức lên đường ứng thí. Thế nhưng nơi rìa tây thành Liễu Bình trước giờ giới nghiêm, một ông lão lưng còng chống gậy bước giữa đám đông mà chẳng ai dám nhìn thẳng hay chào hỏi — báo hiệu bức màn tử kiếp và những điều cấm kỵ rợn người đang phủ bóng xuống cả vương triều.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 24,
+        "item": {
+          "@type": "Book",
+          "name": "Khủng Bố Phiến Trường",
+          "alternateName": "恐怖片场 / 逃生片场 (Kongbu Pianchang)",
+          "author": {
+            "@type": "Person",
+            "name": "Hào Ẩm Địa Câu Du"
+          },
+          "inLanguage": "vi",
+          "description": "Đêm cuối tuần đang chơi game trên máy tính, nhân viên văn phòng Tiền Thương Nhất bỗng nhận được cửa sổ tin nhắn kỳ dị — rồi rùng mình phát hiện dòng chữ hiện lên ngay trên lòng trắng mắt mình: một lời mời từ Địa Ngục. Bước chân vào 'Phim Trường Kinh Dị', hắn buộc phải hóa thân thành diễn viên trong những bộ phim quỷ dị có thật, nơi diễn sai một cảnh là mất mạng ngay lập tức.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 25,
+        "item": {
+          "@type": "Book",
+          "name": "Hồng Hoang Điều Tra Viên",
+          "alternateName": "洪荒调查员 (Honghuang Diaochayuan)",
+          "author": {
+            "@type": "Person",
+            "name": "Địch Nam"
+          },
+          "inLanguage": "vi",
+          "description": "Từ Sâm La Đại Điện dưới bầu trời xoáy đen âm u cho tới Từ Gia Trang yên bình thuộc Triều Đại Hạ, thiếu niên 17 tuổi Từ Phong chỉ muốn làm một Trang chủ nhàn nhã ngủ đủ mười tiếng mỗi ngày. Thế nhưng đằng sau bức màn thời đại Thượng cổ tưởng chừng quen thuộc kia lại là một thế giới Hồng Hoang méo mó, đầy rẫy tà thần, quỷ dị và những vụ án siêu nhiên buộc anh phải bước lên con đường của một Điều Tra Viên.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 26,
+        "item": {
+          "@type": "Book",
+          "name": "Lệnh Truy Nã Kinh Hoàng",
+          "alternateName": "恐怖通缉令 (Kongbu Tongjiling)",
+          "author": {
+            "@type": "Person",
+            "name": "Đạn Chỉ Nhất Tiếu Gian"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 27,
+        "item": {
+          "@type": "Book",
+          "name": "Cực Cụ Khủng Bố",
+          "alternateName": "极具恐怖 (Jiju Kongbu)",
+          "author": {
+            "@type": "Person",
+            "name": "Đạn Chỉ Nhất Tiếu Gian"
+          },
+          "inLanguage": "vi",
+          "description": "Đêm khuya lạnh lẽo, ánh trăng hắt lên chiếc gương tròn trước cửa sổ kéo dài cái bóng dưới sàn như một xác chết. Khi màn hình điện thoại tắt ngóm sau cuộc gọi cầu cứu kỳ quặc của người bạn Trương Hữu Sơn và một tiếng nổ lớn vang lên ngoài đêm tối, Tiêu Mạch bị cuốn thẳng vào chuỗi sự kiện linh dị tuyệt mệnh nơi ranh giới giữa sống và chết chỉ cách nhau một sai lầm suy luận.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 28,
+        "item": {
+          "@type": "Book",
+          "name": "Chí Quái Thư",
+          "alternateName": "志怪书 (Zhiguai Shu)",
+          "author": {
+            "@type": "Person",
+            "name": "Kim Sắc Mạt Lỵ Hoa"
+          },
+          "inLanguage": "vi",
+          "description": "Bên cây cầu vòm đá cũ và mái ngói đen tường phấn trắng của Hoành Thôn, thiếu niên mười lăm tuổi xách túi gạo đứng lẻ loi nghe trưởng lão kể chuyện quỷ thần dưới đình gỗ. Từ câu hỏi mở đầu 'Thế gian có quỷ thần chăng?', Lâm Giác bước vào hành trình du ngoạn sơn thủy giữa nhân gian và cõi u minh — nơi yêu ma, hồ tiên và lòng người đan xen thành những trang chí quái đẹp đến nao lòng.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Phát Thanh Kinh Dị",
@@ -27,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Mao Sơn Quỷ Vương",
@@ -43,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Một câu ngạn ngữ đồ sộ và đắt giá",
@@ -59,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Mối liên hệ máu mủ",
@@ -75,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Mặt trời lúc nửa đêm",
@@ -91,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Macbeth",
@@ -107,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Người Phụ Nữ Trong Thư Viện",
@@ -118,454 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Giữa sự tĩnh lặng tráng lệ của Phòng đọc Bates Hall tại Thư viện Công cộng Boston, một tiếng thét xé lòng đột ngột vang lên, khiến bốn người xa lạ ngồi cùng bàn — Winifred, Cain, Marigold và Whit — bị phong tỏa bên trong cùng một vụ án mạng. Nhưng đó mới chỉ là bản thảo tiểu thuyết mà nữ nhà văn Úc Hannah Tigone đang gửi từng chương cho người bạn đọc thử ở Boston — một người hâm mộ kỳ lạ càng lúc càng giống chính kẻ sát nhân trong truyện.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 8,
-        "item": {
-          "@type": "Book",
-          "name": "Ngôi Nhà Cuối Cùng Trên Phố Needless",
-          "alternateName": "The Last House on Needless Street",
-          "author": {
-            "@type": "Person",
-            "name": "Catriona Ward"
-          },
-          "inLanguage": "vi",
-          "description": "Trong căn nhà đóng kín ván gỗ ở cuối phố Needless, Ted Bannerman sống cô độc cùng cô con gái tuổi teen Lauren và con mèo cái Olivia thích đọc Kinh Thánh và nhìn thấy những sợi dây ký ức màu vàng óng. Mười một năm sau vụ mất tích bí ẩn của 'Bé Gái Cầm Que Kem' bên hồ, một người phụ nữ mới dọn đến ngôi nhà kế bên với quyết tâm trả thù — nhưng sự thật ẩn sau những bức tường đóng ván kia còn kinh hoàng và đau đớn hơn bất kỳ ai có thể tưởng tượng.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 9,
-        "item": {
-          "@type": "Book",
-          "name": "22 Vụ Sát Hại Madison May",
-          "alternateName": "The 22 Murders of Madison May",
-          "author": {
-            "@type": "Person",
-            "name": "Max Barry"
-          },
-          "inLanguage": "vi",
-          "description": "Madison May là một nữ nhân viên môi giới bất động sản trẻ tuổi bình thường — cho đến ngày một gã sát nhân bí ẩn bước vào ngôi nhà bỏ trống cô đang rao bán, thì thầm 'Anh yêu em' rồi sát hại cô tàn nhẫn. Khi nữ phóng viên Felicity Staples lần theo dấu vết vụ án, cô bàng hoàng phát hiện kẻ sát nhân có khả năng nhảy xuyên qua các thực tại song song — và hắn đang săn lùng, giết hại từng phiên bản Madison May ở mọi vũ trụ.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 10,
-        "item": {
-          "@type": "Book",
-          "name": "Ác Quỷ Đưa Ngươi Về Nhà",
-          "alternateName": "The Devil Takes You Home",
-          "author": {
-            "@type": "Person",
-            "name": "Gabino Iglesias"
-          },
-          "inLanguage": "vi",
-          "description": "Mọi thứ bắt đầu từ ba tiếng lạnh buốt của nữ bác sĩ: 'Bệnh bạch cầu.' Khi cô con gái bốn tuổi Anita mắc ung thư máu còn hóa đơn y tế đẩy gia đình vào vực thẳm nợ nần, người cha tuyệt vọng Mario buộc phải nhận làm sát thủ thuê — và rồi dấn thân vào phi vụ cướp tiền băng đảng ma túy xuyên qua sa mạc biên giới Texas – Mexico, nơi bóng tối không chỉ có súng đạn mà còn có những thế lực siêu nhiên khát máu đang chờ sẵn.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 11,
-        "item": {
-          "@type": "Book",
-          "name": "Tám Vụ Án Hoàn Hảo",
-          "alternateName": "Eight Perfect Murders",
-          "author": {
-            "@type": "Person",
-            "name": "Peter Swanson"
-          },
-          "inLanguage": "vi",
-          "description": "Giữa trận bão tuyết vắng tanh tại hiệu sách trinh thám Old Devils ở Boston, chủ tiệm Malcolm Kershaw bất ngờ đón một nữ đặc vụ FBI bước vào cửa. Nhiều năm trước, anh từng viết bài blog liệt kê 'Tám vụ án mạng hoàn hảo nhất trong văn học trinh thám' — và nay có một kẻ sát nhân ngoài đời thực đang lần lượt tái hiện từng vụ án trong danh sách ấy, với mối liên hệ rùng rợn hướng thẳng về chính Malcolm.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 12,
-        "item": {
-          "@type": "Book",
-          "name": "Kẻ Đáng Phải Chết",
-          "alternateName": "The Kind Worth Killing",
-          "author": {
-            "@type": "Person",
-            "name": "Peter Swanson"
-          },
-          "inLanguage": "vi",
-          "description": "Trong phòng chờ hạng thương gia sân bay Heathrow giữa đêm chờ chuyến bay về Boston, doanh nhân giàu có Ted Severson làm quen với người phụ nữ tóc đỏ bí ẩn Lily Kintner và buột miệng nói đùa rằng anh muốn giết cô vợ ngoại tình Miranda của mình. Thay vì kinh hãi, Lily mỉm cười lạnh lùng đề nghị giúp anh lên kế hoạch — bởi theo cô, trên đời này thực sự có những kẻ đáng phải chết.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 13,
-        "item": {
-          "@type": "Book",
-          "name": "Lần Cuối Tôi Nói Dối",
-          "alternateName": "The Last Time I Lied",
-          "author": {
-            "@type": "Person",
-            "name": "Riley Sager"
-          },
-          "inLanguage": "vi",
-          "description": "\\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 14,
-        "item": {
-          "@type": "Book",
-          "name": "Cốt Truyện",
-          "alternateName": "The Plot",
-          "author": {
-            "@type": "Person",
-            "name": "Jean Hanff Korelitz"
-          },
-          "inLanguage": "vi",
-          "description": "Nhà văn hết thời Jacob Finch Bonner phải lê thân đi dạy viết văn tại một chương trình thạc sĩ hẻo lánh — cho đến khi một học viên ngạo mạn tiết lộ cho anh một cốt truyện xuất sắc đến mức chắc chắn sẽ thành bom tấn toàn cầu. Nhiều năm sau, biết tin cậu học viên kia đã chết mà chưa kịp viết sách, Jake quyết định đánh cắp cốt truyện ấy và bước lên đỉnh cao danh vọng — cho đến ngày hộp thư anh nhận được tin nhắn lạnh gáy: 'Anh là kẻ trộm.'",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 15,
-        "item": {
-          "@type": "Book",
-          "name": "Ác quỷ và Làn nước tối",
-          "alternateName": "The Devil and the Dark Water",
-          "author": {
-            "@type": "Person",
-            "name": "Stuart Turton"
-          },
-          "inLanguage": "vi",
-          "description": "Năm 1634, trên hải trình kéo dài tám tháng từ Batavia về Amsterdam của con tàu buôn Đông Ấn Saardam, thám tử lừng danh Samuel Pipps bị xiềng xích giam dưới hầm tàu chờ ngày hành quyết. Khi lời nguyền của ác quỷ Già Tom giáng xuống giữa đại dương mênh mông — biểu tượng bí ẩn xuất hiện trên cánh buồm, gia súc chết thảm và những giọng thì thầm hứa hẹn phép màu — cận vệ trung thành Arent Hayes buộc phải thay bạn phá giải vụ án bất khả thi trước khi cả con tàu chìm vào bóng tối.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 16,
-        "item": {
-          "@type": "Book",
-          "name": "Trở Lại Làng Chài Nhỏ Năm 1982",
-          "alternateName": "重回1982小渔村 (Chonghui 1982 Xiao Yucun)",
-          "author": {
-            "@type": "Person",
-            "name": "Nhất Bôi Băng Ninh Mông Thủy"
-          },
-          "inLanguage": "vi",
-          "description": "Ở tuổi 65, lão thuyền công Diệp Diệu Đông trượt chân rớt xuống biển giữa đêm rồi bàng hoàng mở mắt thấy mình quay ngược bốn mươi năm về làng chài ven biển năm 1982 ở tuổi 25. Đứng nép góc nhà ngậm cọng rơm nhìn hai ông bác mặt dày kéo tới đập bàn đòi chia tiền mẻ cá đù vàng của cha, gã thanh niên từng chỉ biết ăn chơi lêu lổng năm nào quyết tâm làm lại cuộc đời — từ những buổi lội bãi triều mò cua bắt ốc đến hành trình đóng tàu ra khơi làm giàu và bù đắp cho vợ con.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 17,
-        "item": {
-          "@type": "Book",
-          "name": "Tuyển tập xuất sắc nhất của Greg Egan",
-          "alternateName": "The Best of Greg Egan",
-          "author": {
-            "@type": "Person",
-            "name": "Greg Egan"
-          },
-          "inLanguage": "vi",
-          "description": "\\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 18,
-        "item": {
-          "@type": "Book",
-          "name": "Tên lửa dây cót",
-          "alternateName": "The Clockwork Rocket",
-          "author": {
-            "@type": "Person",
-            "name": "Greg Egan"
-          },
-          "inLanguage": "vi",
-          "description": "Chuyện gì sẽ xảy ra nếu ta chỉ đổi đúng một dấu trừ thành dấu cộng trong phương trình không-thời gian của Einstein? Trong thế giới của cô bé Yalda — nơi con người biến đổi hình dạng cơ thể linh hoạt, ánh sáng không có tốc độ giới hạn và phát ra ánh sáng lại tạo thêm năng lượng — những 'ngôi sao đau thương' từ vũ trụ ngược chiều thời gian đang lao tới đe dọa hủy diệt quê hương, buộc nhân loại ở đó phải phóng một con tàu thế hệ vào hư không để tìm cách sống sót.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 19,
-        "item": {
-          "@type": "Book",
-          "name": "Zendegi",
-          "alternateName": "Zendegi",
-          "author": {
-            "@type": "Person",
-            "name": "Greg Egan"
-          },
-          "inLanguage": "vi",
-          "description": "Tại Tehran trong tương lai gần, nhà báo người Úc Martin Seymour chứng kiến cuộc cách mạng chính trị bùng nổ từ một bức ảnh điện thoại, trong khi nhà khoa học thần kinh người Iran lưu vong Nasim Golestani trở về quê hương thiết kế thế giới thực tế ảo mang tên Zendegi. Mười lăm năm sau, khi bi kịch ập xuống gia đình nhỏ của Martin, ông tìm đến Nasim với một thỉnh cầu tuyệt vọng: liệu công nghệ mô phỏng nhân cách có thể thay cha ở lại bên cậu con trai nhỏ?",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 20,
-        "item": {
-          "@type": "Book",
-          "name": "Ánh rực cháy",
-          "alternateName": "Incandescence",
-          "author": {
-            "@type": "Person",
-            "name": "Greg Egan"
-          },
-          "inLanguage": "vi",
-          "description": "Hai tuyến truyện song song cách nhau hàng triệu năm ánh sáng và hàng kỷ nguyên tiến hóa: một bên là Rakesh, công dân bất tử của nền văn minh Hợp Nhất đi tìm dấu vết hậu duệ thất lạc của DNA ở lõi thiên hà; bên kia là Roi và Zak, hai sinh vật sống trong mê cung đường hầm đá của 'Khối Vỡ' đang quay quanh một hố đen — buộc phải tự tay tái phát minh ra thuyết tương đối rộng từ con số không trước khi thế giới của họ bị xé nát.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 21,
-        "item": {
-          "@type": "Book",
-          "name": "Bậc Thang Schild",
-          "alternateName": "Schild's Ladder",
-          "author": {
-            "@type": "Person",
-            "name": "Greg Egan"
-          },
-          "inLanguage": "vi",
-          "description": "Hai mươi nghìn năm trong tương lai, tại trạm thí nghiệm quanh ngôi sao Mimosa, nhà vật lý Cass thực hiện phép thử thuyết Đồ thị Lượng tử của Sarumpaet — và vô tình tạo ra một vùng 'chân không mới' giãn nở với vận tốc bằng nửa tốc độ ánh sáng, nuốt chửng mọi ngôi sao và hành tinh trên đường đi. Sáu trăm năm sau, trên con tàu Rindler chạy song song sát rìa vùng hủy diệt ấy, nhân loại chia làm hai phe: kẻ muốn tiêu diệt nó để cứu vũ trụ, và kẻ muốn bảo vệ một vũ trụ mới đang sinh sôi bên trong.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 22,
-        "item": {
-          "@type": "Book",
-          "name": "Luminous",
-          "alternateName": "Luminous",
-          "author": {
-            "@type": "Person",
-            "name": "Greg Egan"
-          },
-          "inLanguage": "vi",
-          "description": "Từ vùng rừng biến đổi gen rộng 50.000 km² mang tên 'Tổ Trộm Cướp' giữa lòng Amazon trong Trấu Bay, cho đến phát hiện làm rung chuyển nền tảng số học nhân loại khi hai nhà toán học tìm ra một 'khuyết tật' thực sự trong logic toán học ở Luminous. Tuyển tập thứ hai của Greg Egan là bữa tiệc trí tuệ táo bạo bậc nhất về công nghệ sinh học, di truyền và bản chất của chân lý.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 23,
-        "item": {
-          "@type": "Book",
-          "name": "Diaspora",
-          "alternateName": "Diaspora",
-          "author": {
-            "@type": "Person",
-            "name": "Greg Egan"
-          },
-          "inLanguage": "vi",
-          "description": "Năm 2975, nhân loại đã phân hóa thành ba nhánh: con người bằng xương bằng thịt trên Trái Đất, những Gleisner trong cơ thể robot, và các công dân phần mềm bất tử sống trong những thành bang kỹ thuật số (polis). Bắt đầu từ sự ra đời của một 'trẻ mồ côi' thuần túy phần mềm mang tên Yatima tại polis Konishi, Diaspora mở ra cuộc đại di cư vĩ đại nhất lịch sử khoa học viễn tưởng — vượt qua cả giới hạn không gian ba chiều để tìm kiếm câu trả lời cho sự tồn tại.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 24,
-        "item": {
-          "@type": "Book",
-          "name": "Tiên đề",
-          "alternateName": "Axiomatic",
-          "author": {
-            "@type": "Person",
-            "name": "Greg Egan"
-          },
-          "inLanguage": "vi",
-          "description": "Một sát thủ chuyên nhảy vào xoáy nhiễu vô hạn của các thế giới song song để thanh trừng kẻ nghiện thuốc bẻ cong thực tại; một người đàn ông tại quảng trường Martin Place đã đọc trước nhật ký cuộc đời mình từ tương lai cách 100 năm ánh sáng; hay viên thuốc 'tiên đề' cài thẳng niềm tin đạo đức vào não bộ. 18 truyện ngắn sắc như dao mổ trong Tiên đề là đỉnh cao tư duy của Greg Egan về bản ngã, ký ức và giới hạn của nhân tính.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 25,
-        "item": {
-          "@type": "Book",
-          "name": "Cách ly",
-          "alternateName": "Quarantine",
-          "author": {
-            "@type": "Person",
-            "name": "Greg Egan"
-          },
-          "inLanguage": "vi",
-          "description": "Năm 2068, toàn bộ Hệ Mặt Trời đột ngột bị bao bọc bởi một 'Bong bóng' đen kịt cắt đứt mọi ánh sao từ vũ trụ bên ngoài. Thám tử tư Nick Stavrianos — người sống sót qua thế giới mod thần kinh CypherClerk — nhận một cuộc gọi lúc nửa đêm để truy tìm nữ bệnh nhân tâm thần mất tích khỏi căn phòng khóa kín, và bất ngờ chạm tới bí mật kinh hoàng nhất của cơ học lượng tử.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 26,
-        "item": {
-          "@type": "Book",
-          "name": "Vụ án mạng cuối cùng nơi tận thế",
-          "alternateName": "The Last Murder at the End of the World",
-          "author": {
-            "@type": "Person",
-            "name": "Stuart Turton"
-          },
-          "inLanguage": "vi",
-          "description": "Bên ngoài rào chắn của hai mươi ba bộ phát là bức tường sương mù đen kịt cao hàng dặm chứa hàng nghìn côn trùng chết chóc đã nuốt chửng cả địa cầu. Trên hòn đảo bình yên cuối cùng của nhân loại, khi Trưởng lão Niema Mandripilias bị sát hại dã man, rào chắn an ninh lập tức sụp đổ và ký ức đêm án mạng của cả ngôi làng bị xóa sạch — để lại đúng 107 giờ đếm ngược trước khi làn sương tử thần xóa sổ tất cả.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 27,
-        "item": {
-          "@type": "Book",
-          "name": "Bảy cái chết của Evelyn Hardcastle",
-          "alternateName": "The Seven Deaths of Evelyn Hardcastle",
-          "author": {
-            "@type": "Person",
-            "name": "Stuart Turton"
-          },
-          "inLanguage": "vi",
-          "description": "\\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 28,
-        "item": {
-          "@type": "Book",
-          "name": "Cha Mẹ Làm Phép Trừ, Con Trẻ Làm Phép Cộng",
-          "alternateName": "减法家长，加法孩子 (Jianfa Jiazhang, Jiafa Haizi)",
-          "author": {
-            "@type": "Person",
-            "name": "Nhậm Nhữ Mậu"
-          },
-          "inLanguage": "vi",
-          "description": "Con lề mề thiếu tự chủ, bướng bỉnh chống đối, bất ổn cảm xúc hay sống khép kín? Ngay từ lời mở đầu, chuyên gia giáo dục Nhậm Nhữ Mậu chỉ thẳng vào vòng luẩn quẩn 'càng lo âu càng can thiệp, càng can thiệp lại càng lo âu' của phụ huynh hiện đại. Cuốn sách mang đến phương pháp đối nghịch đầy tỉnh thức: cha mẹ học cách làm 'phép trừ' — giảm kỳ vọng, kiểm soát, lo âu và bao biện — để con trẻ tự mình làm 'phép cộng' cho sự trưởng thành.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 29,
-        "item": {
-          "@type": "Book",
-          "name": "Thích Khách Chi Vương",
-          "alternateName": "刺客之王 (Cike Zhi Wang)",
-          "author": {
-            "@type": "Person",
-            "name": "Đạp Tuyết Chân Nhân"
-          },
-          "inLanguage": "vi",
-          "description": "Trong căn cứ huấn luyện sát thủ ngầm lạnh lẽo dưới lòng Bắc Côn Băng Nguyên thuộc Hành Tinh Phi Mã, đúng ngày sinh nhật 18 tuổi của mã số 088 — Cao Huyền — lão sư phụ Nguyên Lực cấp 7 Hứa Huy đặt lên bàn chiếc bánh kem giấy, chẳng hề hay biết đệ tử mình đã trọng sinh từ ba ngày trước. Với thanh kỳ vật Trảm Thần Kiếm 'thấy máu tất chết' trộm được từ kim khố, Cao Huyền mở màn hành trình trở thành vị thích khách vừa cẩn trọng vừa điên cuồng bậc nhất tinh hà.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 30,
-        "item": {
-          "@type": "Book",
-          "name": "Chị Gái Tôi Là Đại Minh Tinh",
-          "alternateName": "我的姐姐是大明星 (Wo De Jiejie Shi Da Mingxing)",
-          "author": {
-            "@type": "Person",
-            "name": "Mại Báo Tiểu Lang Quân"
-          },
-          "inLanguage": "vi",
-          "description": "Tỉnh dậy sau cơn say vì bị hội bạn thân của chị gái chuốc rượu, Tần Trạch còn chưa kịp tỉnh táo đã nghe tiếng gõ cửa giục giã của bà chị đại minh tinh lười biếng Tần Bảo Bảo mặc đồ ngủ hình gấu: \\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 31,
-        "item": {
-          "@type": "Book",
-          "name": "Cửu Bả Đao Toàn Hệ Liệt",
-          "alternateName": "九把刀全系列 (Jiu Ba Dao Quan Xilie)",
-          "author": {
-            "@type": "Person",
-            "name": "Cửu Bả Đao"
-          },
-          "inLanguage": "vi",
-          "description": "\\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 32,
-        "item": {
-          "@type": "Book",
-          "name": "Bạch Tiên Dũng Tiểu Thuyết Toàn Tập (Trọn bộ 5 quyển)",
-          "alternateName": "白先勇小说全集（全5册）(Bai Xianyong Xiaoshuo Quanji)",
-          "author": {
-            "@type": "Person",
-            "name": "Bạch Tiên Dũng"
-          },
-          "inLanguage": "vi",
-          "description": "Từ buổi chiều nắng gắt chói lòa khi cậu thiếu niên Lý Thanh chân trần chạy thục mạng khỏi con ngõ nhỏ trước nòng súng ngắn và tiếng gào bi phẫn của người cha trong Nghiệt Tử, đến những mảnh đời lưu lạc mang đầy hoài niệm cố quốc trong Đài Bắc Nhân và Nữu Ước Khách — trọn bộ 5 quyển tiểu thuyết toàn tập của Bạch Tiên Dũng là đỉnh cao bi tráng của văn học Hoa ngữ hiện đại.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 33,
-        "item": {
-          "@type": "Book",
-          "name": "Trò Chơi Này Cũng Quá Chân Thực Rồi",
-          "alternateName": "这游戏也太真实了 (Zhe Youxi Ye Tai Zhenshi Le)",
-          "author": {
-            "@type": "Person",
-            "name": "Thần Tinh LL"
-          },
-          "inLanguage": "vi",
-          "description": "Vừa lên chức trưởng nhóm bán hàng ở tuổi 26, Sở Quang bất ngờ xuyên tới thế giới hậu tận thế hoang tàn và trở thành người quản lý Khu trú ẩn số 404 — tài sản mở đầu vỏn vẹn một phong bánh quy nén 100g và ba cây kẹo mút. Để sống sót giữa bầy dị chủng và các thế lực cướp bóc, hắn đóng gói cả phế thổ thành tựa game thực tế ảo 100%, triệu hồi đám game thủ 'CLB Ngưu Mã' từ Địa Cầu sang làm cu-li chặt gỗ, đốt gạch và điên cuồng cày cuốc thay mình.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 34,
-        "item": {
-          "@type": "Book",
-          "name": "Triều Dương Cảnh Sự",
-          "alternateName": "朝阳警事 (Chaoyang Jingshi)",
-          "author": {
-            "@type": "Person",
-            "name": "Trác Mục Nhàn"
-          },
-          "inLanguage": "vi",
-          "description": "Giữa cái nắng 38 độ như xửng hấp của thành phố Yến Dương đầu tháng Bảy, cảnh sát khu vực trẻ tuổi Hàn Triều Dương vừa chạy xe máy điện chở bà cụ lạc đường gọi 110, vừa run rẩy đối diện cơn thịnh nộ của đồn trưởng vì tội 'lén đi đánh đàn thuê ở quán cà phê'. Từ một công chức trẻ loay hoay nơi đồn công an phường, cậu từng bước dựa vào mạng lưới 'quần chúng nhân dân' lợi hại bậc nhất để phá giải hàng loạt vụ án hóc búa.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Lão Binh Tân Cảnh",
-          "alternateName": "老兵新警 (Laobing Xinjing)",
-          "author": {
-            "@type": "Person",
-            "name": "Trác Mục Nhàn"
-          },
-          "inLanguage": "vi",
-          "description": "Từ miền biên viễn Vân Nam mây phủ trở về vùng duyên hải Hoàng Hải trong đêm đông âm ba bốn độ, cựu lính biên phòng Hàn Hân còn chưa kịp mua áo ấm đã lập tức dính vào một vụ báo án dở khóc dở cười khi khống chế nhầm nhân viên hiệp quản đô thị. Bước vào thời khắc lịch sử 'biên phòng chuyển chế độ', người lính già từng quen đánh án ma túy nay khoác lên mình bộ cảnh phục địa phương để bắt đầu hành trình hoàn toàn mới.",
           "url": "https://piepub.net"
         }
       }
