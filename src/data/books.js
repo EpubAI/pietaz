@@ -1,3 +1,5 @@
+import { canThiTheGia } from './novels/canThiTheGia';
+import { baGaCanhSat } from './novels/baGaCanhSat';
 import { xungDotVaTienHoaCuaCacNenVanMinhBo6Tap } from './novels/xungDotVaTienHoaCuaCacNenVanMinhBo6Tap';
 import { tuyenTapLichSuChienTranhKinhDienBo9Cuon } from './novels/tuyenTapLichSuChienTranhKinhDienBo9Cuon';
 import { troChoiChuaLanhCuaToi } from './novels/troChoiChuaLanhCuaToi';
@@ -337,6 +339,8 @@ import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
 export const BOOKS = [
+  canThiTheGia,
+  baGaCanhSat,
   xungDotVaTienHoaCuaCacNenVanMinhBo6Tap,
   tuyenTapLichSuChienTranhKinhDienBo9Cuon,
   troChoiChuaLanhCuaToi,

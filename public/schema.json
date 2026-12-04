@@ -7,11 +7,43 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 336,
+    "numberOfItems": 338,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Cản Thi Thế Gia",
+          "alternateName": "赶尸世家 (Ganshi Shijia)",
+          "author": {
+            "@type": "Person",
+            "name": "Tử Mộng U Long"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "name": "Ba Gã Cảnh Sát",
+          "alternateName": "三个警察 (Sange Jingcha)",
+          "author": {
+            "@type": "Person",
+            "name": "Lữ Tranh"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
         "item": {
           "@type": "Book",
           "name": "Xung đột và Tiến hóa của các Nền Văn minh (Bộ 6 tập)",
@@ -27,7 +59,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 4,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập Lịch sử Chiến tranh Kinh điển (Bộ 9 cuốn)",
@@ -43,7 +75,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 5,
         "item": {
           "@type": "Book",
           "name": "Trò Chơi Chữa Lành Của Tôi",
@@ -59,7 +91,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 6,
         "item": {
           "@type": "Book",
           "name": "Ta Ở Thiên Đình Thu Phế Phẩm",
@@ -75,7 +107,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 7,
         "item": {
           "@type": "Book",
           "name": "Phong Khởi Long Thành",
@@ -91,7 +123,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 8,
         "item": {
           "@type": "Book",
           "name": "Oan Quỷ Thôn",
@@ -107,7 +139,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 9,
         "item": {
           "@type": "Book",
           "name": "Lao Sơn Quỷ Đạo",
@@ -123,7 +155,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 10,
         "item": {
           "@type": "Book",
           "name": "Ẩn Kình",
@@ -139,7 +171,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 11,
         "item": {
           "@type": "Book",
           "name": "Đấu Tặc",
@@ -155,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "Đạn Cung Thần Cảnh",
@@ -171,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "Nội tuyến",
@@ -187,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "Đại Phong Bạo",
@@ -203,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Hỗn Loạn Chi Thần",
@@ -219,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "Danh Đề Chi Chân Tướng Tiểu Tổ",
@@ -235,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "Cảnh Hiệu Phong Vân",
@@ -251,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "Đừng Đọc Tiểu Thuyết Trong Giờ Học",
@@ -267,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Đừng Nướng Xúc Xích Trong Giờ Học",
@@ -283,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Tinh Chuẩn Khống Cầu",
@@ -299,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Đảo Tội Ngục",
@@ -315,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Đại Hạ Vương Hầu",
@@ -331,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Đao Bất Ngữ",
@@ -347,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Ám Lưu: Cửu Hà Kỳ Án",
@@ -363,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Vong Linh Thư",
@@ -379,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Tấn Mạt Trường Kiếm",
@@ -395,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Trường Sinh Chí Dị",
@@ -411,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Trên Làn Sương Mù",
@@ -427,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 27,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Thủ Tịch Ngự Y",
@@ -443,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Thanh Nang Thi Y (1–5 Bộ + Hậu Truyện)",
@@ -459,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Quỷ Dị Mạt Thế: Khai Cục Tự Chế Bách Ức Minh Tệ",
@@ -475,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 30,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Quỷ Đạo Chi Chủ",
@@ -491,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 31,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Nhất Phẩm Tu Tiên",
@@ -507,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 32,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Nhất Kiếm Phá Khai Sinh Tử Lộ",
@@ -523,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 33,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Nhân Tại Đông Kinh, Pháp Nội Cuồng Đồ",
@@ -534,38 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Tỉnh dậy trong một tầng hầm đầy tiếng la hét bằng tiếng Nhật, Hứa Thiên Trạch bàng hoàng phát hiện mình xuyên vào thân xác Aoyama Hidenobu — một cảnh sát trẻ tại Tokyo vừa đột nhập thất bại và lập công cứu sống con gái của Đồn trưởng Shinjuku. Giữa thế giới ngầm Yakuza và những quy tắc ngột ngạt của Sở Cảnh sát Thủ đô, một 'kẻ cuồng đồ trong khuôn khổ pháp luật' chính thức bắt đầu con đường thăng tiến điên cuồng.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 34,
-        "item": {
-          "@type": "Book",
-          "name": "Ám Sát 1905 Toàn Tập",
-          "alternateName": "暗杀1905 (Ansha 1905)",
-          "author": {
-            "@type": "Person",
-            "name": "Vu Đồng"
-          },
-          "inLanguage": "vi",
-          "description": "Năm 1905 — thời khắc giao thời bão táp cuối triều Thanh khi những vụ ám sát chính trị làm rung chuyển khắp đất nước. Trên con đường đêm về huyện Thanh Tuyền, Hồ Khách kinh ngạc phát hiện bốn bộ hài cốt trong nghĩa trang phủ Hành Châu đều là xương chậu nam giới chứ không phải hai nam hai nữ như hồ sơ ghi chép — mở màn cho vụ thảm án diệt môn phủ Tuần phủ và bí mật đẫm máu quanh thanh Ngư Trường Kiếm.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Mật mã Chung Nam Sơn (Bộ 1–2)",
-          "alternateName": "终南山密码 (Zhongnanshan Mima)",
-          "author": {
-            "@type": "Person",
-            "name": "Vu Đồng"
-          },
-          "inLanguage": "vi",
-          "description": "Ba người hái thuốc tiến vào Tây Đà Dụ trong dãy Chung Nam Sơn rồi bỏ mạng theo ba cực hình rùng rợn hệt như mô tả trong bức cổ họa 'Địa Ngục Biến Tướng Đồ' của Ngô Đạo Tử. Giữa tiếng chuông đồng ngân vang rợn người từ cỗ quan tài đồng xanh trong Tam Tổ Điện và sự biến mất bí ẩn của Hoạt Tử Nhân, những mật mã ẩn giấu suốt nghìn năm nơi thánh địa ẩn sĩ Chung Nam Sơn dần lộ diện.",
           "url": "https://piepub.net"
         }
       }

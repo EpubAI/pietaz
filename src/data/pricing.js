@@ -24,6 +24,22 @@ export const FREE_BOOK_IDS = new Set([
 ]);
 
 export const BOOK_PRICING = {
+  "can-thi-the-gia": {
+    price: 400000,
+    priceDisplay: "400.000 đ",
+    rawWordCount: 4466289,
+    rawWordCountFormatted: "4,466,289 từ · 2716 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 3E (4.4M – 5.0M chữ)",
+  },
+  "ba-ga-canh-sat": {
+    price: 50000,
+    priceDisplay: "50.000 đ",
+    rawWordCount: 134865,
+    rawWordCountFormatted: "134,865 từ · 56 chương",
+    rawUnit: "từ",
+    priceTier: "Tier 1A (< 150k chữ)",
+  },
   "xung-dot-va-tien-hoa-cua-cac-nen-van-minh-bo-6-tap": {
     price: 180000,
     priceDisplay: "180.000 đ",
