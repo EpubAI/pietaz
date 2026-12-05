@@ -1,3 +1,23 @@
+import { daoMonVangSu } from './novels/daoMonVangSu';
+import { nhatDaiThienSu } from './novels/nhatDaiThienSu';
+import { dauChiemLongBietBao2CuuTuThapTamTai } from './novels/dauChiemLongBietBao2CuuTuThapTamTai';
+import { dauChiemLongBietBao1ThatCanBatKimCuong } from './novels/dauChiemLongBietBao1ThatCanBatKimCuong';
+import { daiSaiNhiTayThanhPhongVan } from './novels/daiSaiNhiTayThanhPhongVan';
+import { voChungTienCanh } from './novels/voChungTienCanh';
+import { thoiLaoDaoTruyenKyTamThamVoDeDong } from './novels/thoiLaoDaoTruyenKyTamThamVoDeDong';
+import { thoiLaoDaoTrocYeuDaSamDongPhiPhan } from './novels/thoiLaoDaoTrocYeuDaSamDongPhiPhan';
+import { moKimHieuUyCuuUTuongQuan } from './novels/moKimHieuUyCuuUTuongQuan';
+import { hoaThanCuuHaLongXa } from './novels/hoaThanCuuHaLongXa';
+import { daiChuBatLuongNhan } from './novels/daiChuBatLuongNhan';
+import { aoThuatThanToa } from './novels/aoThuatThanToa';
+import { daoAcMaVongXoayDucVong } from './novels/daoAcMaVongXoayDucVong';
+import { duongDanTaiDiGioi } from './novels/duongDanTaiDiGioi';
+import { trongSinhTaiDaiChuTaKhaiVoSong } from './novels/trongSinhTaiDaiChuTaKhaiVoSong';
+import { phanNghichDichChinhDo } from './novels/phanNghichDichChinhDo';
+import { phongQuyTruyenThuyet } from './novels/phongQuyTruyenThuyet';
+import { kyMonDuocDienLuc } from './novels/kyMonDuocDienLuc';
+import { keXauDaToiTheDay2LucDaoPiepubNet } from './novels/keXauDaToiTheDay2LucDaoPiepubNet';
+import { keXauDaToiTheDayLucDaoPiepubNet } from './novels/keXauDaToiTheDayLucDaoPiepubNet';
 import { canThiTheGia } from './novels/canThiTheGia';
 import { baGaCanhSat } from './novels/baGaCanhSat';
 import { xungDotVaTienHoaCuaCacNenVanMinhBo6Tap } from './novels/xungDotVaTienHoaCuaCacNenVanMinhBo6Tap';
@@ -338,7 +358,61 @@ import { kiemLai } from './novels/kiemLai';
 import { daiKichDoi } from './novels/daiKichDoi';
 
 // Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
+import { diHai } from './novels/diHai.js';
+import { khoLauDaoTrangAmDuongTuBien } from './novels/khoLauDaoTrangAmDuongTuBien.js';
+import { matDaoTruyTung } from './novels/matDaoTruyTung.js';
+import { phiThuyDeQuoc } from './novels/phiThuyDeQuoc.js';
+import { tamDongThaiCanhHanhSach } from './novels/tamDongThaiCanhHanhSach.js';
+import { xaThanh } from './novels/xaThanh.js';
+import { danQuocKyNhan } from './novels/danQuocKyNhan.js';
+import { trocCoKy } from './novels/trocCoKy.js';
+import { bachQuyDaHanh } from './novels/bachQuyDaHanh.js';
+import { maDong } from './novels/maDong.js';
+
+import { khocConLacDaTamMaoToanTap } from './novels/khocConLacDaTamMaoToanTap.js';
+import { tamMaoToanTap1ChuyenSaMacSahara } from './novels/tamMaoToanTap1ChuyenSaMacSahara.js';
+import { muaMuaKhongTroLaiTamMaoToanTap } from './novels/muaMuaKhongTroLaiTamMaoToanTap.js';
+import { tamMaoToanTap03GhiChepCuaBuNhinRom } from './novels/tamMaoToanTap03GhiChepCuaBuNhinRom.js';
+import { tamMaoToanTap04DemDiuDang } from './novels/tamMaoToanTap04DemDiuDang.js';
+import { trongMongHoaRoiBietBaoNhieuTamMaoToanTap05 } from './novels/trongMongHoaRoiBietBaoNhieuTamMaoToanTap05.js';
+import { vanThuyThienSonTauBienTamMaoToanTap06 } from './novels/vanThuyThienSonTauBienTamMaoToanTap06.js';
+import { tangBanMotConNguaTamMaoToanTap07 } from './novels/tangBanMotConNguaTamMaoToanTap07.js';
+import { muaSaoBangTamMaoToanTap11 } from './novels/muaSaoBangTamMaoToanTap11.js';
+import { tuyTuongTamMaoToanTap12 } from './novels/tuyTuongTamMaoToanTap12.js';
+
+import { daoSiCuoiCung } from './novels/daoSiCuoiCung.js';
+import { taChinhLaThienDichCuaCacNguoi } from './novels/taChinhLaThienDichCuaCacNguoi.js';
+import { moCotSu } from './novels/moCotSu.js';
+import { tuThuTayHa } from './novels/tuThuTayHa.js';
+import { baoBoiCuaToiTamMaoToanTap13 } from './novels/baoBoiCuaToiTamMaoToanTap13.js';
+import { naoHocKyTamMaoToanTap14 } from './novels/naoHocKyTamMaoToanTap14.js';
+import { conConHongTranTamMaoToanTap15 } from './novels/conConHongTranTamMaoToanTap15.js';
+import { tamMaoThanMenTamMaoToanTap16 } from './novels/tamMaoThanMenTamMaoToanTap16.js';
+import { thienDuongVuiVeCuaToiTamMaoToanTap17 } from './novels/thienDuongVuiVeCuaToiTamMaoToanTap17.js';
+import { hoaBachHopTrenCaoNguyenTamMaoToanTap18 } from './novels/hoaBachHopTrenCaoNguyenTamMaoToanTap18.js';
+import { linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19 } from './novels/linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19.js';
+
 export const BOOKS = [
+  daoMonVangSu,
+  nhatDaiThienSu,
+  dauChiemLongBietBao2CuuTuThapTamTai,
+  dauChiemLongBietBao1ThatCanBatKimCuong,
+  daiSaiNhiTayThanhPhongVan,
+  voChungTienCanh,
+  thoiLaoDaoTruyenKyTamThamVoDeDong,
+  thoiLaoDaoTrocYeuDaSamDongPhiPhan,
+  moKimHieuUyCuuUTuongQuan,
+  hoaThanCuuHaLongXa,
+  daiChuBatLuongNhan,
+  aoThuatThanToa,
+  daoAcMaVongXoayDucVong,
+  duongDanTaiDiGioi,
+  trongSinhTaiDaiChuTaKhaiVoSong,
+  phanNghichDichChinhDo,
+  phongQuyTruyenThuyet,
+  kyMonDuocDienLuc,
+  keXauDaToiTheDay2LucDaoPiepubNet,
+  keXauDaToiTheDayLucDaoPiepubNet,
   canThiTheGia,
   baGaCanhSat,
   xungDotVaTienHoaCuaCacNenVanMinhBo6Tap,
@@ -676,5 +750,36 @@ export const BOOKS = [
   coSuMieuCuong,         // Tuyệt phẩm linh dị vu cổ: Cổ Sự Miêu Cương - Nam Vô Cà Sa Lý Khoa Phật
   banTronChiMang,        // Trò chơi sinh tồn cân não SCP: Bàn Tròn Chí Mạng
   kiemLai,               // Siêu phẩm tiên hiệp: Kiếm Lai - Phong Hỏa Hí Chư Hầu
-  daiKichDoi             // Tiểu thuyết hình sự: Đại Kích Đội - Lữ Tranh
+  daiKichDoi,             // Tiểu thuyết hình sự: Đại Kích Đội - Lữ Tranh
+  diHai,
+  khoLauDaoTrangAmDuongTuBien,
+  matDaoTruyTung,
+  phiThuyDeQuoc,
+  tamDongThaiCanhHanhSach,
+  xaThanh,
+  danQuocKyNhan,
+  trocCoKy,
+  bachQuyDaHanh,
+  maDong,
+  khocConLacDaTamMaoToanTap,
+  tamMaoToanTap1ChuyenSaMacSahara,
+  muaMuaKhongTroLaiTamMaoToanTap,
+  tamMaoToanTap03GhiChepCuaBuNhinRom,
+  tamMaoToanTap04DemDiuDang,
+  trongMongHoaRoiBietBaoNhieuTamMaoToanTap05,
+  vanThuyThienSonTauBienTamMaoToanTap06,
+  tangBanMotConNguaTamMaoToanTap07,
+  muaSaoBangTamMaoToanTap11,
+  tuyTuongTamMaoToanTap12,
+  daoSiCuoiCung,
+  taChinhLaThienDichCuaCacNguoi,
+  moCotSu,
+  tuThuTayHa,
+  baoBoiCuaToiTamMaoToanTap13,
+  naoHocKyTamMaoToanTap14,
+  conConHongTranTamMaoToanTap15,
+  tamMaoThanMenTamMaoToanTap16,
+  thienDuongVuiVeCuaToiTamMaoToanTap17,
+  hoaBachHopTrenCaoNguyenTamMaoToanTap18,
+  linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19,
 ];

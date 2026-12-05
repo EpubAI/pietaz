@@ -7,11 +7,331 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 338,
+    "numberOfItems": 358,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Đạo Môn Vãng Sự",
+          "alternateName": "道门往事 (Daomen Wangshi)",
+          "author": {
+            "@type": "Person",
+            "name": "Hạ Ức"
+          },
+          "inLanguage": "vi",
+          "description": "Mùa xuân năm 1960, trận đại hạn kéo dài biến đồng ruộng Hồng Thôn vùng Tây Bắc Chiết Giang thành đất vàng nứt nẻ. Giữa nạn đói bủa vây, hai anh em Lý Lão Đại và Lý Lão Nhị lén vác cuốc lên sườn đồi lúc rạng sáng đào trộm cổ mộ nghìn năm — vô tình mở ra một 'hố đen' kinh hoàng kéo theo những chuyện xưa quỷ dị của Đạo Môn.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "name": "Nhất Đại Thiên Sư",
+          "alternateName": "一代天师 (Yidai Tianshi)",
+          "author": {
+            "@type": "Person",
+            "name": "Hạ Ức"
+          },
+          "inLanguage": "vi",
+          "description": "Mùa hè năm 1972 tại Dã Ngưu Loan thuộc Diệm Huyện, Thiệu Hưng, dưới ánh đuốc lập lòe bên bờ nước đêm khuya, đám người khoác trường bào đen kịt ném lợn dê gà vịt sống xuống lòng hồ hiến tế khiến nước máu loang đỏ. Đặt chân tới ngôi làng Cổ Đãng khô hạn kỳ lạ để đào giếng, thanh niên Triệu Hưng Quốc bị cuốn vào bí mật kinh hoàng của giới Thiên Sư.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Book",
+          "name": "Đậu Chiếm Long Biệt Bảo 2: Cửu Tử Thập Tam Tai",
+          "alternateName": "窦占龙别宝2：九死十三灾 (Dou Zhanlong Biebao 2)",
+          "author": {
+            "@type": "Person",
+            "name": "Thiên Hạ Bá Xướng"
+          },
+          "inLanguage": "vi",
+          "description": "Tiếp nối phần mào đầu Thất Can Bát Kim Cương, Thôi Lão Đạo nơi sạp bói Cửa Nam thành Thiên Tân vung phất trần mở màn tập hạ Cửu Tử Thập Tam Tai. Từ chuyện cậu nhóc Khương Tiểu Mạt nghịch ngợm gây họa lớn cho tới chín cửa tử mười ba kiếp nạn quanh những báu vật nhuốm lời nguyền, mọi bí ẩn dần đi đến hồi kết.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Book",
+          "name": "Đậu Chiếm Long Biệt Bảo 1: Thất Can Bát Kim Cương",
+          "alternateName": "窦占龙别宝1：七杆八金刚 (Dou Zhanlong Biebao 1)",
+          "author": {
+            "@type": "Person",
+            "name": "Thiên Hạ Bá Xướng"
+          },
+          "inLanguage": "vi",
+          "description": "Thời Dân Quốc, những tụ điểm tạp kỹ sầm uất nhất Thiên Tân Vệ là Nam Thị Tam Bất Quản, chợ chim Hà Bắc và Địa Đạo Ngoại bên Hà Đông — nơi đầy rẫy đầm lau sậy và bãi tha ma. Giữa chốn giang hồ thật giả lẫn lộn ấy, kỳ nhân Đậu Chiếm Long với đôi mắt tinh tường nhận biết mọi bảo vật trên đời bước vào cuộc tranh đoạt Thất Can Bát Kim Cương.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Book",
+          "name": "Đại Sái Nhi: Tây Thành Phong Vân",
+          "alternateName": "大耍儿之西城风云 (Da Shua'er: Xicheng Fengyun)",
+          "author": {
+            "@type": "Person",
+            "name": "Thiên Hạ Bá Xướng"
+          },
+          "inLanguage": "vi",
+          "description": "Sau Tết Nguyên đán năm 1983, tiết xuân vẫn rét cắt da cắt thịt. Hơn mười giờ đêm tại đầu ngõ Nam Hạng đối diện Bệnh viện Trung tâm số 2, những cậu thanh niên mặc áo quân phục, đeo túi chéo đứng rình mục tiêu dưới ánh đèn đường — tái hiện trọn vẹn một thời 'đại sái nhi' (dân chơi) đầy máu lửa và hoài niệm ở Tây Thành.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "Book",
+          "name": "Vô Chung Tiên Cảnh",
+          "alternateName": "无终仙境 (Wuzhong Xianjing)",
+          "author": {
+            "@type": "Person",
+            "name": "Thiên Hạ Bá Xướng"
+          },
+          "inLanguage": "vi",
+          "description": "Trước năm Canh Tý, khi Thôi Lão Đạo còn làm miếu chúc trông coi hương hỏa tại một ngôi miếu hoang trong Dư Gia Đại Phần đất Thiên Tân Vệ, ông kết nghĩa huynh đệ với cậu thiếu niên lêu lổng Trương Tiểu Bả — mở đầu chuyến phiêu lưu đào nhân sâm nghìn năm và lạc bước vào Vô Chung Tiên Cảnh huyền bí.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "item": {
+          "@type": "Book",
+          "name": "Thôi Lão Đạo Truyền Kỳ: Tam Thám Vô Để Động",
+          "alternateName": "崔老道传奇之三探无底洞 (Cui Laodao Chuanqi: Santan Wudidong)",
+          "author": {
+            "@type": "Person",
+            "name": "Thiên Hạ Bá Xướng"
+          },
+          "inLanguage": "vi",
+          "description": "Lỡ tay tham tiền để sổng mất ngọc thử khiến Đậu Chiếm Long tức chết tại chỗ, Thôi Lão Đạo áy náy bày cho Vương Bảo thả cá vàng vào vại nước tạo thế cục 'rồng vào chậu tụ bảo', giúp gã mở liền bốn mươi tám hiệu bán nước sôi phát tài. Thế nhưng họa từ dưới âm sớm kéo tới, buộc Thôi Lão Đạo phải ba lần thám hiểm Vô Để Động.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "item": {
+          "@type": "Book",
+          "name": "Thôi Lão Đạo Tróc Yêu: Dạ Sấm Đổng Phi Phần",
+          "alternateName": "崔老道捉妖之夜闯董妃坟 (Cui Laodao Zhuoyao: Yechuang Dongfeifen)",
+          "author": {
+            "@type": "Person",
+            "name": "Thiên Hạ Bá Xướng"
+          },
+          "inLanguage": "vi",
+          "description": "Cuối triều Thanh tại phủ Đông Bình, tên sơn tặc Vưu Lão Đại chuyên cản đường cướp bóc bỗng gặp kỳ duyên trên núi Long Hổ. Từ đó gắn liền với điển cố bánh bao Cẩu Bất Lý ven bờ Nam Vận Hà và hành trình 'đêm xông mộ Đổng Phi' rợn tóc gáy của Thôi Lão Đạo — bậc kỳ nhân chuyên phê ương bảng, hàng yêu bắt quái đất Thiên Tân Vệ.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "item": {
+          "@type": "Book",
+          "name": "Mô Kim Hiệu Úy: Cửu U Tướng Quân",
+          "alternateName": "摸金校尉之九幽将军 (Mojin Xiaowei Zhi Jiuyou Jiangjun)",
+          "author": {
+            "@type": "Person",
+            "name": "Thiên Hạ Bá Xướng"
+          },
+          "inLanguage": "vi",
+          "description": "Từ những túp lều 'đèn hàng rào' dưới chân Phụ Thành Môn Bắc Kinh cho tới khu chợ đồ cổ Phan Gia Viên 'nước sâu' khét tiếng thập niên 80, bức bảo họa kỳ lạ bỗng phồng lên và câu chuyện 'Thôi Lão Đạo bắn Thiên Cẩu' kéo những truyền nhân Mô Kim Hiệu Úy vào hành trình khám phá lăng mộ Cửu U Tướng Quân.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "item": {
+          "@type": "Book",
+          "name": "Hỏa Thần: Cửu Hà Long Xà",
+          "alternateName": "火神：九河龙蛇 (Huoshen: Jiuhe Longshe)",
+          "author": {
+            "@type": "Person",
+            "name": "Thiên Hạ Bá Xướng"
+          },
+          "inLanguage": "vi",
+          "description": "\\",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "item": {
+          "@type": "Book",
+          "name": "Đại Chu Bất Lương Nhân",
+          "alternateName": "大周不良人 (Dazhou Buliangren)",
+          "author": {
+            "@type": "Person",
+            "name": "Nhất Tụ Càn Khôn"
+          },
+          "inLanguage": "vi",
+          "description": "Tại Đế quốc Đại Chu nơi năm hệ thống tu hành Nho, Thích, Đạo, Võ, Ma cùng tồn tại, Triệu Tuân — một thanh niên khối xã hội quen thức đêm viết lách — bất ngờ xuyên không bò ra từ một cỗ quan tài, trở thành đích trưởng tử của Thành Quốc công. Ngỡ được sống kiếp công tử ăn chơi tiêu dao, nào ngờ một đạo thánh chỉ kéo hắn vào tổ chức Bất Lương Nhân điều tra những kỳ án rúng động triều dã.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "item": {
+          "@type": "Book",
+          "name": "Áo Thuật Thần Tọa",
+          "alternateName": "奥术神座 (Aoshu Shenzuo)",
+          "author": {
+            "@type": "Person",
+            "name": "Ái Tiềm Thủy Đích Ô Tặc"
+          },
+          "inLanguage": "vi",
+          "description": "Giữa giàn hỏa thiêu rực cháy tại quảng trường Nhà thờ Adrang nơi nữ phù thủy áo đen hóa thành tro bụi, Hạ Phong xuyên không tới một thế giới Tây phương kỳ ảo bị Giáo hội thống trị. Mang theo kho tàng tri thức khoa học hiện đại, Lucien Evans bước lên con đường Áo thuật sư — nơi 'cái gọi là Thần, chẳng qua chỉ là một Áo thuật sư mạnh mẽ hơn mà thôi'!",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "item": {
+          "@type": "Book",
+          "name": "Đảo Ác Ma — Vòng Xoáy Dục Vọng",
+          "alternateName": "恶魔岛：欲望漩涡 (Emodao: Yuwang Xuanwo)",
+          "author": {
+            "@type": "Person",
+            "name": "Lục Đạo"
+          },
+          "inLanguage": "vi",
+          "description": "Sau vụ đắm tàu kinh hoàng giữa đại dương, Tần Mộc Ân dốc hết sức lực chín trâu hai hổ kéo được cô gái Dương Mẫn đang thoi thóp bơi dạt vào một hòn đảo hoang không tên. Khi mọi quy tắc văn minh biến mất trước ranh giới đói khát và dục vọng sinh tồn, bản chất thật sự của từng con người trên Đảo Ác Ma dần bị phơi bày tàn nhẫn.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 14,
+        "item": {
+          "@type": "Book",
+          "name": "Đường Dần Tại Dị Giới",
+          "alternateName": "唐寅在异界 (Tang Yin Zai Yijie)",
+          "author": {
+            "@type": "Person",
+            "name": "Lục Đạo"
+          },
+          "inLanguage": "vi",
+          "description": "Đêm khuya tại vũ trường Dạ Hỏa ở Thành Đô, Đường Dần — gã sát thủ hàng đầu mang gương mặt điển trai luôn như đang mỉm cười nhưng ánh mắt lạnh băng — uống cạn chai Vodka trước khi bước vào trận chiến cuối cùng. Xuyên không tới dị giới đầy rẫy linh vũ và chiến tranh các nước, vị sát thủ máu lạnh bắt đầu hành trình xưng bá thiên hạ bằng trí tuệ và lưỡi đao.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 15,
+        "item": {
+          "@type": "Book",
+          "name": "Trọng Sinh Tại Đại Chu, Ta Khai Vô Song",
+          "alternateName": "重生在大周，我开无双 (Chongsheng Zai Dazhou, Wo Kai Wushuang)",
+          "author": {
+            "@type": "Person",
+            "name": "Lục Đạo"
+          },
+          "inLanguage": "vi",
+          "description": "Vừa mở mắt trong căn phòng gỗ hồng mộc hoa văn tinh xảo, Lý Dư còn chưa kịp hiểu vì sao mình ngồi đối diện một võ tướng râu quai nón mặc trường bào cổ đại thì thích khách áo đen đã lao vào ám sát. Bị đá bay thẳng qua khung cửa sổ giữa lằn ranh sinh tử, chàng trai hiện đại bắt đầu hành trình xoay chuyển càn khôn tại vương triều Đại Chu.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 16,
+        "item": {
+          "@type": "Book",
+          "name": "Phản Nghịch Đích Chinh Đồ",
+          "alternateName": "叛逆的征途 (Panni De Zhengtu)",
+          "author": {
+            "@type": "Person",
+            "name": "Lục Đạo"
+          },
+          "inLanguage": "vi",
+          "description": "Năm giờ sáng tháng Chạp giá rét vùng Đông Bắc, tuyết lớn bay rợp trời như lông ngỗng, hai mẹ con lầm lũi bước đi giữa phố vắng tìm lối thoát khỏi biến cố gia đình. Từ tuổi thơ cơ cực và tâm lý phản nghịch ấy, nhân vật chính bước lên con đường chinh đồ đầy máu lửa, nghĩa khí và những cuộc đối đầu sinh tử chốn giang hồ đô thị.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 17,
+        "item": {
+          "@type": "Book",
+          "name": "Phong Quỷ Truyền Thuyết",
+          "alternateName": "风鬼传说 (Fenggui Chuanshuo)",
+          "author": {
+            "@type": "Person",
+            "name": "Lục Đạo"
+          },
+          "inLanguage": "vi",
+          "description": "Phong Lịch năm thứ 386, trước cổng Học viện Linh Võ Đế quốc, thiếu nữ kiều diễm Phan Mộng Quân nói lời chia tay chàng thanh niên cùng thôn Thượng Quan Tú vì tu vi Linh Động cảnh yếu ớt của hắn. Không ngờ chàng trai có trí nhớ siêu phàm ấy lại ẩn giấu 'Linh Phách Thôn Phệ Tâm Pháp' — mở đầu truyền thuyết Phong Quỷ chấn động cả đại lục.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 18,
+        "item": {
+          "@type": "Book",
+          "name": "Kỳ Môn Dược Điển Lục",
+          "alternateName": "奇门药典录 (Qimen Yaodian Lu)",
+          "author": {
+            "@type": "Person",
+            "name": "Lục Đạo"
+          },
+          "inLanguage": "vi",
+          "description": "Sinh ra trong gia đình công nhân bình thường và mang tính cách nhu nhược, cậu học trò Đỗ Tiểu Phượng trở thành trò cười khi là 'thằng đàn ông đầu tiên bị Ngũ đóa kim hoa đá'. Thế nhưng từ một kỳ ngộ bất ngờ với bộ cổ thư y đạo thất truyền, cuộc đời bế tắc của cậu rẽ sang trang mới: dùng Kỳ Môn y thuật cứu người, trừng ác và nghịch tập giữa đô thị.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 19,
+        "item": {
+          "@type": "Book",
+          "name": "Kẻ Xấu Đã Tôi Thế Đấy 2",
+          "alternateName": "坏蛋是怎样炼成的2 (Huaidan Shi Zenyang Liancheng De 2)",
+          "author": {
+            "@type": "Person",
+            "name": "Lục Đạo"
+          },
+          "inLanguage": "vi",
+          "description": "Mua đứt hòn đảo hoang giữa Thái Bình Dương và đặt tên là Đảo Cát Lạc để lánh nạn nghỉ dưỡng, Tạ Văn Đông ngỡ mình đã có thể sống những ngày nhàn tản bên người thân bằng hữu. Thế nhưng sự xuất hiện của Hướng Vấn Thiên cùng tin dữ về cuộc chiến Nam Bắc Hồng Môn đã kéo vị bá chủ một thời trở lại vòng xoáy máu và quyền lực toàn cầu.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 20,
+        "item": {
+          "@type": "Book",
+          "name": "Kẻ Xấu Đã Tôi Thế Đấy",
+          "alternateName": "坏蛋是怎样炼成的 (Huaidan Shi Zenyang Liancheng De)",
+          "author": {
+            "@type": "Person",
+            "name": "Lục Đạo"
+          },
+          "inLanguage": "vi",
+          "description": "Thập niên 90 tại hành lang Trường Trung học số 2 thành phố J, cậu học sinh gầy gò nhút nhát Tạ Văn Đông bị hai tên du côn nhuộm tóc xanh đỏ ép vào góc tường tát chảy máu miệng. Từ đêm mưa lột xác ấy, một thanh niên yếu đuối từng bước trở thành ông trùm Văn Đông Hội khét tiếng — viết nên huyền thoại 'hắc đạo lưu' rúng động cả một thế hệ.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Cản Thi Thế Gia",
@@ -27,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Ba Gã Cảnh Sát",
@@ -43,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Xung đột và Tiến hóa của các Nền Văn minh (Bộ 6 tập)",
@@ -59,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Tuyển tập Lịch sử Chiến tranh Kinh điển (Bộ 9 cuốn)",
@@ -75,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Trò Chơi Chữa Lành Của Tôi",
@@ -91,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Ta Ở Thiên Đình Thu Phế Phẩm",
@@ -107,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Phong Khởi Long Thành",
@@ -123,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Oan Quỷ Thôn",
@@ -139,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Lao Sơn Quỷ Đạo",
@@ -155,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Ẩn Kình",
@@ -171,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Đấu Tặc",
@@ -187,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Đạn Cung Thần Cảnh",
@@ -203,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Nội tuyến",
@@ -219,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Đại Phong Bạo",
@@ -235,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Hỗn Loạn Chi Thần",
@@ -246,326 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "\\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 16,
-        "item": {
-          "@type": "Book",
-          "name": "Danh Đề Chi Chân Tướng Tiểu Tổ",
-          "alternateName": "名提之真相小组 (Mingti Zhi Zhenxiang Xiaozu)",
-          "author": {
-            "@type": "Person",
-            "name": "Lữ Tranh"
-          },
-          "inLanguage": "vi",
-          "description": "Đầu thu mưa lất phất, sau cánh cửa sắt lạnh lẽo của phòng thẩm vấn, Phó Chi đội trưởng Chi đội Dự thẩm Na Hải Đào đối diện với vô số tiếng gào thét của nghi phạm, sự chùn bước của nhân chứng và nỗi do dự của người bị hại. Từ những vụ án tưởng chừng bế tắc không lời giải, 'Chân Tướng Tiểu Tổ' bắt đầu cuộc đấu trí tâm lý nghẹt thở để bóc trần sự thật ẩn sau từng lời khai dối trá.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 17,
-        "item": {
-          "@type": "Book",
-          "name": "Cảnh Hiệu Phong Vân",
-          "alternateName": "警校风云 (Jingxiao Fengyun)",
-          "author": {
-            "@type": "Person",
-            "name": "Lữ Tranh"
-          },
-          "inLanguage": "vi",
-          "description": "\\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 18,
-        "item": {
-          "@type": "Book",
-          "name": "Đừng Đọc Tiểu Thuyết Trong Giờ Học",
-          "alternateName": "上课不要看小说 (Shangke Buyao Kan Xiaoshuo)",
-          "author": {
-            "@type": "Person",
-            "name": "Cửu Bả Đao"
-          },
-          "inLanguage": "vi",
-          "description": "\\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 19,
-        "item": {
-          "@type": "Book",
-          "name": "Đừng Nướng Xúc Xích Trong Giờ Học",
-          "alternateName": "上课不要烤香肠 (Shangke Buyao Kao Xiangchang)",
-          "author": {
-            "@type": "Person",
-            "name": "Cửu Bả Đao"
-          },
-          "inLanguage": "vi",
-          "description": "\\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 20,
-        "item": {
-          "@type": "Book",
-          "name": "Tinh Chuẩn Khống Cầu",
-          "alternateName": "精准的失控 (Jingzhun De Shikong)",
-          "author": {
-            "@type": "Person",
-            "name": "Cửu Bả Đao"
-          },
-          "inLanguage": "vi",
-          "description": "\\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 21,
-        "item": {
-          "@type": "Book",
-          "name": "Đảo Tội Ngục",
-          "alternateName": "罪狱岛 (Zuiyu Dao)",
-          "author": {
-            "@type": "Person",
-            "name": "Ma Tính Thương Nguyệt"
-          },
-          "inLanguage": "vi",
-          "description": "Hậu chiến tranh hạt nhân, hai mươi siêu tập đoàn và AI lập nên Chính Phủ Toàn Cầu kiểm soát nhân loại. Bị ép làm kẻ thế mạng cho giới quyền quý lại không có tiền nộp 'phí ngồi tù', tù nhân số hiệu HA99674748 Cao Tân bị chiến hạm áp giải lưu đày ra Đảo Tội Ngục mười năm — hòn đảo không pháp luật nơi tù nhân phải chém giết trong các đấu trường trò chơi làm trò tiêu khiển cho giới thượng lưu.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 22,
-        "item": {
-          "@type": "Book",
-          "name": "Đại Hạ Vương Hầu",
-          "alternateName": "大夏王侯 (Daxia Wanghou)",
-          "author": {
-            "@type": "Person",
-            "name": "Nhất Tịch Yên Vũ"
-          },
-          "inLanguage": "vi",
-          "description": "Hoàng cung Đại Hạ uy chấn Thần Châu suốt một ngàn năm đang ở đỉnh cao hưng thịnh tột bậc — nhưng trong mắt kẻ có tâm, cực thịnh lại chính là điềm báo của cơn bão sụp đổ. Khởi đầu bằng cảnh huống éo le 'xuyên về cổ đại làm thái giám' ngay chốn thâm cung hiểm ác, nhân vật chính từng bước vượt qua vòng xoáy quyền mưu, đoạt binh quyền và bước lên ngôi vị Vương Hầu giữa thời cuộc đại biến.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 23,
-        "item": {
-          "@type": "Book",
-          "name": "Đao Bất Ngữ",
-          "alternateName": "刀不语 (Dao Buyu)",
-          "author": {
-            "@type": "Person",
-            "name": "Lazy"
-          },
-          "inLanguage": "vi",
-          "description": "Mùa đông năm Nhuận Triều thứ 211, phân đàn Quỷ Kiến Sầu ở Ứng Thiên Phủ bị tàn sát sạch hơn trăm mạng không chừa một mống, đến cả cao thủ Thiên tự hào Lâm Giang cũng bỏ mạng. Khi Cẩm Y Vệ khoác phi ngư phục quỳ bẩm báo giữa Tướng phủ kinh thành, tại một dịch trạm ngoài thành Gia Định Châu, Tứ Xuyên, một kẻ ăn mày lặng lẽ vác đao bước vào vòng xoáy máu của giang hồ.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 24,
-        "item": {
-          "@type": "Book",
-          "name": "Ám Lưu: Cửu Hà Kỳ Án",
-          "alternateName": "暗流：九河奇案 (Anliu: Jiuhe Qian)",
-          "author": {
-            "@type": "Person",
-            "name": "Liệp Y Dương"
-          },
-          "inLanguage": "vi",
-          "description": "Đêm Nguyên Tiêu năm Dân Quốc thứ tư trên sông Hải Hà rực rỡ đèn hoa của đất Thiên Tân Vệ, lão ngư dân Trần Mãn Thương vớt lên từ dòng nước đen lạnh một thi thể mặc bào đỏ kỳ dị. Dưới cơn mưa phùn gió lạnh bên lều khám nghiệm sơ sài, nữ pháp y trẻ tuổi bước ra đối diện vị cảnh trưởng cũ kỹ — mở màn cho chuỗi 'Cửu Hà Kỳ Án' ẩn giấu bao dòng chảy ngầm đẫm máu.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 25,
-        "item": {
-          "@type": "Book",
-          "name": "Vong Linh Thư",
-          "alternateName": "亡灵书 (Wangling Shu)",
-          "author": {
-            "@type": "Person",
-            "name": "Nguyệt Hạ Tang"
-          },
-          "inLanguage": "vi",
-          "description": "Lên thành phố lớn xa lạ tìm việc và nhận dạy một lớp luyện thi toàn nữ sinh, thầy giáo trẻ Đoạn Lâm dần nhận ra những điều bất thường rợn tóc gáy: căn phòng học yên ắng kỳ lạ, mùi hôi thoang thoảng trong không khí và lời cảnh báo thì thầm của một nữ sinh. Cho đến khoảnh khắc nhìn vào tấm gương lớn trong lớp, anh chết lặng khi thấy cả căn phòng chỉ có duy nhất một học trò ngồi đó — vậy những người còn lại là ai?",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 26,
-        "item": {
-          "@type": "Book",
-          "name": "Tấn Mạt Trường Kiếm",
-          "alternateName": "晋末长剑 (Jinmo Changjian)",
-          "author": {
-            "@type": "Person",
-            "name": "Cô Độc Mạch Khách"
-          },
-          "inLanguage": "vi",
-          "description": "Cuối thời Tây Tấn, giữa cơn bão Loạn Bát Vương và đêm trước thảm họa Ngũ Hồ Loạn Hoa, Tả Tư mã Lưu Hiệp đứng bên trường đình cổ đạo nhìn gần năm trăm tân binh quân hộ đang ngấu nghiến ăn cơm kê lẫn vỏ trấu và cát sỏi trong những chiếc bát gỗ đen sì. Từ một đội quân ô hợp giữa thời đại sụp đổ tăm tối nhất lịch sử Trung Hoa, thanh trường kiếm định loạn an bang bắt đầu được rèn giũa bằng máu và sắt.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 27,
-        "item": {
-          "@type": "Book",
-          "name": "Trường Sinh Chí Dị",
-          "alternateName": "长生志异 (Changsheng Zhiyi)",
-          "author": {
-            "@type": "Person",
-            "name": "Chân Ngu Lão Nhân"
-          },
-          "inLanguage": "vi",
-          "description": "Chạng vạng mưa dầm tại phố Thái Thị thuộc huyện Tầm Tiên của Trường Sinh Thiên Triều, hơn chục phạm nhân đeo gông xiềng bị áp giải ra pháp trường hành quyết rồi treo thủ cấp lên cây 'Chiêu Hồn Can'. Khai cục ngay tại pháp trường Thái Thị Khẩu giữa khí tượng loạn thế mạt pháp, một hành trình tu luyện đầy quỷ dị, tiên thần hỗn tạp và bí mật trường sinh đẫm máu chính thức bắt đầu.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 28,
-        "item": {
-          "@type": "Book",
-          "name": "Trên Làn Sương Mù",
-          "alternateName": "迷雾之上 (Miwu Zhi Shang)",
-          "author": {
-            "@type": "Person",
-            "name": "Bạc Tình Thư Sinh"
-          },
-          "inLanguage": "vi",
-          "description": "\\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 29,
-        "item": {
-          "@type": "Book",
-          "name": "Thủ Tịch Ngự Y",
-          "alternateName": "首席御医 / 首席医官 (Shouxi Yuyi)",
-          "author": {
-            "@type": "Person",
-            "name": "Ngân Hà Cửu Thiên"
-          },
-          "inLanguage": "vi",
-          "description": "\\",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 30,
-        "item": {
-          "@type": "Book",
-          "name": "Thanh Nang Thi Y (1–5 Bộ + Hậu Truyện)",
-          "alternateName": "青囊尸衣 (Qingnang Shiyi)",
-          "author": {
-            "@type": "Person",
-            "name": "Lỗ Ban Xích"
-          },
-          "inLanguage": "vi",
-          "description": "Năm Kiến An thứ 13 (208), trong tử lao thành Hứa Xương đêm mưa tầm tã, thần y Hoa Đà trao tập 'Thanh Nang Thư' cho viên cai ngục; hơn nghìn năm sau, quân sư Lưu Bá Ôn để lại kỳ thư phong thủy 'Thi Y Kinh'. Hai bộ kỳ thư thất truyền tái xuất thế gian đã tạo nên một kỳ tài y đạo – phong thủy cái thế và châm ngòi cho cơn sóng gió tranh đoạt kéo dài xuyên suốt 5 bộ chính cùng Hậu Truyện.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 31,
-        "item": {
-          "@type": "Book",
-          "name": "Quỷ Dị Mạt Thế: Khai Cục Tự Chế Bách Ức Minh Tệ",
-          "alternateName": "诡异末世：开局自制百亿冥币 (Guiyi Moshi: Kaiju Zizhi Baiyi Mingbi)",
-          "author": {
-            "@type": "Person",
-            "name": "Ma Binh"
-          },
-          "inLanguage": "vi",
-          "description": "Trọng sinh về đúng ngày đầu tiên quỷ dị giáng lâm trong căn nhà trọ cũ nát, ngoài hành lang vàng vọt là gã 'Quỷ Giao Hàng' miệng xé toạc mang tai đầy răng nhọn đang gõ cửa đòi kích hoạt Quy Tắc Tử Vong. Thay vì run sợ cầu xin, nhân vật chính bình tĩnh mang ra kho 'bách ức minh tệ' tự chế — biến mạt thế kinh dị thành sân chơi của kẻ giàu nhất cõi âm!",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 32,
-        "item": {
-          "@type": "Book",
-          "name": "Quỷ Đạo Chi Chủ",
-          "alternateName": "诡道之主 (Guidao Zhi Zhu)",
-          "author": {
-            "@type": "Person",
-            "name": "Bất Phóng Tâm Du Điều"
-          },
-          "inLanguage": "vi",
-          "description": "Giữa thung lũng đá hoang vu gió bấc gào thét như dao cắt, 'tên đầu bếp yếu ớt' Dư Tử Thanh rụt cổ trong tấm áo choàng đen khâu vá cẩu thả đi theo đoàn chăn dê. Nào ngờ ngay khoảnh khắc cường nhân nhảy ra cướp bóc, khí huyết trong người hắn bùng nổ như sông lớn chảy xiết, một đòn chém gục kẻ địch — mở màn hành trình bước lên ngôi vị Quỷ Đạo Chi Chủ giữa thế giới yêu ma quỷ dị hoành hành.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 33,
-        "item": {
-          "@type": "Book",
-          "name": "Nhất Phẩm Tu Tiên",
-          "alternateName": "一品修仙 (Yipin Xiuxian)",
-          "author": {
-            "@type": "Person",
-            "name": "Bất Phóng Tâm Du Điều"
-          },
-          "inLanguage": "vi",
-          "description": "Giữa một thế giới tiên đạo cực thịnh nơi độn quang tu sĩ lướt ngang bầu trời như sao băng, chàng chủ Tiệm Tạp Hóa Giải Ưu tên Tần Dương chỉ có thể ngồi xổm trước cửa tiệm vẽ phù triện cơ bản bằng bút lông Tam Vĩ Lang. Thế nhưng từ một miếng 'ngọc hàm' huyết ngọc quý hiếm kiếm được trong chuyến ra thành hạ táng, hành trình tu tiên quái chiêu nhưng cực kỳ bá đạo của hắn chính thức mở ra.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 34,
-        "item": {
-          "@type": "Book",
-          "name": "Nhất Kiếm Phá Khai Sinh Tử Lộ",
-          "alternateName": "一剑破开生死路 (Yijian Pokai Shengsilu)",
-          "author": {
-            "@type": "Person",
-            "name": "Thần Bí Hiên"
-          },
-          "inLanguage": "vi",
-          "description": "Tiết Đại Hàn năm Quý Tỵ, trận tuyết dày đè sập gần ba phần mười nhà tranh ven sông Tần Hà. Trong căn lều đổ nát ấy, một đứa trẻ sơ sinh cất tiếng khóc chào đời rồi đột ngột im bặt — bởi bên trong là linh hồn mang trọn vẹn ký ức ba kiếp của Tô Triệt, kẻ bị cừu nhân tàn sát và quyết tâm dùng một thanh kiếm mở ra con đường sinh tử giữa thế giới tu chân khắc nghiệt.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Nhân Tại Đông Kinh, Pháp Nội Cuồng Đồ",
-          "alternateName": "人在东京，法内狂徒 (Ren Zai Dongjing, Fanei Kuangtu)",
-          "author": {
-            "@type": "Person",
-            "name": "Trúc Diệp Cao"
-          },
-          "inLanguage": "vi",
-          "description": "Tỉnh dậy trong một tầng hầm đầy tiếng la hét bằng tiếng Nhật, Hứa Thiên Trạch bàng hoàng phát hiện mình xuyên vào thân xác Aoyama Hidenobu — một cảnh sát trẻ tại Tokyo vừa đột nhập thất bại và lập công cứu sống con gái của Đồn trưởng Shinjuku. Giữa thế giới ngầm Yakuza và những quy tắc ngột ngạt của Sở Cảnh sát Thủ đô, một 'kẻ cuồng đồ trong khuôn khổ pháp luật' chính thức bắt đầu con đường thăng tiến điên cuồng.",
           "url": "https://piepub.net"
         }
       }
