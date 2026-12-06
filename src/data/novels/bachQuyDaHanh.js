@@ -4,15 +4,14 @@ export const bachQuyDaHanh = {
   "originalTitle": "百鬼夜行 (Bai Gui Ye Xing)",
   "author": "Vu Cửu",
   "authorBio": "Vu Cửu (巫九) là tác giả nổi tiếng chuyên viết dòng tiểu thuyết linh dị đô thị và truyền thuyết dân gian Trung Quốc. Với lối viết gần gũi, chân thực và khả năng xây dựng tình huống ma quái rợn người từ những bối cảnh đời thường như chung cư cũ, làng quê, ông đã thu hút lượng lớn độc giả yêu thích thể loại kinh dị.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "kinh-di",
     "huyen-bi"
   ],
-  "category": "kinh-di",
+  "category": "huyen-bi",
   "wordCount": "80.4 vạn chữ (803,584 chữ)",
   "totalChapters": "499 chương (80.4 vạn chữ (803,584 chữ))",
-  "cover": "/covers/bach-quy-da-hanh.jpg",
+  "cover": "./covers/bach-quy-da-hanh.jpg",
   "awards": "Tác phẩm kinh dị đô thị – dân gian được yêu thích của Vu Cửu · Gần 500 chương kịch tính",
   "description": "Từ câu chuyện kỳ quái về kho báu chôn giấu của nhà họ Vương thập niên 90 cho đến căn hộ ba phòng ngủ giá rẻ đến mức khó tin mà hai cậu sinh viên mới đỗ đại học thuê được — mọi cơn ác mộng đều bắt đầu từ đây.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nVu Cửu là cây bút quen thuộc với cộng đồng độc giả mê truyện ma Trung Quốc nhờ lối kể chuyện tự nhiên, gần gũi và rất biết cách đánh vào tâm lý sợ hãi trong cuộc sống thường nhật. Bách Quỷ Dạ Hành là một trong những tác phẩm tiêu biểu nhất của ông, kết hợp giữa truyền thuyết làng quê và nỗi kinh hoàng nơi đô thị.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nTruyện mở đầu bằng hai mảnh ghép tưởng chừng rời rạc nhưng lại đầy sức gợi: lời kể của người mẹ về gia đình địa chủ họ Vương giấu vàng thời Cách mạng Văn hóa, và quyết định thuê một căn hộ sang trọng với giá rẻ mạt 300 tệ một tháng của hai cậu sinh viên mới ra trường. Mô-típ 'nhà trọ giá rẻ' quen thuộc được Vu Cửu khai thác cực kỳ khéo léo, tạo cảm giác vừa tò mò vừa bất an.\n\nVới 499 chương, Bách Quỷ Dạ Hành dẫn dắt người đọc đi qua hàng loạt sự kiện quỷ dị nối tiếp nhau, từ những hiện tượng ma ám trong căn hộ cho đến những bí mật âm hồn vất vưởng. Văn phong mộc mạc, dễ đọc, tình tiết nhanh gọn khiến tác phẩm rất dễ gây nghiện vào ban đêm.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này.",

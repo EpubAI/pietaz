@@ -12,7 +12,7 @@ export const keSatNhanVinhVien = {
   "category": "trinh-tham",
   "wordCount": "10.0 vạn chữ (100,408 chữ)",
   "totalChapters": "10 chương (10.0 vạn chữ (100,408 chữ))",
-  "cover": "/covers/ke-sat-nhan-vinh-vien.jpg",
+  "cover": "./covers/ke-sat-nhan-vinh-vien.jpg",
   "awards": "Tiểu thuyết trinh thám Honkaku xuất sắc (Bungeishunju 2013) • Sê-ri Thám tử cõng lưng Jōzawa Kaoru",
   "description": "Vụ án phi lý đến tột cùng: Thi thể trong bồn máu không đông ở Tokyo, hai bàn tay bị chặt rời xuất hiện ở Osaka khi nạn nhân còn sống — và nữ thám tử ngồi trên lưng cháu trai đi phá án.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nKojima Masaki (小島正樹) là cây bút trinh thám chính thống (Honkaku) nổi tiếng Nhật Bản, được giới phê bình mệnh danh là đại diện tiêu biểu của dòng \"Yarisugi Mystery\" — phong cách trinh thám nhồi nhét hàng loạt câu đố hóc búa và thủ thuật (trick) tinh vi đến mức cực đoan.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Kẻ Sát Nhân Vĩnh Viễn\" (永遠の殺人者, 10 chương, 10.0 vạn chữ) mở màn bằng một hiện trường không tưởng: tại căn hộ bỏ hoang ở Tokyo, một thi thể nam giới ngồi trong bồn tắm ngập máu không đông, hai cổ tay bị cắt lìa. Điều rợn người hơn là hai bàn tay ấy được tìm thấy ở tận Osaka và trong container xe lửa vào thời điểm mà theo mọi bằng chứng, nạn nhân vẫn đang sống sờ sờ!\n\nĐể giải mã mê cung nghịch lý này, cảnh sát phải cầu viện đến Kaoru Jōzawa — một góa phụ lớn tuổi phá án bằng cách \"lập luận qua bài vị\" và luôn được cậu cháu trai cõng trên lưng đi khắp hiện trường. Tác phẩm là bữa tiệc trí tuệ đúng nghĩa cho tín đồ Honkaku: chặt chẽ, kỳ bí, đầy rẫy cú lừa ngoạn mục và kết thúc vỡ òa.",

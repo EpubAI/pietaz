@@ -7,7 +7,7 @@ export const quaHaTot = {
   "updatedAt": "03/11/2026",
   "categories": [
     "tien-hiep",
-    "huyen-huyen"
+    "ky-ao"
   ],
   "category": "tien-hiep",
   "wordCount": "596.0 vạn chữ (5,959,571 chữ)",

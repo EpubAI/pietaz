@@ -6,10 +6,10 @@ export const lamBachXa = {
   "authorBio": "Ma Tính Thương Nguyệt là đại thần bạch kim nổi tiếng của Khởi Điểm (Qidian), được mệnh danh là kiến trúc sư não động tối thượng của mạng văn Hoa ngữ, tác giả của Vũ trụ Lam Bạch Xã đồ sộ.",
   "updatedAt": "11/11/2026",
   "categories": [
-    "khoa-huyen",
+    "khoa-hoc",
     "huyen-bi"
   ],
-  "category": "khoa-huyen",
+  "category": "khoa-hoc",
   "wordCount": "277.9 vạn chữ (2,779,270 chữ)",
   "totalChapters": "1055 chương (277.9 vạn chữ (2,779,270 chữ))",
   "cover": "./covers/lam-bach-xa.jpg",

@@ -4,15 +4,14 @@ export const diaNgucDienAnhVien = {
   "originalTitle": "地狱电影院 (Diyu Dianyingyuan)",
   "author": "Hắc Sắc Hỏa Chủng",
   "authorBio": "Hắc Sắc Hỏa Chủng (黑色火种) là tác giả kỳ cựu bậc nhất của dòng tiểu thuyết kinh dị – vô hạn lưu Trung Quốc, nổi danh với loạt siêu phẩm Địa Ngục Công Ngụ, Địa Ngục Điện Ảnh Viện, Ma Quỷ Khảo Quyển và Dị Tủng. Ông có biệt tài tạo dựng bầu không khí tuyệt vọng, quy tắc sinh tồn tàn khốc và những cú twist rợn người.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "kinh-di",
     "huyen-bi"
   ],
-  "category": "kinh-di",
+  "category": "huyen-bi",
   "wordCount": "328.5 vạn chữ (3,284,628 chữ)",
   "totalChapters": "1564 chương (328.5 vạn chữ (3,284,628 chữ))",
-  "cover": "/covers/dia-nguc-dien-anh-vien.jpg",
+  "cover": "./covers/dia-nguc-dien-anh-vien.jpg",
   "awards": "Tượng đài vô hạn lưu kinh dị của Hắc Sắc Hỏa Chủng · Hơn 328 vạn chữ cực kỳ đồ sộ",
   "description": "Trở thành diễn viên bất đắc dĩ trong những bộ phim kinh dị đời thực nơi cái chết là thật, Diệp Tưởng phải đóng hết bộ phim này tới bộ phim khác để tích lũy đủ mười nghìn Phiếu Chuộc Mạng.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNếu Địa Ngục Công Ngụ là khởi đầu huy hoàng, thì Địa Ngục Điện Ảnh Viện (地狱电影院) chính là đỉnh cao đồ sộ nhất của Hắc Sắc Hỏa Chủng với hơn 328 vạn chữ và 1.564 chương. Tác phẩm kết hợp hoàn hảo giữa vô hạn lưu và kinh dị tâm linh.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nCảnh mở đầu khi Diệp Tưởng chỉ còn lại cái đầu nhìn lưỡi cưa máy xẻ vào chính thân xác mình đã thiết lập ngay tông màu tàn khốc của bộ truyện. Để thoát khỏi lời nguyền, diễn viên phải vừa diễn theo kịch bản ma quái vừa tìm cách sống sót để kiếm Phiếu Chuộc Mạng.\n\nMỗi 'bộ phim' là một thế giới kinh dị riêng biệt, sáng tạo và đầy bất ngờ.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này. Từng lớp tình tiết được sắp đặt khéo léo, vừa giữ được sự mạch lạc trong lối kể chuyện vừa tạo ra dư âm sâu sắc cho người đọc. Đây thực sự là một tác phẩm nổi bật, thể hiện rõ bản sắc sáng tạo và sức viết bền bỉ của tác giả, rất đáng để trải nghiệm từ chương đầu tiên cho đến tận hồi kết.",

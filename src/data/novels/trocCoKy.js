@@ -4,15 +4,14 @@ export const trocCoKy = {
   "originalTitle": "捉蛊记 (Zhuogu Ji)",
   "author": "Nam Vô Ca Sa Lý Khoa Phật",
   "authorBio": "Nam Vô Ca Sa Lý Khoa Phật (南无袈裟理科佛) là tác giả hàng đầu của thể loại linh dị – huyền học dân gian Trung Quốc, nổi danh với hai siêu phẩm Dân Quốc Kỳ Nhân và Tróc Cổ Ký. Tác phẩm của ông nổi bật nhờ hệ thống kiến thức phong phú về Lỗ Ban Giáo, thuật nuôi cổ Miêu Cương, kỳ môn độn giáp và nhịp kể chuyện lôi cuốn, kịch tính.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "huyen-bi",
-    "kinh-di"
+    "huyen-bi"
   ],
   "category": "huyen-bi",
   "wordCount": "218.8 vạn chữ (2,187,851 chữ)",
   "totalChapters": "955 chương (218.8 vạn chữ (2,187,851 chữ))",
-  "cover": "/covers/troc-co-ky.jpg",
+  "cover": "./covers/troc-co-ky.jpg",
   "awards": "Tác phẩm kinh điển về thuật nuôi cổ Miêu Cương của Nam Vô Ca Sa Lý Khoa Phật · Hơn 218 vạn chữ",
   "description": "Từ những câu chuyện rùng rợn đằng sau các tour du lịch Miêu Trại Tây Giang và giấc mơ quái dị lúc nửa đêm, nhân vật chính bị cuốn vào thế giới tàn khốc và huyền bí của thuật nuôi cổ vùng Miêu Cương.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNếu Dân Quốc Kỳ Nhân đưa độc giả về quá khứ đầy bí ẩn, thì Tróc Cổ Ký (捉蛊记) lại là hành trình khám phá thuật nuôi cổ Miêu Cương trong bối cảnh hiện đại của Nam Vô Ca Sa Lý Khoa Phật. Với độ dài lên tới hơn 218 vạn chữ và 955 chương, đây là một trong những bộ truyện linh dị – cổ thuật dài hơi và nổi tiếng nhất trên mạng văn học Trung Quốc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nTác phẩm mở đầu bằng giọng văn đời thường, hài hước xen lẫn chút châm biếm về những bê bối du lịch hiện đại tại Quý Châu, Thái Lan, trước khi bất ngờ bẻ lái sang không khí rợn người của những ngôi miếu cổ và những bóng đen đứng bên cửa sổ lúc nửa đêm. Sự chuyển giao mượt mà từ đời thực sang cõi âm u giúp người đọc dễ dàng nhập cuộc.\n\nĐiểm đặc sắc nhất của Tróc Cổ Ký là việc khắc họa chi tiết các loại cổ trùng, quy tắc của Miêu Cương và những cuộc đối đầu sinh tử giữa các bậc thầy trừ cổ. Dù rất dài, truyện vẫn giữ được nhịp điệu hấp dẫn nhờ hàng loạt bí mật chồng chéo và tình tiết bất ngờ. Một lựa chọn tuyệt vời để cày dài ngày cho fan thể loại linh dị.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này.",

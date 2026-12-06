@@ -12,7 +12,7 @@ export const niemMacTrinhTham = {
   "category": "trinh-tham",
   "wordCount": "9.7 vạn chữ (97,023 chữ)",
   "totalChapters": "12 chương (9.7 vạn chữ (97,023 chữ))",
-  "cover": "/covers/niem-mac-trinh-tham.jpg",
+  "cover": "./covers/niem-mac-trinh-tham.jpg",
   "awards": "Tập 5 Sê-ri Niêm Mạc (2018) • Giao thoa Trinh thám và Kinh dị Guro",
   "description": "Tập 5 sê-ri Niêm Mạc: Đưa yếu tố phá án trinh thám vào không gian đẫm máu và quái đản đặc trưng của vũ trụ Niêm Mạc.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\n\"Niêm Mạc Trinh Thám\" (粘膜探偵, 2018) là tập thứ 5 trong sê-ri Niêm Mạc đình đám của Amemura Ko, đánh dấu sự kết hợp nhuần nhuyễn giữa tư duy suy luận trinh thám sắc bén và bầu không khí kinh dị rùng rợn đặc trưng của tác giả.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTrải dài qua 12 chương (9.7 vạn chữ), tác phẩm đặt một thám tử vào trung tâm của những vụ án mạng quái đản không tuân theo lẽ thường. Giữa những mảnh thi thể dị dạng và các thế lực ngầm tàn bạo, cuộc điều tra biến thành cuộc đấu trí sinh tử đầy nghẹt thở.\n\nAmemura Ko chứng minh khả năng điều khiển nhịp độ bậc thầy: vừa giữ được tính logic của một tiểu thuyết trinh thám, vừa khiến người đọc lạnh sống lưng trước sự điên cuồng của cái ác.",

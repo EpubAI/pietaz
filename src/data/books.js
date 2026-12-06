@@ -1,397 +1,9 @@
-import { daoMonVangSu } from './novels/daoMonVangSu';
-import { nhatDaiThienSu } from './novels/nhatDaiThienSu';
-import { dauChiemLongBietBao2CuuTuThapTamTai } from './novels/dauChiemLongBietBao2CuuTuThapTamTai';
-import { dauChiemLongBietBao1ThatCanBatKimCuong } from './novels/dauChiemLongBietBao1ThatCanBatKimCuong';
-import { daiSaiNhiTayThanhPhongVan } from './novels/daiSaiNhiTayThanhPhongVan';
-import { voChungTienCanh } from './novels/voChungTienCanh';
-import { thoiLaoDaoTruyenKyTamThamVoDeDong } from './novels/thoiLaoDaoTruyenKyTamThamVoDeDong';
-import { thoiLaoDaoTrocYeuDaSamDongPhiPhan } from './novels/thoiLaoDaoTrocYeuDaSamDongPhiPhan';
-import { moKimHieuUyCuuUTuongQuan } from './novels/moKimHieuUyCuuUTuongQuan';
-import { hoaThanCuuHaLongXa } from './novels/hoaThanCuuHaLongXa';
-import { daiChuBatLuongNhan } from './novels/daiChuBatLuongNhan';
-import { aoThuatThanToa } from './novels/aoThuatThanToa';
-import { daoAcMaVongXoayDucVong } from './novels/daoAcMaVongXoayDucVong';
-import { duongDanTaiDiGioi } from './novels/duongDanTaiDiGioi';
-import { trongSinhTaiDaiChuTaKhaiVoSong } from './novels/trongSinhTaiDaiChuTaKhaiVoSong';
-import { phanNghichDichChinhDo } from './novels/phanNghichDichChinhDo';
-import { phongQuyTruyenThuyet } from './novels/phongQuyTruyenThuyet';
-import { kyMonDuocDienLuc } from './novels/kyMonDuocDienLuc';
-import { keXauDaToiTheDay2LucDaoPiepubNet } from './novels/keXauDaToiTheDay2LucDaoPiepubNet';
-import { keXauDaToiTheDayLucDaoPiepubNet } from './novels/keXauDaToiTheDayLucDaoPiepubNet';
-import { canThiTheGia } from './novels/canThiTheGia';
-import { baGaCanhSat } from './novels/baGaCanhSat';
-import { xungDotVaTienHoaCuaCacNenVanMinhBo6Tap } from './novels/xungDotVaTienHoaCuaCacNenVanMinhBo6Tap';
-import { tuyenTapLichSuChienTranhKinhDienBo9Cuon } from './novels/tuyenTapLichSuChienTranhKinhDienBo9Cuon';
-import { troChoiChuaLanhCuaToi } from './novels/troChoiChuaLanhCuaToi';
-import { taOThienDinhThuPhePham } from './novels/taOThienDinhThuPhePham';
-import { phongKhoiLongThanh } from './novels/phongKhoiLongThanh';
-import { oanQuyThon } from './novels/oanQuyThon';
-import { laoSonQuyDao } from './novels/laoSonQuyDao';
-import { anKinh } from './novels/anKinh';
-import { dauTac } from './novels/dauTac';
-import { danCungThanCanh } from './novels/danCungThanCanh';
-import { noiTuyen } from './novels/noiTuyen';
-import { daiPhongBao } from './novels/daiPhongBao';
-import { honLoanChiThan } from './novels/honLoanChiThan';
-import { danhDeChiChanTuongTieuTo } from './novels/danhDeChiChanTuongTieuTo';
-import { canhHieuPhongVan } from './novels/canhHieuPhongVan';
-import { dungDocTieuThuyetTrongGioHocCuuBaDaoPiepubNet } from './novels/dungDocTieuThuyetTrongGioHocCuuBaDaoPiepubNet';
-import { dungNuongXucXichTrongGioHocCuuBaDaoPiepubNet } from './novels/dungNuongXucXichTrongGioHocCuuBaDaoPiepubNet';
-import { tinhChuanKhongCauCuuBaDaoPiepubNet } from './novels/tinhChuanKhongCauCuuBaDaoPiepubNet';
-import { daoToiNgucMaTinhThuongNguyetPiepubNet } from './novels/daoToiNgucMaTinhThuongNguyetPiepubNet';
-import { daiHaVuongHauNhatTichYenVuPiepubNet } from './novels/daiHaVuongHauNhatTichYenVuPiepubNet';
-import { daoBatNgu } from './novels/daoBatNgu';
-import { amLuuCuuHaKyAnLiepYDuongPiepubNet } from './novels/amLuuCuuHaKyAnLiepYDuongPiepubNet';
-import { vongLinhThu } from './novels/vongLinhThu';
-import { tanMatTruongKiemCoDocMachKhachPiepubNet } from './novels/tanMatTruongKiemCoDocMachKhachPiepubNet';
-import { truongSinhChiDiChanNguLaoNhanPiepubNet } from './novels/truongSinhChiDiChanNguLaoNhanPiepubNet';
-import { trenLanSuongMu } from './novels/trenLanSuongMu';
-import { thuTichNguY } from './novels/thuTichNguY';
-import { thanhNangThiY15BoHauTruyenLoBanXichPiepubNet } from './novels/thanhNangThiY15BoHauTruyenLoBanXichPiepubNet';
-import { quyDiMatTheKhaiCucTuCheBachUcMinhTeMaBinhPiepubNet } from './novels/quyDiMatTheKhaiCucTuCheBachUcMinhTeMaBinhPiepubNet';
-import { quyDaoChiChu } from './novels/quyDaoChiChu';
-import { nhatPhamTuTien } from './novels/nhatPhamTuTien';
-import { nhatKiemPhaKhaiSinhTuLoThanBiHienPiepubNet } from './novels/nhatKiemPhaKhaiSinhTuLoThanBiHienPiepubNet';
-import { nhanTaiDongKinhPhapNoiCuongDoTrucDiepCaoPiepubNet } from './novels/nhanTaiDongKinhPhapNoiCuongDoTrucDiepCaoPiepubNet';
-import { amSat1905ToanTap } from './novels/amSat1905ToanTap';
-import { matMaChungNamSonBo12 } from './novels/matMaChungNamSonBo12';
-import { maThuatGiangHoDuongTuPhuongPiepubNet } from './novels/maThuatGiangHoDuongTuPhuongPiepubNet';
-import { lanLonMatTheMotMinhThanhTien } from './novels/lanLonMatTheMotMinhThanhTien';
-import { kinhKyVangSinhKhuyetPiepubNet } from './novels/kinhKyVangSinhKhuyetPiepubNet';
-import { khungBoPhienTruongHaoAmDiaCauDuPiepubNet } from './novels/khungBoPhienTruongHaoAmDiaCauDuPiepubNet';
-import { hongHoangDieuTraVienDichNamPiepubNet } from './novels/hongHoangDieuTraVienDichNamPiepubNet';
-import { lenhTruyNaKinhHoang } from './novels/lenhTruyNaKinhHoang';
-import { cucCuKhungBoDanChiNhatTieuGianPiepubNet } from './novels/cucCuKhungBoDanChiNhatTieuGianPiepubNet';
-import { chiQuaiThuKimSacMatLyHoaPiepubNet } from './novels/chiQuaiThuKimSacMatLyHoaPiepubNet';
-import { phatThanhKinhDi } from './novels/phatThanhKinhDi';
-import { maoSonQuyVuong } from './novels/maoSonQuyVuong';
-import { motCauNganNguDoSoVaDatGia } from './novels/motCauNganNguDoSoVaDatGia';
-import { moiLienHeMauMu } from './novels/moiLienHeMauMu';
-import { matTroiLucNuaDem } from './novels/matTroiLucNuaDem';
-import { macbeth } from './novels/macbeth';
-import { nguoiPhuNuTrongThuVienTheWomanInTheLibrary } from './novels/nguoiPhuNuTrongThuVienTheWomanInTheLibrary';
-import { ngoiNhaCuoiCungTrenPhoNeedlessTheLastHouseOnNeedlessStreet } from './novels/ngoiNhaCuoiCungTrenPhoNeedlessTheLastHouseOnNeedlessStreet';
-import { haiMuoiHaiVuSatHaiMadisonMay } from './novels/haiMuoiHaiVuSatHaiMadisonMay';
-import { acQuyDuaNguoiVeNhaTheDevilTakesYouHome } from './novels/acQuyDuaNguoiVeNhaTheDevilTakesYouHome';
-import { tamVuAnHoanHaoEightPerfectMurders } from './novels/tamVuAnHoanHaoEightPerfectMurders';
-import { keDangPhaiChetTheKindWorthKilling } from './novels/keDangPhaiChetTheKindWorthKilling';
-import { lanCuoiToiNoiDoiTheLastTimeILied } from './novels/lanCuoiToiNoiDoiTheLastTimeILied';
-import { cotTruyenThePlot } from './novels/cotTruyenThePlot';
-import { acQuyVaLanNuocToi } from './novels/acQuyVaLanNuocToi';
-import { troLaiLangChaiNhoNam1982NhatBoiBangNinhMongThuyPiepubNet } from './novels/troLaiLangChaiNhoNam1982NhatBoiBangNinhMongThuyPiepubNet';
-import { tuyenTapXuatSacNhatCuaGregEganGregEganPiepubNet } from './novels/tuyenTapXuatSacNhatCuaGregEganGregEganPiepubNet';
-import { tenLuaDayCotTheClockworkRocketGregEganPiepubNet } from './novels/tenLuaDayCotTheClockworkRocketGregEganPiepubNet';
-import { zendegiGregEganPiepubNet } from './novels/zendegiGregEganPiepubNet';
-import { anhRucChayIncandescenceGregEganPiepubNet } from './novels/anhRucChayIncandescenceGregEganPiepubNet';
-import { bacThangSchildSchildSLadder } from './novels/bacThangSchildSchildSLadder';
-import { luminousGregEganPiepubNet } from './novels/luminousGregEganPiepubNet';
-import { diasporaGregEganPiepubNet } from './novels/diasporaGregEganPiepubNet';
-import { axiomaticGregEgan } from './novels/axiomaticGregEgan';
-import { cachLyQuarantineGregEganPiepubNet } from './novels/cachLyQuarantineGregEganPiepubNet';
-import { vuAnMangCuoiCungNoiTanTheTheLastMurderAtTheEndOfTheWorldStuartTurtonPiepubNet } from './novels/vuAnMangCuoiCungNoiTanTheTheLastMurderAtTheEndOfTheWorldStuartTurtonPiepubNet';
-import { bayCaiChetCuaEvelynHardcastleTheSevenDeathsOfEvelynHardcastleStuartTurtonPiepubNet } from './novels/bayCaiChetCuaEvelynHardcastleTheSevenDeathsOfEvelynHardcastleStuartTurtonPiepubNet';
-import { chaMeLamPhepTruConTreLamPhepCongNhamNhuMauPiepubNet } from './novels/chaMeLamPhepTruConTreLamPhepCongNhamNhuMauPiepubNet';
-import { thichKhachChiVuongDapTuyetChanNhanPiepubNet } from './novels/thichKhachChiVuongDapTuyetChanNhanPiepubNet';
-import { chiGaiToiLaDaiMinhTinhMaiBaoTieuLangQuanPiepibNet } from './novels/chiGaiToiLaDaiMinhTinhMaiBaoTieuLangQuanPiepibNet';
-import { cuuBaDaoToanHeLietCuuBaDaoPiepubNet } from './novels/cuuBaDaoToanHeLietCuuBaDaoPiepubNet';
-import { bachTienDungTieuThuyetToanTapTronBo5QuyenBachTienDungPiepubNet } from './novels/bachTienDungTieuThuyetToanTapTronBo5QuyenBachTienDungPiepubNet';
-import { troChoiNayCungQuaChanThucRoiThanTinhLlPiepubNet } from './novels/troChoiNayCungQuaChanThucRoiThanTinhLlPiepubNet';
-import { trieuDuongCanhSuTracMucNhanPiepubNet } from './novels/trieuDuongCanhSuTracMucNhanPiepubNet';
-import { laoBinhTanCanhTracMucNhanPiepubNet } from './novels/laoBinhTanCanhTracMucNhanPiepubNet';
-import { tuyenTapToanTapDuHoaBo13TapDuHoaPiepubNet } from './novels/tuyenTapToanTapDuHoaBo13TapDuHoaPiepubNet';
-import { tieuTranKyDamThatNguyetPiepubNet } from './novels/tieuTranKyDamThatNguyetPiepubNet';
-import { anTuAnthonyHorowitzPiepubNet } from './novels/anTuAnthonyHorowitzPiepubNet';
-import { ngonTuLaAnMangAnthonyHorowitzPiepubNet } from './novels/ngonTuLaAnMangAnthonyHorowitzPiepubNet';
-import { anMangHoaNguyetAnthonyHorowitzPiepubNet } from './novels/anMangHoaNguyetAnthonyHorowitzPiepubNet';
-import { anMangChimAcLaAnthonyHorowitzPiepubNet } from './novels/anMangChimAcLaAnthonyHorowitzPiepubNet';
-import { cauHoiChiMangTheKillerQuestionJaniceHallettPiepubNet } from './novels/cauHoiChiMangTheKillerQuestionJaniceHallettPiepubNet';
-import { giamKhaoTheExaminerJaniceHallettPiepubNet } from './novels/giamKhaoTheExaminerJaniceHallettPiepubNet';
-import { biAnCacThienThanAlpertonTheMysteriousCaseOfTheAlpertonAngelsJaniceHallettPiepubNet } from './novels/biAnCacThienThanAlpertonTheMysteriousCaseOfTheAlpertonAngelsJaniceHallettPiepubNet';
-import { matMaTwyfordTheTwyfordCodeJaniceHallettPiepubNet } from './novels/matMaTwyfordTheTwyfordCodeJaniceHallettPiepubNet';
-import { loiKhanCauTheAppealJaniceHallettPiepubNet } from './novels/loiKhanCauTheAppealJaniceHallettPiepubNet';
-import { keSanDauNguoiHeadhunters } from './novels/keSanDauNguoiHeadhunters';
-import { dangCuuChuoc } from './novels/dangCuuChuoc';
-import { ngoiNhaDem } from './novels/ngoiNhaDem';
-import { gaGhenTuongVaNhungTruyenKhac } from './novels/gaGhenTuongVaNhungTruyenKhac';
-import { chimCoDo } from './novels/chimCoDo';
-import { nguoiTuyet } from './novels/nguoiTuyet';
-import { ngoiSaoCuaQuy } from './novels/ngoiSaoCuaQuy';
-import { nuThanBaoThu } from './novels/nuThanBaoThu';
-import { vuongQuoc } from './novels/vuongQuoc';
-import { huongGiangThanThamPhucNhiTuMaTuTap1 } from './novels/huongGiangThanThamPhucNhiTuMaTuTap1';
-import { huongGiangThanThamPhucNhiTuMaTu2SinhTuQuyetChien } from './novels/huongGiangThanThamPhucNhiTuMaTu2SinhTuQuyetChien';
-import { huongGiangThanThamPhucNhiTuMaTu3QuyenThoTrongLai } from './novels/huongGiangThanThamPhucNhiTuMaTu3QuyenThoTrongLai';
-import { fyodorDostoevskyConBaoTuHoi18461847CuocDoiQuaThuTuHoiKyVaPheBinh } from './novels/fyodorDostoevskyConBaoTuHoi18461847CuocDoiQuaThuTuHoiKyVaPheBinh';
-import { bachKhoaToanThuVuTruTapHopNguonTuLieuTuCacCoQuanThienVanVaHocThuatHangDauTronBo6Quyen } from './novels/bachKhoaToanThuVuTruTapHopNguonTuLieuTuCacCoQuanThienVanVaHocThuatHangDauTronBo6Quyen';
-import { khongChiCanhGioiToanTapViLaiPhucAm } from './novels/khongChiCanhGioiToanTapViLaiPhucAm';
-import { muoiKieuNguoiAiDangQuyetDinhLuaChonThienAcCuaChungTa } from './novels/muoiKieuNguoiAiDangQuyetDinhLuaChonThienAcCuaChungTa';
-import { thiNhanQuyenThienNhai } from './novels/thiNhanQuyenThienNhai';
-import { nhatKyCongTacDonCongAnThanNuSon } from './novels/nhatKyCongTacDonCongAnThanNuSon';
-import { tiengDongTrenLau } from './novels/tiengDongTrenLau';
-import { thuGioiTuyenTapTruyenNganUongTangKy } from './novels/thuGioiTuyenTapTruyenNganUongTangKy';
-import { toanTapLichSuChienTranhTheGioiThuHaiBo38Tap } from './novels/toanTapLichSuChienTranhTheGioiThuHaiBo38Tap';
-import { longTocTronBo7Tap } from './novels/longTocTronBo7Tap';
-import { tuyenTapTruyenNganAntonChekhov } from './novels/tuyenTapTruyenNganAntonChekhov';
-import { yeuEmNhuYeuSinhMenh } from './novels/yeuEmNhuYeuSinhMenh';
-import { viThanh } from './novels/viThanh';
-import { tuLinhThuTuyenTapTruyenHPLovecraft } from './novels/tuLinhThuTuyenTapTruyenHPLovecraft';
-import { tuyenTap6TacPhamKinhDienCuaErichMariaRemarque } from './novels/tuyenTap6TacPhamKinhDienCuaErichMariaRemarque';
-import { toiVaDiaDan } from './novels/toiVaDiaDan';
-import { tuyenTapAltayLyQuyen } from './novels/tuyenTapAltayLyQuyen';
-import { vanPhongThamTuNgoKyTronBo9Quyen } from './novels/vanPhongThamTuNgoKyTronBo9Quyen';
-import { tieuDaoDu } from './novels/tieuDaoDu';
-import { tuDoSonKhongTruyen } from './novels/tuDoSonKhongTruyen';
-import { quyDiKhoGietXinLoiToiMoiLaBatTuThatSu } from './novels/quyDiKhoGietXinLoiToiMoiLaBatTuThatSu';
-import { toiTienDu } from './novels/toiTienDu';
-import { thoatKhoiNguyetLuongDa } from './novels/thoatKhoiNguyetLuongDa';
-import { thanThoaiBacAu } from './novels/thanThoaiBacAu';
-import { thuMaThuKy } from './novels/thuMaThuKy';
-import { thoatKhoiThuVien } from './novels/thoatKhoiThuVien';
-import { thanHoaThu } from './novels/thanHoaThu';
-import { thamKim } from './novels/thamKim';
-import { suSongVanHanhNhuTheNao } from './novels/suSongVanHanhNhuTheNao';
-import { vuongBaiTienHoa } from './novels/vuongBaiTienHoa';
-import { taCoMeTung } from './novels/taCoMeTung';
-import { sucManhCuaThoiGian } from './novels/sucManhCuaThoiGian';
-import { tacCanh } from './novels/tacCanh';
-import { quaiDamBenhVienTuThucHiepTeDuongDongHoaTrung } from './novels/quaiDamBenhVienTuThucHiepTeDuongDongHoaTrung';
-import { taTuDiaNgucDenNamSinhTuNhanGian } from './novels/taTuDiaNgucDenNamSinhTuNhanGian';
-import { tamThiNhan } from './novels/tamThiNhan';
-import { phapYTuThiPhongGiaiPhauToanTap3Cuon } from './novels/phapYTuThiPhongGiaiPhauToanTap3Cuon';
-import { phuongChu } from './novels/phuongChu';
-import { tiemSachDemKhuya } from './novels/tiemSachDemKhuya';
-import { phucThu } from './novels/phucThu';
-import { quangNaoVuTon } from './novels/quangNaoVuTon';
-import { sieuThanCoGioiSu } from './novels/sieuThanCoGioiSu';
-import { nuoiDayConVuaVanPhuongPhapNuoiDayTheoCotMocPhatTrien06TuoiNheNhangVaHieuQua } from './novels/nuoiDayConVuaVanPhuongPhapNuoiDayTheoCotMocPhatTrien06TuoiNheNhangVaHieuQua';
-import { nhatThietCanh } from './novels/nhatThietCanh';
-import { nhatKyNguoiDien } from './novels/nhatKyNguoiDien';
-import { quangQuaiLucLyTrinhThamXa } from './novels/quangQuaiLucLyTrinhThamXa';
-import { nguyenDiaDaoLy } from './novels/nguyenDiaDaoLy';
-import { nhungChiTietCuaLichSuTronBo5Quyen } from './novels/nhungChiTietCuaLichSuTronBo5Quyen';
-import { nghiXuongQuySu } from './novels/nghiXuongQuySu';
-import { lyQuyenTacPhamHopTap } from './novels/lyQuyenTacPhamHopTap';
-import { sieuPhamTuongSu } from './novels/sieuPhamTuongSu';
-import { nganHaDeQuocTronBo15Quyen } from './novels/nganHaDeQuocTronBo15Quyen';
-import { luuBach } from './novels/luuBach';
-import { matDanhDTronBo4TapJokerGame } from './novels/matDanhDTronBo4TapJokerGame';
-import { moPhongPham } from './novels/moPhongPham';
-import { phaMieuHuuThanTien } from './novels/phaMieuHuuThanTien';
-import { danDieuCucDiVanLuc6VoBienMinhGioi } from './novels/danDieuCucDiVanLuc6VoBienMinhGioi';
-import { kienDiaVaTuDaoCuaPhatGiao } from './novels/kienDiaVaTuDaoCuaPhatGiao';
-import { fyodorDostoevskyKhoiNguyen18211845CuocDoiQuaThuTuHoiKyVaPheBinh } from './novels/fyodorDostoevskyKhoiNguyen18211845CuocDoiQuaThuTuHoiKyVaPheBinh';
-import { hoSoAnMangDoThi } from './novels/hoSoAnMangDoThi';
-import { hoSoAnMangLamThanh } from './novels/hoSoAnMangLamThanh';
-import { hanhTrinhThoiGianSauUnderlandADeepTimeJourney } from './novels/hanhTrinhThoiGianSauUnderlandADeepTimeJourney';
-import { duoiKhoiMayBaNganBaoThapHanhTrinhVanHoaNamNuocDongNamA } from './novels/duoiKhoiMayBaNganBaoThapHanhTrinhVanHoaNamNuocDongNamA';
-import { nguoiChoiTrinhTu } from './novels/nguoiChoiTrinhTu';
-import { dongMucTruong } from './novels/dongMucTruong';
-import { lanhHuyetPhapY } from './novels/lanhHuyetPhapY';
-import { diHoSo1KinhHonMeTung } from './novels/diHoSo1KinhHonMeTung';
-import { denTruocLucNuaDem } from './novels/denTruocLucNuaDem';
-import { duaConCuaSuongMuTronBo6CuonChinhTruyenAmpNgoaiTruyen } from './novels/duaConCuaSuongMuTronBo6CuonChinhTruyenAmpNgoaiTruyen';
-import { khungBoVongVan } from './novels/khungBoVongVan';
-import { phongPhatSongTrucTiepPhauThuat } from './novels/phongPhatSongTrucTiepPhauThuat';
-import { daoGiaoCoBanThuongThuc } from './novels/daoGiaoCoBanThuongThuc';
-import { danhSachDiNguyenGhiChepCuaMotNguoiLamCongTacChamSocCuoiDoi } from './novels/danhSachDiNguyenGhiChepCuaMotNguoiLamCongTacChamSocCuoiDoi';
-import { danDieuCucDiVanLuc3HuyetHaiQuyThuyen } from './novels/danDieuCucDiVanLuc3HuyetHaiQuyThuyen';
-import { dauDuongTapTroToanBanToanChuToanDich } from './novels/dauDuongTapTroToanBanToanChuToanDich';
-import { daoSiDaTruongKiem } from './novels/daoSiDaTruongKiem';
-import { dorothyCamMatSachDien } from './novels/dorothyCamMatSachDien';
-import { daHanhHoangTuoc } from './novels/daHanhHoangTuoc';
-import { dieuThuTamY } from './novels/dieuThuTamY';
-import { damHienThanhMauLaGietChoNguoiXem } from './novels/damHienThanhMauLaGietChoNguoiXem';
-import { daiTongThanThamChi } from './novels/daiTongThanThamChi';
-import { cuuLongDaiQuan } from './novels/cuuLongDaiQuan';
-import { chienTranhVoiHoaBinhSuKetThucCuaNgoaiGiaoVaSuSuyTanAnhHuongCuaMy } from './novels/chienTranhVoiHoaBinhSuKetThucCuaNgoaiGiaoVaSuSuyTanAnhHuongCuaMy';
-import { cuc749BiVanToanTap } from './novels/cuc749BiVanToanTap';
-import { danGianQuyVanThucLucChiAmDuongTienSinh } from './novels/danGianQuyVanThucLucChiAmDuongTienSinh';
-import { buocRaKhoiQuanNiemChanLyDuyNhat } from './novels/buocRaKhoiQuanNiemChanLyDuyNhat';
-import { biNang } from './novels/biNang';
-import { blue } from './novels/blue';
-import { banCoLonViTheToiThuongCuaMyVaCacMenhLenhDiaChienLuoc } from './novels/banCoLonViTheToiThuongCuaMyVaCacMenhLenhDiaChienLuoc';
-import { daiHocKinhHoang } from './novels/daiHocKinhHoang';
-import { n12QuyLuatCuocDoiPhuongThuocGiaiDocChoSuHonLoan } from './novels/12QuyLuatCuocDoiPhuongThuocGiaiDocChoSuHonLoan';
-import { n1988ToiMuonNoiChuyenVoiTheGioiNay } from './novels/1988ToiMuonNoiChuyenVoiTheGioiNay';
-import { n13BacThangBienMat } from './novels/13BacThangBienMat';
-import { cauChuyenKieuNhatNayKhongQuaLanh } from './novels/cauChuyenKieuNhatNayKhongQuaLanh';
-import { atChuBai } from './novels/atChuBai';
-import { bachNhatPhucMa } from './novels/bachNhatPhucMa';
-import { daiTongSu } from './novels/daiTongSu';
-import { chuThienDauAnh } from './novels/chuThienDauAnh';
-import { amDuongDaiLyNhan } from './novels/amDuongDaiLyNhan';
-import { danGianPhongThuyKyDamToanTap } from './novels/danGianPhongThuyKyDamToanTap';
-import { deTamTrongNhanCach } from './novels/deTamTrongNhanCach';
-import { moiNguoiTrongGiaDinhToiDeuTungGietAiDo } from './novels/moiNguoiTrongGiaDinhToiDeuTungGietAiDo';
-import { huongViSuoiAmTamHon } from './novels/huongViSuoiAmTamHon';
-import { tiemNamHoa } from './novels/tiemNamHoa';
-import { niemMacNhanGian } from './novels/niemMacNhanGian';
-import { niemMacTichDich } from './novels/niemMacTichDich';
-import { niemMacHuynhDe } from './novels/niemMacHuynhDe';
-import { niemMacChienSi } from './novels/niemMacChienSi';
-import { niemMacTrinhTham } from './novels/niemMacTrinhTham';
-import { keSatNhanVinhVien } from './novels/keSatNhanVinhVien';
-import { oanhTacTokyo1942TranDanhPhucHanTranChauCangCuaNguoiMy } from './novels/oanhTacTokyo1942TranDanhPhucHanTranChauCangCuaNguoiMy';
-import { nhiHaoThuTruongToanTap } from './novels/nhiHaoThuTruongToanTap';
-import { duyenTheGianMoiTuongNgoDeuLaCuuBietTrungPhung } from './novels/duyenTheGianMoiTuongNgoDeuLaCuuBietTrungPhung';
-import { chuyenDuaManDang } from './novels/chuyenDuaManDang';
-import { namHoaKinhTrangTu } from './novels/namHoaChanKinhTrangTu';
-import { nhanGianThaoMoc } from './novels/nhanGianThaoMoc';
-import { benBoPhaiSongNgachNhiCoNap } from './novels/benBoPhaiSongNgachNhiCoNap';
-import { thanhHoanTamQuyen } from './novels/thanhHoanTamQuyen';
-import { keChoBanNgheMotCauChuyenDungKhocNhe } from './novels/keChoBanNgheMotCauChuyenDungKhocNhe';
-import { hongNamLucNu } from './novels/hongNamLucNu';
-import { taLaPhongDoDaiDe } from './novels/taLaPhongDoDaiDe';
-import { tuyenTapKindaichiKosuke } from './novels/tuyenTapKindaichiKosuke';
-import { toiVoKhaXa } from './novels/toiVoKhaXa';
-import { hoSoDieuTraSuKienSieuNhien } from './novels/hoSoDieuTraSuKienSieuNhien';
-import { thamHaiDuTan } from './novels/thamHaiDuTan';
-import { hoangHonPhanGioi } from './novels/hoangHonPhanGioi';
-import { quyViNhanGian2 } from './novels/quyViNhanGian2';
-import { aiFirstLeader } from './novels/aiFirstLeader';
-import { laoTuHeisenberg } from './novels/laoTuHeisenberg';
-import { matMaLuanNgu } from './novels/matMaLuanNgu';
-import { daiDuongBatLuongNhan } from './novels/daiDuongBatLuongNhan';
-import { cuongRon } from './novels/cuongRon';
-import { hienTeHuVo } from './novels/hienTeHuVo';
-import { truongThiKhoaCu } from './novels/truongThiKhoaCu';
-import { matThatPharaoh } from './novels/matThatPharaoh';
-import { theThirst } from './novels/theThirst';
-import { knife } from './novels/knife';
-import { police } from './novels/police';
-import { phantom } from './novels/phantom';
-import { theLeopard } from './novels/theLeopard';
-import { phatKhoiCuoiCung } from './novels/phatKhoiCuoiCung';
-import { thienHaKhongCoBiKipVoDichBonDongRuoiMotCuon } from './novels/thienHaKhongCoBiKipVoDichBonDongRuoiMotCuon';
-import { tuyetMu } from './novels/tuyetMu';
-import { nhungDieuQuanTrongKhiLamChaMe } from './novels/nhungDieuQuanTrongKhiLamChaMe';
-import { dongBacVangSuHacDaoPhongVan } from './novels/dongBacVangSuHacDaoPhongVan';
-import { taChinhLaYeuQuai } from './novels/taChinhLaYeuQuai';
-import { banLiep } from './novels/banLiep';
-import { phuongPhapTuDuyHeThong } from './novels/phuongPhapTuDuyHeThong';
-import { doiMatVucThamMua2Tap2LanhHuyetPhiDang } from './novels/doiMatVucThamMua2Tap2LanhHuyetPhiDang';
-import { doiMatVucThamMua2Tap1DaThuChiHa } from './novels/doiMatVucThamMua2Tap1DaThuChiHa';
-import { doiMatVucTham3ToiDuTan } from './novels/doiMatVucTham3ToiDuTan';
-import { doiMatVucTham2AmVoThanh } from './novels/doiMatVucTham2AmVoThanh';
-import { doiMatVucTham1AcNhuCau } from './novels/doiMatVucTham1AcNhuCau';
-import { hoSoAnMang2RungThiengNuocDoc } from './novels/hoSoAnMang2RungThiengNuocDoc';
-import { sonQuyLai } from './novels/sonQuyLai';
-import { muQuang } from './novels/muQuang';
-import { cuocDoiQuyDiCuaToi } from './novels/cuocDoiQuyDiCuaToi';
-import { boBaTrongAn } from './novels/boBaTrongAn';
-import { dienTichCamMatCuaDorothy } from './novels/dienTichCamMatCuaDorothy';
-import { chuaLanhLuongTu } from './novels/chuaLanhLuongTu';
-import { nhoMotQuenBaHai } from './novels/nhoMotQuenBaHai';
-import { deCheMaCaRong } from './novels/deCheMaCaRong';
-import { deCheNguyenRua } from './novels/deCheNguyenRua';
-import { deCheBinhMinh } from './novels/deCheBinhMinh';
-import { daPhongMon } from './novels/daPhongMon';
-import { tamDoChi } from './novels/tamDoChi';
-import { nhungNamThangToiLamNguoiChim } from './novels/nhungNamThangToiLamNguoiChim';
-import { thuatGiaKim } from './novels/thuatGiaKim';
-import { chimRuoiRucChay } from './novels/chimRuoiRucChay';
-import { vuonDiaDangDauTienCuaPhongTuKy } from './novels/vuonDiaDangDauTienCuaPhongTuKy';
-import { canPhongKinCuaSchrodinger } from './novels/canPhongKinCuaSchrodinger';
-import { coOpetition } from './novels/coOpetition';
-import { oLechNhiet } from './novels/oLechNhiet';
-import { cauChuyenVaoNgayToiChet } from './novels/cauChuyenVaoNgayToiChet';
-import { thamTuIen } from './novels/thamTuIen';
-import { lamBachXa } from './novels/lamBachXa';
-import { emMaiAiSeLuuLaiTrongTheXacNay } from './novels/emMaiAiSeLuuLaiTrongTheXacNay';
-import { canhOngHuongDuongNoiXaXam } from './novels/canhOngHuongDuongNoiXaXam';
-import { troChoiCoOn } from './novels/troChoiCoOn';
-import { quaHaTot } from './novels/quaHaTot';
-import { dacNhiemChongLuaDao } from './novels/dacNhiemChongLuaDao';
-import { tamThiNgu } from './novels/tamThiNgu';
-import { theCockroaches } from './novels/theCockroaches';
-import { daiYLangNhien } from './novels/daiYLangNhien';
-import { bachLocNguyen } from './novels/bachLocNguyen';
-import { phuDuBaNgayDaoSat } from './novels/phuDuBaNgayDaoSat';
-import { amLoi } from './novels/amLoi';
-import { chienDichSanCao } from './novels/chienDichSanCao';
-import { theMountainInTheSea } from './novels/theMountainInTheSea';
-import { nguyenToi } from './novels/nguyenToi';
-import { moKimQuyetQuyMonThienSu } from './novels/moKimQuyetQuyMonThienSu';
-import { coSuMieuCuong2 } from './novels/coSuMieuCuong2';
-import { khucCaCuaKeMoDaChetVaGrimscribe } from './novels/khucCaCuaKeMoDaChetVaGrimscribe';
-import { muaThuNam } from './novels/muaThuNam';
-import { congThachTru } from './novels/congThachTru';
-import { bauTroiDa } from './novels/bauTroiDa';
-import { nhungNamThangToiLamThayAmDuong } from './novels/nhungNamThangToiLamThayAmDuong';
-import { cucQuanLyTruyenThuyet } from './novels/cucQuanLyTruyenThuyet';
-import { duongCuuTamBoKhuc } from './novels/duongCuuTamBoKhuc';
-import { diaCauLangThang } from './novels/diaCauLangThang';
-import { phuongChuotCho } from './novels/phuongChuotCho';
-import { monLinhQuaiDam } from './novels/monLinhQuaiDam';
-import { duoiConPhatGia } from './novels/duoiConPhatGia';
-import { phapYQuocDan } from './novels/phapYQuocDan';
-import { vangRongMeHoac } from './novels/vangRongMeHoac';
-import { danhDe } from './novels/danhDe';
-import { nangNangVaNang } from './novels/nangNangVaNang';
-import { daoSiKhongDeChoc } from './novels/daoSiKhongDeChoc';
-import { tangPhong } from './novels/tangPhong';
-import { tamXoaKich } from './novels/tamXoaKich';
-import { chungTaSongTaiNamKinh } from './novels/chungTaSongTaiNamKinh';
-import { theWorldatWorkHandbook } from './novels/theWorldatWorkHandbook';
-import { trungKhanhMeThanh } from './novels/trungKhanhMeThanh';
-import { chetTrenSaoHoa } from './novels/chetTrenSaoHoa';
-import { theBat } from './novels/theBat';
-import { satThien } from './novels/satThien';
-import { chuCamSonHai } from './novels/chuCamSonHai';
-import { hauDaLoiHinhTrinh } from './novels/hauDaLoiHinhTrinh';
-import { ladyJokerTap1 } from './novels/ladyJokerTap1';
-import { ladyJokerTap2 } from './novels/ladyJokerTap2';
-import { benhVienSo444 } from './novels/benhVienSo444';
-import { tiepThi70 } from './novels/tiepThi70';
-import { daoTuChu } from './novels/daoTuChu';
-import { hauVeDongQuanTruongKy } from './novels/hauVeDongQuanTruongKy';
-import { khieuDaiThan } from './novels/khieuDaiThan';
-import { gocNhoAltay } from './novels/gocNhoAltay';
-import { tuyetTrungHanDaoHanh } from './novels/tuyetTrungHanDaoHanh';
-import { bachVienKhachSan } from './novels/bachVienKhachSan';
-import { altayCuaToi } from './novels/altayCuaToi';
-import { ngungUyenChiMau } from './novels/ngungUyenChiMau';
-import { mieuCuongDaoSu } from './novels/mieuCuongDaoSu';
-import { coSuMieuCuong } from './novels/coSuMieuCuong';
-import { banTronChiMang } from './novels/banTronChiMang';
-import { kiemLai } from './novels/kiemLai';
-import { daiKichDoi } from './novels/daiKichDoi';
-
-// Danh sách tổng hợp tác phẩm hiển thị trên website (Xếp theo thứ tự mới nhất lên đầu)
-import { diHai } from './novels/diHai.js';
-import { khoLauDaoTrangAmDuongTuBien } from './novels/khoLauDaoTrangAmDuongTuBien.js';
-import { matDaoTruyTung } from './novels/matDaoTruyTung.js';
-import { phiThuyDeQuoc } from './novels/phiThuyDeQuoc.js';
-import { tamDongThaiCanhHanhSach } from './novels/tamDongThaiCanhHanhSach.js';
-import { xaThanh } from './novels/xaThanh.js';
-import { danQuocKyNhan } from './novels/danQuocKyNhan.js';
-import { trocCoKy } from './novels/trocCoKy.js';
-import { bachQuyDaHanh } from './novels/bachQuyDaHanh.js';
-import { maDong } from './novels/maDong.js';
-
-import { khocConLacDaTamMaoToanTap } from './novels/khocConLacDaTamMaoToanTap.js';
-import { tamMaoToanTap1ChuyenSaMacSahara } from './novels/tamMaoToanTap1ChuyenSaMacSahara.js';
-import { muaMuaKhongTroLaiTamMaoToanTap } from './novels/muaMuaKhongTroLaiTamMaoToanTap.js';
-import { tamMaoToanTap03GhiChepCuaBuNhinRom } from './novels/tamMaoToanTap03GhiChepCuaBuNhinRom.js';
-import { tamMaoToanTap04DemDiuDang } from './novels/tamMaoToanTap04DemDiuDang.js';
-import { trongMongHoaRoiBietBaoNhieuTamMaoToanTap05 } from './novels/trongMongHoaRoiBietBaoNhieuTamMaoToanTap05.js';
-import { vanThuyThienSonTauBienTamMaoToanTap06 } from './novels/vanThuyThienSonTauBienTamMaoToanTap06.js';
-import { tangBanMotConNguaTamMaoToanTap07 } from './novels/tangBanMotConNguaTamMaoToanTap07.js';
-import { muaSaoBangTamMaoToanTap11 } from './novels/muaSaoBangTamMaoToanTap11.js';
-import { tuyTuongTamMaoToanTap12 } from './novels/tuyTuongTamMaoToanTap12.js';
-
-import { daoSiCuoiCung } from './novels/daoSiCuoiCung.js';
-import { taChinhLaThienDichCuaCacNguoi } from './novels/taChinhLaThienDichCuaCacNguoi.js';
-import { moCotSu } from './novels/moCotSu.js';
-import { tuThuTayHa } from './novels/tuThuTayHa.js';
-import { baoBoiCuaToiTamMaoToanTap13 } from './novels/baoBoiCuaToiTamMaoToanTap13.js';
-import { naoHocKyTamMaoToanTap14 } from './novels/naoHocKyTamMaoToanTap14.js';
-import { conConHongTranTamMaoToanTap15 } from './novels/conConHongTranTamMaoToanTap15.js';
-import { tamMaoThanMenTamMaoToanTap16 } from './novels/tamMaoThanMenTamMaoToanTap16.js';
-import { thienDuongVuiVeCuaToiTamMaoToanTap17 } from './novels/thienDuongVuiVeCuaToiTamMaoToanTap17.js';
-import { hoaBachHopTrenCaoNguyenTamMaoToanTap18 } from './novels/hoaBachHopTrenCaoNguyenTamMaoToanTap18.js';
-import { linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19 } from './novels/linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19.js';
-
+import { hanThienTu } from './novels/hanThienTu.js';
+import { daoQuan } from './novels/daoQuan.js';
+import { doThiAmDuongSu } from './novels/doThiAmDuongSu.js';
+import { banTronTuThan } from './novels/banTronTuThan.js';
+import { acMaCongNgu } from './novels/acMaCongNgu.js';
+import { boSachDuBaoXuHuongTienPhongTronBo9Quyen } from './novels/boSachDuBaoXuHuongTienPhongTronBo9Quyen.js';
 import { chaoMungToiThanhPhoQuyTac } from './novels/chaoMungToiThanhPhoQuyTac.js';
 import { canhSatHinhSuTranManhToDieuTraAnDacBietTronBo3Tap } from './novels/canhSatHinhSuTranManhToDieuTraAnDacBietTronBo3Tap.js';
 import { coMieuCamDia } from './novels/coMieuCamDia.js';
@@ -403,7 +15,6 @@ import { titanKhongTiengNguoi } from './novels/titanKhongTiengNguoi.js';
 import { daoTruongThoiDaiBienRoi } from './novels/daoTruongThoiDaiBienRoi.js';
 import { docGiacThu } from './novels/docGiacThu.js';
 import { oCungTa } from './novels/oCungTa.js';
-
 import { acYTrungKienVaSaNga1 } from './novels/acYTrungKienVaSaNga1.js';
 import { canTruongTrungKienVaSaNga2 } from './novels/canTruongTrungKienVaSaNga2.js';
 import { dieuTanTrungKienVaSaNga3 } from './novels/dieuTanTrungKienVaSaNga3.js';
@@ -416,18 +27,467 @@ import { diaNgucCongNgu } from './novels/diaNgucCongNgu.js';
 import { diaNgucDienAnhVien } from './novels/diaNgucDienAnhVien.js';
 import { taAmTho } from './novels/taAmTho.js';
 import { taAmTho2 } from './novels/taAmTho2.js';
+import { daoSiCuoiCung } from './novels/daoSiCuoiCung.js';
+import { taChinhLaThienDichCuaCacNguoi } from './novels/taChinhLaThienDichCuaCacNguoi.js';
+import { moCotSu } from './novels/moCotSu.js';
+import { tuThuTayHa } from './novels/tuThuTayHa.js';
+import { baoBoiCuaToiTamMaoToanTap13 } from './novels/baoBoiCuaToiTamMaoToanTap13.js';
+import { naoHocKyTamMaoToanTap14 } from './novels/naoHocKyTamMaoToanTap14.js';
+import { conConHongTranTamMaoToanTap15 } from './novels/conConHongTranTamMaoToanTap15.js';
+import { tamMaoThanMenTamMaoToanTap16 } from './novels/tamMaoThanMenTamMaoToanTap16.js';
+import { thienDuongVuiVeCuaToiTamMaoToanTap17 } from './novels/thienDuongVuiVeCuaToiTamMaoToanTap17.js';
+import { hoaBachHopTrenCaoNguyenTamMaoToanTap18 } from './novels/hoaBachHopTrenCaoNguyenTamMaoToanTap18.js';
+import { linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19 } from './novels/linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19.js';
+import { tamMaoToanTap1ChuyenSaMacSahara } from './novels/tamMaoToanTap1ChuyenSaMacSahara.js';
+import { muaMuaKhongTroLaiTamMaoToanTap } from './novels/muaMuaKhongTroLaiTamMaoToanTap.js';
+import { khocConLacDaTamMaoToanTap } from './novels/khocConLacDaTamMaoToanTap.js';
+import { tamMaoToanTap03GhiChepCuaBuNhinRom } from './novels/tamMaoToanTap03GhiChepCuaBuNhinRom.js';
+import { tamMaoToanTap04DemDiuDang } from './novels/tamMaoToanTap04DemDiuDang.js';
+import { trongMongHoaRoiBietBaoNhieuTamMaoToanTap05 } from './novels/trongMongHoaRoiBietBaoNhieuTamMaoToanTap05.js';
+import { vanThuyThienSonTauBienTamMaoToanTap06 } from './novels/vanThuyThienSonTauBienTamMaoToanTap06.js';
+import { tangBanMotConNguaTamMaoToanTap07 } from './novels/tangBanMotConNguaTamMaoToanTap07.js';
+import { muaSaoBangTamMaoToanTap11 } from './novels/muaSaoBangTamMaoToanTap11.js';
+import { tuyTuongTamMaoToanTap12 } from './novels/tuyTuongTamMaoToanTap12.js';
+import { diHai } from './novels/diHai.js';
+import { khoLauDaoTrangAmDuongTuBien } from './novels/khoLauDaoTrangAmDuongTuBien.js';
+import { matDaoTruyTung } from './novels/matDaoTruyTung.js';
+import { phiThuyDeQuoc } from './novels/phiThuyDeQuoc.js';
+import { tamDongThaiCanhHanhSach } from './novels/tamDongThaiCanhHanhSach.js';
+import { xaThanh } from './novels/xaThanh.js';
+import { danQuocKyNhan } from './novels/danQuocKyNhan.js';
+import { trocCoKy } from './novels/trocCoKy.js';
+import { bachQuyDaHanh } from './novels/bachQuyDaHanh.js';
+import { maDong } from './novels/maDong.js';
+import { hoaThanCuuHaLongXa } from './novels/hoaThanCuuHaLongXa.js';
+import { moKimHieuUyCuuUTuongQuan } from './novels/moKimHieuUyCuuUTuongQuan.js';
+import { thoiLaoDaoTrocYeuDaSamDongPhiPhan } from './novels/thoiLaoDaoTrocYeuDaSamDongPhiPhan.js';
+import { thoiLaoDaoTruyenKyTamThamVoDeDong } from './novels/thoiLaoDaoTruyenKyTamThamVoDeDong.js';
+import { voChungTienCanh } from './novels/voChungTienCanh.js';
+import { daiSaiNhiTayThanhPhongVan } from './novels/daiSaiNhiTayThanhPhongVan.js';
+import { dauChiemLongBietBao1ThatCanBatKimCuong } from './novels/dauChiemLongBietBao1ThatCanBatKimCuong.js';
+import { dauChiemLongBietBao2CuuTuThapTamTai } from './novels/dauChiemLongBietBao2CuuTuThapTamTai.js';
+import { nhatDaiThienSu } from './novels/nhatDaiThienSu.js';
+import { daoMonVangSu } from './novels/daoMonVangSu.js';
+import { daiChuBatLuongNhan } from './novels/daiChuBatLuongNhan.js';
+import { aoThuatThanToa } from './novels/aoThuatThanToa.js';
+import { daoAcMaVongXoayDucVong } from './novels/daoAcMaVongXoayDucVong.js';
+import { duongDanTaiDiGioi } from './novels/duongDanTaiDiGioi.js';
+import { trongSinhTaiDaiChuTaKhaiVoSong } from './novels/trongSinhTaiDaiChuTaKhaiVoSong.js';
+import { phanNghichDichChinhDo } from './novels/phanNghichDichChinhDo.js';
+import { phongQuyTruyenThuyet } from './novels/phongQuyTruyenThuyet.js';
+import { kyMonDuocDienLuc } from './novels/kyMonDuocDienLuc.js';
+import { keXauDaToiTheDay2LucDaoPiepubNet } from './novels/keXauDaToiTheDay2LucDaoPiepubNet.js';
+import { keXauDaToiTheDayLucDaoPiepubNet } from './novels/keXauDaToiTheDayLucDaoPiepubNet.js';
+import { canThiTheGia } from './novels/canThiTheGia.js';
+import { baGaCanhSat } from './novels/baGaCanhSat.js';
+import { xungDotVaTienHoaCuaCacNenVanMinhBo6Tap } from './novels/xungDotVaTienHoaCuaCacNenVanMinhBo6Tap.js';
+import { tuyenTapLichSuChienTranhKinhDienBo9Cuon } from './novels/tuyenTapLichSuChienTranhKinhDienBo9Cuon.js';
+import { troChoiChuaLanhCuaToi } from './novels/troChoiChuaLanhCuaToi.js';
+import { taOThienDinhThuPhePham } from './novels/taOThienDinhThuPhePham.js';
+import { phongKhoiLongThanh } from './novels/phongKhoiLongThanh.js';
+import { oanQuyThon } from './novels/oanQuyThon.js';
+import { laoSonQuyDao } from './novels/laoSonQuyDao.js';
+import { anKinh } from './novels/anKinh.js';
+import { dauTac } from './novels/dauTac.js';
+import { danCungThanCanh } from './novels/danCungThanCanh.js';
+import { noiTuyen } from './novels/noiTuyen.js';
+import { daiPhongBao } from './novels/daiPhongBao.js';
+import { honLoanChiThan } from './novels/honLoanChiThan.js';
+import { danhDeChiChanTuongTieuTo } from './novels/danhDeChiChanTuongTieuTo.js';
+import { canhHieuPhongVan } from './novels/canhHieuPhongVan.js';
+import { dungDocTieuThuyetTrongGioHocCuuBaDaoPiepubNet } from './novels/dungDocTieuThuyetTrongGioHocCuuBaDaoPiepubNet.js';
+import { dungNuongXucXichTrongGioHocCuuBaDaoPiepubNet } from './novels/dungNuongXucXichTrongGioHocCuuBaDaoPiepubNet.js';
+import { tinhChuanKhongCauCuuBaDaoPiepubNet } from './novels/tinhChuanKhongCauCuuBaDaoPiepubNet.js';
+import { daoToiNgucMaTinhThuongNguyetPiepubNet } from './novels/daoToiNgucMaTinhThuongNguyetPiepubNet.js';
+import { daiHaVuongHauNhatTichYenVuPiepubNet } from './novels/daiHaVuongHauNhatTichYenVuPiepubNet.js';
+import { daoBatNgu } from './novels/daoBatNgu.js';
+import { amLuuCuuHaKyAnLiepYDuongPiepubNet } from './novels/amLuuCuuHaKyAnLiepYDuongPiepubNet.js';
+import { vongLinhThu } from './novels/vongLinhThu.js';
+import { tanMatTruongKiemCoDocMachKhachPiepubNet } from './novels/tanMatTruongKiemCoDocMachKhachPiepubNet.js';
+import { truongSinhChiDiChanNguLaoNhanPiepubNet } from './novels/truongSinhChiDiChanNguLaoNhanPiepubNet.js';
+import { trenLanSuongMu } from './novels/trenLanSuongMu.js';
+import { thuTichNguY } from './novels/thuTichNguY.js';
+import { thanhNangThiY15BoHauTruyenLoBanXichPiepubNet } from './novels/thanhNangThiY15BoHauTruyenLoBanXichPiepubNet.js';
+import { quyDiMatTheKhaiCucTuCheBachUcMinhTeMaBinhPiepubNet } from './novels/quyDiMatTheKhaiCucTuCheBachUcMinhTeMaBinhPiepubNet.js';
+import { quyDaoChiChu } from './novels/quyDaoChiChu.js';
+import { nhatPhamTuTien } from './novels/nhatPhamTuTien.js';
+import { nhatKiemPhaKhaiSinhTuLoThanBiHienPiepubNet } from './novels/nhatKiemPhaKhaiSinhTuLoThanBiHienPiepubNet.js';
+import { nhanTaiDongKinhPhapNoiCuongDoTrucDiepCaoPiepubNet } from './novels/nhanTaiDongKinhPhapNoiCuongDoTrucDiepCaoPiepubNet.js';
+import { amSat1905ToanTap } from './novels/amSat1905ToanTap.js';
+import { matMaChungNamSonBo12 } from './novels/matMaChungNamSonBo12.js';
+import { maThuatGiangHoDuongTuPhuongPiepubNet } from './novels/maThuatGiangHoDuongTuPhuongPiepubNet.js';
+import { lanLonMatTheMotMinhThanhTien } from './novels/lanLonMatTheMotMinhThanhTien.js';
+import { kinhKyVangSinhKhuyetPiepubNet } from './novels/kinhKyVangSinhKhuyetPiepubNet.js';
+import { khungBoPhienTruongHaoAmDiaCauDuPiepubNet } from './novels/khungBoPhienTruongHaoAmDiaCauDuPiepubNet.js';
+import { hongHoangDieuTraVienDichNamPiepubNet } from './novels/hongHoangDieuTraVienDichNamPiepubNet.js';
+import { lenhTruyNaKinhHoang } from './novels/lenhTruyNaKinhHoang.js';
+import { cucCuKhungBoDanChiNhatTieuGianPiepubNet } from './novels/cucCuKhungBoDanChiNhatTieuGianPiepubNet.js';
+import { chiQuaiThuKimSacMatLyHoaPiepubNet } from './novels/chiQuaiThuKimSacMatLyHoaPiepubNet.js';
+import { phatThanhKinhDi } from './novels/phatThanhKinhDi.js';
+import { maoSonQuyVuong } from './novels/maoSonQuyVuong.js';
+import { motCauNganNguDoSoVaDatGia } from './novels/motCauNganNguDoSoVaDatGia.js';
+import { moiLienHeMauMu } from './novels/moiLienHeMauMu.js';
+import { matTroiLucNuaDem } from './novels/matTroiLucNuaDem.js';
+import { macbeth } from './novels/macbeth.js';
+import { nguoiPhuNuTrongThuVienTheWomanInTheLibrary } from './novels/nguoiPhuNuTrongThuVienTheWomanInTheLibrary.js';
+import { ngoiNhaCuoiCungTrenPhoNeedlessTheLastHouseOnNeedlessStreet } from './novels/ngoiNhaCuoiCungTrenPhoNeedlessTheLastHouseOnNeedlessStreet.js';
+import { haiMuoiHaiVuSatHaiMadisonMay } from './novels/haiMuoiHaiVuSatHaiMadisonMay.js';
+import { acQuyDuaNguoiVeNhaTheDevilTakesYouHome } from './novels/acQuyDuaNguoiVeNhaTheDevilTakesYouHome.js';
+import { tamVuAnHoanHaoEightPerfectMurders } from './novels/tamVuAnHoanHaoEightPerfectMurders.js';
+import { keDangPhaiChetTheKindWorthKilling } from './novels/keDangPhaiChetTheKindWorthKilling.js';
+import { lanCuoiToiNoiDoiTheLastTimeILied } from './novels/lanCuoiToiNoiDoiTheLastTimeILied.js';
+import { cotTruyenThePlot } from './novels/cotTruyenThePlot.js';
+import { acQuyVaLanNuocToi } from './novels/acQuyVaLanNuocToi.js';
+import { troLaiLangChaiNhoNam1982NhatBoiBangNinhMongThuyPiepubNet } from './novels/troLaiLangChaiNhoNam1982NhatBoiBangNinhMongThuyPiepubNet.js';
+import { tuyenTapXuatSacNhatCuaGregEganGregEganPiepubNet } from './novels/tuyenTapXuatSacNhatCuaGregEganGregEganPiepubNet.js';
+import { tenLuaDayCotTheClockworkRocketGregEganPiepubNet } from './novels/tenLuaDayCotTheClockworkRocketGregEganPiepubNet.js';
+import { zendegiGregEganPiepubNet } from './novels/zendegiGregEganPiepubNet.js';
+import { anhRucChayIncandescenceGregEganPiepubNet } from './novels/anhRucChayIncandescenceGregEganPiepubNet.js';
+import { bacThangSchildSchildSLadder } from './novels/bacThangSchildSchildSLadder.js';
+import { luminousGregEganPiepubNet } from './novels/luminousGregEganPiepubNet.js';
+import { diasporaGregEganPiepubNet } from './novels/diasporaGregEganPiepubNet.js';
+import { axiomaticGregEgan } from './novels/axiomaticGregEgan.js';
+import { cachLyQuarantineGregEganPiepubNet } from './novels/cachLyQuarantineGregEganPiepubNet.js';
+import { vuAnMangCuoiCungNoiTanTheTheLastMurderAtTheEndOfTheWorldStuartTurtonPiepubNet } from './novels/vuAnMangCuoiCungNoiTanTheTheLastMurderAtTheEndOfTheWorldStuartTurtonPiepubNet.js';
+import { bayCaiChetCuaEvelynHardcastleTheSevenDeathsOfEvelynHardcastleStuartTurtonPiepubNet } from './novels/bayCaiChetCuaEvelynHardcastleTheSevenDeathsOfEvelynHardcastleStuartTurtonPiepubNet.js';
+import { chaMeLamPhepTruConTreLamPhepCongNhamNhuMauPiepubNet } from './novels/chaMeLamPhepTruConTreLamPhepCongNhamNhuMauPiepubNet.js';
+import { thichKhachChiVuongDapTuyetChanNhanPiepubNet } from './novels/thichKhachChiVuongDapTuyetChanNhanPiepubNet.js';
+import { chiGaiToiLaDaiMinhTinhMaiBaoTieuLangQuanPiepibNet } from './novels/chiGaiToiLaDaiMinhTinhMaiBaoTieuLangQuanPiepibNet.js';
+import { cuuBaDaoToanHeLietCuuBaDaoPiepubNet } from './novels/cuuBaDaoToanHeLietCuuBaDaoPiepubNet.js';
+import { bachTienDungTieuThuyetToanTapTronBo5QuyenBachTienDungPiepubNet } from './novels/bachTienDungTieuThuyetToanTapTronBo5QuyenBachTienDungPiepubNet.js';
+import { troChoiNayCungQuaChanThucRoiThanTinhLlPiepubNet } from './novels/troChoiNayCungQuaChanThucRoiThanTinhLlPiepubNet.js';
+import { trieuDuongCanhSuTracMucNhanPiepubNet } from './novels/trieuDuongCanhSuTracMucNhanPiepubNet.js';
+import { laoBinhTanCanhTracMucNhanPiepubNet } from './novels/laoBinhTanCanhTracMucNhanPiepubNet.js';
+import { tuyenTapToanTapDuHoaBo13TapDuHoaPiepubNet } from './novels/tuyenTapToanTapDuHoaBo13TapDuHoaPiepubNet.js';
+import { tieuTranKyDamThatNguyetPiepubNet } from './novels/tieuTranKyDamThatNguyetPiepubNet.js';
+import { anTuAnthonyHorowitzPiepubNet } from './novels/anTuAnthonyHorowitzPiepubNet.js';
+import { ngonTuLaAnMangAnthonyHorowitzPiepubNet } from './novels/ngonTuLaAnMangAnthonyHorowitzPiepubNet.js';
+import { anMangHoaNguyetAnthonyHorowitzPiepubNet } from './novels/anMangHoaNguyetAnthonyHorowitzPiepubNet.js';
+import { anMangChimAcLaAnthonyHorowitzPiepubNet } from './novels/anMangChimAcLaAnthonyHorowitzPiepubNet.js';
+import { cauHoiChiMangTheKillerQuestionJaniceHallettPiepubNet } from './novels/cauHoiChiMangTheKillerQuestionJaniceHallettPiepubNet.js';
+import { giamKhaoTheExaminerJaniceHallettPiepubNet } from './novels/giamKhaoTheExaminerJaniceHallettPiepubNet.js';
+import { biAnCacThienThanAlpertonTheMysteriousCaseOfTheAlpertonAngelsJaniceHallettPiepubNet } from './novels/biAnCacThienThanAlpertonTheMysteriousCaseOfTheAlpertonAngelsJaniceHallettPiepubNet.js';
+import { matMaTwyfordTheTwyfordCodeJaniceHallettPiepubNet } from './novels/matMaTwyfordTheTwyfordCodeJaniceHallettPiepubNet.js';
+import { loiKhanCauTheAppealJaniceHallettPiepubNet } from './novels/loiKhanCauTheAppealJaniceHallettPiepubNet.js';
+import { keSanDauNguoiHeadhunters } from './novels/keSanDauNguoiHeadhunters.js';
+import { dangCuuChuoc } from './novels/dangCuuChuoc.js';
+import { ngoiNhaDem } from './novels/ngoiNhaDem.js';
+import { gaGhenTuongVaNhungTruyenKhac } from './novels/gaGhenTuongVaNhungTruyenKhac.js';
+import { chimCoDo } from './novels/chimCoDo.js';
+import { nguoiTuyet } from './novels/nguoiTuyet.js';
+import { ngoiSaoCuaQuy } from './novels/ngoiSaoCuaQuy.js';
+import { nuThanBaoThu } from './novels/nuThanBaoThu.js';
+import { vuongQuoc } from './novels/vuongQuoc.js';
+import { huongGiangThanThamPhucNhiTuMaTuTap1 } from './novels/huongGiangThanThamPhucNhiTuMaTuTap1.js';
+import { huongGiangThanThamPhucNhiTuMaTu2SinhTuQuyetChien } from './novels/huongGiangThanThamPhucNhiTuMaTu2SinhTuQuyetChien.js';
+import { huongGiangThanThamPhucNhiTuMaTu3QuyenThoTrongLai } from './novels/huongGiangThanThamPhucNhiTuMaTu3QuyenThoTrongLai.js';
+import { fyodorDostoevskyConBaoTuHoi18461847CuocDoiQuaThuTuHoiKyVaPheBinh } from './novels/fyodorDostoevskyConBaoTuHoi18461847CuocDoiQuaThuTuHoiKyVaPheBinh.js';
+import { bachKhoaToanThuVuTruTapHopNguonTuLieuTuCacCoQuanThienVanVaHocThuatHangDauTronBo6Quyen } from './novels/bachKhoaToanThuVuTruTapHopNguonTuLieuTuCacCoQuanThienVanVaHocThuatHangDauTronBo6Quyen.js';
+import { khongChiCanhGioiToanTapViLaiPhucAm } from './novels/khongChiCanhGioiToanTapViLaiPhucAm.js';
+import { muoiKieuNguoiAiDangQuyetDinhLuaChonThienAcCuaChungTa } from './novels/muoiKieuNguoiAiDangQuyetDinhLuaChonThienAcCuaChungTa.js';
+import { thiNhanQuyenThienNhai } from './novels/thiNhanQuyenThienNhai.js';
+import { nhatKyCongTacDonCongAnThanNuSon } from './novels/nhatKyCongTacDonCongAnThanNuSon.js';
+import { tiengDongTrenLau } from './novels/tiengDongTrenLau.js';
+import { thuGioiTuyenTapTruyenNganUongTangKy } from './novels/thuGioiTuyenTapTruyenNganUongTangKy.js';
+import { toanTapLichSuChienTranhTheGioiThuHaiBo38Tap } from './novels/toanTapLichSuChienTranhTheGioiThuHaiBo38Tap.js';
+import { longTocTronBo7Tap } from './novels/longTocTronBo7Tap.js';
+import { tuyenTapTruyenNganAntonChekhov } from './novels/tuyenTapTruyenNganAntonChekhov.js';
+import { yeuEmNhuYeuSinhMenh } from './novels/yeuEmNhuYeuSinhMenh.js';
+import { viThanh } from './novels/viThanh.js';
+import { tuLinhThuTuyenTapTruyenHPLovecraft } from './novels/tuLinhThuTuyenTapTruyenHPLovecraft.js';
+import { tuyenTap6TacPhamKinhDienCuaErichMariaRemarque } from './novels/tuyenTap6TacPhamKinhDienCuaErichMariaRemarque.js';
+import { toiVaDiaDan } from './novels/toiVaDiaDan.js';
+import { tuyenTapAltayLyQuyen } from './novels/tuyenTapAltayLyQuyen.js';
+import { vanPhongThamTuNgoKyTronBo9Quyen } from './novels/vanPhongThamTuNgoKyTronBo9Quyen.js';
+import { tieuDaoDu } from './novels/tieuDaoDu.js';
+import { tuDoSonKhongTruyen } from './novels/tuDoSonKhongTruyen.js';
+import { quyDiKhoGietXinLoiToiMoiLaBatTuThatSu } from './novels/quyDiKhoGietXinLoiToiMoiLaBatTuThatSu.js';
+import { toiTienDu } from './novels/toiTienDu.js';
+import { thoatKhoiNguyetLuongDa } from './novels/thoatKhoiNguyetLuongDa.js';
+import { thanThoaiBacAu } from './novels/thanThoaiBacAu.js';
+import { thuMaThuKy } from './novels/thuMaThuKy.js';
+import { thoatKhoiThuVien } from './novels/thoatKhoiThuVien.js';
+import { thanHoaThu } from './novels/thanHoaThu.js';
+import { thamKim } from './novels/thamKim.js';
+import { suSongVanHanhNhuTheNao } from './novels/suSongVanHanhNhuTheNao.js';
+import { vuongBaiTienHoa } from './novels/vuongBaiTienHoa.js';
+import { taCoMeTung } from './novels/taCoMeTung.js';
+import { sucManhCuaThoiGian } from './novels/sucManhCuaThoiGian.js';
+import { tacCanh } from './novels/tacCanh.js';
+import { quaiDamBenhVienTuThucHiepTeDuongDongHoaTrung } from './novels/quaiDamBenhVienTuThucHiepTeDuongDongHoaTrung.js';
+import { taTuDiaNgucDenNamSinhTuNhanGian } from './novels/taTuDiaNgucDenNamSinhTuNhanGian.js';
+import { tamThiNhan } from './novels/tamThiNhan.js';
+import { phapYTuThiPhongGiaiPhauToanTap3Cuon } from './novels/phapYTuThiPhongGiaiPhauToanTap3Cuon.js';
+import { phuongChu } from './novels/phuongChu.js';
+import { tiemSachDemKhuya } from './novels/tiemSachDemKhuya.js';
+import { phucThu } from './novels/phucThu.js';
+import { quangNaoVuTon } from './novels/quangNaoVuTon.js';
+import { sieuThanCoGioiSu } from './novels/sieuThanCoGioiSu.js';
+import { nuoiDayConVuaVanPhuongPhapNuoiDayTheoCotMocPhatTrien06TuoiNheNhangVaHieuQua } from './novels/nuoiDayConVuaVanPhuongPhapNuoiDayTheoCotMocPhatTrien06TuoiNheNhangVaHieuQua.js';
+import { nhatThietCanh } from './novels/nhatThietCanh.js';
+import { nhatKyNguoiDien } from './novels/nhatKyNguoiDien.js';
+import { quangQuaiLucLyTrinhThamXa } from './novels/quangQuaiLucLyTrinhThamXa.js';
+import { nguyenDiaDaoLy } from './novels/nguyenDiaDaoLy.js';
+import { nhungChiTietCuaLichSuTronBo5Quyen } from './novels/nhungChiTietCuaLichSuTronBo5Quyen.js';
+import { nghiXuongQuySu } from './novels/nghiXuongQuySu.js';
+import { lyQuyenTacPhamHopTap } from './novels/lyQuyenTacPhamHopTap.js';
+import { sieuPhamTuongSu } from './novels/sieuPhamTuongSu.js';
+import { nganHaDeQuocTronBo15Quyen } from './novels/nganHaDeQuocTronBo15Quyen.js';
+import { luuBach } from './novels/luuBach.js';
+import { matDanhDTronBo4TapJokerGame } from './novels/matDanhDTronBo4TapJokerGame.js';
+import { moPhongPham } from './novels/moPhongPham.js';
+import { phaMieuHuuThanTien } from './novels/phaMieuHuuThanTien.js';
+import { danDieuCucDiVanLuc6VoBienMinhGioi } from './novels/danDieuCucDiVanLuc6VoBienMinhGioi.js';
+import { kienDiaVaTuDaoCuaPhatGiao } from './novels/kienDiaVaTuDaoCuaPhatGiao.js';
+import { fyodorDostoevskyKhoiNguyen18211845CuocDoiQuaThuTuHoiKyVaPheBinh } from './novels/fyodorDostoevskyKhoiNguyen18211845CuocDoiQuaThuTuHoiKyVaPheBinh.js';
+import { hoSoAnMangDoThi } from './novels/hoSoAnMangDoThi.js';
+import { hoSoAnMangLamThanh } from './novels/hoSoAnMangLamThanh.js';
+import { hanhTrinhThoiGianSauUnderlandADeepTimeJourney } from './novels/hanhTrinhThoiGianSauUnderlandADeepTimeJourney.js';
+import { duoiKhoiMayBaNganBaoThapHanhTrinhVanHoaNamNuocDongNamA } from './novels/duoiKhoiMayBaNganBaoThapHanhTrinhVanHoaNamNuocDongNamA.js';
+import { nguoiChoiTrinhTu } from './novels/nguoiChoiTrinhTu.js';
+import { dongMucTruong } from './novels/dongMucTruong.js';
+import { lanhHuyetPhapY } from './novels/lanhHuyetPhapY.js';
+import { diHoSo1KinhHonMeTung } from './novels/diHoSo1KinhHonMeTung.js';
+import { denTruocLucNuaDem } from './novels/denTruocLucNuaDem.js';
+import { duaConCuaSuongMuTronBo6CuonChinhTruyenAmpNgoaiTruyen } from './novels/duaConCuaSuongMuTronBo6CuonChinhTruyenAmpNgoaiTruyen.js';
+import { khungBoVongVan } from './novels/khungBoVongVan.js';
+import { phongPhatSongTrucTiepPhauThuat } from './novels/phongPhatSongTrucTiepPhauThuat.js';
+import { daoGiaoCoBanThuongThuc } from './novels/daoGiaoCoBanThuongThuc.js';
+import { danhSachDiNguyenGhiChepCuaMotNguoiLamCongTacChamSocCuoiDoi } from './novels/danhSachDiNguyenGhiChepCuaMotNguoiLamCongTacChamSocCuoiDoi.js';
+import { danDieuCucDiVanLuc3HuyetHaiQuyThuyen } from './novels/danDieuCucDiVanLuc3HuyetHaiQuyThuyen.js';
+import { dauDuongTapTroToanBanToanChuToanDich } from './novels/dauDuongTapTroToanBanToanChuToanDich.js';
+import { daoSiDaTruongKiem } from './novels/daoSiDaTruongKiem.js';
+import { dorothyCamMatSachDien } from './novels/dorothyCamMatSachDien.js';
+import { daHanhHoangTuoc } from './novels/daHanhHoangTuoc.js';
+import { dieuThuTamY } from './novels/dieuThuTamY.js';
+import { damHienThanhMauLaGietChoNguoiXem } from './novels/damHienThanhMauLaGietChoNguoiXem.js';
+import { daiTongThanThamChi } from './novels/daiTongThanThamChi.js';
+import { cuuLongDaiQuan } from './novels/cuuLongDaiQuan.js';
+import { chienTranhVoiHoaBinhSuKetThucCuaNgoaiGiaoVaSuSuyTanAnhHuongCuaMy } from './novels/chienTranhVoiHoaBinhSuKetThucCuaNgoaiGiaoVaSuSuyTanAnhHuongCuaMy.js';
+import { cuc749BiVanToanTap } from './novels/cuc749BiVanToanTap.js';
+import { danGianQuyVanThucLucChiAmDuongTienSinh } from './novels/danGianQuyVanThucLucChiAmDuongTienSinh.js';
+import { buocRaKhoiQuanNiemChanLyDuyNhat } from './novels/buocRaKhoiQuanNiemChanLyDuyNhat.js';
+import { biNang } from './novels/biNang.js';
+import { blue } from './novels/blue.js';
+import { banCoLonViTheToiThuongCuaMyVaCacMenhLenhDiaChienLuoc } from './novels/banCoLonViTheToiThuongCuaMyVaCacMenhLenhDiaChienLuoc.js';
+import { daiHocKinhHoang } from './novels/daiHocKinhHoang.js';
+import { n12QuyLuatCuocDoiPhuongThuocGiaiDocChoSuHonLoan } from './novels/12QuyLuatCuocDoiPhuongThuocGiaiDocChoSuHonLoan.js';
+import { n1988ToiMuonNoiChuyenVoiTheGioiNay } from './novels/1988ToiMuonNoiChuyenVoiTheGioiNay.js';
+import { n13BacThangBienMat } from './novels/13BacThangBienMat.js';
+import { cauChuyenKieuNhatNayKhongQuaLanh } from './novels/cauChuyenKieuNhatNayKhongQuaLanh.js';
+import { atChuBai } from './novels/atChuBai.js';
+import { bachNhatPhucMa } from './novels/bachNhatPhucMa.js';
+import { daiTongSu } from './novels/daiTongSu.js';
+import { chuThienDauAnh } from './novels/chuThienDauAnh.js';
+import { amDuongDaiLyNhan } from './novels/amDuongDaiLyNhan.js';
+import { danGianPhongThuyKyDamToanTap } from './novels/danGianPhongThuyKyDamToanTap.js';
+import { deTamTrongNhanCach } from './novels/deTamTrongNhanCach.js';
+import { moiNguoiTrongGiaDinhToiDeuTungGietAiDo } from './novels/moiNguoiTrongGiaDinhToiDeuTungGietAiDo.js';
+import { huongViSuoiAmTamHon } from './novels/huongViSuoiAmTamHon.js';
+import { tiemNamHoa } from './novels/tiemNamHoa.js';
+import { niemMacNhanGian } from './novels/niemMacNhanGian.js';
+import { niemMacTichDich } from './novels/niemMacTichDich.js';
+import { niemMacHuynhDe } from './novels/niemMacHuynhDe.js';
+import { niemMacChienSi } from './novels/niemMacChienSi.js';
+import { niemMacTrinhTham } from './novels/niemMacTrinhTham.js';
+import { keSatNhanVinhVien } from './novels/keSatNhanVinhVien.js';
+import { oanhTacTokyo1942TranDanhPhucHanTranChauCangCuaNguoiMy } from './novels/oanhTacTokyo1942TranDanhPhucHanTranChauCangCuaNguoiMy.js';
+import { nhiHaoThuTruongToanTap } from './novels/nhiHaoThuTruongToanTap.js';
+import { duyenTheGianMoiTuongNgoDeuLaCuuBietTrungPhung } from './novels/duyenTheGianMoiTuongNgoDeuLaCuuBietTrungPhung.js';
+import { chuyenDuaManDang } from './novels/chuyenDuaManDang.js';
+import { namHoaKinhTrangTu } from './novels/namHoaChanKinhTrangTu.js';
+import { nhanGianThaoMoc } from './novels/nhanGianThaoMoc.js';
+import { benBoPhaiSongNgachNhiCoNap } from './novels/benBoPhaiSongNgachNhiCoNap.js';
+import { thanhHoanTamQuyen } from './novels/thanhHoanTamQuyen.js';
+import { keChoBanNgheMotCauChuyenDungKhocNhe } from './novels/keChoBanNgheMotCauChuyenDungKhocNhe.js';
+import { hongNamLucNu } from './novels/hongNamLucNu.js';
+import { taLaPhongDoDaiDe } from './novels/taLaPhongDoDaiDe.js';
+import { tuyenTapKindaichiKosuke } from './novels/tuyenTapKindaichiKosuke.js';
+import { toiVoKhaXa } from './novels/toiVoKhaXa.js';
+import { hoSoDieuTraSuKienSieuNhien } from './novels/hoSoDieuTraSuKienSieuNhien.js';
+import { thamHaiDuTan } from './novels/thamHaiDuTan.js';
+import { hoangHonPhanGioi } from './novels/hoangHonPhanGioi.js';
+import { quyViNhanGian2 } from './novels/quyViNhanGian2.js';
+import { aiFirstLeader } from './novels/aiFirstLeader.js';
+import { laoTuHeisenberg } from './novels/laoTuHeisenberg.js';
+import { matMaLuanNgu } from './novels/matMaLuanNgu.js';
+import { daiDuongBatLuongNhan } from './novels/daiDuongBatLuongNhan.js';
+import { cuongRon } from './novels/cuongRon.js';
+import { hienTeHuVo } from './novels/hienTeHuVo.js';
+import { truongThiKhoaCu } from './novels/truongThiKhoaCu.js';
+import { matThatPharaoh } from './novels/matThatPharaoh.js';
+import { theThirst } from './novels/theThirst.js';
+import { knife } from './novels/knife.js';
+import { police } from './novels/police.js';
+import { phantom } from './novels/phantom.js';
+import { theLeopard } from './novels/theLeopard.js';
+import { phatKhoiCuoiCung } from './novels/phatKhoiCuoiCung.js';
+import { thienHaKhongCoBiKipVoDichBonDongRuoiMotCuon } from './novels/thienHaKhongCoBiKipVoDichBonDongRuoiMotCuon.js';
+import { tuyetMu } from './novels/tuyetMu.js';
+import { nhungDieuQuanTrongKhiLamChaMe } from './novels/nhungDieuQuanTrongKhiLamChaMe.js';
+import { dongBacVangSuHacDaoPhongVan } from './novels/dongBacVangSuHacDaoPhongVan.js';
+import { taChinhLaYeuQuai } from './novels/taChinhLaYeuQuai.js';
+import { banLiep } from './novels/banLiep.js';
+import { phuongPhapTuDuyHeThong } from './novels/phuongPhapTuDuyHeThong.js';
+import { doiMatVucThamMua2Tap2LanhHuyetPhiDang } from './novels/doiMatVucThamMua2Tap2LanhHuyetPhiDang.js';
+import { doiMatVucThamMua2Tap1DaThuChiHa } from './novels/doiMatVucThamMua2Tap1DaThuChiHa.js';
+import { doiMatVucTham3ToiDuTan } from './novels/doiMatVucTham3ToiDuTan.js';
+import { doiMatVucTham2AmVoThanh } from './novels/doiMatVucTham2AmVoThanh.js';
+import { doiMatVucTham1AcNhuCau } from './novels/doiMatVucTham1AcNhuCau.js';
+import { hoSoAnMang2RungThiengNuocDoc } from './novels/hoSoAnMang2RungThiengNuocDoc.js';
+import { sonQuyLai } from './novels/sonQuyLai.js';
+import { muQuang } from './novels/muQuang.js';
+import { cuocDoiQuyDiCuaToi } from './novels/cuocDoiQuyDiCuaToi.js';
+import { boBaTrongAn } from './novels/boBaTrongAn.js';
+import { dienTichCamMatCuaDorothy } from './novels/dienTichCamMatCuaDorothy.js';
+import { chuaLanhLuongTu } from './novels/chuaLanhLuongTu.js';
+import { nhoMotQuenBaHai } from './novels/nhoMotQuenBaHai.js';
+import { deCheMaCaRong } from './novels/deCheMaCaRong.js';
+import { deCheNguyenRua } from './novels/deCheNguyenRua.js';
+import { deCheBinhMinh } from './novels/deCheBinhMinh.js';
+import { daPhongMon } from './novels/daPhongMon.js';
+import { tamDoChi } from './novels/tamDoChi.js';
+import { nhungNamThangToiLamNguoiChim } from './novels/nhungNamThangToiLamNguoiChim.js';
+import { thuatGiaKim } from './novels/thuatGiaKim.js';
+import { chimRuoiRucChay } from './novels/chimRuoiRucChay.js';
+import { vuonDiaDangDauTienCuaPhongTuKy } from './novels/vuonDiaDangDauTienCuaPhongTuKy.js';
+import { canPhongKinCuaSchrodinger } from './novels/canPhongKinCuaSchrodinger.js';
+import { coOpetition } from './novels/coOpetition.js';
+import { oLechNhiet } from './novels/oLechNhiet.js';
+import { cauChuyenVaoNgayToiChet } from './novels/cauChuyenVaoNgayToiChet.js';
+import { thamTuIen } from './novels/thamTuIen.js';
+import { lamBachXa } from './novels/lamBachXa.js';
+import { emMaiAiSeLuuLaiTrongTheXacNay } from './novels/emMaiAiSeLuuLaiTrongTheXacNay.js';
+import { canhOngHuongDuongNoiXaXam } from './novels/canhOngHuongDuongNoiXaXam.js';
+import { troChoiCoOn } from './novels/troChoiCoOn.js';
+import { quaHaTot } from './novels/quaHaTot.js';
+import { dacNhiemChongLuaDao } from './novels/dacNhiemChongLuaDao.js';
+import { tamThiNgu } from './novels/tamThiNgu.js';
+import { theCockroaches } from './novels/theCockroaches.js';
+import { daiYLangNhien } from './novels/daiYLangNhien.js';
+import { bachLocNguyen } from './novels/bachLocNguyen.js';
+import { phuDuBaNgayDaoSat } from './novels/phuDuBaNgayDaoSat.js';
+import { amLoi } from './novels/amLoi.js';
+import { chienDichSanCao } from './novels/chienDichSanCao.js';
+import { theMountainInTheSea } from './novels/theMountainInTheSea.js';
+import { nguyenToi } from './novels/nguyenToi.js';
+import { moKimQuyetQuyMonThienSu } from './novels/moKimQuyetQuyMonThienSu.js';
+import { coSuMieuCuong2 } from './novels/coSuMieuCuong2.js';
+import { khucCaCuaKeMoDaChetVaGrimscribe } from './novels/khucCaCuaKeMoDaChetVaGrimscribe.js';
+import { muaThuNam } from './novels/muaThuNam.js';
+import { congThachTru } from './novels/congThachTru.js';
+import { bauTroiDa } from './novels/bauTroiDa.js';
+import { nhungNamThangToiLamThayAmDuong } from './novels/nhungNamThangToiLamThayAmDuong.js';
+import { cucQuanLyTruyenThuyet } from './novels/cucQuanLyTruyenThuyet.js';
+import { duongCuuTamBoKhuc } from './novels/duongCuuTamBoKhuc.js';
+import { diaCauLangThang } from './novels/diaCauLangThang.js';
+import { phuongChuotCho } from './novels/phuongChuotCho.js';
+import { monLinhQuaiDam } from './novels/monLinhQuaiDam.js';
+import { duoiConPhatGia } from './novels/duoiConPhatGia.js';
+import { phapYQuocDan } from './novels/phapYQuocDan.js';
+import { vangRongMeHoac } from './novels/vangRongMeHoac.js';
+import { danhDe } from './novels/danhDe.js';
+import { nangNangVaNang } from './novels/nangNangVaNang.js';
+import { daoSiKhongDeChoc } from './novels/daoSiKhongDeChoc.js';
+import { tangPhong } from './novels/tangPhong.js';
+import { tamXoaKich } from './novels/tamXoaKich.js';
+import { chungTaSongTaiNamKinh } from './novels/chungTaSongTaiNamKinh.js';
+import { theWorldatWorkHandbook } from './novels/theWorldatWorkHandbook.js';
+import { trungKhanhMeThanh } from './novels/trungKhanhMeThanh.js';
+import { chetTrenSaoHoa } from './novels/chetTrenSaoHoa.js';
+import { theBat } from './novels/theBat.js';
+import { satThien } from './novels/satThien.js';
+import { chuCamSonHai } from './novels/chuCamSonHai.js';
+import { hauDaLoiHinhTrinh } from './novels/hauDaLoiHinhTrinh.js';
+import { ladyJokerTap1 } from './novels/ladyJokerTap1.js';
+import { ladyJokerTap2 } from './novels/ladyJokerTap2.js';
+import { benhVienSo444 } from './novels/benhVienSo444.js';
+import { tiepThi70 } from './novels/tiepThi70.js';
+import { daoTuChu } from './novels/daoTuChu.js';
+import { hauVeDongQuanTruongKy } from './novels/hauVeDongQuanTruongKy.js';
+import { khieuDaiThan } from './novels/khieuDaiThan.js';
+import { gocNhoAltay } from './novels/gocNhoAltay.js';
+import { tuyetTrungHanDaoHanh } from './novels/tuyetTrungHanDaoHanh.js';
+import { bachVienKhachSan } from './novels/bachVienKhachSan.js';
+import { altayCuaToi } from './novels/altayCuaToi.js';
+import { ngungUyenChiMau } from './novels/ngungUyenChiMau.js';
+import { mieuCuongDaoSu } from './novels/mieuCuongDaoSu.js';
+import { coSuMieuCuong } from './novels/coSuMieuCuong.js';
+import { banTronChiMang } from './novels/banTronChiMang.js';
+import { kiemLai } from './novels/kiemLai.js';
+import { daiKichDoi } from './novels/daiKichDoi.js';
 
 export const BOOKS = [
-  daoMonVangSu,
-  nhatDaiThienSu,
-  dauChiemLongBietBao2CuuTuThapTamTai,
-  dauChiemLongBietBao1ThatCanBatKimCuong,
-  daiSaiNhiTayThanhPhongVan,
-  voChungTienCanh,
-  thoiLaoDaoTruyenKyTamThamVoDeDong,
-  thoiLaoDaoTrocYeuDaSamDongPhiPhan,
-  moKimHieuUyCuuUTuongQuan,
+  hanThienTu,
+  daoQuan,
+  doThiAmDuongSu,
+  banTronTuThan,
+  acMaCongNgu,
+  boSachDuBaoXuHuongTienPhongTronBo9Quyen,
+  chaoMungToiThanhPhoQuyTac,
+  canhSatHinhSuTranManhToDieuTraAnDacBietTronBo3Tap,
+  coMieuCamDia,
+  nguHanhThien,
+  naoDongTamQuoc,
+  suPhuCuaTaLaQuanTai,
+  thaiBinhKhachSan,
+  titanKhongTiengNguoi,
+  daoTruongThoiDaiBienRoi,
+  docGiacThu,
+  oCungTa,
+  acYTrungKienVaSaNga1,
+  canTruongTrungKienVaSaNga2,
+  dieuTanTrungKienVaSaNga3,
+  thinhNoTrungKienVaSaNga4,
+  khanhDuNien,
+  daiDaoTrieuThien,
+  diTung,
+  maQuyKhaoQuyen,
+  diaNgucCongNgu,
+  diaNgucDienAnhVien,
+  taAmTho,
+  taAmTho2,
+  daoSiCuoiCung,
+  taChinhLaThienDichCuaCacNguoi,
+  moCotSu,
+  tuThuTayHa,
+  baoBoiCuaToiTamMaoToanTap13,
+  naoHocKyTamMaoToanTap14,
+  conConHongTranTamMaoToanTap15,
+  tamMaoThanMenTamMaoToanTap16,
+  thienDuongVuiVeCuaToiTamMaoToanTap17,
+  hoaBachHopTrenCaoNguyenTamMaoToanTap18,
+  linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19,
+  tamMaoToanTap1ChuyenSaMacSahara,
+  muaMuaKhongTroLaiTamMaoToanTap,
+  khocConLacDaTamMaoToanTap,
+  tamMaoToanTap03GhiChepCuaBuNhinRom,
+  tamMaoToanTap04DemDiuDang,
+  trongMongHoaRoiBietBaoNhieuTamMaoToanTap05,
+  vanThuyThienSonTauBienTamMaoToanTap06,
+  tangBanMotConNguaTamMaoToanTap07,
+  muaSaoBangTamMaoToanTap11,
+  tuyTuongTamMaoToanTap12,
+  diHai,
+  khoLauDaoTrangAmDuongTuBien,
+  matDaoTruyTung,
+  phiThuyDeQuoc,
+  tamDongThaiCanhHanhSach,
+  xaThanh,
+  danQuocKyNhan,
+  trocCoKy,
+  bachQuyDaHanh,
+  maDong,
   hoaThanCuuHaLongXa,
+  moKimHieuUyCuuUTuongQuan,
+  thoiLaoDaoTrocYeuDaSamDongPhiPhan,
+  thoiLaoDaoTruyenKyTamThamVoDeDong,
+  voChungTienCanh,
+  daiSaiNhiTayThanhPhongVan,
+  dauChiemLongBietBao1ThatCanBatKimCuong,
+  dauChiemLongBietBao2CuuTuThapTamTai,
+  nhatDaiThienSu,
+  daoMonVangSu,
   daiChuBatLuongNhan,
   aoThuatThanToa,
   daoAcMaVongXoayDucVong,
@@ -641,8 +701,8 @@ export const BOOKS = [
   chuThienDauAnh,
   amDuongDaiLyNhan,
   danGianPhongThuyKyDamToanTap,
-  deTamTrongNhanCach,              // Trinh thám hình sự & Đa nhân cách (177 chương, 81.1 vạn chữ): Đệ Tam Trọng Nhân Cách - Thường Thư Hân
-  moiNguoiTrongGiaDinhToiDeuTungGietAiDo, // Trinh thám trào phúng (48 chương, 13.2 vạn chữ): Mọi người trong gia đình tôi đều từng giết ai đó - Benjamin Stevenson
+  deTamTrongNhanCach,
+  moiNguoiTrongGiaDinhToiDeuTungGietAiDo,
   huongViSuoiAmTamHon,
   tiemNamHoa,
   niemMacNhanGian,
@@ -653,181 +713,127 @@ export const BOOKS = [
   keSatNhanVinhVien,
   oanhTacTokyo1942TranDanhPhucHanTranChauCangCuaNguoiMy,
   nhiHaoThuTruongToanTap,
-  duyenTheGianMoiTuongNgoDeuLaCuuBietTrungPhung, // Tản văn thiền vị cổ phong (48 chương, 9.0 vạn chữ): Duyên - Bạch Lạc Mai
-  chuyenDuaManDang,                              // Hiện thực trào phúng (56 chương, 20.5 vạn chữ): Chuyện Đùa Mặn Đắng - Lưu Chấn Vân
-  namHoaKinhTrangTu,                             // Triết học Đạo gia & Lục tài tử thư (34 chương, 10.0 vạn chữ): Nam Hoa Kinh - Trang Tử
-  nhanGianThaoMoc,                               // Tản văn kinh điển thế kỷ 20 (9 chương, 10.6 vạn chữ): Nhân Gian Thảo Mộc - Uông Tăng Kỳ
-  benBoPhaiSongNgachNhiCoNap,      // Tiểu thuyết sử thi đoạt giải Mao Thuẫn (33 chương, 13.3 vạn chữ): Bên Bờ Phải Sông Ngạch Nhĩ Cổ Nạp - Trì Tử Kiến
-  thanhHoanTamQuyen,               // Tản văn thiền vị & Mỹ học nhân sinh (132 chương, 21.0 vạn chữ): Thanh Hoan Tam Quyển - Lâm Thanh Huyền
-  keChoBanNgheMotCauChuyenDungKhocNhe, // Tản văn & Truyện ngắn đô thị hiện thực (10 cuốn, 179.3 vạn ký tự): Kể Cho Bạn Nghe Một Câu Chuyện, Đừng Khóc Nhé! - Douban Reading
-  hongNamLucNu,                    // Hiện thực xã hội & Hình sự thương trường (1.055 vạn ký tự): Hồng Nam Lục Nữ - Thường Thư Hân
-  taLaPhongDoDaiDe,                // Linh dị quy tắc quái đàm & Vô địch lưu hài hước: Ta Là Phong Đô Đại Đế - Hội Thuyết Thoại Đích Nhiệt Cẩu
-  tuyenTapKindaichiKosuke,         // Đại tuyển tập trinh thám Honkaku kinh điển (25 tập, 1.222 vạn ký tự) - Yokomizo Seishi
-  toiVoKhaXa,                      // Trinh thám hình sự & Tâm lý tội phạm: Tội Vô Khả Xá - Hình Hài
-  hoSoDieuTraSuKienSieuNhien,      // Huyền bí & Trinh thám SCP: Hồ Sơ Điều Tra Sự Kiện Siêu Nhiên - Tinh Vận Lạc Yên Vũ
-  thamHaiDuTan,                    // Cthulhu kỳ ảo & Hàng hải: Thâm Hải Dư Tẫn - Viễn Đồng
-  hoangHonPhanGioi,                // Tiên hiệp quỷ dị & Huyền bí dân gian: Hoàng Hôn Phân Giới - Hắc Sơn Lão Quỷ
-  quyViNhanGian2,                  // Huyền bí dân gian & Kỳ môn: Quỷ Vị Nhân Gian 2 - Trần Mãnh
-  aiFirstLeader,                   // Quản trị & Công nghệ: AI-First Leader - Bhavesh Mehta
-  laoTuHeisenberg,                 // Triết học & Quản trị: Lão Tử và Khổng Tử gặp Heisenberg - Danah Zohar
-  matMaLuanNgu,                    // Trinh thám lịch sử: Mật Mã Luận Ngữ - Dã Văn Bưu
-  daiDuongBatLuongNhan,            // Lịch sử quân sự & Trinh thám: Đại Đường Bất Lương Nhân - Canh Tân
-  cuongRon,                        // Trinh thám tâm lý: Cuống Rốn - Quan Nhĩ
-  hienTeHuVo,                      // Tứ đại kỳ thư trinh thám Nhật Bản: Hiến Tế Hư Vô - Nakai Hideo
-  truongThiKhoaCu,                  // Trinh thám cổ đại: Trường Thi Khoa Cử Có Kẻ Sát Nhân - Phong Thanh Quá Xứ
-  matThatPharaoh,                  // Trinh thám Nhật Bản: Mật Thất Pharaoh - Shirakawa Naofumi
-  theThirst,                       // Trinh thám Bắc Âu: The Thirst (Cơn Khát) - Jo Nesbø
-  knife,                           // Trinh thám Bắc Âu: Knife (Lưỡi Dao) - Jo Nesbø
-  police,                          // Trinh thám Bắc Âu: Police (Cảnh Sát) - Jo Nesbø
-  phantom,                         // Trinh thám Bắc Âu: Phantom (Bóng Ma) - Jo Nesbø
-  theLeopard,                      // Trinh thám Bắc Âu: The Leopard (Báo Hoa) - Jo Nesbø
-  phatKhoiCuoiCung,                // Huyền bí dân gian & Kỳ môn quỷ thuật: Phật Khôi Cuối Cùng - Liệp Y Dương
-  thienHaKhongCoBiKipVoDichBonDongRuoiMotCuon, // Võ hiệp hài hước phá cách: Thiên Hạ Không Có Bí Kíp Vô Địch Bốn Đồng Rưỡi Một Cuốn - Phong Hòa Nhất Thanh
-  tuyetMu,                         // Trinh thám xã hội phái & Tâm lý tội phạm: Tuyết Mù - Lý Đại Phát
-  nhungDieuQuanTrongKhiLamChaMe,   // Giáo dục gia đình & Triết lý nhân sinh: Những Điều Quan Trọng Khi Làm Cha Mẹ - Matsushita Konosuke
-  dongBacVangSuHacDaoPhongVan,     // Hiện thực hắc đạo & Niên đại quần tượng kinh điển: Đông Bắc Vãng Sự: Hắc Đạo Phong Vân Hai Mươi Năm - Khổng Nhị Cẩu
-  taChinhLaYeuQuai,                // Huyền bí đô thị & Hài hước kỳ ảo: Ta Chính Là Yêu Quái - Trương Tiểu Hoa
-  banLiep,                         // Trinh thám xã hội đen tối & Nữ tính sinh tồn đỉnh cao: Ban Liệp (Linh Cẩu Đốm) - Lục Xuân Ngô
-  phuongPhapTuDuyHeThong,          // Quản trị & Tư duy hệ thống thực chiến: Phương Pháp Tư Duy Hệ Thống - Christian Baron
-  doiMatVucThamMua2Tap2LanhHuyetPhiDang, // Trinh thám hình sự hiện thực Mùa 2 & Bản án nữ sinh rúng động: Đôi Mắt Vực Thẳm (Mùa 2) 2: Lãnh Huyết Phí Đằng - Trần Mãnh
-  doiMatVucThamMua2Tap1DaThuChiHa, // Trinh thám hình sự hiện thực Mùa 2 & Chuyên án truy xét nóng: Đôi Mắt Vực Thẳm (Mùa 2) 1: Dã Thú Chi Hà - Trần Mãnh
-  doiMatVucTham3ToiDuTan,          // Trinh thám hình sự hiện thực & Tro tàn tội ác gia đình: Đôi Mắt Vực Thẳm 3: Tội Dư Tẫn - Trần Mãnh
-  doiMatVucTham2AmVoThanh,         // Trinh thám hình sự hiện thực & Ký ức án mạng câm lặng: Đôi Mắt Vực Thẳm 2: Ám Vô Thanh - Trần Mãnh
-  doiMatVucTham1AcNhuCau,          // Trinh thám hình sự hiện thực & Hồi ký án mạng thập niên 90: Đôi Mắt Vực Thẳm 1: Ác Như Câu - Trần Mãnh
-  hoSoAnMang2RungThiengNuocDoc,    // Trinh thám hình sự & Pháp y thực chiến chân thực: Hồ Sơ Án Mạng 2: Rừng Thiêng Nước Độc - Pháp y Tần Minh
-  sonQuyLai,                       // Trinh thám hình sự & Niên đại群 tượng xuất sắc: Sơn Quy Lai - Lục Xuân Ngô
-  muQuang,                         // Trinh thám hình sự & Tâm lý tội phạm: Mù Quáng - Mộ Dao Nhi Tầm
-  cuocDoiQuyDiCuaToi,              // Huyền bí đô thị & Dân gian quái đàm mô phỏng luân hồi: Cuộc Đời Quỷ Dị Của Tôi - Bạch Nhẫn Trảm Xuân Phong
-  boBaTrongAn,                     // Trinh thám hình sự cảnh sát điều tra & Tâm lý tội phạm: Bộ Ba Trọng Án - Không Thành
-  dienTichCamMatCuaDorothy,        // Tây huyễn Dark Fantasy & Huyền bí học Mật giáo siêu phẩm: Điển Tịch Cấm Mật Của Dorothy - Thiên Sử Mạt Nhật
-  chuaLanhLuongTu,                 // Khoa học & Y học tâm thể kinh điển: Chữa Lành Lượng Tử - Deepak Chopra, M.D.
-  nhoMotQuenBaHai,                 // Tản văn phi hư cấu & Hồi ức đời thường hóm hỉnh: Nhớ Một, Quên Ba Hai - Lý Quyên
-  deCheMaCaRong,                   // Dark Fantasy & Sử thi ma cà rồng đẫm máu: Đế Chế Ma Cà Rồng (Tập 1) - Jay Kristoff
-  deCheNguyenRua,                  // Dark Fantasy & Cuộc lưu đày đẫm máu: Đế Chế Nguyền Rủa (Tập 2) - Jay Kristoff
-  deCheBinhMinh,                   // Dark Fantasy & Hồi kết sử thi định đoạt vận mệnh: Đế Chế Bình Minh (Tập 3) - Jay Kristoff
-  daPhongMon,                      // Huyền bí ma dị & Dân gian quái đàm đỉnh cao: Dạ Phong Môn - Hắc Đào Bát
-  tamDoChi,                        // Thiên sử thi tiên hiệp cổ phong khép lại Vận Mệnh Tam Bộ Khúc: Tam Đồ Chí - Thôi Tẩu Triệu
-  nhungNamThangToiLamNguoiChim,    // Tiên hiệp đô thị & Bi hài kịch triết lý Vận Mệnh Tam Bộ Khúc: Những Năm Tháng Tôi Làm Người Chim - Thôi Tẩu Triệu
-  thuatGiaKim,                     // Kinh tế học hành vi & Tâm lý tiếp thị đỉnh cao: Thuật Giả Kim - Rory Sutherland (Ogilvy)
-  chimRuoiRucChay,                 // Trọn bộ 3 tập đại trường thiên hình sự hoài niệm: Chim Ruồi Rực Cháy - Pháp y Tần Minh
-  vuonDiaDangDauTienCuaPhongTuKy,  // Tiểu thuyết hiện thực xuất sắc & Di tác chấn động của Lâm Dịch Hàm: Vườn Địa Đàng Đầu Tiên Của Phòng Tư Kỳ
-  canPhongKinCuaSchrodinger,       // Trinh thám Honkaku phòng kín & Cơ học lượng tử: Căn Phòng Kín Của Schrödinger - Asane Shigetsugu
-  coOpetition,                     // Kinh tế học hành vi & Chiến lược kinh doanh đột phá: Co-Opetition - Adam Brandenburger & Barry Nalebuff
-  oLechNhiet,                      // Trinh thám hình sự xã hội phái & Tội lỗi của sự nuông chiều: Độ Lệch Nhiệt - Lý Đại Phát
-  cauChuyenVaoNgayToiChet,         // Trinh thám hình sự xã hội phái xuất sắc: Câu Chuyện Vào Ngày Tôi Chết - Tang Văn Hạc
-  thamTuIen,                       // Trinh thám tâm lý tội phạm Hardboiled Noir: Thám Tử Điên - Không Thành
-  lamBachXa,                       // Khoa huyễn não động cực hạn & Thu dung dị thường: Lam Bạch Xã - Ma Tính Thương Nguyệt
-  emMaiAiSeLuuLaiTrongTheXacNay,   // Sci-Fi Noir Cyberpunk giật gân: Đêm Mai, Ai Sẽ Lưu Lại Trong Thể Xác Này - Thất Nguyệt
-  canhOngHuongDuongNoiXaXam,       // Tản văn phi hư cấu đoạt giải Lỗ Tấn: Cánh Đồng Hướng Dương Nơi Xa Xăm - Lý Quyên
-  troChoiCoOn,                     // Tuyển tập truyện ngắn hiện sinh kinh điển: Trò Chơi Cô Đơn - Viên Triết Sinh
-  quaHaTot,                        // Tiên hiệp miếu đường mưu lược đỉnh cao: Quá Hà Tốt - Mạc Vấn Giang Hồ
-  dacNhiemChongLuaDao,             // Hình sự phản lừa đảo đỉnh cao: Đặc Nhiệm Chống Lừa Đảo - Thường Thư Hân
-  tamThiNgu,                       // Huyền bí cản thi Tương Tây & Bách Nghệ Tượng Môn: Tam Thi Ngữ - Lạc Tiểu Dương
-  theCockroaches,                  // Trinh thám Nordic Noir kinh điển: Gián (Harry Hole) - Jo Nesbo
-  daiYLangNhien,                   // Y đạo hiện thực đỉnh cao: Đại Y Lăng Nhiên - Chí Điểu Thôn
-  bachLocNguyen,                   // Sử thi hiện thực đoạt giải Mao Thuẫn: Bạch Lộc Nguyên - Trần Trung Thực
-  phuDuBaNgayDaoSat,               // Trinh thám hình sự đào sát 72h: Phù Du - Trương Bán Thiên
-  amLoi,                           // Trinh thám hình sự Douban TOP 1: Âm Lôi - Lý Đại Phát
-  chienDichSanCao,                 // Ký sự trinh sát kinh tế quốc tế Săn Cáo 2014: Lữ Tranh
-  theMountainInTheSea,             // Sci-Fi đoạt giải Locus 2023 & Bối cảnh Côn Đảo: Ray Nayler
-  nguyenToi,                       // Hình sự tội phạm kinh tế đỉnh cao: Lữ Tranh
-  moKimQuyetQuyMonThienSu,          // Tiền truyện Ma Thổi Đèn & Hồ Bát Nhất: Thiên Hạ Bá Xướng
-  coSuMieuCuong2,                   // Huyền thuật Miêu Cương đại trường thiên: Nam Vô Ca Sa Lý Khoa Phật
-  khucCaCuaKeMoDaChetVaGrimscribe,  // Kinh dị triết học Penguin Classics: Thomas Ligotti
-  muaThuNam,                      // Sci-Fi đoạt giải Hugo 2016: Mùa Thứ Năm - N. K. Jemisin
-  congThachTru,                    // Sci-Fi đoạt giải Hugo 2017: Cổng Thạch Trụ - N. K. Jemisin
-  bauTroiDa,                       // Sci-Fi đoạt giải Hugo 2018: Bầu Trời Đá - N. K. Jemisin
-  nhungNamThangToiLamThayAmDuong, // Linh dị dân gian Đông Bắc & Thầy âm dương: Thôi Tẩu Triệu
-  cucQuanLyTruyenThuyet,          // Thần thoại vô hạn lưu & Não động công sở: Sát Trùng Đội Đội Viên
-  duongCuuTamBoKhuc,              // Tản văn phi hư cấu & Ký sự du mục Altay: Lý Quyên
-  diaCauLangThang,       // Khoa hoc vien tuong: Dia Cau Lang Thang - Luu Tu Han
-  phuongChuotCho,        // Trinh thám xã hội & Bí ẩn gia tộc qua băng cát-xét: Phường Chuột Chó - Trang Vĩ Nhạc
-  monLinhQuaiDam,        // Kỳ bí kinh dị & Vòng lặp thời không: Môn Lĩnh Quái Đàm - Thiên Hạ Bá Xướng
-  duoiConPhatGia,        // Tiên hiệp võ đạo & Phật môn dĩ bạo chế bạo: Dưới Côn Phật Gia, Ác Nhân Khó Sống - Tạo Hóa Trai Chủ
-  phapYQuocDan,          // Trinh thám hình sự thực tế & Nghiệp vụ pháp y: Pháp Y Quốc Dân - Chí Điểu Thôn
-  vangRongMeHoac,        // Trinh thám xã hội đen & Hài kịch đen: Vàng Ròng Mê Hoặc - Lục Xuân Ngô
-  danhDe,                // Trinh thám hình sự & Nghệ thuật hỏi cung: Danh Đề: Cuộc Hỏi Cung Tối Thượng - Lữ Tranh
-  nangNangVaNang,        // Trinh thám hình sự & Quần tượng nữ giới: Nàng, Nàng và Nàng - Cảnh Thiên Trạch
-  daoSiKhongDeChoc,      // Đô thị linh dị & Phong thủy đạo môn: Đạo Sĩ Không Dễ Chọc - Khốn Đích Thụy Bất Trứ
-  tangPhong,             // Trinh thám hình sự & Cảnh doanh: Tàng Phong - Lữ Tranh
-  tamXoaKich,            // Trinh thám hình sự & Tội phạm kinh tế: Tam Xoa Kích - Lữ Tranh
-  chungTaSongTaiNamKinh, // Khoa học viễn tưởng & Vô tuyến thời không: Chúng Ta Sống Tại Nam Kinh - Thiên Thụy Thuyết Phù
-  theWorldatWorkHandbook,// Kinh tế học & Quản trị nhân tài: Cẩm Nang Đãi Ngộ Tổng Thể WorldatWork - Dan Cafaro
-  trungKhanhMeThanh,     // Kỳ bí dân quốc & Trinh thám lịch sử: Trùng Khánh Mê Thành - E Bá Tước
-  chetTrenSaoHoa,        // Khoa học viễn tưởng: Chết Trên Sao Hỏa - Thiên Thụy Thuyết Phù
-  theBat,                // Trinh thám hình sự Bắc Âu: Dơi (The Bat) - Jo Nesbø
-  satThien,              // Võ hiệp thực chiến & Sử thi kỳ hiệp: Sát Thiền - Kiều Tĩnh Phu
-  chuCamSonHai,          // Tiên hiệp & Sơn Hải đại hàng hải: Chú Cấm Sơn Hải - Bắc Hải Mục Kình
-  hauDaLoiHinhTrinh,     // Trinh thám hình sự thực tế: Hầu Đại Lợi: Ký Sự Hình Trinh (Trọn bộ 9 tập, 760.8 vạn ký tự) - Tiểu Kiều Lão Thụ
-  ladyJokerTap1,         // Trinh thám xã hội Nhật Bản: Lady Joker (Tập 1) - Kaoru Takamura
-  ladyJokerTap2,         // Trinh thám xã hội Nhật Bản: Lady Joker (Tập 2) - Kaoru Takamura
-  benhVienSo444,         // Linh dị kinh dị & Quy tắc y khoa: Bệnh Viện Số 444 - Hắc Sắc Hỏa Chủng
-  tiepThi70,             // Kinh tế học & Quản trị chiến lược: Tiếp Thị 7.0 - Philip Kotler
-  daoTuChu,              // Linh dị kinh dị & Vô hạn lưu giải đố: Đảo Tử Chú - Hắc Sắc Hỏa Chủng
-  hauVeDongQuanTruongKy, // Hiện thực xã hội & Quan trường thế thái: Hầu Vệ Đông Quan Trường Ký - Tiểu Kiều Lão Thụ
-  khieuDaiThan,          // Linh dị dân tục & Tát Mãn Vu thuật: Khiêu Đại Thần - Thôi Tẩu Triệu
-  gocNhoAltay,           // Tản văn & Ký sự thảo nguyên: Góc Nhỏ Altay - Lý Quyên
-  tuyetTrungHanDaoHanh,  // Sử thi huyền huyễn võ hiệp: Tuyết Trung Hãn Đao Hành - Phong Hỏa Hí Chư Hầu
-  bachVienKhachSan,      // Dân quốc kỳ bí giang hồ bí thuật: Bạch Viên Khách Sạn - Liệp Y Dương
-  altayCuaToi,           // Tản văn & Ký sự thảo nguyên: Altay Của Tôi - Lý Quyên
-  ngungUyenChiMau,       // Phóng sự trọng án hiện thực: Ngưng Uyên Chi Mâu - Trần Mãnh
-  mieuCuongDaoSu,        // Tiền truyện huyền thoại Miêu Cương: Miêu Cương Đạo Sự - Nam Vô Cà Sa Lệ Khoa Phật
-  coSuMieuCuong,         // Tuyệt phẩm linh dị vu cổ: Cổ Sự Miêu Cương - Nam Vô Cà Sa Lý Khoa Phật
-  banTronChiMang,        // Trò chơi sinh tồn cân não SCP: Bàn Tròn Chí Mạng
-  kiemLai,               // Siêu phẩm tiên hiệp: Kiếm Lai - Phong Hỏa Hí Chư Hầu
-  daiKichDoi,             // Tiểu thuyết hình sự: Đại Kích Đội - Lữ Tranh
-  diHai,
-  khoLauDaoTrangAmDuongTuBien,
-  matDaoTruyTung,
-  phiThuyDeQuoc,
-  tamDongThaiCanhHanhSach,
-  xaThanh,
-  danQuocKyNhan,
-  trocCoKy,
-  bachQuyDaHanh,
-  maDong,
-  khocConLacDaTamMaoToanTap,
-  tamMaoToanTap1ChuyenSaMacSahara,
-  muaMuaKhongTroLaiTamMaoToanTap,
-  tamMaoToanTap03GhiChepCuaBuNhinRom,
-  tamMaoToanTap04DemDiuDang,
-  trongMongHoaRoiBietBaoNhieuTamMaoToanTap05,
-  vanThuyThienSonTauBienTamMaoToanTap06,
-  tangBanMotConNguaTamMaoToanTap07,
-  muaSaoBangTamMaoToanTap11,
-  tuyTuongTamMaoToanTap12,
-  daoSiCuoiCung,
-  taChinhLaThienDichCuaCacNguoi,
-  moCotSu,
-  tuThuTayHa,
-  baoBoiCuaToiTamMaoToanTap13,
-  naoHocKyTamMaoToanTap14,
-  conConHongTranTamMaoToanTap15,
-  tamMaoThanMenTamMaoToanTap16,
-  thienDuongVuiVeCuaToiTamMaoToanTap17,
-  hoaBachHopTrenCaoNguyenTamMaoToanTap18,
-  linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19,
-  chaoMungToiThanhPhoQuyTac,
-  canhSatHinhSuTranManhToDieuTraAnDacBietTronBo3Tap,
-  coMieuCamDia,
-  nguHanhThien,
-  naoDongTamQuoc,
-  suPhuCuaTaLaQuanTai,
-  thaiBinhKhachSan,
-  titanKhongTiengNguoi,
-  daoTruongThoiDaiBienRoi,
-  docGiacThu,
-  oCungTa,
-  acYTrungKienVaSaNga1,
-  canTruongTrungKienVaSaNga2,
-  dieuTanTrungKienVaSaNga3,
-  thinhNoTrungKienVaSaNga4,
-  khanhDuNien,
-  daiDaoTrieuThien,
-  diTung,
-  maQuyKhaoQuyen,
-  diaNgucCongNgu,
-  diaNgucDienAnhVien,
-  taAmTho,
-  taAmTho2,
+  duyenTheGianMoiTuongNgoDeuLaCuuBietTrungPhung,
+  chuyenDuaManDang,
+  namHoaKinhTrangTu,
+  nhanGianThaoMoc,
+  benBoPhaiSongNgachNhiCoNap,
+  thanhHoanTamQuyen,
+  keChoBanNgheMotCauChuyenDungKhocNhe,
+  hongNamLucNu,
+  taLaPhongDoDaiDe,
+  tuyenTapKindaichiKosuke,
+  toiVoKhaXa,
+  hoSoDieuTraSuKienSieuNhien,
+  thamHaiDuTan,
+  hoangHonPhanGioi,
+  quyViNhanGian2,
+  aiFirstLeader,
+  laoTuHeisenberg,
+  matMaLuanNgu,
+  daiDuongBatLuongNhan,
+  cuongRon,
+  hienTeHuVo,
+  truongThiKhoaCu,
+  matThatPharaoh,
+  theThirst,
+  knife,
+  police,
+  phantom,
+  theLeopard,
+  phatKhoiCuoiCung,
+  thienHaKhongCoBiKipVoDichBonDongRuoiMotCuon,
+  tuyetMu,
+  nhungDieuQuanTrongKhiLamChaMe,
+  dongBacVangSuHacDaoPhongVan,
+  taChinhLaYeuQuai,
+  banLiep,
+  phuongPhapTuDuyHeThong,
+  doiMatVucThamMua2Tap2LanhHuyetPhiDang,
+  doiMatVucThamMua2Tap1DaThuChiHa,
+  doiMatVucTham3ToiDuTan,
+  doiMatVucTham2AmVoThanh,
+  doiMatVucTham1AcNhuCau,
+  hoSoAnMang2RungThiengNuocDoc,
+  sonQuyLai,
+  muQuang,
+  cuocDoiQuyDiCuaToi,
+  boBaTrongAn,
+  dienTichCamMatCuaDorothy,
+  chuaLanhLuongTu,
+  nhoMotQuenBaHai,
+  deCheMaCaRong,
+  deCheNguyenRua,
+  deCheBinhMinh,
+  daPhongMon,
+  tamDoChi,
+  nhungNamThangToiLamNguoiChim,
+  thuatGiaKim,
+  chimRuoiRucChay,
+  vuonDiaDangDauTienCuaPhongTuKy,
+  canPhongKinCuaSchrodinger,
+  coOpetition,
+  oLechNhiet,
+  cauChuyenVaoNgayToiChet,
+  thamTuIen,
+  lamBachXa,
+  emMaiAiSeLuuLaiTrongTheXacNay,
+  canhOngHuongDuongNoiXaXam,
+  troChoiCoOn,
+  quaHaTot,
+  dacNhiemChongLuaDao,
+  tamThiNgu,
+  theCockroaches,
+  daiYLangNhien,
+  bachLocNguyen,
+  phuDuBaNgayDaoSat,
+  amLoi,
+  chienDichSanCao,
+  theMountainInTheSea,
+  nguyenToi,
+  moKimQuyetQuyMonThienSu,
+  coSuMieuCuong2,
+  khucCaCuaKeMoDaChetVaGrimscribe,
+  muaThuNam,
+  congThachTru,
+  bauTroiDa,
+  nhungNamThangToiLamThayAmDuong,
+  cucQuanLyTruyenThuyet,
+  duongCuuTamBoKhuc,
+  diaCauLangThang,
+  phuongChuotCho,
+  monLinhQuaiDam,
+  duoiConPhatGia,
+  phapYQuocDan,
+  vangRongMeHoac,
+  danhDe,
+  nangNangVaNang,
+  daoSiKhongDeChoc,
+  tangPhong,
+  tamXoaKich,
+  chungTaSongTaiNamKinh,
+  theWorldatWorkHandbook,
+  trungKhanhMeThanh,
+  chetTrenSaoHoa,
+  theBat,
+  satThien,
+  chuCamSonHai,
+  hauDaLoiHinhTrinh,
+  ladyJokerTap1,
+  ladyJokerTap2,
+  benhVienSo444,
+  tiepThi70,
+  daoTuChu,
+  hauVeDongQuanTruongKy,
+  khieuDaiThan,
+  gocNhoAltay,
+  tuyetTrungHanDaoHanh,
+  bachVienKhachSan,
+  altayCuaToi,
+  ngungUyenChiMau,
+  mieuCuongDaoSu,
+  coSuMieuCuong,
+  banTronChiMang,
+  kiemLai,
+  daiKichDoi,
 ];

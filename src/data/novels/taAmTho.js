@@ -4,15 +4,14 @@ export const taAmTho = {
   "originalTitle": "借阴寿 (Jie Yinshou)",
   "author": "Ngũ Đấu Mễ",
   "authorBio": "Ngũ Đấu Mễ (五斗米) là tác giả nổi tiếng của dòng tiểu thuyết linh dị dân gian Trung Quốc, được biết đến qua bộ đôi Tá Âm Thọ và Tá Âm Thọ 2 với không khí làng quê u ám và những tập tục âm dương kỳ bí.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "huyen-bi",
-    "kinh-di"
+    "huyen-bi"
   ],
   "category": "huyen-bi",
   "wordCount": "122.2 vạn chữ (1,222,126 chữ)",
   "totalChapters": "857 chương (122.2 vạn chữ (1,222,126 chữ))",
-  "cover": "/covers/ta-am-tho.jpg",
+  "cover": "./covers/ta-am-tho.jpg",
   "awards": "Tác phẩm linh dị dân gian nổi tiếng về tục mượn thọ âm dương · Hơn 122 vạn chữ",
   "description": "Lý Nhất Lưỡng từ nhỏ mất mẹ, năm mười tám tuổi gia đình xảy ra biến cố kinh thiên khi bàn tay người ông nội đã chết bỗng bóp chặt lấy cổ tay cậu trước quan tài.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNgũ Đấu Mễ là tác giả rất am hiểu các tập tục ma chay, bói toán và truyền thuyết âm dương vùng nông thôn Trung Quốc. Tá Âm Thọ (借阴寿) là bộ truyện dài 857 chương đã tạo nên tiếng vang lớn nhờ cốt truyện rợn người và đậm đặc màu sắc dân gian.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nTừ ngôi mộ vô danh bên cạnh mộ mẹ cho đến khoảnh khắc người ông đã khuất bật dậy bóp chặt cổ tay cháu trai trước bàn thờ, tác phẩm liên tục đẩy người đọc vào những tình huống thót tim. Khái niệm 'tá âm thọ' (mượn tuổi thọ cõi âm) được khai thác sâu sắc, kéo theo hàng loạt ân oán và bí mật gia tộc.\n\nMột bộ trường thiên linh dị dân gian cực kỳ cuốn hút.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này. Từng lớp tình tiết được sắp đặt khéo léo, vừa giữ được sự mạch lạc trong lối kể chuyện vừa tạo ra dư âm sâu sắc cho người đọc. Đây thực sự là một tác phẩm nổi bật, thể hiện rõ bản sắc sáng tạo và sức viết bền bỉ của tác giả, rất đáng để trải nghiệm từ chương đầu tiên cho đến tận hồi kết.",

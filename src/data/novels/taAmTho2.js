@@ -4,15 +4,14 @@ export const taAmTho2 = {
   "originalTitle": "借阴寿2 (Jie Yinshou 2)",
   "author": "Ngũ Đấu Mễ",
   "authorBio": "Ngũ Đấu Mễ (五斗米) là tác giả nổi tiếng của dòng tiểu thuyết linh dị dân gian Trung Quốc, được biết đến qua bộ đôi Tá Âm Thọ và Tá Âm Thọ 2 với không khí làng quê u ám và những tập tục âm dương kỳ bí.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "huyen-bi",
-    "kinh-di"
+    "huyen-bi"
   ],
   "category": "huyen-bi",
   "wordCount": "83.6 vạn chữ (836,380 chữ)",
   "totalChapters": "463 chương (83.6 vạn chữ (836,380 chữ))",
-  "cover": "/covers/ta-am-tho-2.jpg",
+  "cover": "./covers/ta-am-tho-2.jpg",
   "awards": "Phần tiếp theo của siêu phẩm linh dị dân gian Tá Âm Thọ · Hơn 83 vạn chữ",
   "description": "Lưu Trường Sinh — đứa trẻ được rạch bụng mẹ lôi ra khi mẹ đã tắt thở ở vùng giáp ranh Kiềm – Vân — chỉ vì một đêm quên mặc áo liệm đi ngủ đã đánh thức những thế lực quái dị ngoài sân.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTiếp nối thành công của phần 1, Ngũ Đấu Mễ mang đến Tá Âm Thọ 2 với một nhân vật mới mang số phận còn kỳ dị hơn: Lưu Trường Sinh, 'Quá Âm Chi Nhân' sinh ra từ bụng người mẹ đã qua đời.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nQuy tắc kỳ lạ phải mặc áo liệm đi ngủ trước mười hai giờ đêm do ông nội đặt ra ngay từ chương 2 đã tạo nên sự tò mò cực độ. Chỉ một lần quên mặc, tiếng động ngoài sân và cơn thịnh nộ của ông nội mở ra bức màn về thân thế thực sự của Trường Sinh.\n\nVới 463 chương, Tá Âm Thọ 2 giữ vững phong độ rùng rợn và lôi cuốn của phần đầu.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này. Từng lớp tình tiết được sắp đặt khéo léo, vừa giữ được sự mạch lạc trong lối kể chuyện vừa tạo ra dư âm sâu sắc cho người đọc. Đây thực sự là một tác phẩm nổi bật, thể hiện rõ bản sắc sáng tạo và sức viết bền bỉ của tác giả, rất đáng để trải nghiệm từ chương đầu tiên cho đến tận hồi kết.",

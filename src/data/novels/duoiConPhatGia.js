@@ -6,8 +6,7 @@ export const duoiConPhatGia = {
   "authorBio": "Đại thần tiên hiệp hành động sảng văn, tác giả nổi danh với phong cách chiến đấu uy lực bạo liệt.",
   "updatedAt": "03/11/2026",
   "categories": [
-    "tien-hiep",
-    "vo-hiep"
+    "tien-hiep"
   ],
   "category": "tien-hiep",
   "wordCount": "130.5 vạn chữ (1,304,999 chữ)",

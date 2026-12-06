@@ -4,15 +4,15 @@ export const nguHanhThien = {
   "originalTitle": "五行天 (Wuxing Tian)",
   "author": "Phương Tưởng",
   "authorBio": "Phương Tưởng (方想) là đại thần văn học mạng Trung Quốc, tác giả của loạt siêu phẩm Sư Sĩ Truyền Thuyết, Tạp Đồ, Tu Chân Thế Giới. Ông nổi tiếng với khả năng sáng tạo hệ thống tu luyện độc đáo, nhân vật chính thực tế, hài hước và những trận chiến chiến thuật đỉnh cao.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "tien-hiep",
-    "huyen-huyen"
+    "ky-ao"
   ],
   "category": "tien-hiep",
   "wordCount": "171.3 vạn chữ (1,712,570 chữ)",
   "totalChapters": "715 chương (171.3 vạn chữ (1,712,570 chữ))",
-  "cover": "/covers/ngu-hanh-thien.jpg",
+  "cover": "./covers/ngu-hanh-thien.jpg",
   "awards": "Tác phẩm nổi tiếng của đại thần Phương Tưởng · Hệ thống tu luyện Ngũ Hành kết hợp chiến thuật cực kỳ sáng tạo",
   "description": "Thiếu niên Ngải Huy từ vùng Cựu Thổ khắc nghiệt lên đường tới Cảm Ứng Trường của Ngũ Hành Thiên với hành trang là túi tiền bị bạn thân tráo thành đá cuội và ý chí sinh tồn sắt đá.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nPhương Tưởng là một trong những tác giả có sức sáng tạo dồi dào nhất trên văn đàn mạng Trung Quốc. Sau thành công vang dội của Tu Chân Thế Giới, ông cho ra mắt Ngũ Hành Thiên (五行天), tiếp tục khẳng định phong cách riêng: thế giới quan chặt chẽ, hài hước duyên dáng và đề cao trí tuệ chiến thuật.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nNgải Huy không phải kiểu thiếu niên thiên tài ngạo mạn mà là một kẻ sinh tồn thực thụ lớn lên từ vùng Cựu Thổ đầy sát khí. Ngay từ chương 2, màn bị thằng bạn Béo tráo sạch tiền thành nắm đá cuội đã mang lại tiếng cười sảng khoái và khắc họa rõ nét tính cách lỳ lợm, thực tế của nhân vật chính.\n\nHệ thống tu luyện dựa trên Ngũ Hành, cách chế tạo phù trận và những trận chiến đồng đội trong Ngũ Hành Thiên được xây dựng vô cùng tỉ mỉ, hấp dẫn suốt 715 chương.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này. Từng lớp tình tiết được sắp đặt khéo léo, vừa giữ được sự mạch lạc trong lối kể chuyện vừa tạo ra dư âm sâu sắc cho người đọc sau khi khép lại trang cuối cùng.",

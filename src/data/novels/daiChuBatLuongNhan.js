@@ -4,7 +4,7 @@ export const daiChuBatLuongNhan = {
   "originalTitle": "大周不良人 (Dazhou Buliangren)",
   "author": "Nhất Tụ Càn Khôn",
   "authorBio": "Nhất Tụ Càn Khôn (一袖乾坤) là tác giả nổi tiếng của dòng tiên hiệp – phá án triều đình quy mô lớn, chuyên xây dựng thế giới quan đồ sộ kết hợp năm hệ thống tu hành Nho, Thích, Đạo, Võ, Ma với những vụ án kỳ bí chốn kinh thành.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "tien-hiep",
     "trinh-tham"
@@ -12,7 +12,7 @@ export const daiChuBatLuongNhan = {
   "category": "tien-hiep",
   "wordCount": "790.2 vạn chữ (7,902,303 chữ)",
   "totalChapters": "1561 chương (790.2 vạn chữ (7,902,303 chữ))",
-  "cover": "/covers/dai-chu-bat-luong-nhan.jpg",
+  "cover": "./covers/dai-chu-bat-luong-nhan.jpg",
   "awards": "Đại trường thiên Tiên hiệp – Phá án đồ sộ 1.561 chương (790.2 vạn chữ) hoàn chỉnh · Kết hợp Ngũ đạo tu hành và Bất Lương Nhân điều tra kỳ án",
   "description": "Tại Đế quốc Đại Chu nơi năm hệ thống tu hành Nho, Thích, Đạo, Võ, Ma cùng tồn tại, Triệu Tuân — một thanh niên khối xã hội quen thức đêm viết lách — bất ngờ xuyên không bò ra từ một cỗ quan tài, trở thành đích trưởng tử của Thành Quốc công. Ngỡ được sống kiếp công tử ăn chơi tiêu dao, nào ngờ một đạo thánh chỉ kéo hắn vào tổ chức Bất Lương Nhân điều tra những kỳ án rúng động triều dã.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐại Chu Bất Lương Nhân (大周不良人) của Nhất Tụ Càn Khôn là một trong những bộ đại trường thiên tiên hiệp – phá án đồ sộ nhất với 1.561 chương và hơn 790 vạn chữ hoàn chỉnh. Tác phẩm hấp dẫn độc giả nhờ sự giao thoa mượt mà giữa tinh thần trinh thám hình sự (kiểu Đại Phụng Đả Canh Nhân) với hệ thống tu luyện Nho, Thích, Đạo, Võ, Ma đầy màu sắc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nVừa mở đầu bằng cảnh Triệu Tuân bực bội vì tiếng khoan đục sửa nhà tầng trên rồi bất ngờ tỉnh dậy… bò ra từ chính cỗ quan tài của đích trưởng tử Thành Quốc công phủ, câu chuyện lập tức tạo nên không khí vừa hài hước vừa đầy bí ẩn. Bước chân vào nha môn Bất Lương Nhân năm Hiển Long thứ hai mươi bảy, Triệu Tuân liên tiếp đối mặt với những vụ án mạng quỷ dị, âm mưu yêu ma và cuộc đấu đá ngầm giữa các phe phái triều đình. Cách tác giả lồng ghép phá án hình sự với bối cảnh tu hành cổ đại tạo nên sức hút bền bỉ. Văn phong lôi cuốn, tình tiết dày đặc và thế giới quan rộng lớn gần 8 triệu chữ đủ sức giữ chân bạn đọc suốt thời gian dài mà không hề nhàm chán. Từng vụ án kỳ bí chốn kinh thành, từng màn đấu pháp giữa các hệ thống tu hành đều được triển khai mạch lạc, tạo nên một bộ trường thiên giải trí cực kỳ đồ sộ.",

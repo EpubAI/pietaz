@@ -12,7 +12,7 @@ export const atChuBai = {
   "category": "hien-thuc",
   "wordCount": "209.7 vạn chữ (2,097,494 chữ)",
   "totalChapters": "848 chương (209.7 vạn chữ (2,097,494 chữ))",
-  "cover": "/covers/at-chu-bai.jpg",
+  "cover": "./covers/at-chu-bai.jpg",
   "awards": "Tiểu thuyết đô thị đấu trí hấp dẫn",
   "description": "Mánh khóe lừa gạt là thứ vũ khí dùng vào việc thiện thành chính đạo, dùng vào việc ác hóa tà ma — khi một gã lừa đảo vặt bước chân vào nghề thám tử tư.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHà Tả (何左) là tác giả kỳ cựu đa tài của văn học mạng Trung Quốc, nổi tiếng với hàng loạt tác phẩm trinh thám — hình sự và đô thị sắc sảo như *Tặc Cảnh*, *Phúc Thủ*, *Tối Tiên Du*. Phong cách của Hà Tả luôn đề cao trí tuệ thực chiến, những màn đấu trí lắt léo và cái nhìn thực tế không màu hồng về xã hội hiện đại.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Mánh khóe lừa gạt không phải tà thuật, mà là một thứ vũ khí. Dùng vào việc thiện thì thành chính đạo, dùng vào việc ác thì hóa tà ma. Thám tử tư không phải cảnh sát, nhưng cũng luôn đi tìm chân tướng.\" — Mở đầu bằng tuyên ngôn nghề nghiệp sắc lạnh ấy, \"Át Chủ Bài\" theo chân một gã lừa đảo vặt tài trí khi hắn bước chân vào nghề thám tử tư.\n\nKhi kẻ vốn thông thạo mọi mánh lới gian manh dùng chính sở trường của mình để bóc trần những kẻ lừa đảo tinh vi hơn, chân tướng vụ án không bao giờ chỉ có một mặt. Nhịp truyện nhanh, đối thoại thông minh và đầy rẫy những cú lật kèo bất ngờ đến phút chót.",

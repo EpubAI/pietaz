@@ -4,7 +4,7 @@ export const thoiLaoDaoTrocYeuDaSamDongPhiPhan = {
   "originalTitle": "崔老道捉妖之夜闯董妃坟 (Cui Laodao Zhuoyao: Yechuang Dongfeifen)",
   "author": "Thiên Hạ Bá Xướng",
   "authorBio": "Thiên Hạ Bá Xướng (天下霸唱, tên thật Trương Mục Dã, sinh năm 1978 tại Thiên Tân) là đại thần khai sơn lập phái của dòng tiểu thuyết trộm mộ – huyền bí dân gian Trung Quốc với kiệt tác Ma Thổi Đèn (Quỷ Xuy Đăng). Ông nổi tiếng với vốn tri thức phong phú về phong thủy, văn hóa Thiên Tân Vệ, kỳ văn dị sự dân gian và giọng văn kể chuyện sảng khoái, đậm chất giang hồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "huyen-bi",
     "tien-hiep"
@@ -12,7 +12,7 @@ export const thoiLaoDaoTrocYeuDaSamDongPhiPhan = {
   "category": "huyen-bi",
   "wordCount": "14.7 vạn chữ (147,339 chữ)",
   "totalChapters": "13 chương (14.7 vạn chữ (147,339 chữ))",
-  "cover": "/covers/thoi-lao-dao-troc-yeu-da-sam-dong-phi-phan.jpg",
+  "cover": "./covers/thoi-lao-dao-troc-yeu-da-sam-dong-phi-phan.jpg",
   "awards": "Tác phẩm nổi bật trong hệ liệt 'Tứ Thần Đấu Tam Yêu' của Thiên Hạ Bá Xướng · Nhân vật Thôi Lão Đạo hài hước, láu cá nhưng bản lĩnh trừ yêu cao cường",
   "description": "Cuối triều Thanh tại phủ Đông Bình, tên sơn tặc Vưu Lão Đại chuyên cản đường cướp bóc bỗng gặp kỳ duyên trên núi Long Hổ. Từ đó gắn liền với điển cố bánh bao Cẩu Bất Lý ven bờ Nam Vận Hà và hành trình 'đêm xông mộ Đổng Phi' rợn tóc gáy của Thôi Lão Đạo — bậc kỳ nhân chuyên phê ương bảng, hàng yêu bắt quái đất Thiên Tân Vệ.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrong bộ tứ kỳ nhân Thiên Tân Vệ của Thiên Hạ Bá Xướng, Thôi Lão Đạo là nhân vật mang màu sắc đạo gia huyền thuật rõ nét nhất và cũng hài hước bậc nhất. Thôi Lão Đạo Tróc Yêu: Dạ Sấm Đổng Phi Phần mang đậm phong cách kể chuyện dân gian truyền miệng đầy duyên dáng, kết hợp giữa giai thoại lịch sử cuối Thanh và những màn đấu phép trừ yêu kịch tính.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nThiên Hạ Bá Xướng dẫn dắt người đọc từ câu chuyện tên cướp Vưu Lão Đại ở phủ Đông Bình đến điển cố thú vị về nguồn gốc quán bánh bao Cẩu Bất Lý bên bờ Nam Vận Hà, trước khi đưa Thôi Lão Đạo bước vào phần mộ Đổng Phi đầy âm khí lúc nửa đêm. Vừa hồi hộp rợn gáy trước các hiện tượng tà dị, vừa bật cười trước sự láu cá của lão đạo sĩ, cuốn sách mang lại trải nghiệm giải trí cực kỳ mượt mà.\n\nNhân vật Thôi Lão Đạo là một trong những hình tượng độc đáo nhất dưới ngòi bút của Thiên Hạ Bá Xướng: bề ngoài có phần láu cá, ham ăn, thích kể chuyện tiếu lâm, nhưng khi đối mặt với tà ma yêu quái lại bộc lộ bản lĩnh phi phàm và tấm lòng hiệp nghĩa. Cuộc phiêu lưu đêm xông mộ Đổng Phi không chỉ mang lại những tràng cười sảng khoái nhờ đối đáp duyên dáng đậm chất giang hồ Thiên Tân Vệ, mà còn khiến người đọc rợn tóc gáy bởi những màn đấu pháp căng thẳng và các truyền thuyết kỳ bí cuối triều Thanh. Sự đan xen tài tình giữa yếu tố hài hước dân gian và không khí linh dị rùng rợn giúp tác phẩm giữ được nhịp điệu cuốn hút, dễ đọc và đầy dư vị.",

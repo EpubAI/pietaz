@@ -22,7 +22,7 @@ function extractMetadataFromNovels() {
   const booksContent = fs.readFileSync(booksJsPath, 'utf8');
 
   // Lấy danh sách import theo thứ tự trong books.js
-  const importMatches = [...booksContent.matchAll(/import\s*\{\s*(\w+)\s*\}\s*from\s*['"]\.\/novels\/(\w+)(?:\.js)?['"]/g)];
+  const importMatches = [...booksContent.matchAll(/import\s*\{\s*(\w+)\s*\}\s*from\s*['"]\.\/novels\/([^'"/]+?)(?:\.js)?['"]/g)];
   const orderedModules = importMatches.map(m => ({ varName: m[1], fileName: m[2] + '.js' }));
 
   for (const item of orderedModules) {

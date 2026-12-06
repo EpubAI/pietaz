@@ -4,7 +4,7 @@ export const voChungTienCanh = {
   "originalTitle": "无终仙境 (Wuzhong Xianjing)",
   "author": "Thiên Hạ Bá Xướng",
   "authorBio": "Thiên Hạ Bá Xướng (天下霸唱, tên thật Trương Mục Dã, sinh năm 1978 tại Thiên Tân) là đại thần khai sơn lập phái của dòng tiểu thuyết trộm mộ – huyền bí dân gian Trung Quốc với kiệt tác Ma Thổi Đèn (Quỷ Xuy Đăng). Ông nổi tiếng với vốn tri thức phong phú về phong thủy, văn hóa Thiên Tân Vệ, kỳ văn dị sự dân gian và giọng văn kể chuyện sảng khoái, đậm chất giang hồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "huyen-bi",
     "tien-hiep"
@@ -12,7 +12,7 @@ export const voChungTienCanh = {
   "category": "huyen-bi",
   "wordCount": "14.4 vạn chữ (144,071 chữ)",
   "totalChapters": "22 chương (14.4 vạn chữ (144,071 chữ))",
-  "cover": "/covers/vo-chung-tien-canh.jpg",
+  "cover": "./covers/vo-chung-tien-canh.jpg",
   "awards": "Tác phẩm huyền bí – thám hiểm đặc sắc của Thiên Hạ Bá Xướng · Nối kết bốn bậc kỳ nhân Thiên Tân Vệ với bí ẩn Vô Chung Quốc cổ đại",
   "description": "Trước năm Canh Tý, khi Thôi Lão Đạo còn làm miếu chúc trông coi hương hỏa tại một ngôi miếu hoang trong Dư Gia Đại Phần đất Thiên Tân Vệ, ông kết nghĩa huynh đệ với cậu thiếu niên lêu lổng Trương Tiểu Bả — mở đầu chuyến phiêu lưu đào nhân sâm nghìn năm và lạc bước vào Vô Chung Tiên Cảnh huyền bí.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nVô Chung Tiên Cảnh (无终仙境) là một trong những cuốn tiểu thuyết thám hiểm – kỳ bí giàu trí tưởng tượng nhất của Thiên Hạ Bá Xướng. Tác phẩm khéo léo xâu chuỗi bốn bậc kỳ nhân Thiên Tân Vệ (Quách Đắc Hữu, Lưu Hoành Thuận, Đậu Chiếm Long và Thôi Lão Đạo) để mở ra truyền thuyết về cổ quốc Vô Chung bị thời gian lãng quên.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nTừ lời kể ngược về ông cố Trương Tiểu Bả — cậu nhóc mới mười hai mười ba tuổi đã thích làm dân anh chị ở Dư Gia Đại Phần — tác phẩm dẫn dắt độc giả đi từ những tập tục đào nhân sâm rừng sâu đầy kiêng kỵ đến một không gian tiên cảnh vừa lộng lẫy vừa rợn người. Văn phong tự nhiên, lôi cuốn và giàu bản sắc văn hóa dân gian.\n\nVô Chung Tiên Cảnh mang đến một màu sắc khác biệt trong gia tài sáng tác của Thiên Hạ Bá Xướng khi kết hợp yếu tố thám hiểm cổ mộ với truyền thuyết tiên cảnh và những bí ẩn vượt ngoài hiểu biết thông thường. Không gian truyện được mở rộng từ những vùng núi non hiểm trở đến những di tích cổ xưa bị thời gian vùi lấp, nơi mỗi bước đi đều ẩn chứa cạm bẫy chết người và những sinh vật kỳ dị. Ngòi bút của tác giả vẫn giữ nguyên sự sảng khoái, giàu hình ảnh và khả năng tạo dựng bầu không khí căng thẳng đến nghẹt thở. Đây là lựa chọn lý tưởng cho những ai muốn tìm kiếm một chuyến phiêu lưu kỳ bí có quy mô lớn, giàu trí tưởng tượng nhưng vẫn bám sát chất liệu văn hóa dân gian.",

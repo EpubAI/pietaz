@@ -6,9 +6,9 @@ export const satThien = {
   "authorBio": "Văn hào võ thuật Hồng Kông, võ sư thực chiến kiêm nhạc sĩ; tác giả của trường thiên kiệt tác Vũ Đạo Cuồng Chi Thi.",
   "updatedAt": "03/11/2026",
   "categories": [
-    "vo-hiep"
+    "hien-thuc"
   ],
-  "category": "vo-hiep",
+  "category": "hien-thuc",
   "wordCount": "44.5 vạn chữ (444,513 chữ)",
   "totalChapters": "66 chương (44.5 vạn chữ (444,513 chữ))",
   "cover": "./covers/sat-thien.jpg",

@@ -4,15 +4,15 @@ export const daiDaoTrieuThien = {
   "originalTitle": "大道朝天 (Dadao Chaotian)",
   "author": "Miêu Nị",
   "authorBio": "Miêu Nị (猫腻) là một trong những đại thần vĩ đại nhất của văn học mạng Trung Quốc, tác giả của loạt kiệt tác Khánh Dư Niên, Tương Dạ, Trạch Thiên Ký, Đại Đạo Triều Thiên. Ông nổi tiếng với văn phong tinh tế, triết lý sâu sắc, xây dựng nhân vật có linh hồn và những màn đấu trí quyền mưu đỉnh cao.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "tien-hiep",
-    "huyen-huyen"
+    "ky-ao"
   ],
   "category": "tien-hiep",
   "wordCount": "240.5 vạn chữ (2,404,677 chữ)",
   "totalChapters": "1029 chương (240.5 vạn chữ (2,404,677 chữ))",
-  "cover": "/covers/dai-dao-trieu-thien.jpg",
+  "cover": "./covers/dai-dao-trieu-thien.jpg",
   "awards": "Tác phẩm tiên hiệp đỉnh cao của đại thần Miêu Nị · Văn phong thanh tao, triết lý sâu sắc",
   "description": "Làm người rồi lại muốn thành tiên, sống dưới đất mà cứ đòi lên trời. Trên đại lục Triều Thiên mây mù bao phủ, hành trình tu đạo lạnh lùng mà đầy khí phách của Tỉnh Cửu bắt đầu.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐại Đạo Triều Thiên là bộ tiên hiệp mang đậm dấu ấn cá nhân nhất của Miêu Nị sau Trạch Thiên Ký. Ngay từ lời nói đầu, tác giả đã mượn câu nói nổi tiếng của Lỗ Tấn để đặt nền móng cho tinh thần cầu đạo bất khuất xuyên suốt hơn 240 vạn chữ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nKhác với những bộ tiên hiệp đánh đấm ồn ào, Đại Đạo Triều Thiên sở hữu bầu không khí thanh lạnh, thoát tục như một bức tranh thủy mặc. Nhân vật chính Tỉnh Cửu lười biếng, ít nói nhưng sở hữu kiếm tâm thông tuệ và tầm nhìn vượt xa phàm tục.\n\nVới 1.029 chương, tác phẩm đưa người đọc đi từ những ngọn núi mây mù của Thanh Sơn Tông cho tới những bí mật chấn động của cả vũ trụ.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này. Từng lớp tình tiết được sắp đặt khéo léo, vừa giữ được sự mạch lạc trong lối kể chuyện vừa tạo ra dư âm sâu sắc cho người đọc. Đây thực sự là một tác phẩm nổi bật, thể hiện rõ bản sắc sáng tạo và sức viết bền bỉ của tác giả, rất đáng để trải nghiệm từ chương đầu tiên cho đến tận hồi kết.",

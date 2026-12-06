@@ -4,7 +4,7 @@ export const hoaBachHopTrenCaoNguyenTamMaoToanTap18 = {
   "originalTitle": "高原的百合花 (Gaoyuan de Baihehua)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tam-ly"
@@ -12,7 +12,7 @@ export const hoaBachHopTrenCaoNguyenTamMaoToanTap18 = {
   "category": "hien-thuc",
   "wordCount": "4.4 vạn chữ (43,522 chữ)",
   "totalChapters": "6 chương (4.4 vạn chữ (43,522 chữ))",
-  "cover": "/covers/hoa-bach-hop-tren-cao-nguyen-tam-mao-toan-tap-18.jpg",
+  "cover": "./covers/hoa-bach-hop-tren-cao-nguyen-tam-mao-toan-tap-18.jpg",
   "awards": "Tập di cảo và những bài viết tưởng nhớ sâu sắc dành cho nữ nhà văn Tam Mao",
   "description": "Tập sách đặc biệt gồm những trang viết cuối cùng và bài tưởng nhớ đầy xúc động của Á Huyền cùng bạn bè văn nghệ dành cho đóa hoa bách hợp tự do trên cao nguyên — Tam Mao.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHoa bách hợp trên cao nguyên (高原的百合花) là tập sách mang nhiều ý nghĩa tưởng niệm trong bộ Tam Mao Toàn Tập. Sau khi Tam Mao qua đời vào đầu năm 1991, bạn bè văn nghệ và gia đình đã tập hợp những sáng tác cuối cùng cùng các bài viết tri ân để giữ lại hình ảnh đẹp đẽ nhất của bà.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nBài mở đầu 'Truyền thuyết về hoa bách hợp — Tưởng nhớ Tam Mao' của nhà thơ Á Huyền gợi nhắc lại bài thơ 'Tôi bận rộn' của Dương Hoán, như một lời khắc họa hoàn hảo cho cuộc đời rực rỡ nhưng ngắn ngủi của nữ nhà văn. Từng trang sách thấm đẫm nỗi tiếc thương nhưng cũng tràn ngập niềm tự hào về một tâm hồn sống hết mình vì văn chương và tự do.\n\nĐây là tập sách khép lại hành trình văn học của Tam Mao một cách trang trọng và đầy cảm xúc.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.",

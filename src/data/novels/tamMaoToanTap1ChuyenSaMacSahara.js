@@ -4,15 +4,15 @@ export const tamMaoToanTap1ChuyenSaMacSahara = {
   "originalTitle": "撒哈拉的故事 (Sahala de Gushi)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
-    "du-ky"
+    "tan-van"
   ],
   "category": "hien-thuc",
   "wordCount": "6.9 vạn chữ (68,913 chữ)",
   "totalChapters": "15 chương (6.9 vạn chữ (68,913 chữ))",
-  "cover": "/covers/tam-mao-toan-tap-1-chuyen-sa-mac-sahara.jpg",
+  "cover": "./covers/tam-mao-toan-tap-1-chuyen-sa-mac-sahara.jpg",
   "awards": "Tác phẩm làm nên tên tuổi huyền thoại của Tam Mao · Truyền cảm hứng cho hàng triệu độc giả châu Á lên đường khám phá thế giới",
   "description": "Cuốn sách đầu tay đưa tên tuổi Tam Mao trở thành hiện tượng văn học: hành trình rời bỏ phố thị để đến sống giữa sa mạc Sahara cùng người chồng Tây Ban Nha Hà Tây, biến căn nhà nhỏ giữa cát bụi thành thiên đường tràn ngập tiếng cười.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nChuyện Sa Mạc Sahara (撒哈拉的故事) là tác phẩm kinh điển nhất trong sự nghiệp của Tam Mao, xuất bản lần đầu năm 1976 và ngay lập tức tạo nên cơn sốt khắp Đài Loan cũng như thế giới Hoa ngữ. Cuốn sách đã truyền cảm hứng cho nhiều thế hệ độc giả về tình yêu, lòng dũng cảm và khát vọng sống tự do.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nQua 15 chương tản văn đầy ắp tiếng cười và tình người, Tam Mao kể lại cuộc sống hôn nhân giản dị nhưng rực rỡ sắc màu của bà và Hà Tây giữa vùng Tây Sahara khô cằn. Từ chuyện làm đám cưới chỉ với một chiếc đầu lâu lạc đà làm sính lễ, chuyện mở lớp dạy học, chuyện làm bác sĩ bất đắc dĩ cho hàng xóm cho đến những chuyến rong ruổi giữa bão cát, mọi chi tiết đều toát lên tinh thần lạc quan kỳ diệu.\n\nNhư bức thư của mẹ Tam Mao viết ở lời tựa, dù thiếu thốn vật chất và khí hậu khắc nghiệt, tâm hồn bà vẫn luôn phơi phới niềm vui. Đây là cuốn sách gối đầu giường cho bất kỳ ai từng mơ ước về những chân trời xa.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.",

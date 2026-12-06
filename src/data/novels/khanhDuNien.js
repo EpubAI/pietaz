@@ -4,15 +4,15 @@ export const khanhDuNien = {
   "originalTitle": "庆余年 (Qing Yu Nian)",
   "author": "Miêu Nị",
   "authorBio": "Miêu Nị (猫腻) là một trong những đại thần vĩ đại nhất của văn học mạng Trung Quốc, tác giả của loạt kiệt tác Khánh Dư Niên, Tương Dạ, Trạch Thiên Ký, Đại Đạo Triều Thiên. Ông nổi tiếng với văn phong tinh tế, triết lý sâu sắc, xây dựng nhân vật có linh hồn và những màn đấu trí quyền mưu đỉnh cao.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "lich-su",
-    "huyen-huyen"
+    "ky-ao"
   ],
   "category": "lich-su",
   "wordCount": "271.5 vạn chữ (2,714,546 chữ)",
   "totalChapters": "748 chương (271.5 vạn chữ (2,714,546 chữ))",
-  "cover": "/covers/khanh-du-nien.jpg",
+  "cover": "./covers/khanh-du-nien.jpg",
   "awards": "Kiệt tác quyền mưu – xuyên không kinh điển của Miêu Nị · Chuyển thể thành siêu phẩm phim truyền hình châu Á",
   "description": "Chàng thanh niên mắc bệnh nhược cơ nặng Phạm Thận bất ngờ tái sinh thành Phạm Nhàn tại cảng Đạm Châu thuộc Khánh Quốc, bước vào hành trình đấu trí kinh thiên động địa từ kinh thành đến bí mật của Thần Miếu.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nKhánh Dư Niên (庆余年) là tác phẩm làm nên tên tuổi đại thần Miêu Nị và trở thành một trong những bộ tiểu thuyết mạng có sức ảnh hưởng lớn nhất lịch sử Trung Quốc. Phiên bản phim truyền hình chuyển thể cùng tên cũng gây bão khắp châu Á nhờ kịch bản quyền mưu xuất sắc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nTừ một bệnh nhân nhược cơ nằm chờ chết trên giường bệnh hiện đại, Phạm Nhàn sống lại một đời mới với ký ức vẹn nguyên. Không chỉ là câu chuyện 'làm thơ chép văn' giải trí, Khánh Dư Niên là một bàn cờ chính trị khổng lồ với những nhân vật kiệt xuất như Khánh Đế, Trần Bình Bình, Ngũ Trúc.\n\nVăn phong của Miêu Nị vừa hài hước, phóng khoáng vừa thâm trầm, sâu cay, khiến 748 chương truyện đọc mãi không chán.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này. Từng lớp tình tiết được sắp đặt khéo léo, vừa giữ được sự mạch lạc trong lối kể chuyện vừa tạo ra dư âm sâu sắc cho người đọc. Đây thực sự là một tác phẩm nổi bật, thể hiện rõ bản sắc sáng tạo và sức viết bền bỉ của tác giả, rất đáng để trải nghiệm từ chương đầu tiên cho đến tận hồi kết.",

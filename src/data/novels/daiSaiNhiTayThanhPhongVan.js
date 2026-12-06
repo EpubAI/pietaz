@@ -4,7 +4,7 @@ export const daiSaiNhiTayThanhPhongVan = {
   "originalTitle": "大耍儿之西城风云 (Da Shua'er: Xicheng Fengyun)",
   "author": "Thiên Hạ Bá Xướng",
   "authorBio": "Thiên Hạ Bá Xướng (天下霸唱, tên thật Trương Mục Dã, sinh năm 1978 tại Thiên Tân) là đại thần khai sơn lập phái của dòng tiểu thuyết trộm mộ – huyền bí dân gian Trung Quốc với kiệt tác Ma Thổi Đèn (Quỷ Xuy Đăng). Ông nổi tiếng với vốn tri thức phong phú về phong thủy, văn hóa Thiên Tân Vệ, kỳ văn dị sự dân gian và giọng văn kể chuyện sảng khoái, đậm chất giang hồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tam-ly"
@@ -12,7 +12,7 @@ export const daiSaiNhiTayThanhPhongVan = {
   "category": "hien-thuc",
   "wordCount": "14.0 vạn chữ (139,519 chữ)",
   "totalChapters": "22 chương (14.0 vạn chữ (139,519 chữ))",
-  "cover": "/covers/dai-sai-nhi-tay-thanh-phong-van.jpg",
+  "cover": "./covers/dai-sai-nhi-tay-thanh-phong-van.jpg",
   "awards": "Tác phẩm hiện thực giang hồ thập niên 80 đặc sắc của Thiên Hạ Bá Xướng · Tái hiện chân thực tuổi trẻ bụi bặm nơi phố cổ Thiên Tân",
   "description": "Sau Tết Nguyên đán năm 1983, tiết xuân vẫn rét cắt da cắt thịt. Hơn mười giờ đêm tại đầu ngõ Nam Hạng đối diện Bệnh viện Trung tâm số 2, những cậu thanh niên mặc áo quân phục, đeo túi chéo đứng rình mục tiêu dưới ánh đèn đường — tái hiện trọn vẹn một thời 'đại sái nhi' (dân chơi) đầy máu lửa và hoài niệm ở Tây Thành.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTạm rời xa cổ mộ và yêu ma quỷ quái, Đại Sái Nhi: Tây Thành Phong Vân cho thấy một khía cạnh cực kỳ chân thực và giàu hoài niệm của Thiên Hạ Bá Xướng. Lấy bối cảnh đầu thập niên 1980 tại Thiên Tân, tác phẩm là bức tranh sống động về một thế hệ thanh niên đường phố vừa ngông cuồng, vừa trọng nghĩa khí.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nNgay từ lời dẫn đêm giá rét năm 1983 trước cổng Bệnh viện Trung tâm số 2 cho tới cảnh học sinh tan trường đối diện đám thanh niên mặc áo quân phục đeo túi chéo, tác phẩm tỏa ra hơi thở đời sống thập niên 80 chân thực đến từng chi tiết. Không tô hồng bạo lực, Thiên Hạ Bá Xướng kể bằng giọng văn vừa hài hước vừa bùi ngùi về những sai lầm, tình bạn và sự trưởng thành của tuổi trẻ.\n\nĐại Sài Nhĩ: Tây Thành Phong Vân đưa người đọc trở lại những con phố cổ kính và đầy bí ẩn của Thiên Tân Vệ qua góc nhìn của nhân vật Đại Sài Nhĩ — một gã giang hồ chính hiệu nhưng lại sở hữu trực giác nhạy bén trước những vụ án kỳ lạ. Thiên Hạ Bá Xướng không chỉ kể một câu chuyện phá án đơn thuần mà còn dựng nên bức tranh sinh động về đời sống thị dân, các bang hội và những quy tắc ngầm chốn giang hồ đầu thế kỷ XX. Nhịp truyện nhanh, lời thoại sắc bén, giàu chất hài hước đen và những cú ngoặt bất ngờ khiến độc giả khó lòng đặt sách xuống. Tác phẩm khẳng định vị thế bậc thầy của Thiên Hạ Bá Xướng trong việc biến những truyền thuyết đường phố thành văn chương hấp dẫn.",

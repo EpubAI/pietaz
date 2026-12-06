@@ -12,7 +12,7 @@ export const daiTongThanThamChi = {
   "category": "trinh-tham",
   "wordCount": "197.2 vạn chữ (1,972,093 chữ)",
   "totalChapters": "655 chương (197.2 vạn chữ (1,972,093 chữ))",
-  "cover": "/covers/dai-tong-than-tham-chi.jpg",
+  "cover": "./covers/dai-tong-than-tham-chi.jpg",
   "awards": "Tiểu thuyết trinh thám cổ đại đặc sắc",
   "description": "Lấy bối cảnh Đại Tống, lộ Hà Đông, Tịnh Châu, Địch Tiến rời khỏi tông từ vào thành, bắt đầu từ vụ án 'Đồng tiền váng dầu' kỳ bí để phá giải hàng loạt kỳ án.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHưng Bá Thiên (兴霸天) là tác giả chuyên trị dòng tiểu thuyết trinh thám lịch sử cổ đại, đặc biệt nổi tiếng với kiến thức sâu rộng về chế độ hành chính, luật pháp, phong tục tập quán và đời sống thị dân thời Bắc Tống. \"Đại Tống Thần Thám Chí\" là bộ trường thiên phá án cổ đại quy mô đồ sộ gồm hơn 600 chương được đánh giá rất cao về tính lịch sử và logic suy luận.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nLấy bối cảnh Đại Tống, lộ Hà Đông, vùng đất Tịnh Châu (còn gọi là Tấn Dương hay phủ Thái Nguyên), câu chuyện theo chân nhân vật chính Địch Tiến từ lúc rời khỏi Địch thị tông từ vào thành. Bắt đầu từ vụ án *Đồng tiền váng dầu* tưởng chừng nhỏ nhặt nơi phố chợ, Địch Tiến từng bước dấn thân vào hàng loạt kỳ án phức tạp từ dân gian đến chốn quan trường triều đình.\n\nKhông có phép thuật siêu nhiên hay suy đoán thần thánh hóa, mỗi vụ án đều được bóc tách tỉ mỉ qua dấu vết vật chứng, kiến thức pháp y cổ đại và sự am hiểu thấu đáo tâm lý con người thời Tống. Bức tranh Đại Tống phồn hoa mà đầy rẫy âm mưu hiện lên sống động và cực kỳ hấp dẫn.",

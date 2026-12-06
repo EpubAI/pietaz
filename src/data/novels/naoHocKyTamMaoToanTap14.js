@@ -4,7 +4,7 @@ export const naoHocKyTamMaoToanTap14 = {
   "originalTitle": "闹学记 (Naoxue Ji)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tam-ly"
@@ -12,7 +12,7 @@ export const naoHocKyTamMaoToanTap14 = {
   "category": "hien-thuc",
   "wordCount": "7.9 vạn chữ (78,801 chữ)",
   "totalChapters": "20 chương (7.9 vạn chữ (78,801 chữ))",
-  "cover": "/covers/nao-hoc-ky-tam-mao-toan-tap-14.jpg",
+  "cover": "./covers/nao-hoc-ky-tam-mao-toan-tap-14.jpg",
   "awards": "Tập sách ghi lại những kỷ niệm học đường và gia đình đầy hóm hỉnh, cảm động của Tam Mao",
   "description": "Từ lời tựa đầy yêu thương của người cha Trần Tự Khánh về cô con gái thứ hai Trần Mậu Bình, Náo học ký mở ra những trang viết dí dỏm về thời đi học và nếp nhà ấm áp của Tam Mao.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNáo học ký (闹学记) mang đến một góc nhìn gần gũi về tuổi thơ và gia đình của Tam Mao. Mở đầu cuốn sách là lời tựa xúc động của cha bà — ông Trần Tự Khánh — kể về nguồn gốc cái tên Trần Mậu Bình và tính cách bướng bỉnh đáng yêu của cô con gái từ thuở tập viết.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nXuyên suốt 20 chương sách là những câu chuyện học đường nghịch ngợm, những lần trốn học, những rung động tuổi học trò và tình cảm gia đình sâu nặng. Ngòi bút của Tam Mao vẫn giữ nguyên sự hóm hỉnh, tự nhiên và không ngại tự trào, khiến người đọc bật cười rồi lại rưng rưng xúc động.\n\nĐây là tập sách giúp độc giả hiểu rõ hơn cội nguồn tính cách tự do và trái tim nhân hậu của Tam Mao.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này.",

@@ -5,9 +5,12 @@ export const phuongPhapTuDuyHeThong = {
   "originalTitle": "Methods for Systems Thinking: 65+ Practical Approaches",
   "author": "Christian Baron",
   "translator": "PiePub AI",
-  "cover": "/covers/phuong-phap-tu-duy-he-thong.jpg",
+  "cover": "./covers/phuong-phap-tu-duy-he-thong.jpg",
   "category": "kinh-te",
-  "categories": ["kinh-te", "tam-ly"],
+  "categories": [
+    "kinh-te",
+    "tam-ly"
+  ],
   "tags": [
     "Kinh Tế",
     "Tư Duy Hệ Thống",
@@ -130,4 +133,4 @@ export const phuongPhapTuDuyHeThong = {
       "content": "Về tác giả\n\nChristian Baron, Tiến sĩ, là chuyên gia tư vấn độc lập, người đào tạo và huấn luyện viên hệ thống. Với tư cách là người sáng lập zusammen-weiterdenken, ông ấy hỗ trợ khách hàng tạo ra giá trị bền vững và điều hướng quá trình chuyển đổi tổ chức. Với kinh nghiệm trong lãnh đạo nghiên cứu và ngành công nghiệp quy mô trung bình, ông ấy áp dụng tư duy hệ thống và các phương pháp mang tính hệ thống để làm cho tính phức tạp dễ xử lý hơn. Thực hành của ông ấy tập trung vào sự rõ ràng, hợp tác và tác động dài hạn."
     }
   ]
-  };
+};

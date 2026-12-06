@@ -4,7 +4,7 @@ export const moCotSu = {
   "originalTitle": "摸骨师 (Mogushi)",
   "author": "Lý Nghệ Phàm",
   "authorBio": "Lý Nghệ Phàm (李诣凡) là tác giả tiểu thuyết trinh thám – huyền bí dân gian Trung Quốc, được biết đến với tác phẩm Mô Cốt Sư, khai thác đề tài nghề chạm khắc xương và những vụ án mạng kỳ quái.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "huyen-bi",
     "trinh-tham"
@@ -12,7 +12,7 @@ export const moCotSu = {
   "category": "huyen-bi",
   "wordCount": "44.9 vạn chữ (449,115 chữ)",
   "totalChapters": "151 chương (44.9 vạn chữ (449,115 chữ))",
-  "cover": "/covers/mo-cot-su.jpg",
+  "cover": "./covers/mo-cot-su.jpg",
   "awards": "Tác phẩm trinh thám – huyền bí độc đáo khai thác thuật sờ xương đoán mệnh (Mô Cốt)",
   "description": "Vào ngày 'tận thế' 21/12/2012, một thanh niên làm nghề mát-xa học lỏm thuật sờ xương từ người cha mù bất ngờ bị cuốn vào một vụ án mạng kỳ quái và những bí mật truyền thừa của Mô Cốt Sư.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLý Nghệ Phàm gây chú ý trong dòng văn học trinh thám – huyền bí nhờ việc khai thác những nghề nghiệp dân gian ít người biết đến. Với Mô Cốt Sư (摸骨师), ông đưa thuật 'sờ xương đoán mệnh' — một nhánh huyền học cổ xưa — vào bối cảnh phá án hiện đại đầy kịch tính.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nCâu chuyện bắt đầu vào ngày 21/12/2012, khi nhân vật chính — một thanh niên ngoài hai mươi tuổi làm nghề mát-xa — vô tình vướng vào một vụ án mạng hoang đường. Nhờ những kỹ năng học lỏm từ người cha mù Lý Trường Phúc, anh nhận ra đằng sau cấu trúc xương cốt của nạn nhân là những manh mối rùng rợn.\n\nVới dung lượng 44,9 vạn chữ chia thành 151 chương, Mô Cốt Sư giữ được nhịp độ gọn gàng, hấp dẫn. Sự kết hợp giữa kiến thức giải phẫu học, thuật xem tướng xương và những màn suy luận phá án thông minh giúp cuốn sách trở thành món ăn tinh thần mới lạ cho tín đồ trinh thám.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này.",

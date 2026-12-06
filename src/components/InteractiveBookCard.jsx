@@ -170,10 +170,10 @@ export function InteractiveBookCard({ book, onRead, onSelectDetail, isDarkMode }
                       <span>Cập nhật: {book.updatedAt}</span>
                     </div>
                   )}
-                  {(book.totalChapters || book.chapters?.length) && (
+                  {(book.totalChapters || book.chapters?.length || book.demoChaptersCount > 0) && (
                     <div className="flex items-center gap-1 text-zinc-400">
                       <span>•</span>
-                      <span>{book.totalChapters || `${book.chapters.length} chương`}</span>
+                      <span>{book.totalChapters || `${book.chapters?.length || book.demoChaptersCount} chương`}</span>
                     </div>
                   )}
                 </div>

@@ -4,7 +4,7 @@ export const phanNghichDichChinhDo = {
   "originalTitle": "叛逆的征途 (Panni De Zhengtu)",
   "author": "Lục Đạo",
   "authorBio": "Lục Đạo (六道, tên thật Tạ Cảnh Long) là một trong những tác giả Đại Thần kỳ cựu có sức ảnh hưởng sâu rộng nhất của văn học mạng Trung Quốc thế hệ đầu. Ông nổi danh từ Trục Lãng Võng với siêu phẩm khai sơn lập phái 'hắc đạo lưu' Kẻ Xấu Đã Tôi Thế Đấy (Hoại Đán Thị Chẩm Dạng Luyện Thành Đích), sau đó tiếp tục khẳng định sức viết dồi dào xuyên suốt hàng loạt tác phẩm ăn khách như Đường Dần Tại Dị Giới, Phong Quỷ Truyền Thuyết, Phản Nghịch Đích Chinh Đồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tam-ly"
@@ -12,7 +12,7 @@ export const phanNghichDichChinhDo = {
   "category": "hien-thuc",
   "wordCount": "268.0 vạn chữ (2,679,752 chữ)",
   "totalChapters": "1161 chương (268.0 vạn chữ (2,679,752 chữ))",
-  "cover": "/covers/phan-nghich-dich-chinh-do.jpg",
+  "cover": "./covers/phan-nghich-dich-chinh-do.jpg",
   "awards": "Tác phẩm Đô thị – Thanh xuân nhiệt huyết nổi bật của Lục Đạo · 1.161 chương (268 vạn chữ) hoàn chỉnh",
   "description": "Năm giờ sáng tháng Chạp giá rét vùng Đông Bắc, tuyết lớn bay rợp trời như lông ngỗng, hai mẹ con lầm lũi bước đi giữa phố vắng tìm lối thoát khỏi biến cố gia đình. Từ tuổi thơ cơ cực và tâm lý phản nghịch ấy, nhân vật chính bước lên con đường chinh đồ đầy máu lửa, nghĩa khí và những cuộc đối đầu sinh tử chốn giang hồ đô thị.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐược Lục Đạo viết với tất cả tâm huyết khi chuyển sang nền tảng mới sau thành công của Đường Dần Tại Dị Giới, Phản Nghịch Đích Chinh Đồ (1.161 chương, 268 vạn chữ) đánh dấu sự trở lại đầy cảm xúc với sở trường đô thị hiện thực – giang hồ nhiệt huyết đã làm nên tên tuổi của ông.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nKhông khí giá buốt của buổi sáng tháng Chạp vùng Đông Bắc ở phần mở đầu lập tức kéo người đọc vào một câu chuyện đầy sức nặng thân phận. Vẫn là ngòi bút sắc nét, giàu tình huynh đệ và những màn đấu trí căng thẳng đặc trưng của Lục Đạo, Phản Nghịch Đích Chinh Đồ khắc họa hành trình trưởng thành đầy va vấp của một chàng trai trẻ từ đáy xã hội vươn lên khẳng định vị thế giữa giang hồ đô thị hiện đại. Từng bước ngoặt trong cuộc đời nhân vật đều thấm đẫm hơi thở thực tế, tình nghĩa anh em và khát vọng đổi đời mãnh liệt, tạo nên một bản anh hùng ca đường phố vừa gai góc vừa đầy cảm xúc xuyên suốt hơn một nghìn chương. Nếu bạn yêu thích phong cách giang hồ đô thị kinh điển của Lục Đạo, đây là bộ truyện rất đáng để cày dài hơi, nơi từng trận chiến, từng âm mưu và từng mối quan hệ đều được khắc họa đầy máu lửa, nghĩa khí và chiều sâu tâm lý khó quên.",

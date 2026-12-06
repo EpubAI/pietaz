@@ -4,7 +4,7 @@ export const trongMongHoaRoiBietBaoNhieuTamMaoToanTap05 = {
   "originalTitle": "梦里花落知多少 (Mengli Hualuo Zhi Duoshao)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tam-ly"
@@ -12,7 +12,7 @@ export const trongMongHoaRoiBietBaoNhieuTamMaoToanTap05 = {
   "category": "hien-thuc",
   "wordCount": "12.5 vạn chữ (124,775 chữ)",
   "totalChapters": "24 chương (12.5 vạn chữ (124,775 chữ))",
-  "cover": "/covers/trong-mong-hoa-roi-biet-bao-nhieu-tam-mao-toan-tap-05.jpg",
+  "cover": "./covers/trong-mong-hoa-roi-biet-bao-nhieu-tam-mao-toan-tap-05.jpg",
   "awards": "Tập tản văn lấy đi nước mắt của hàng triệu độc giả · Ghi lại nỗi đau mất chồng (Hà Tây) và hành trình gượng dậy của Tam Mao",
   "description": "Cuốn sách đẫm nước mắt viết sau sự ra đi đột ngột của người chồng Hà Tây: những ký ức về khu nghĩa trang trên đồi, những đêm trắng đối diện với nỗi cô đơn tận cùng và nghị lực sống tiếp vì tình yêu.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNăm 1979, tai nạn lặn biển bất ngờ đã cướp đi sinh mạng của Hà Tây — người bạn đời tri kỷ nhất của Tam Mao. Trong mộng hoa rơi biết bao nhiêu (梦里花落知多少) là tập tản văn bà viết trong những năm tháng đau thương nhất sau biến cố ấy, trở thành một trong những tác phẩm xúc động nhất của văn học Hoa ngữ hiện đại.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nNgay từ chương mở đầu 'Bóng lưng', hình ảnh Tam Mao và Hà Tây thuở còn sống hay đứng trên đồi nhìn xuống bức tường trắng của khu nghĩa trang đã khiến người đọc nghẹn lòng vì dự cảm chia ly. Không hề bi lụy sáo rỗng, Tam Mao viết về cái chết và nỗi nhớ bằng sự chân thực đến xé lòng: từ tiếng gió trên núi hoang đến những khoảnh khắc tưởng như không thể bước tiếp.\n\nCuốn sách không chỉ là lời tiễn biệt dành cho Hà Tây mà còn là hành trình tự chữa lành đầy dũng cảm của một người phụ nữ mang trái tim tan vỡ nhưng vẫn cố gắng giữ trọn ân tình với cuộc đời.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.",

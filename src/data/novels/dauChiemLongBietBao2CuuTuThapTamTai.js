@@ -4,7 +4,7 @@ export const dauChiemLongBietBao2CuuTuThapTamTai = {
   "originalTitle": "窦占龙别宝2：九死十三灾 (Dou Zhanlong Biebao 2)",
   "author": "Thiên Hạ Bá Xướng",
   "authorBio": "Thiên Hạ Bá Xướng (天下霸唱, tên thật Trương Mục Dã, sinh năm 1978 tại Thiên Tân) là đại thần khai sơn lập phái của dòng tiểu thuyết trộm mộ – huyền bí dân gian Trung Quốc với kiệt tác Ma Thổi Đèn (Quỷ Xuy Đăng). Ông nổi tiếng với vốn tri thức phong phú về phong thủy, văn hóa Thiên Tân Vệ, kỳ văn dị sự dân gian và giọng văn kể chuyện sảng khoái, đậm chất giang hồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "huyen-bi",
     "lich-su"
@@ -12,7 +12,7 @@ export const dauChiemLongBietBao2CuuTuThapTamTai = {
   "category": "huyen-bi",
   "wordCount": "14.6 vạn chữ (145,574 chữ)",
   "totalChapters": "12 chương (14.6 vạn chữ (145,574 chữ))",
-  "cover": "/covers/dau-chiem-long-biet-bao-2-cuu-tu-thap-tam-tai.jpg",
+  "cover": "./covers/dau-chiem-long-biet-bao-2-cuu-tu-thap-tam-tai.jpg",
   "awards": "Tập 2 (Hạ) khép lại trường thiên Đậu Chiếm Long Biệt Bảo của Thiên Hạ Bá Xướng",
   "description": "Tiếp nối phần mào đầu Thất Can Bát Kim Cương, Thôi Lão Đạo nơi sạp bói Cửa Nam thành Thiên Tân vung phất trần mở màn tập hạ Cửu Tử Thập Tam Tai. Từ chuyện cậu nhóc Khương Tiểu Mạt nghịch ngợm gây họa lớn cho tới chín cửa tử mười ba kiếp nạn quanh những báu vật nhuốm lời nguyền, mọi bí ẩn dần đi đến hồi kết.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLà tập hạ hoàn chỉnh của bộ Đậu Chiếm Long Biệt Bảo, Cửu Tử Thập Tam Tai tiếp tục phong cách kể chuyện dân gian tài tình của Thiên Hạ Bá Xướng thông qua lời bình thư của Thôi Lão Đạo tại Cửa Nam thành Thiên Tân.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nVừa duyên dáng hài hước với chuyện cậu nhóc Khương Tiểu Mạt ngỗ nghịch quẳng cặp sách chén sạch bánh nướng quẩy rán, tác phẩm vừa đẩy kịch tính lên cao trào khi những tai ương liên hoàn giáng xuống quanh các cổ vật tuyệt thế. Hấp dẫn, giàu kịch tính và giữ trọn phong vị Tứ Thần Đấu Tam Yêu.\n\nTiếp nối mạch truyện kịch tính từ phần một, Đấu Chiêm Long Biệt Bảo 2: Cửu Tử Thập Tam Tai đẩy các nhân vật vào những thử thách cam go và nguy hiểm hơn gấp bội. Những bí mật về Cửu Tử Thập Tam Tai dần được bóc tách, kéo theo hàng loạt biến cố bất ngờ và những cuộc chạm trán sinh tử với các thế lực hắc ám. Thiên Hạ Bá Xướng tiếp tục chứng tỏ tài năng dẫn dắt nhịp điệu bậc thầy, biết cách tạo cao trào đúng lúc và giữ chân độc giả bằng những chi tiết văn hóa dân gian độc đáo. Phần hai không chỉ giải đáp nhiều nút thắt trước đó mà còn mở ra những chân trời phiêu lưu mới đầy hứa hẹn. Từng lớp sương mù lịch sử và những âm mưu chốn giang hồ được bóc tách khéo léo, mang lại trải nghiệm đọc vừa hồi hộp vừa thỏa mãn.",

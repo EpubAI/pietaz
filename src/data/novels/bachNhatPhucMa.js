@@ -12,7 +12,7 @@ export const bachNhatPhucMa = {
   "category": "huyen-bi",
   "wordCount": "193.0 vạn chữ (1,929,679 chữ)",
   "totalChapters": "700 chương (193.0 vạn chữ (1,929,679 chữ))",
-  "cover": "/covers/bach-nhat-phuc-ma.jpg",
+  "cover": "./covers/bach-nhat-phuc-ma.jpg",
   "awards": "Tiểu thuyết tiên hiệp trừ ma kịch tính",
   "description": "Mười một giờ đêm trong phòng thẩm vấn cục cảnh sát, Kiển Nam Sơn đối mặt với cái chết kỳ bí của Đặng Mãnh trước khi bước vào cuộc chiến 100 ngày trảm yêu trừ ma.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNam Sơn Cựu Tàng (南山旧藏) là tác giả chuyên viết dòng truyện linh dị đô thị kết hợp trinh thám phá án và đạo thuật trừ ma cổ truyền. Tác phẩm của ông hấp dẫn nhờ nhịp kể gãy gọn, mở đầu trực diện vào xung đột và sự kết hợp thú vị giữa quy trình điều tra cảnh sát với các hiện tượng siêu nhiên.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Mười một giờ đêm, lúc này tôi đang ngơ ngác ngồi xổm trong phòng thẩm vấn của cục cảnh sát. Viên cảnh sát mặt lạnh như tiền trước mặt đang gặng hỏi tôi: Họ tên? — Kiển Nam Sơn.\" — Mở màn từ vụ ẩu đả tưởng chừng bình thường nhưng bất ngờ dẫn tới cái chết kỳ bí của gã đại hán Đặng Mãnh, nhân vật chính Kiển Nam Sơn bị cuốn thẳng vào vòng xoáy của những thế lực ma quái ẩn mình giữa đô thị.\n\nTừ căn phòng thẩm vấn đêm khuya ấy mở ra cuộc chiến \"một trăm ngày phục ma\" đầy cam go, nơi Kiển Nam Sơn phải vận dụng cả trí tuệ lẫn bản lĩnh để hóa giải tai họa và tự minh oan cho chính mình.",

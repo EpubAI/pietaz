@@ -4,15 +4,15 @@ export const khocConLacDaTamMaoToanTap = {
   "originalTitle": "哭泣的骆驼 (Kuqi de Luotuo)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
-    "du-ky"
+    "tan-van"
   ],
   "category": "hien-thuc",
   "wordCount": "7.1 vạn chữ (71,151 chữ)",
   "totalChapters": "10 chương (7.1 vạn chữ (71,151 chữ))",
-  "cover": "/covers/khoc-con-lac-da-tam-mao-toan-tap.jpg",
+  "cover": "./covers/khoc-con-lac-da-tam-mao-toan-tap.jpg",
   "awards": "Một trong những tập tản văn kinh điển nhất của Tam Mao · Khắc họa sâu sắc phận người và văn hóa Bắc Phi",
   "description": "Tiếp nối những trang viết về vùng đất Tây Sahara đầy nắng gió, Khóc con lạc đà đưa người đọc đi sâu vào số phận con người, những câu chuyện tình yêu, chiến tranh và lòng trắc ẩn giữa sa mạc khắc nghiệt.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTam Mao (1943–1991) là biểu tượng của tinh thần tự do và văn học du ký Đài Loan thế kỷ XX. Sau thành công vang dội của Chuyện Sa Mạc Sahara, bà tiếp tục cho ra đời Khóc con lạc đà (哭泣的骆驼), đánh dấu bước chuyển mình từ những ghi chép đời sống thường nhật sang cái nhìn nhân văn sâu sắc hơn về số phận con người tại Bắc Phi và quần đảo Canary.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nKhóc con lạc đà mở đầu bằng lời tựa đầy ấm áp về những bao tải thư từ độc giả gửi về cho Tam Mao khi bà trở lại quần đảo Canary từ Nigeria. Nhưng đằng sau những trang viết dí dỏm đời thường ấy là những câu chuyện thấm đẫm nước mắt và chiêm nghiệm về kiếp người nơi vùng đất Tây Sahara đầy biến động chính trị.\n\nTam Mao không đứng ở vị thế của một du khách phương xa quan sát, mà hòa mình vào đời sống của người dân bản địa, lắng nghe và kể lại nỗi đau của họ bằng tất cả sự đồng cảm. Truyện ngắn chủ đề 'Khóc con lạc đà' là một đỉnh cao về nghệ thuật kể chuyện, vừa bi tráng vừa ám ảnh.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.",

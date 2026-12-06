@@ -4,15 +4,15 @@ export const naoDongTamQuoc = {
   "originalTitle": "脑洞三国 (Naodong Sanguo)",
   "author": "Hoàng Tường, Trần Sâm",
   "authorBio": "Hoàng Tường và Trần Sâm là bộ đôi tác giả trẻ chuyên viết thể loại xuyên không lịch sử – hài hước, mang đến góc nhìn mới mẻ, hiện đại và đầy sáng tạo về thời kỳ Tam Quốc.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "lich-su",
-    "hai-huoc"
+    "hien-thuc"
   ],
   "category": "lich-su",
   "wordCount": "10.0 vạn chữ (100,170 chữ)",
   "totalChapters": "28 chương (10.0 vạn chữ (100,170 chữ))",
-  "cover": "/covers/nao-dong-tam-quoc.jpg",
+  "cover": "./covers/nao-dong-tam-quoc.jpg",
   "awards": "Tác phẩm xuyên không Tam Quốc hài hước, ngắn gọn và cực kỳ giải trí",
   "description": "Rời xa những video ngắn, săn sale 11/11 và bữa lẩu ấm áp thời hiện đại, nhân vật chính bất ngờ xuyên không về thời Tam Quốc hỗn loạn, bị quân Khăn Vàng bắt trói ngay từ những phút đầu tiên.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNão Động Tam Quốc là sự kết hợp ăn ý giữa Hoàng Tường và Trần Sâm nhằm thổi một làn gió hiện đại, trẻ trung vào đề tài Tam Quốc kinh điển. Thay vì những trang sử nặng nề, tác phẩm chọn cách tiếp cận hài hước, 'não động' (giàu trí tưởng tượng) và gần gũi với giới trẻ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nSự tương phản giữa cuộc sống tiện nghi thế kỷ XXI (săn sale 11/11, sủi cảo nóng, video ngắn) với cảnh bị tên quân gia Lã A Tam trói cổ giải đi giữa thời loạn Khăn Vàng tạo nên những tình huống dở khóc dở cười. Tuy nhiên, ẩn sau tiếng cười là thông điệp ấm áp về dũng khí đối diện với nghịch cảnh.\n\nVới dung lượng gọn nhẹ 10 vạn chữ (28 chương), cuốn sách rất thích hợp để đọc giải trí cuối tuần.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này. Từng lớp tình tiết được sắp đặt khéo léo, vừa giữ được sự mạch lạc trong lối kể chuyện vừa tạo ra dư âm sâu sắc cho người đọc sau khi khép lại trang cuối cùng.",

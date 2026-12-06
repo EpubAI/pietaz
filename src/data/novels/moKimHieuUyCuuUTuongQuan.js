@@ -4,7 +4,7 @@ export const moKimHieuUyCuuUTuongQuan = {
   "originalTitle": "摸金校尉之九幽将军 (Mojin Xiaowei Zhi Jiuyou Jiangjun)",
   "author": "Thiên Hạ Bá Xướng",
   "authorBio": "Thiên Hạ Bá Xướng (天下霸唱, tên thật Trương Mục Dã, sinh năm 1978 tại Thiên Tân) là đại thần khai sơn lập phái của dòng tiểu thuyết trộm mộ – huyền bí dân gian Trung Quốc với kiệt tác Ma Thổi Đèn (Quỷ Xuy Đăng). Ông nổi tiếng với vốn tri thức phong phú về phong thủy, văn hóa Thiên Tân Vệ, kỳ văn dị sự dân gian và giọng văn kể chuyện sảng khoái, đậm chất giang hồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "huyen-bi",
     "lich-su"
@@ -12,7 +12,7 @@ export const moKimHieuUyCuuUTuongQuan = {
   "category": "huyen-bi",
   "wordCount": "14.2 vạn chữ (142,056 chữ)",
   "totalChapters": "20 chương (14.2 vạn chữ (142,056 chữ))",
-  "cover": "/covers/mo-kim-hieu-uy-cuu-u-tuong-quan.jpg",
+  "cover": "./covers/mo-kim-hieu-uy-cuu-u-tuong-quan.jpg",
   "awards": "Tác phẩm trộm mộ – thám hiểm kinh điển của Thiên Hạ Bá Xướng · Tiếp nối tinh thần Mô Kim Hiệu Úy với những cổ mộ và truyền thuyết kỳ bí mới",
   "description": "Từ những túp lều 'đèn hàng rào' dưới chân Phụ Thành Môn Bắc Kinh cho tới khu chợ đồ cổ Phan Gia Viên 'nước sâu' khét tiếng thập niên 80, bức bảo họa kỳ lạ bỗng phồng lên và câu chuyện 'Thôi Lão Đạo bắn Thiên Cẩu' kéo những truyền nhân Mô Kim Hiệu Úy vào hành trình khám phá lăng mộ Cửu U Tướng Quân.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNhắc đến Thiên Hạ Bá Xướng là nhắc đến ông hoàng của dòng tiểu thuyết thám hiểm cổ mộ. Với Mô Kim Hiệu Úy: Cửu U Tướng Quân (摸金校尉之九幽将军), ông một lần nữa đưa độc giả trở lại thế giới đầy mê hoặc của những khu chợ ma Bắc Kinh, Lưu Ly Xưởng, Phan Gia Viên và những bí mật chôn sâu dưới lòng đất hàng nghìn năm.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nTác phẩm mở đầu bằng những trang miêu tả phong thổ Bắc Kinh thập niên 1980 cực kỳ sống động: từ chín cửa thành cổ với vật trấn yểm hoa mai ở Phụ Thành Môn cho tới quy tắc ngầm ở chợ ma canh ba mở phiên canh năm tan chợ. Khi bức bảo họa cổ xuất hiện hiện tượng kỳ dị, chuyến thám hiểm tầm long điểm huyệt bắt đầu với đầy rẫy cơ quan hiểm ác, quái vật cổ đại và những màn giải mã phong thủy tài tình. Ngắn gọn, súc tích và đậm chất Ma Thổi Đèn.\n\nSức hút của Mô Kim Hiệu Úy: Cửu U Tướng Quân không chỉ đến từ những pha vượt ải cơ quan nghẹt thở dưới lòng đất mà còn từ phông nền văn hóa cổ vật Bắc Kinh thập niên 1980 được khắc họa vô cùng chân thực. Thiên Hạ Bá Xướng am hiểu tường tận từng ngõ ngách chợ đồ cổ Phan Gia Viên, từng thuật ngữ giám định cổ ngọc, tranh cổ và phong thủy tầm long, khiến mỗi bước chân của nhóm nhân vật đều mang lại cảm giác vừa hồi hộp vừa mở mang kiến thức. Cách tác giả kết hợp truyền thuyết dân gian với logic phong thủy cổ đại tạo nên một thế giới vừa thực vừa ảo, lôi cuốn độc giả từ trang đầu tiên đến tận chương cuối cùng. Đây là món quà tuyệt vời dành cho những ai từng say mê không khí thám hiểm cổ mộ của Ma Thổi Đèn.",

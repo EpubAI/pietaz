@@ -4,7 +4,7 @@ export const aoThuatThanToa = {
   "originalTitle": "奥术神座 (Aoshu Shenzuo)",
   "author": "Ái Tiềm Thủy Đích Ô Tặc",
   "authorBio": "Ái Tiềm Thủy Đích Ô Tặc (爱潜水的乌贼) là tác giả cấp Bạch Kim siêu sao hàng đầu của Khởi Điểm Trung Văn Võng (Tập đoàn Duyệt Văn), tác giả của siêu phẩm toàn cầu Quỷ Bí Chi Chủ (Lord of the Mysteries), Nhất Thế Chi Tôn và Áo Thuật Thần Tọa. Ông nổi tiếng với khả năng xây dựng hệ thống thế giới quan chặt chẽ bậc nhất văn học mạng Trung Quốc.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "khoa-hoc",
     "tien-hiep"
@@ -12,7 +12,7 @@ export const aoThuatThanToa = {
   "category": "khoa-hoc",
   "wordCount": "244.4 vạn chữ (2,444,147 chữ)",
   "totalChapters": "918 chương (244.4 vạn chữ (2,444,147 chữ))",
-  "cover": "/covers/ao-thuat-than-toa.jpg",
+  "cover": "./covers/ao-thuat-than-toa.jpg",
   "awards": "Kiệt tác kinh điển của Đại Thần Bạch Kim Ái Tiềm Thủy Đích Ô Tặc (tác giả Quỷ Bí Chi Chủ) · 918 chương (244.4 vạn chữ) hoàn chỉnh · Huyền thoại 'Lấy khoa học giải mã ma pháp'",
   "description": "Giữa giàn hỏa thiêu rực cháy tại quảng trường Nhà thờ Adrang nơi nữ phù thủy áo đen hóa thành tro bụi, Hạ Phong xuyên không tới một thế giới Tây phương kỳ ảo bị Giáo hội thống trị. Mang theo kho tàng tri thức khoa học hiện đại, Lucien Evans bước lên con đường Áo thuật sư — nơi 'cái gọi là Thần, chẳng qua chỉ là một Áo thuật sư mạnh mẽ hơn mà thôi'!",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrước khi tạo nên cơn địa chấn toàn cầu với Quỷ Bí Chi Chủ (Lord of the Mysteries), Ái Tiềm Thủy Đích Ô Tặc đã sớm khẳng định vị thế bậc thầy kiến trúc thế giới qua Áo Thuật Thần Tọa (奥术神座) — bộ trường thiên 918 chương dài hơn 244 vạn chữ hoàn chỉnh trên Khởi Điểm Trung Văn Võng. Tác phẩm được tôn vinh là đỉnh cao của dòng truyện “lấy khoa học hiện đại suy diễn ma pháp”, nơi mỗi bước tiến cảnh giới đều gắn liền với một phát kiến vật lý, hóa học hay toán học thực thụ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nÁo Thuật Thần Tọa mở đầu bằng ánh lửa rực cháy của giàn hỏa thiêu tại quảng trường Nhà thờ Adrang — báo hiệu một thế giới Trung Cổ u tối nơi Giáo hội kiểm soát tri thức và săn lùng phù thủy. Trong thân xác chàng thiếu niên nghèo Lucien Evans, nhân vật chính sử dụng tư duy khoa học hiện đại để tiếp cận ma pháp, rồi bất ngờ phát hiện tại Hội đồng Áo Thuật rằng bản chất của phép thuật chính là quy luật tự nhiên. Từng bài luận văn khoa học về cơ học lượng tử, thuyết tương đối hay nguyên tố hóa học của Lucien không chỉ làm nổ tung nhận thức (theo đúng nghĩa đen!) của các đại ma đạo sư bảo thủ, mà còn thổi bùng cuộc cách mạng tri thức lật đổ thần quyền. Đỉnh cao trí tuệ, hài hước tinh tế và cực kỳ mãn nhãn.",

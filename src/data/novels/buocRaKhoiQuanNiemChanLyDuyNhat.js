@@ -12,7 +12,7 @@ export const buocRaKhoiQuanNiemChanLyDuyNhat = {
   "category": "triet-hoc",
   "wordCount": "19.7 vạn chữ (196,945 chữ)",
   "totalChapters": "33 chương (19.7 vạn chữ (196,945 chữ))",
-  "cover": "/covers/buoc-ra-khoi-quan-niem-chan-ly-duy-nhat.jpg",
+  "cover": "./covers/buoc-ra-khoi-quan-niem-chan-ly-duy-nhat.jpg",
   "awards": "Tác phẩm Triết học Xuất sắc nhất năm tại Trung Quốc",
   "description": "Qua các cuộc đối thoại và diễn giảng sâu sắc, triết gia Trần Gia Ánh giúp người đọc bước ra khỏi tư duy giáo điều 'chỉ có một chân lý duy nhất' để đón nhận góc nhìn đa chiều.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrần Gia Ánh (陈嘉映, sinh năm 1952 tại Thượng Hải) là một trong những triết gia và học giả tư tưởng có tầm ảnh hưởng sâu rộng nhất tại Trung Quốc đương đại. Tốt nghiệp Đại học Bắc Kinh và Tiến sĩ Triết học tại Đại học Pennsylvania State (Mỹ), ông nổi tiếng với công trình dịch thuật kinh điển tác phẩm *Tồn tại và Thời gian* của Martin Heidegger cùng nhiều nghiên cứu sâu sắc về Ludwig Wittgenstein và triết học phân tích.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Bước Ra Khỏi Quan Niệm Chân Lý Duy Nhất\" (走出唯一真理观) là tuyển tập các cuộc đối thoại, phỏng vấn và bài diễn giảng đặc sắc nhất của Trần Gia Ánh trong những năm gần đây, được chia làm ba phần mạch lạc xoay quanh nhận thức luận, đạo đức, khoa học và nghệ thuật.\n\nKhác hẳn ấn tượng thường thấy về sách triết học là hàn lâm, tối nghĩa, Trần Gia Ánh trò chuyện bằng ngôn ngữ sáng rõ, bình dị và sắc bén đến bất ngờ. Ông thách thức niềm tin cố hữu rằng chỉ có một \"chân lý duy nhất\" bất biến cho mọi vấn đề nhân sinh, từ đó giúp người đọc thoát khỏi tư duy giáo điều độc đoán để đón nhận thế giới với tâm thế khoan dung, đa chiều và tỉnh thức hơn.",

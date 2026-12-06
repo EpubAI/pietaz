@@ -4,7 +4,7 @@ export const keXauDaToiTheDay2LucDaoPiepubNet = {
   "originalTitle": "坏蛋是怎样炼成的2 (Huaidan Shi Zenyang Liancheng De 2)",
   "author": "Lục Đạo",
   "authorBio": "Lục Đạo (六道, tên thật Tạ Cảnh Long) là một trong những tác giả Đại Thần kỳ cựu có sức ảnh hưởng sâu rộng nhất của văn học mạng Trung Quốc thế hệ đầu. Ông nổi danh từ Trục Lãng Võng với siêu phẩm khai sơn lập phái 'hắc đạo lưu' Kẻ Xấu Đã Tôi Thế Đấy (Hoại Đán Thị Chẩm Dạng Luyện Thành Đích), sau đó tiếp tục khẳng định sức viết dồi dào xuyên suốt hàng loạt tác phẩm ăn khách như Đường Dần Tại Dị Giới, Phong Quỷ Truyền Thuyết, Phản Nghịch Đích Chinh Đồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tam-ly"
@@ -12,7 +12,7 @@ export const keXauDaToiTheDay2LucDaoPiepubNet = {
   "category": "hien-thuc",
   "wordCount": "352.7 vạn chữ (3,527,212 chữ)",
   "totalChapters": "1468 chương (352.7 vạn chữ (3,527,212 chữ))",
-  "cover": "/covers/ke-xau-da-toi-the-day-2-luc-dao-piepub-net.jpg",
+  "cover": "./covers/ke-xau-da-toi-the-day-2-luc-dao-piepub-net.jpg",
   "awards": "Phần tiếp theo đồ sộ 1.468 chương (352.7 vạn chữ) của huyền thoại Tạ Văn Đông · Mở rộng quy mô từ hắc đạo trong nước ra chiến trường quốc tế",
   "description": "Mua đứt hòn đảo hoang giữa Thái Bình Dương và đặt tên là Đảo Cát Lạc để lánh nạn nghỉ dưỡng, Tạ Văn Đông ngỡ mình đã có thể sống những ngày nhàn tản bên người thân bằng hữu. Thế nhưng sự xuất hiện của Hướng Vấn Thiên cùng tin dữ về cuộc chiến Nam Bắc Hồng Môn đã kéo vị bá chủ một thời trở lại vòng xoáy máu và quyền lực toàn cầu.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTiếp nối cơn sốt chưa từng hạ nhiệt của phần một, Lục Đạo cho ra mắt Kẻ Xấu Đã Tôi Thế Đấy 2 với quy mô gấp ba lần phần đầu: 1.468 chương và hơn 352 vạn chữ hoàn chỉnh. Tác phẩm đưa thương hiệu Tạ Văn Đông vượt khỏi biên giới nội địa để bước vào những cuộc đối đầu quy mô quốc tế đầy khốc liệt.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nKhởi đầu tại Đảo Cát Lạc yên bình giữa Thái Bình Dương — nơi Tạ Văn Đông cùng anh em thân tín như Nhậm Trường Phong tạm lánh giang hồ — bầu không khí thanh bình lập tức bị phá vỡ khi Hướng Vấn Thiên ra đảo cầu viện. Nếu phần một là hành trình quật khởi đầy nhiệt huyết từ tay trắng của một thiếu niên, thì phần hai là bản trường ca đấu trí của một bậc bá chủ lão luyện: đối mặt với những thế lực hắc đạo xuyên quốc gia, các gia tộc tài phiệt ngầm và những cuộc thanh trừng quy mô lớn. Nhịp truyện dồn dập, tình huynh đệ son sắt và những màn xoay chuyển thế cục bất ngờ khiến bộ đại trường thiên hơn 3,5 triệu chữ này giữ vững sức hút đến tận chương cuối, xứng đáng là phần hậu truyện hoành tráng nhất của Tạ Văn Đông — nơi mọi ân oán giang hồ đều được giải quyết bằng trí tuệ, bản lĩnh và máu nóng. Đây là tác phẩm không thể bỏ qua với những ai từng say mê phần một.",

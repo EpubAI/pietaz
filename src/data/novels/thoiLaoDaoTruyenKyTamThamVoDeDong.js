@@ -4,7 +4,7 @@ export const thoiLaoDaoTruyenKyTamThamVoDeDong = {
   "originalTitle": "崔老道传奇之三探无底洞 (Cui Laodao Chuanqi: Santan Wudidong)",
   "author": "Thiên Hạ Bá Xướng",
   "authorBio": "Thiên Hạ Bá Xướng (天下霸唱, tên thật Trương Mục Dã, sinh năm 1978 tại Thiên Tân) là đại thần khai sơn lập phái của dòng tiểu thuyết trộm mộ – huyền bí dân gian Trung Quốc với kiệt tác Ma Thổi Đèn (Quỷ Xuy Đăng). Ông nổi tiếng với vốn tri thức phong phú về phong thủy, văn hóa Thiên Tân Vệ, kỳ văn dị sự dân gian và giọng văn kể chuyện sảng khoái, đậm chất giang hồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "huyen-bi",
     "tien-hiep"
@@ -12,7 +12,7 @@ export const thoiLaoDaoTruyenKyTamThamVoDeDong = {
   "category": "huyen-bi",
   "wordCount": "15.0 vạn chữ (149,595 chữ)",
   "totalChapters": "12 chương (15.0 vạn chữ (149,595 chữ))",
-  "cover": "/covers/thoi-lao-dao-truyen-ky-tam-tham-vo-de-dong.jpg",
+  "cover": "./covers/thoi-lao-dao-truyen-ky-tam-tham-vo-de-dong.jpg",
   "awards": "Tác phẩm kinh điển tiếp nối loạt truyện Thôi Lão Đạo của Thiên Hạ Bá Xướng · Kết hợp tầm long điểm huyệt, phong thủy tụ bảo và thám hiểm Vô Để Động",
   "description": "Lỡ tay tham tiền để sổng mất ngọc thử khiến Đậu Chiếm Long tức chết tại chỗ, Thôi Lão Đạo áy náy bày cho Vương Bảo thả cá vàng vào vại nước tạo thế cục 'rồng vào chậu tụ bảo', giúp gã mở liền bốn mươi tám hiệu bán nước sôi phát tài. Thế nhưng họa từ dưới âm sớm kéo tới, buộc Thôi Lão Đạo phải ba lần thám hiểm Vô Để Động.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTiếp nối mạch truyện về vị đạo sĩ kỳ quái đất Thiên Tân Vệ, Thôi Lão Đạo Truyền Kỳ: Tam Thám Vô Để Động phô diễn trọn vẹn vốn hiểu biết sâu rộng của Thiên Hạ Bá Xướng về thuật Ngũ Hành Tử Bình, phong thủy chiêu tài và những truyền thuyết cổ mộ Quan Đông.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nMở màn bằng bài vè giang hồ kể về bốn anh em kết nghĩa mỗi người một tuyệt chiêu xuống âm lấy báu gây đại họa, câu chuyện nhanh chóng cuốn người đọc vào thế cục phong thủy kỳ lạ của Vương Bảo và hành trình ba lần tiến vào Vô Để Động đầy hiểm nguy. Nhịp văn sảng khoái, đậm chất kỳ ảo dân gian, rất hợp đọc giải trí.\n\nTrong Thôi Lão Đạo Truyền Kỳ: Tam Thám Vô Đề Động, Thiên Hạ Bá Xướng tiếp tục phát huy sở trường kể chuyện dân gian với cấu trúc 'truyện lồng truyện' đầy mê hoặc. Ba lần thám hiểm Vô Đề Động mở ra ba lớp bí ẩn chồng chéo, nơi ranh giới giữa huyễn thuật, cơ quan cổ đại và lòng tham con người trở nên mong manh hơn bao giờ hết. Tác giả khéo léo lồng ghép các điển tích dân gian, thuật xem tướng, bắt mạch phong thủy cùng những màn ứng biến thông minh của Thôi Lão Đạo, tạo nên một hành trình vừa kịch tính vừa giàu màu sắc văn hóa truyền thống. Tác phẩm đặc biệt phù hợp với độc giả yêu thích thể loại kỳ ảo dân gian, thích cảm giác khám phá những hang động bí ẩn và những câu chuyện truyền miệng ly kỳ.",

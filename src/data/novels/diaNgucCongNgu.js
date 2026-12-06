@@ -4,15 +4,14 @@ export const diaNgucCongNgu = {
   "originalTitle": "地狱公寓 (Diyu Gongyu)",
   "author": "Hắc Sắc Hỏa Chủng",
   "authorBio": "Hắc Sắc Hỏa Chủng (黑色火种) là tác giả kỳ cựu bậc nhất của dòng tiểu thuyết kinh dị – vô hạn lưu Trung Quốc, nổi danh với loạt siêu phẩm Địa Ngục Công Ngụ, Địa Ngục Điện Ảnh Viện, Ma Quỷ Khảo Quyển và Dị Tủng. Ông có biệt tài tạo dựng bầu không khí tuyệt vọng, quy tắc sinh tồn tàn khốc và những cú twist rợn người.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "kinh-di",
     "huyen-bi"
   ],
-  "category": "kinh-di",
+  "category": "huyen-bi",
   "wordCount": "158.8 vạn chữ (1,587,733 chữ)",
   "totalChapters": "569 chương (158.8 vạn chữ (1,587,733 chữ))",
-  "cover": "/covers/dia-nguc-cong-ngu.jpg",
+  "cover": "./covers/dia-nguc-cong-ngu.jpg",
   "awards": "Siêu phẩm kinh điển của dòng truyện Chung Cư Ma / Vô Hạn Lưu · Hơn 158 vạn chữ",
   "description": "Khi dòng chữ viết bằng máu tươi hiện lên trên bức tường trắng của phòng khách, Lý Ẩn biết rằng mình lại phải bước vào một nhiệm vụ sinh tử mới của tòa chung cư địa ngục.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐịa Ngục Công Ngụ (地狱公寓) là tác phẩm kinh điển bậc nhất trong sự nghiệp của Hắc Sắc Hỏa Chủng, đặt nền móng cho hàng loạt truyện kinh dị mô-típ chung cư ma về sau. Với hơn 158 vạn chữ, bộ truyện chinh phục độc giả bằng sự tàn khốc và logic sinh tồn chặt chẽ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nKhác với những truyện ma thông thường, cư dân trong Địa Ngục Công Ngụ không thể tự do rời đi mà buộc phải thực hiện các nhiệm vụ viết bằng máu trên tường. Nhân vật chính Lý Ẩn — một tác giả tiểu thuyết mạng bình thường — phải vận dụng sự tỉnh táo và khả năng quan sát để tìm đường sống giữa những ngôi làng quỷ dị như U Thủy Thôn.\n\nTác phẩm có sức hút mãnh liệt nhờ cảm giác tuyệt vọng chân thực và những màn đấu trí với quỷ dị đầy nghẹt thở.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này. Từng lớp tình tiết được sắp đặt khéo léo, vừa giữ được sự mạch lạc trong lối kể chuyện vừa tạo ra dư âm sâu sắc cho người đọc. Đây thực sự là một tác phẩm nổi bật, thể hiện rõ bản sắc sáng tạo và sức viết bền bỉ của tác giả, rất đáng để trải nghiệm từ chương đầu tiên cho đến tận hồi kết.",

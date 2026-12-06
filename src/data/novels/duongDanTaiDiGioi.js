@@ -4,7 +4,7 @@ export const duongDanTaiDiGioi = {
   "originalTitle": "唐寅在异界 (Tang Yin Zai Yijie)",
   "author": "Lục Đạo",
   "authorBio": "Lục Đạo (六道, tên thật Tạ Cảnh Long) là một trong những tác giả Đại Thần kỳ cựu có sức ảnh hưởng sâu rộng nhất của văn học mạng Trung Quốc thế hệ đầu. Ông nổi danh từ Trục Lãng Võng với siêu phẩm khai sơn lập phái 'hắc đạo lưu' Kẻ Xấu Đã Tôi Thế Đấy (Hoại Đán Thị Chẩm Dạng Luyện Thành Đích), sau đó tiếp tục khẳng định sức viết dồi dào xuyên suốt hàng loạt tác phẩm ăn khách như Đường Dần Tại Dị Giới, Phong Quỷ Truyền Thuyết, Phản Nghịch Đích Chinh Đồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "tien-hiep",
     "huyen-bi"
@@ -12,7 +12,7 @@ export const duongDanTaiDiGioi = {
   "category": "tien-hiep",
   "wordCount": "420.7 vạn chữ (4,206,975 chữ)",
   "totalChapters": "1686 chương (420.7 vạn chữ (4,206,975 chữ))",
-  "cover": "/covers/duong-dan-tai-di-gioi.jpg",
+  "cover": "./covers/duong-dan-tai-di-gioi.jpg",
   "awards": "Kiệt tác Dị giới – Tranh bá kinh điển nhất của Lục Đạo · 1.686 chương (420.7 vạn chữ) hoàn chỉnh · Từng đứng top đầu bảng xếp hạng huyền huyễn nhiều năm liền",
   "description": "Đêm khuya tại vũ trường Dạ Hỏa ở Thành Đô, Đường Dần — gã sát thủ hàng đầu mang gương mặt điển trai luôn như đang mỉm cười nhưng ánh mắt lạnh băng — uống cạn chai Vodka trước khi bước vào trận chiến cuối cùng. Xuyên không tới dị giới đầy rẫy linh vũ và chiến tranh các nước, vị sát thủ máu lạnh bắt đầu hành trình xưng bá thiên hạ bằng trí tuệ và lưỡi đao.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBên cạnh Kẻ Xấu Đã Tôi Thế Đấy, Đường Dần Tại Dị Giới (唐寅在异界) chính là tác phẩm thứ hai đưa tên tuổi Lục Đạo lên hàng ngũ Đại Thần bất hủ của văn học mạng. Với quy mô 1.686 chương và hơn 420 vạn chữ hoàn chỉnh, bộ truyện từng thống trị các bảng xếp hạng dị giới tranh bá suốt nhiều năm và vẫn được nhắc tới như chuẩn mực của dòng sát thủ xuyên không.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nLục Đạo khắc họa chân dung Đường Dần cực kỳ ấn tượng ngay từ hai chương đầu ở Thành Đô: gương mặt tuấn tú luôn phảng phất nụ cười dễ gần, nhưng chỉ một ánh mắt lóe lên tia sáng sắc lạnh đã đủ tố cáo bản chất của một sát thủ đỉnh cấp. Khi linh hồn ấy rơi vào thế giới dị giới nơi cường giả vi tôn và các nước tranh hùng, Đường Dần không chỉ mạnh về ám sát cá nhân mà còn bộc lộ tài năng quân sự, mưu lược chính trị và sự tàn nhẫn quyết đoán của một bậc đế vương. Từng chiến dịch công thành, từng màn đấu trí giữa các cường quốc đều được viết đầy khí thế. Một bộ đại trường thiên dị giới cực kỳ máu lửa và lôi cuốn, xứng đáng nằm trong danh sách kinh điển của dòng truyện xuyên không. Từ những trận đánh đơn độc cho đến các chiến dịch chinh phạt quy mô hàng vạn đại quân, Đường Dần Tại Dị Giới luôn giữ được khí thế hào hùng và sự sắc lạnh đặc trưng.",

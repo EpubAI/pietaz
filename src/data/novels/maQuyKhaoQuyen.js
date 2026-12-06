@@ -4,15 +4,14 @@ export const maQuyKhaoQuyen = {
   "originalTitle": "魔鬼考卷 (Mogui Kaojuan)",
   "author": "Hắc Sắc Hỏa Chủng",
   "authorBio": "Hắc Sắc Hỏa Chủng (黑色火种) là tác giả kỳ cựu bậc nhất của dòng tiểu thuyết kinh dị – vô hạn lưu Trung Quốc, nổi danh với loạt siêu phẩm Địa Ngục Công Ngụ, Địa Ngục Điện Ảnh Viện, Ma Quỷ Khảo Quyển và Dị Tủng. Ông có biệt tài tạo dựng bầu không khí tuyệt vọng, quy tắc sinh tồn tàn khốc và những cú twist rợn người.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "kinh-di",
     "huyen-bi"
   ],
-  "category": "kinh-di",
+  "category": "huyen-bi",
   "wordCount": "99.3 vạn chữ (992,776 chữ)",
   "totalChapters": "557 chương (99.3 vạn chữ (992,776 chữ))",
-  "cover": "/covers/ma-quy-khao-quyen.jpg",
+  "cover": "./covers/ma-quy-khao-quyen.jpg",
   "awards": "Tác phẩm kinh dị học đường – sinh tồn cực kỳ nổi tiếng của Hắc Sắc Hỏa Chủng",
   "description": "Giữa kỳ thi Đại học trời đổ mưa sấm chớp, hình đầu lâu trên tờ đề thi của Cao Ảnh bỗng biến thành thật, kéo cả phòng thi vào lớp học kinh dị lập lòe ánh nến với những bài kiểm tra sinh tử.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nMa Quỷ Khảo Quyển là một trong những ý tưởng kinh dị độc đáo nhất của Hắc Sắc Hỏa Chủng: biến nỗi ám ảnh thi cử của học sinh thành một trò chơi sinh tử tàn khốc. Tác phẩm dài gần 100 vạn chữ và luôn nằm trong top truyện kinh dị học đường được tìm đọc nhiều nhất.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nCảnh tượng từ phòng thi Đại học bình thường bỗng chuyển sang căn phòng học 40 mét vuông tối om, bàn ghế phủ bụi và ánh nến lập lòe thực sự gây ám ảnh mạnh. Mỗi tờ đề thi là một lời nguyền, đòi hỏi thí sinh phải dùng cả trí tuệ lẫn bản lĩnh để sống sót.\n\nNhịp truyện nhanh, nhiều màn giải đố căng não và không khí rùng rợn đặc trưng của Hắc Sắc Hỏa Chủng.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này. Từng lớp tình tiết được sắp đặt khéo léo, vừa giữ được sự mạch lạc trong lối kể chuyện vừa tạo ra dư âm sâu sắc cho người đọc. Đây thực sự là một tác phẩm nổi bật, thể hiện rõ bản sắc sáng tạo và sức viết bền bỉ của tác giả, rất đáng để trải nghiệm từ chương đầu tiên cho đến tận hồi kết.",

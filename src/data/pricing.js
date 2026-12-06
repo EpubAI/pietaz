@@ -2129,7 +2129,7 @@ export const BOOK_PRICING = {
     priceTier: "Tier 1B (150k - 300k từ)",
   },
   "phat-khoi-cuoi-cung": {
-    "price": 80000,
+  "price": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "80.000 đ",
     "isFree": false,
     "rawWordCount": 368762,
@@ -2138,7 +2138,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2A (300k - 400k chữ)"
   },
   "thien-ha-khong-co-bi-kip-vo-dich-bon-dong-ruoi-mot-cuon": {
-    "price": 90000,
+  "price": {"price": 90000, "priceDisplay": "90.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "90.000 đ",
     "isFree": false,
     "rawWordCount": 401421,
@@ -2147,7 +2147,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2B (400k - 500k chữ)"
   },
   "tuyet-mu": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 278409,
@@ -2156,7 +2156,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "nhung-dieu-quan-trong-khi-lam-cha-me": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 23904,
@@ -2165,7 +2165,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1A (< 150k chữ)"
   },
   "dong-bac-vang-su-hac-dao-phong-van": {
-    "price": 130000,
+  "price": {"price": 130000, "priceDisplay": "130.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "130.000 đ",
     "isFree": false,
     "rawWordCount": 850842,
@@ -2174,7 +2174,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2F (800k - 900k chữ)"
   },
   "ta-chinh-la-yeu-quai": {
-    "price": 130000,
+  "price": {"price": 130000, "priceDisplay": "130.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "130.000 đ",
     "isFree": false,
     "rawWordCount": 876880,
@@ -2183,7 +2183,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2F (800k - 900k chữ)"
   },
   "ban-liep": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 179159,
@@ -2192,7 +2192,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "phuong-phap-tu-duy-he-thong": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 67657,
@@ -2201,7 +2201,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1A (< 150k từ)"
   },
   "doi-mat-vuc-tham-mua-2-tap-2-lanh-huyet-phi-dang": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 143819,
@@ -2210,7 +2210,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1A (< 150k chữ)"
   },
   "doi-mat-vuc-tham-mua-2-tap-1-da-thu-chi-ha": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 145000,
@@ -2219,7 +2219,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1A (< 150k chữ)"
   },
   "doi-mat-vuc-tham-3-toi-du-tan": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 151645,
@@ -2228,7 +2228,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "doi-mat-vuc-tham-2-am-vo-thanh": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 152901,
@@ -2237,7 +2237,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "doi-mat-vuc-tham-1-ac-nhu-cau": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 150998,
@@ -2246,7 +2246,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "ho-so-an-mang-2-rung-thieng-nuoc-doc": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 152313,
@@ -2255,7 +2255,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "son-quy-lai": {
-    "price": 80000,
+  "price": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "80.000 đ",
     "isFree": false,
     "rawWordCount": 317735,
@@ -2264,7 +2264,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2A (300k - 400k chữ)"
   },
   "mu-quang": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 230311,
@@ -2273,7 +2273,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "cuoc-doi-quy-di-cua-toi": {
-    "price": 470000,
+  "price": {"price": 470000, "priceDisplay": "470.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "470.000 đ",
     "isFree": false,
     "rawWordCount": 5078720,
@@ -2282,7 +2282,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3F (5.0M – 6.0M chữ)"
   },
   "bo-ba-trong-an": {
-    "price": 90000,
+  "price": {"price": 90000, "priceDisplay": "90.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "90.000 đ",
     "isFree": false,
     "rawWordCount": 479787,
@@ -2291,7 +2291,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2B (400k - 500k chữ)"
   },
   "dien-tich-cam-mat-cua-dorothy": {
-    "price": 350000,
+  "price": {"price": 350000, "priceDisplay": "350.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "350.000 đ",
     "isFree": false,
     "rawWordCount": 4354042,
@@ -2300,7 +2300,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3D (3.9M - 4.4M chữ)"
   },
   "chua-lanh-luong-tu": {
-    "price": 110000,
+  "price": {"price": 110000, "priceDisplay": "110.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "110.000 đ",
     "isFree": false,
     "rawWordCount": 147219,
@@ -2309,7 +2309,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2D (600k - 700k chữ)"
   },
   "nho-mot-quen-ba-hai": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 65798,
@@ -2318,7 +2318,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "de-che-ma-ca-rong": {
-    "price": 165000,
+  "price": {"price": 165000, "priceDisplay": "165.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "165.000 đ",
     "isFree": false,
     "rawWordCount": 340055,
@@ -2327,7 +2327,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2I (1.25M - 1.5M chữ)"
   },
   "de-che-nguyen-rua": {
-    "price": 165000,
+  "price": {"price": 165000, "priceDisplay": "165.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "165.000 đ",
     "isFree": false,
     "rawWordCount": 349881,
@@ -2336,7 +2336,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2J (1.5M - 1.75M chữ)"
   },
   "de-che-binh-minh": {
-    "price": 190000,
+  "price": {"price": 190000, "priceDisplay": "190.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "190.000 đ",
     "isFree": false,
     "rawWordCount": 396287,
@@ -2345,7 +2345,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2K (1.75M - 2.0M chữ)"
   },
   "da-phong-mon": {
-    "price": 190000,
+  "price": {"price": 190000, "priceDisplay": "190.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "190.000 đ",
     "isFree": false,
     "rawWordCount": 1751836,
@@ -2354,7 +2354,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2K (1.75M - 2.0M chữ)"
   },
   "tam-do-chi": {
-    "price": 380000,
+  "price": {"price": 380000, "priceDisplay": "380.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "380.000 đ",
     "isFree": false,
     "rawWordCount": 1659137,
@@ -2363,7 +2363,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3E (5.0M - 7.0M chữ)"
   },
   "nhung-nam-thang-toi-lam-nguoi-chim": {
-    "price": 380000,
+  "price": {"price": 380000, "priceDisplay": "380.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "380.000 đ",
     "isFree": false,
     "rawWordCount": 1370095,
@@ -2372,7 +2372,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3E (5.0M - 7.0M chữ)"
   },
   "thuat-gia-kim": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 142027,
@@ -2381,7 +2381,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "chim-ruoi-ruc-chay": {
-    "price": 280000,
+  "price": {"price": 280000, "priceDisplay": "280.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "280.000 đ",
     "isFree": false,
     "rawWordCount": 610088,
@@ -2390,7 +2390,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3A (2.0M - 2.8M chữ)"
   },
   "vuon-dia-dang-dau-tien-cua-phong-tu-ky": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 111037,
@@ -2399,7 +2399,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "can-phong-kin-cua-schrodinger": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 106699,
@@ -2408,7 +2408,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "co-opetition": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 150531,
@@ -2417,7 +2417,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k từ)"
   },
   "do-lech-nhiet": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 167557,
@@ -2426,7 +2426,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "cau-chuyen-vao-ngay-toi-chet": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 160825,
@@ -2435,7 +2435,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "tham-tu-dien": {
-    "price": 80000,
+  "price": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "80.000 đ",
     "isFree": false,
     "rawWordCount": 350996,
@@ -2444,7 +2444,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2A (300k - 400k chữ)"
   },
   "lam-bach-xa": {
-    "price": 250000,
+  "price": {"price": 250000, "priceDisplay": "250.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "250.000 đ",
     "isFree": false,
     "rawWordCount": 2779270,
@@ -2453,7 +2453,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3B (2.7M - 3.2M chữ)"
   },
   "dem-mai-ai-se-luu-lai-trong-the-xac-nay": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 199757,
@@ -2462,7 +2462,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "canh-dong-huong-duong-noi-xa-xam": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 72786,
@@ -2471,7 +2471,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1A (< 150k chữ)"
   },
   "tro-choi-co-on": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 60532,
@@ -2480,7 +2480,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1A (< 150k chữ)"
   },
   "qua-ha-tot": {
-    "price": 470000,
+  "price": {"price": 470000, "priceDisplay": "470.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "470.000 đ",
     "isFree": false,
     "rawWordCount": 5959571,
@@ -2489,7 +2489,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3F (5.0M – 6.0M chữ)"
   },
   "dac-nhiem-chong-lua-dao": {
-    "price": 140000,
+  "price": {"price": 140000, "priceDisplay": "140.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "140.000 đ",
     "isFree": false,
     "rawWordCount": 924817,
@@ -2498,7 +2498,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2G (900k - 1.0M chữ)"
   },
   "tam-thi-ngu": {
-    "price": 130000,
+  "price": {"price": 130000, "priceDisplay": "130.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "130.000 đ",
     "isFree": false,
     "rawWordCount": 869235,
@@ -2507,7 +2507,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2F (800k - 900k chữ)"
   },
   "the-cockroaches": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 127210,
@@ -2516,7 +2516,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1A (< 150k chữ)"
   },
   "dai-y-lang-nhien": {
-    "price": 250000,
+  "price": {"price": 250000, "priceDisplay": "250.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "250.000 đ",
     "isFree": false,
     "rawWordCount": 2946878,
@@ -2525,7 +2525,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3B (2.7M - 3.2M chữ)"
   },
   "bach-loc-nguyen": {
-    "price": 90000,
+  "price": {"price": 90000, "priceDisplay": "90.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "90.000 đ",
     "isFree": false,
     "rawWordCount": 425498,
@@ -2534,7 +2534,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2B (400k - 500k chữ)"
   },
   "phu-du-ba-ngay-dao-sat": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 202540,
@@ -2543,7 +2543,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "am-loi": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 262378,
@@ -2552,7 +2552,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "chien-dich-san-cao": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 128335,
@@ -2561,7 +2561,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1A (< 150k chữ)"
   },
   "the-mountain-in-the-sea": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 135258,
@@ -2571,7 +2571,7 @@ export const BOOK_PRICING = {
   },
 
   "nguyen-toi": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 136148,
@@ -2581,7 +2581,7 @@ export const BOOK_PRICING = {
   },
 
   "mo-kim-quyet-quy-mon-thien-su": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 140803,
@@ -2591,7 +2591,7 @@ export const BOOK_PRICING = {
   },
 
   "co-su-mieu-cuong-2": {
-    "price": 300000,
+  "price": {"price": 300000, "priceDisplay": "300.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "300.000 đ",
     "isFree": false,
     "rawWordCount": 3489537,
@@ -2601,7 +2601,7 @@ export const BOOK_PRICING = {
   },
 
   "khuc-ca-cua-ke-mo-da-chet-va-grimscribe": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 231244,
@@ -2611,7 +2611,7 @@ export const BOOK_PRICING = {
   },
 
   "mua-thu-nam": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 186421,
@@ -2620,7 +2620,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "cong-thach-tru": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 168828,
@@ -2629,7 +2629,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "bau-troi-da": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 172177,
@@ -2638,7 +2638,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "nhung-nam-thang-toi-lam-thay-am-duong": {
-    "price": 150000,
+  "price": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "150.000 đ",
     "isFree": false,
     "rawWordCount": 1048769,
@@ -2647,7 +2647,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2H (1.0M - 1.25M chữ)"
   },
   "cuc-quan-ly-truyen-thuyet": {
-    "price": 165000,
+  "price": {"price": 165000, "priceDisplay": "165.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "165.000 đ",
     "isFree": false,
     "rawWordCount": 1487175,
@@ -2656,7 +2656,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2I (1.25M - 1.5M chữ)"
   },
   "duong-cuu-tam-bo-khuc": {
-    "price": 80000,
+  "price": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "80.000 đ",
     "isFree": false,
     "rawWordCount": 330763,
@@ -2665,7 +2665,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2A (300k - 400k chữ)"
   },
   "dia-cau-lang-thang": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 216644,
@@ -2674,7 +2674,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "phuong-chuot-cho": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 227634,
@@ -2683,7 +2683,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "mon-linh-quai-dam": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 135515,
@@ -2692,7 +2692,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1A (< 150k chữ)"
   },
   "duoi-con-phat-gia": {
-    "price": 180000,
+  "price": {"price": 180000, "priceDisplay": "180.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "180.000 đ",
     "isFree": false,
     "rawWordCount": 1528598,
@@ -2701,7 +2701,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2J (1.5M - 1.75M chữ)"
   },
   "phap-y-quoc-dan": {
-    "price": 300000,
+  "price": {"price": 300000, "priceDisplay": "300.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "300.000 đ",
     "isFree": false,
     "rawWordCount": 3722084,
@@ -2710,7 +2710,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3C (3.2M - 3.9M chữ)"
   },
   "vang-rong-me-hoac": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 137886,
@@ -2719,7 +2719,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1A (< 150k chữ)"
   },
   "danh-de": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 252815,
@@ -2728,7 +2728,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "nang-nang-va-nang": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 232356,
@@ -2737,7 +2737,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "dao-si-khong-de-choc": {
-    "price": 300000,
+  "price": {"price": 300000, "priceDisplay": "300.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "300.000 đ",
     "isFree": false,
     "rawWordCount": 3525177,
@@ -2746,7 +2746,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3C (3.2M - 3.9M chữ)"
   },
   "tang-phong": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 191952,
@@ -2755,7 +2755,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "tam-xoa-kich": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 211822,
@@ -2764,7 +2764,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "chung-ta-song-tai-nam-kinh": {
-    "price": 90000,
+  "price": {"price": 90000, "priceDisplay": "90.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "90.000 đ",
     "isFree": false,
     "rawWordCount": 439826,
@@ -2773,7 +2773,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2B (400k - 500k chữ)"
   },
   "the-worldatwork-handbook": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 152884,
@@ -2782,7 +2782,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "trung-khanh-me-thanh": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 225413,
@@ -2791,7 +2791,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "chet-tren-sao-hoa": {
-    "price": 110000,
+  "price": {"price": 110000, "priceDisplay": "110.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "110.000 đ",
     "isFree": false,
     "rawWordCount": 679950,
@@ -2800,7 +2800,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2D (600k - 700k chữ)"
   },
   "the-bat": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 100712,
@@ -2809,7 +2809,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1A (< 150k chữ)"
   },
   "sat-thien": {
-    "price": 100000,
+  "price": {"price": 100000, "priceDisplay": "100.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "100.000 đ",
     "isFree": false,
     "rawWordCount": 530434,
@@ -2818,7 +2818,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2C (500k - 600k chữ)"
   },
   "chu-cam-son-hai": {
-    "price": 200000,
+  "price": {"price": 200000, "priceDisplay": "200.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "200.000 đ",
     "isFree": false,
     "rawWordCount": 2605319,
@@ -2827,7 +2827,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3A (2.0M - 2.7M chữ)"
   },
   "hau-da-loi-hinh-trinh": {
-    "price": 300000,
+  "price": {"price": 300000, "priceDisplay": "300.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "300.000 đ",
     "isFree": false,
     "rawWordCount": 1681758,
@@ -2836,7 +2836,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3G (7.0M+ chữ) · giá ưu đãi up-sell (Tập 1-5 đã miễn phí)"
   },
   "lady-joker-tap-1": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 197820,
@@ -2845,7 +2845,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "lady-joker-tap-2": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 206395,
@@ -2854,7 +2854,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "benh-vien-so-444": {
-    "price": 180000,
+  "price": {"price": 180000, "priceDisplay": "180.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "180.000 đ",
     "isFree": false,
     "rawWordCount": 1654712,
@@ -2863,7 +2863,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2J (1.5M - 1.75M chữ)"
   },
   "tiep-thi-7-0": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 48029,
@@ -2872,7 +2872,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1A (< 150k chữ)"
   },
   "dao-tu-chu": {
-    "price": 110000,
+  "price": {"price": 110000, "priceDisplay": "110.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "110.000 đ",
     "isFree": false,
     "rawWordCount": 668732,
@@ -2881,7 +2881,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2D (600k - 700k chữ)"
   },
   "hau-ve-dong-quan-truong-ky": {
-    "price": 250000,
+  "price": {"price": 250000, "priceDisplay": "250.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "250.000 đ",
     "isFree": false,
     "rawWordCount": 2979194,
@@ -2890,7 +2890,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3B (2.7M - 3.2M chữ)"
   },
   "khieu-dai-than": {
-    "price": 150000,
+  "price": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "150.000 đ",
     "isFree": false,
     "rawWordCount": 1063517,
@@ -2899,7 +2899,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2H (1.0M - 1.25M chữ)"
   },
   "goc-nho-altay": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 153029,
@@ -2908,7 +2908,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "tuyet-trung-han-dao-hanh": {
-    "price": 400000,
+  "price": {"price": 400000, "priceDisplay": "400.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "400.000 đ",
     "isFree": false,
     "rawWordCount": 4720967,
@@ -2917,7 +2917,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3E (4.4M - 5.0M chữ)"
   },
   "bach-vien-khach-san": {
-    "price": 100000,
+  "price": {"price": 100000, "priceDisplay": "100.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "100.000 đ",
     "isFree": false,
     "rawWordCount": 596560,
@@ -2926,7 +2926,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2C (500k - 600k chữ)"
   },
   "altay-cua-toi": {
-    "price": 50000,
+  "price": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "50.000 đ",
     "isFree": false,
     "rawWordCount": 130314,
@@ -2935,7 +2935,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1A (< 150k chữ)"
   },
   "ngung-uyen-chi-mau": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 154927,
@@ -2944,7 +2944,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
   "mieu-cuong-dao-su": {
-    "price": 300000,
+  "price": {"price": 300000, "priceDisplay": "300.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "300.000 đ",
     "isFree": false,
     "rawWordCount": 3591422,
@@ -2953,7 +2953,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3C (3.2M - 3.9M chữ)"
   },
   "co-su-mieu-cuong": {
-    "price": 350000,
+  "price": {"price": 350000, "priceDisplay": "350.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "350.000 đ",
     "isFree": false,
     "rawWordCount": 4355558,
@@ -2962,7 +2962,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3D (3.9M - 4.4M chữ)"
   },
   "ban-tron-chi-mang": {
-    "price": 100000,
+  "price": {"price": 100000, "priceDisplay": "100.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "100.000 đ",
     "isFree": false,
     "rawWordCount": 530435,
@@ -2971,7 +2971,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 2C (500k - 600k chữ)"
   },
   "kiem-lai": {
-    "price": 1000000,
+  "price": {"price": 1000000, "priceDisplay": "1.000.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "1.000.000 đ",
     "isFree": false,
     "rawWordCount": 13086472,
@@ -2980,7 +2980,7 @@ export const BOOK_PRICING = {
     "priceTier": "Tier 3M (12.0M - 13.5M chữ)"
   },
   "dai-kich-doi": {
-    "price": 70000,
+  "price": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 0, "rawWordCountFormatted": "Đang cập nhật", "rawUnit": "chữ gốc", "priceTier": "Tiêu chuẩn"},
     "priceDisplay": "70.000 đ",
     "isFree": false,
     "rawWordCount": 183019,
@@ -2988,60 +2988,66 @@ export const BOOK_PRICING = {
     "rawUnit": "chữ gốc",
     "priceTier": "Tier 1B (150k - 300k chữ)"
   },
-  'di-hai': 80000,
-  'kho-lau-dao-trang-am-duong-tu-bien': 80000,
-  'mat-dao-truy-tung': 80000,
-  'phi-thuy-de-quoc': 50000,
-  'tam-dong-thai-canh-hanh-sach': 80000,
-  'xa-thanh': 50000,
-  'dan-quoc-ky-nhan': 150000,
-  'troc-co-ky': 150000,
-  'bach-quy-da-hanh': 100000,
-  'ma-dong': 150000,
-  'khoc-con-lac-da-tam-mao-toan-tap': 50000,
-  'tam-mao-toan-tap-1-chuyen-sa-mac-sahara': 50000,
-  'mua-mua-khong-tro-lai-tam-mao-toan-tap': 50000,
-  'tam-mao-toan-tap-03-ghi-chep-cua-bu-nhin-rom': 50000,
-  'tam-mao-toan-tap-04-dem-diu-dang': 50000,
-  'trong-mong-hoa-roi-biet-bao-nhieu-tam-mao-toan-tap-05': 50000,
-  'van-thuy-thien-son-tau-bien-tam-mao-toan-tap-06': 50000,
-  'tang-ban-mot-con-ngua-tam-mao-toan-tap-07': 50000,
-  'mua-sao-bang-tam-mao-toan-tap-11': 50000,
-  'tuy-tuong-tam-mao-toan-tap-12': 50000,
-  'dao-si-cuoi-cung': 150000,
-  'ta-chinh-la-thien-dich-cua-cac-nguoi': 150000,
-  'mo-cot-su': 80000,
-  'tu-thu-tay-ha': 100000,
-  'bao-boi-cua-toi-tam-mao-toan-tap-13': 50000,
-  'nao-hoc-ky-tam-mao-toan-tap-14': 50000,
-  'con-con-hong-tran-tam-mao-toan-tap-15': 50000,
-  'tam-mao-than-men-tam-mao-toan-tap-16': 50000,
-  'thien-duong-vui-ve-cua-toi-tam-mao-toan-tap-17': 50000,
-  'hoa-bach-hop-tren-cao-nguyen-tam-mao-toan-tap-18': 50000,
-  'linh-hon-toi-cuoi-tren-lung-trang-giay-tam-mao-toan-tap-19': 50000,
-  'chao-mung-toi-thanh-pho-quy-tac': 80000,
-  'canh-sat-hinh-su-tran-manh-to-dieu-tra-an-dac-biet-tron-bo-3-tap': 80000,
-  'co-mieu-cam-dia': 150000,
-  'ngu-hanh-thien': 150000,
-  'nao-dong-tam-quoc': 50000,
-  'su-phu-cua-ta-la-quan-tai': 150000,
-  'thai-binh-khach-san': 150000,
-  'titan-khong-tieng-nguoi': 80000,
-  'dao-truong-thoi-dai-bien-roi': 150000,
-  'doc-giac-thu': 50000,
-  'o-cung-ta': 80000,
-  'ac-y-trung-kien-va-sa-nga-1': 80000,
-  'can-truong-trung-kien-va-sa-nga-2': 80000,
-  'dieu-tan-trung-kien-va-sa-nga-3': 80000,
-  'thinh-no-trung-kien-va-sa-nga-4': 80000,
-  'khanh-du-nien': 150000,
-  'dai-dao-trieu-thien': 150000,
-  'di-tung': 100000,
-  'ma-quy-khao-quyen': 100000,
-  'dia-nguc-cong-ngu': 150000,
-  'dia-nguc-dien-anh-vien': 150000,
-  'ta-am-tho': 150000,
-  'ta-am-tho-2': 100000,
+  "di-hai": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 253774, "rawWordCountFormatted": "253.774 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (150k - 500k chữ)"},
+  "kho-lau-dao-trang-am-duong-tu-bien": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 259051, "rawWordCountFormatted": "259.051 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (150k - 500k chữ)"},
+  "mat-dao-truy-tung": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 235685, "rawWordCountFormatted": "235.685 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (150k - 500k chữ)"},
+  "phi-thuy-de-quoc": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 95256, "rawWordCountFormatted": "95.256 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "tam-dong-thai-canh-hanh-sach": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 473247, "rawWordCountFormatted": "473.247 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (150k - 500k chữ)"},
+  "xa-thanh": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 142085, "rawWordCountFormatted": "142.085 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "dan-quoc-ky-nhan": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 1688627, "rawWordCountFormatted": "1.688.627 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "troc-co-ky": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 2187851, "rawWordCountFormatted": "2.187.851 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "bach-quy-da-hanh": {"price": 100000, "priceDisplay": "100.000 đ", "isFree": false, "rawWordCount": 803584, "rawWordCountFormatted": "803.584 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 3 (500k - 1M chữ)"},
+  "ma-dong": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 1441653, "rawWordCountFormatted": "1.441.653 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "khoc-con-lac-da-tam-mao-toan-tap": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 71151, "rawWordCountFormatted": "71.151 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "tam-mao-toan-tap-1-chuyen-sa-mac-sahara": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 68913, "rawWordCountFormatted": "68.913 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "mua-mua-khong-tro-lai-tam-mao-toan-tap": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 131095, "rawWordCountFormatted": "131.095 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "tam-mao-toan-tap-03-ghi-chep-cua-bu-nhin-rom": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 86254, "rawWordCountFormatted": "86.254 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "tam-mao-toan-tap-04-dem-diu-dang": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 102820, "rawWordCountFormatted": "102.820 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "trong-mong-hoa-roi-biet-bao-nhieu-tam-mao-toan-tap-05": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 124775, "rawWordCountFormatted": "124.775 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "van-thuy-thien-son-tau-bien-tam-mao-toan-tap-06": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 116087, "rawWordCountFormatted": "116.087 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "tang-ban-mot-con-ngua-tam-mao-toan-tap-07": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 105682, "rawWordCountFormatted": "105.682 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "mua-sao-bang-tam-mao-toan-tap-11": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 90257, "rawWordCountFormatted": "90.257 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "tuy-tuong-tam-mao-toan-tap-12": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 7740, "rawWordCountFormatted": "7.740 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "dao-si-cuoi-cung": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 1082054, "rawWordCountFormatted": "1.082.054 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "ta-chinh-la-thien-dich-cua-cac-nguoi": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 3117304, "rawWordCountFormatted": "3.117.304 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "mo-cot-su": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 449115, "rawWordCountFormatted": "449.115 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (150k - 500k chữ)"},
+  "tu-thu-tay-ha": {"price": 100000, "priceDisplay": "100.000 đ", "isFree": false, "rawWordCount": 919985, "rawWordCountFormatted": "919.985 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 3 (500k - 1M chữ)"},
+  "bao-boi-cua-toi-tam-mao-toan-tap-13": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 77330, "rawWordCountFormatted": "77.330 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "nao-hoc-ky-tam-mao-toan-tap-14": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 78801, "rawWordCountFormatted": "78.801 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "con-con-hong-tran-tam-mao-toan-tap-15": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 39051, "rawWordCountFormatted": "39.051 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "tam-mao-than-men-tam-mao-toan-tap-16": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 29154, "rawWordCountFormatted": "29.154 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "thien-duong-vui-ve-cua-toi-tam-mao-toan-tap-17": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 59111, "rawWordCountFormatted": "59.111 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "hoa-bach-hop-tren-cao-nguyen-tam-mao-toan-tap-18": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 43522, "rawWordCountFormatted": "43.522 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "linh-hon-toi-cuoi-tren-lung-trang-giay-tam-mao-toan-tap-19": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 38736, "rawWordCountFormatted": "38.736 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "chao-mung-toi-thanh-pho-quy-tac": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 323154, "rawWordCountFormatted": "323.154 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (150k - 500k chữ)"},
+  "canh-sat-hinh-su-tran-manh-to-dieu-tra-an-dac-biet-tron-bo-3-tap": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 377163, "rawWordCountFormatted": "377.163 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (150k - 500k chữ)"},
+  "co-mieu-cam-dia": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 1372532, "rawWordCountFormatted": "1.372.532 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "ngu-hanh-thien": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 1712570, "rawWordCountFormatted": "1.712.570 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "nao-dong-tam-quoc": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 100170, "rawWordCountFormatted": "100.170 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "su-phu-cua-ta-la-quan-tai": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 1326269, "rawWordCountFormatted": "1.326.269 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "thai-binh-khach-san": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 4950008, "rawWordCountFormatted": "4.950.008 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "titan-khong-tieng-nguoi": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 338417, "rawWordCountFormatted": "338.417 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (150k - 500k chữ)"},
+  "dao-truong-thoi-dai-bien-roi": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 1109918, "rawWordCountFormatted": "1.109.918 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "doc-giac-thu": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 94395, "rawWordCountFormatted": "94.395 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "o-cung-ta": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 238379, "rawWordCountFormatted": "238.379 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (150k - 500k chữ)"},
+  "ac-y-trung-kien-va-sa-nga-1": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 293237, "rawWordCountFormatted": "293.237 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (150k - 500k chữ)"},
+  "can-truong-trung-kien-va-sa-nga-2": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 292759, "rawWordCountFormatted": "292.759 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (150k - 500k chữ)"},
+  "dieu-tan-trung-kien-va-sa-nga-3": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 342121, "rawWordCountFormatted": "342.121 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (150k - 500k chữ)"},
+  "thinh-no-trung-kien-va-sa-nga-4": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 295604, "rawWordCountFormatted": "295.604 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (150k - 500k chữ)"},
+  "khanh-du-nien": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 2714546, "rawWordCountFormatted": "2.714.546 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "dai-dao-trieu-thien": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 2404677, "rawWordCountFormatted": "2.404.677 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "di-tung": {"price": 100000, "priceDisplay": "100.000 đ", "isFree": false, "rawWordCount": 527273, "rawWordCountFormatted": "527.273 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 3 (500k - 1M chữ)"},
+  "ma-quy-khao-quyen": {"price": 100000, "priceDisplay": "100.000 đ", "isFree": false, "rawWordCount": 992776, "rawWordCountFormatted": "992.776 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 3 (500k - 1M chữ)"},
+  "dia-nguc-cong-ngu": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 1587733, "rawWordCountFormatted": "1.587.733 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "dia-nguc-dien-anh-vien": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 3284628, "rawWordCountFormatted": "3.284.628 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "ta-am-tho": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 1222126, "rawWordCountFormatted": "1.222.126 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "ta-am-tho-2": {"price": 100000, "priceDisplay": "100.000 đ", "isFree": false, "rawWordCount": 836380, "rawWordCountFormatted": "836.380 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 3 (500k - 1M chữ)"},
+  "han-thien-tu": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 3355470, "rawWordCountFormatted": "3.355.470 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "dao-quan": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 4276158, "rawWordCountFormatted": "4.276.158 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "do-thi-am-duong-su": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 3483732, "rawWordCountFormatted": "3.483.732 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "ban-tron-tu-than": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 393343, "rawWordCountFormatted": "393.343 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (150k - 500k chữ)"},
+  "ac-ma-cong-ngu": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 1629350, "rawWordCountFormatted": "1.629.350 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "bo-sach-du-bao-xu-huong-tien-phong-tron-bo-9-quyen": {"price": 100000, "priceDisplay": "100.000 đ", "isFree": false, "rawWordCount": 976163, "rawWordCountFormatted": "976.163 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 3 (500k - 1M chữ)"},
 };
 
 /**
@@ -3051,9 +3057,19 @@ export const BOOK_PRICING = {
  */
 export function getBookPrice(book) {
   if (!book || !book.id) return null;
-  const pricing = BOOK_PRICING[book.id];
+  const raw = BOOK_PRICING[book.id];
+  const pricing = typeof raw === 'number'
+    ? {
+        price: raw,
+        priceDisplay: `${raw.toLocaleString('vi-VN')} đ`,
+        isFree: raw === 0,
+        rawWordCountFormatted: 'Đang cập nhật',
+        priceTier: 'Tiêu chuẩn'
+      }
+    : raw;
+
   const isFree = FREE_BOOK_IDS.has(book.id) || (pricing && pricing.isFree);
-  
+
   if (isFree) {
     return {
       price: 0,
@@ -3063,16 +3079,17 @@ export function getBookPrice(book) {
       priceTier: 'Miễn phí'
     };
   }
-  
-  if (pricing) {
+
+  if (pricing && typeof pricing === 'object') {
     return pricing;
   }
-  
+
+  const fallbackPrice = typeof book.price === 'number' ? book.price : 50000;
   return {
-    price: 50000,
-    priceDisplay: '50.000 đ',
-    isFree: false,
+    price: fallbackPrice,
+    priceDisplay: book.priceDisplay || `${fallbackPrice.toLocaleString('vi-VN')} đ`,
+    isFree: fallbackPrice === 0,
     rawWordCountFormatted: 'Đang cập nhật',
-    priceTier: 'Tiêu chuẩn'
-};
+    priceTier: book.priceTier || 'Tiêu chuẩn'
+  };
 }

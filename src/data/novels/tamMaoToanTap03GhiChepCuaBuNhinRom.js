@@ -4,15 +4,15 @@ export const tamMaoToanTap03GhiChepCuaBuNhinRom = {
   "originalTitle": "稻草人手记 (Daocaoren Shouji)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
-    "du-ky"
+    "tan-van"
   ],
   "category": "hien-thuc",
   "wordCount": "8.6 vạn chữ (86,254 chữ)",
   "totalChapters": "21 chương (8.6 vạn chữ (86,254 chữ))",
-  "cover": "/covers/tam-mao-toan-tap-03-ghi-chep-cua-bu-nhin-rom.jpg",
+  "cover": "./covers/tam-mao-toan-tap-03-ghi-chep-cua-bu-nhin-rom.jpg",
   "awards": "Tập tản văn nổi tiếng về cuộc sống của Tam Mao tại quần đảo Canary, Tây Ban Nha",
   "description": "Những ghi chép dịu dàng và hài hước về cuộc sống bình yên của Tam Mao và Hà Tây trên quần đảo Canary: từ chuyện hàng xóm, gia đình, chú bù nhìn rơm canh đồng lúa mạch cho đến những triết lý sống giản dị.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nSau khi rời sa mạc Sahara, Tam Mao và Hà Tây chuyển đến sinh sống tại quần đảo Canary xinh đẹp thuộc Tây Ban Nha. Ghi Chép Của Bù Nhìn Rơm (稻草人手记) là kết tinh của những năm tháng bình yên, ấm áp nhất trong cuộc đời nữ nhà văn.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nTập sách mở đầu bằng câu chuyện ngụ ngôn nhỏ về anh bù nhìn rơm đứng lẻ loi canh cánh đồng lúa mạch, như một ẩn dụ dịu dàng về tấm lòng bao dung và sự cống hiến thầm lặng. Xuyên suốt 21 chương là những mẩu chuyện đời thường duyên dáng về gia đình họ Trần nếp nhà thư hương, về những người bạn ngoại quốc tốt bụng và những tình huống dở khóc dở cười khi hòa nhập văn hóa.\n\nGiọng văn của Tam Mao trong tập này đạt đến độ chín muồi: nhẹ nhàng, hóm hỉnh nhưng luôn ẩn chứa những suy tư sâu sắc về tình thân và hạnh phúc giản đơn. Đọc Ghi Chép Của Bù Nhìn Rơm mang lại cảm giác bình yên lạ kỳ.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.",

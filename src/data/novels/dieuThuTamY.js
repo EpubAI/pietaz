@@ -12,7 +12,7 @@ export const dieuThuTamY = {
   "category": "hien-thuc",
   "wordCount": "270.8 vạn chữ (2,708,093 chữ)",
   "totalChapters": "1183 chương (270.8 vạn chữ (2,708,093 chữ))",
-  "cover": "/covers/dieu-thu-tam-y.jpg",
+  "cover": "./covers/dieu-thu-tam-y.jpg",
   "awards": "Tiểu thuyết y thuật đô thị hấp dẫn",
   "description": "Tỉnh dậy giữa bốn bức tường bệnh viện trắng toát và mùi thuốc sát trùng, Lâm Kiệt đối mặt với chi phí khổng lồ trước khi bước vào con đường Diệu Thủ Tâm Y.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrần Gia Tam Lang (陈家三郎) là tác giả chuyên viết dòng truyện y thuật kết hợp tâm lý đô thị và hiện thực đời sống. Phong cách của tác giả gần gũi, chân thực, thường khởi đầu từ những áp lực mưu sinh và nỗi bất lực trước bệnh tật rất đời thường để tôn vinh giá trị của y đức và lòng nhân ái.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Ánh sáng trước mắt hơi chói, Lâm Kiệt phải mất một lúc thích nghi mới nhìn rõ cảnh tượng xung quanh. Bức tường trắng toát, ga giường và vỏ chăn trắng tinh, mấy chiếc máy theo dõi đang chạy đặt ngay bên cạnh, cộng thêm mùi thuốc sát trùng quen thuộc...\" — Mở đầu qua ba chương đầu đầy sức nặng thực tế (*Chuyện không ngờ tới*, *Chi phí khổng lồ*, *Sự bất lực trước thực tế*), tác phẩm chạm ngay vào nỗi đau phổ biến của người hiện đại trước bệnh viện.\n\nTừ bước ngoặt sinh tử ấy, Lâm Kiệt bước vào hành trình trở thành \"Diệu Thủ Tâm Y\" — không chỉ dùng y thuật tinh thông cứu chữa thân xác, mà còn thấu thị và chữa lành những vết thương tâm lý sâu kín nhất của con người.",

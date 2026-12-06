@@ -12,7 +12,7 @@ export const nhatThietCanh = {
   "category": "triet-hoc",
   "wordCount": "12.9 vạn chữ (129,399 chữ)",
   "totalChapters": "14 chương (12.9 vạn chữ (129,399 chữ))",
-  "cover": "/covers/nhat-thiet-canh.jpg",
+  "cover": "./covers/nhat-thiet-canh.jpg",
   "awards": "Tác phẩm tản văn triết lý sâu sắc của Khánh Sơn",
   "description": "Đánh dấu bước chuyển mình sau 11 năm từ 'Tường Vi Đảo Tự' đến 'Miên Không', tập tản văn tĩnh tại của Khánh Sơn bàn về tâm cảnh, sự cô độc và hành trình tìm kiếm tự do tinh thần.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nKhánh Sơn (庆山 — từng nổi tiếng khắp châu Á với bút danh An Ni Bảo Bối) là nữ nhà văn hàng đầu của văn học Trung Quốc đương đại suốt hơn hai thập kỷ qua. Nếu giai đoạn đầu sự nghiệp từ *Tường Vi Đảo Tự* (2002) đến *Tố Niên Cẩm Thời* mang đậm dấu ấn cô độc, sắc bén của tuổi trẻ thị thành, thì từ *Miên Không* (2013) và đặc biệt là *Nhất Thiết Cảnh*, văn chương của bà đã bước sang một cảnh giới mới: tĩnh tại, thâm trầm và thấm đẫm thiền vị.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Năm 2002, tôi xuất bản Tường Vi Đảo Tự... Đến năm 2013, tôi xuất bản Miên Không, có lẽ là dấu mốc mở ra một chặng đường tản văn mới. Giữa hai giai đoạn ấy cách nhau mười một năm.\" — \"Nhất Thiết Cảnh\" (一切境) là tập hợp những chiêm nghiệm chín muồi của Khánh Sơn về tâm cảnh, sự cô độc, tình yêu, thiên nhiên và hành trình tu dưỡng nội tâm giữa cõi đời vạn biến.\n\nNhan đề cuốn sách hàm chứa triết lý sâu xa: mọi cảnh giới bên ngoài — dù vui buồn, được mất hay giông bão — suy cho cùng đều là sự phản chiếu từ tự tâm. Bằng thứ ngôn ngữ tinh khiết, cô đọng và giàu sức gợi, Khánh Sơn dẫn dắt người đọc chậm lại, lắng nghe hơi thở của chính mình và tìm thấy sự tự do tĩnh lặng ngay giữa đời sống bộn bề.",

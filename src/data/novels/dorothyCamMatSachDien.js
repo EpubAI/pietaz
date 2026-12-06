@@ -12,7 +12,7 @@ export const dorothyCamMatSachDien = {
   "category": "hien-thuc",
   "wordCount": "302.3 vạn chữ (3,023,136 chữ)",
   "totalChapters": "828 chương (302.3 vạn chữ (3,023,136 chữ))",
-  "cover": "/covers/dorothy-cam-mat-sach-dien.jpg",
+  "cover": "./covers/dorothy-cam-mat-sach-dien.jpg",
   "awards": "Tiểu thuyết kỳ ảo ma pháp huyền bí được yêu thích",
   "description": "Đêm đen không trăng dưới đáy hẻm núi sâu hun hút mưa phùn lạnh lẽo, cuốn sách phép cấm mật của Dorothy mở ra cánh cổng dẫn đến các thực thể cổ xưa ngoài không gian.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nThiên Sử Mạt Nhật (千史末日) là cây bút nổi bật của dòng tiểu thuyết kỳ ảo phương Tây (Western Fantasy) kết hợp ma pháp học viện và thần thoại Cthulhu bí ẩn. Tác giả được độc giả đánh giá cao nhờ thế giới quan u tối, chặt chẽ, cùng khả năng miêu tả không khí rợn ngợp, lạnh lẽo đặc trưng của văn học kỳ bí cổ điển.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đêm đen không trăng, làn mưa phùn lạnh lẽo rả rích rơi xuống, từng giọt lộp độp gõ lên lớp bùn đất và đá tảng ven bờ sông, gột rửa những vệt máu loang lổ khiến mùi tanh nhàn nhạt phảng phất trong không khí.\" — Mở đầu Chương 1 *Tri thức* tại đáy hẻm núi sâu hun hút đầy máu tanh ấy, cuốn sách phép cấm mật của Dorothy bắt đầu hé lộ những tri thức bị cấm đoán.\n\nỞ thế giới này, tri thức không chỉ là sức mạnh mà còn là lời nguyền: càng tiến sâu vào bí mật của ma pháp và các thực thể cổ xưa ngoài không gian, cái giá phải trả về lý trí và linh hồn càng đắt đỏ. Hấp dẫn, ma mị và đầy kịch tính.",

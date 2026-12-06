@@ -4,7 +4,7 @@ export const linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19 = {
   "originalTitle": "我的灵魂骑在纸背上 (Wo de Linghun Qi Zai Zhibei Shang)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tam-ly"
@@ -12,7 +12,7 @@ export const linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19 = {
   "category": "hien-thuc",
   "wordCount": "3.9 vạn chữ (38,736 chữ)",
   "totalChapters": "28 chương (3.9 vạn chữ (38,736 chữ))",
-  "cover": "/covers/linh-hon-toi-cuoi-tren-lung-trang-giay-tam-mao-toan-tap-19.jpg",
+  "cover": "./covers/linh-hon-toi-cuoi-tren-lung-trang-giay-tam-mao-toan-tap-19.jpg",
   "awards": "Tập thư tín gia đình quý giá từ năm 1973 · Hé lộ những ngày đầu Tam Mao đặt chân tới Tây Ban Nha",
   "description": "28 bức thư và ghi chép chân thực từ những ngày đầu Tam Mao rời Hồng Kông sang Tây Ban Nha năm 1973, nơi linh hồn bà mãi mãi cưỡi trên lưng trang giấy để gửi yêu thương về cho gia đình.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nLinh hồn tôi cưỡi trên lưng trang giấy (我的灵魂骑在纸背上) là tập sách cực kỳ quý giá trong bộ Tam Mao Toàn Tập, lưu giữ những bức thư tay Tam Mao gửi về cho gia đình từ những năm 1973 khi bà một mình sang châu Âu.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nTừ lá thư ngày 20/8/1973 kể lại cảnh bị giữ lại ở sở di trú London suốt ba tiếng đồng hồ sau chuyến bay dài từ Hồng Kông, người đọc thấy được bản lĩnh kiên cường và sự lạc quan kỳ lạ của Tam Mao ngay trong những tình huống éo le nhất. Mỗi lá thư là một mảnh ghép chân thực, không hề qua trau chuốt văn chương, nhưng lại lấp lánh tình cảm gia đình thiêng liêng.\n\nĐúng như tựa sách, dù thời gian có trôi qua, linh hồn tự do của Tam Mao vẫn mãi cưỡi trên lưng những trang giấy, đồng hành cùng biết bao thế hệ độc giả.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.",

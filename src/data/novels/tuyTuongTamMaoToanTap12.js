@@ -4,7 +4,7 @@ export const tuyTuongTamMaoToanTap12 = {
   "originalTitle": "随想 (Suixiang)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tam-ly"
@@ -12,7 +12,7 @@ export const tuyTuongTamMaoToanTap12 = {
   "category": "hien-thuc",
   "wordCount": "0.8 vạn chữ (7,740 chữ)",
   "totalChapters": "14 chương (0.8 vạn chữ (7,740 chữ))",
-  "cover": "/covers/tuy-tuong-tam-mao-toan-tap-12.jpg",
+  "cover": "./covers/tuy-tuong-tam-mao-toan-tap-12.jpg",
   "awards": "Tập đoản văn cô đọng, sắc sảo và giàu tính triết lý của Tam Mao",
   "description": "14 đoản văn ngắn gọn nhưng sắc bén như những lát cắt tư tưởng của Tam Mao về trẻ thơ, niềm vui, nỗi cô đơn và cách đối diện với cuộc đời. Mỗi trang sách là một lát cắt tinh tế, giàu chiêm nghiệm và đậm chất thơ.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTuy có dung lượng khiêm tốn hơn hẳn các tập du ký dài hơi, Tùy tưởng (随想) lại là nơi hội tụ những suy ngẫm cô đọng, tinh túy nhất của Tam Mao về nhân sinh. Mỗi bài viết chỉ dài vài trang nhưng chứa đựng sức nặng của cả một đời trải nghiệm.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nTừ góc nhìn tinh tế về thế giới trẻ thơ trong 'Con cái' cho đến triết lý về sự chờ đợi trong 'Niềm vui', Tam Mao cho thấy khả năng quan sát sắc sảo và tư duy độc lập hiếm có. Bà viết: 'Niềm vui và nỗi buồn đều là cô đơn' — một câu văn ngắn gọn nhưng chạm thẳng vào tâm can của bất kỳ ai từng trải qua những thăng trầm cuộc sống.\n\nVới lối viết súc tích, không thừa một chữ, Tùy tưởng rất thích hợp để đọc chậm rãi vào những buổi tối yên tĩnh, mỗi lần mở ra lại chiêm nghiệm thêm một điều mới mẻ.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.",

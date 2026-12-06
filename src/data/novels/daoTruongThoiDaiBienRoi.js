@@ -4,7 +4,7 @@ export const daoTruongThoiDaiBienRoi = {
   "originalTitle": "道长，时代变了 (Daozhang, Shidai Bianle)",
   "author": "Toàn Kim Thuộc Đạn Xác",
   "authorBio": "Toàn Kim Thuộc Đạn Xác (全金属弹壳) là tác giả tiểu thuyết mạng Trung Quốc nổi tiếng với những câu chuyện linh dị, đạo môn pha chút hiện đại, thực tế và hài hước.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "huyen-bi",
     "tien-hiep"
@@ -12,7 +12,7 @@ export const daoTruongThoiDaiBienRoi = {
   "category": "huyen-bi",
   "wordCount": "111.0 vạn chữ (1,109,918 chữ)",
   "totalChapters": "316 chương (111.0 vạn chữ (1,109,918 chữ))",
-  "cover": "/covers/dao-truong-thoi-dai-bien-roi.jpg",
+  "cover": "./covers/dao-truong-thoi-dai-bien-roi.jpg",
   "awards": "Tác phẩm đạo môn – linh dị hiện đại hài hước · Hơn 110 vạn chữ",
   "description": "Trong ngôi đạo quán Tứ Mục Quán trên dột dưới thấm, tiểu đạo sĩ Vân Tùng châm ba nén hương bằng cái ống đánh lửa yếu ớt, rồi bất ngờ chạm mặt đôi mắt đen kịt không tròng trắng của một vị khách không phải người sống.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nToàn Kim Thuộc Đạn Xác là cây bút rất biết cách tạo tiếng cười từ sự đối lập giữa truyền thống đạo môn cổ xưa và nhịp sống hiện đại. Đạo Trưởng, Thời Đại Biến Rồi (道长，时代变了) là tác phẩm tiêu biểu thể hiện rõ phong cách duyên dáng ấy.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nNgay từ hình ảnh ngôi đạo quán Tứ Mục Quán xập xệ và anh chàng đạo sĩ Vân Tùng thực tế đến mức châm hương bằng ống đánh lửa, truyện đã mang lại cảm giác gần gũi, hài hước. Thế nhưng ngay chương 2, sự xuất hiện của gương mặt già nua trắng bệch với đôi tròng mắt đen kịt lại kéo người đọc vào không khí linh dị rợn người.\n\nSự kết hợp giữa trừ tà, kiếm tiền mưu sinh thời hiện đại và những bí mật đạo môn giúp bộ truyện 316 chương này luôn giữ được sự tươi mới, lôi cuốn.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này. Từng lớp tình tiết được sắp đặt khéo léo, vừa giữ được sự mạch lạc trong lối kể chuyện vừa tạo ra dư âm sâu sắc cho người đọc sau khi khép lại trang cuối cùng.",

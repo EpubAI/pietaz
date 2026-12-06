@@ -12,7 +12,7 @@ export const sieuPhamTuongSu = {
   "category": "huyen-bi",
   "wordCount": "756.5 vạn chữ (7,564,512 chữ)",
   "totalChapters": "3245 chương (756.5 vạn chữ (7,564,512 chữ))",
-  "cover": "/covers/sieu-pham-tuong-su.jpg",
+  "cover": "./covers/sieu-pham-tuong-su.jpg",
   "awards": "Siêu phẩm huyền học phong thủy đô thị nhiều triệu lượt đọc",
   "description": "Khởi nguồn từ bí ẩn Gia Cát Lượng thắp 81 ngọn đèn tại gò Ngũ Trượng trong 'Gia Cát Nội Kinh', nhân vật chính dùng nhãn lực nhìn thấu phong thủy long mạch tung hoành chốn đô thị.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nCửu Đăng Hòa Thiện (九灯和善) là tác giả nổi tiếng hàng đầu của dòng tiểu thuyết huyền học, phong thủy và tướng số đô thị trên nền tảng Qidian. Các tác phẩm của ông luôn thu hút lượng độc giả khổng lồ nhờ sự kết hợp khéo léo giữa kho tàng kiến thức phong thủy — mệnh lý cổ truyền Trung Hoa với nhịp điệu giải trí hiện đại đầy kịch tính.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Tương truyền năm xưa tại gò Ngũ Trượng, Gia Cát Lượng lập đàn thi pháp cầu thọ, thắp chín chín tám mươi mốt ngọn đèn trường minh... Ngờ đâu đến ngày cuối cùng, Ngụy Diên đột ngột xông vào trướng, thổi tắt mất một ngọn đèn...\" — Khởi nguồn từ bí ẩn truyền thuyết về bộ cổ thư *Gia Cát Nội Kinh* ở Chương 1, \"Siêu Phẩm Tướng Sư\" mở ra hành trình của một bậc thầy tướng số hiện đại.\n\nSở hữu nhãn lực nhìn thấu vận mệnh, long mạch và cát hung họa phúc, nhân vật chính không chỉ hóa giải những sát cục phong thủy hiểm độc chốn đô thị mà còn vạch trần vô số âm mưu thương trường, bảo vệ chính nghĩa. Nhịp truyện sảng khoái, giàu kiến thức văn hóa huyền học và cực kỳ lôi cuốn.",

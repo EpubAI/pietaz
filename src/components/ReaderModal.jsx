@@ -4,7 +4,7 @@ import {
   ArrowLeft, Sliders
 } from 'lucide-react';
 
-export default function ReaderModal({ book, onClose, isDarkMode }) {
+export default function ReaderModal({ book, onClose, isDarkMode, isLoading = false }) {
   const [fontSize, setFontSize] = useState(19);
   const [lineHeight, setLineHeight] = useState(2.1); // 1.7 | 2.1 | 2.5
   const [paddingX, setPaddingX] = useState('normal'); // 'compact' | 'normal' | 'wide'
@@ -17,6 +17,10 @@ export default function ReaderModal({ book, onClose, isDarkMode }) {
   useEffect(() => {
     setReaderTheme(isDarkMode ? 'dark' : 'paper');
   }, [isDarkMode]);
+
+  useEffect(() => {
+    setCurrentChapterIndex(0);
+  }, [book?.id]);
 
   const chaptersList = book?.chapters || book?.demoChapters || [];
 
@@ -119,7 +123,7 @@ export default function ReaderModal({ book, onClose, isDarkMode }) {
 
           {/* Current chapter title snippet */}
           <div className="hidden md:block text-xs font-mono truncate max-w-xs text-center opacity-70">
-            {currentChapter.title}
+            {currentChapter?.title || book.title}
           </div>
 
           {/* Typography & layout quick controls */}
@@ -338,12 +342,23 @@ export default function ReaderModal({ book, onClose, isDarkMode }) {
               style={{ fontSize: `${fontSize}px` }}
             >
               <div className="max-w-2xl mx-auto space-y-6">
+                {chaptersList.length === 0 ? (
+                  <div className="py-24 text-center space-y-3 font-mono">
+                    <div className="text-sm uppercase tracking-widest text-[#E5B54F] font-bold">
+                      {book.title}
+                    </div>
+                    <p className="text-xs opacity-70">
+                      {isLoading ? 'Đang tải nội dung đọc thử...' : 'Chưa có dữ liệu chương đọc thử cho tác phẩm này.'}
+                    </p>
+                  </div>
+                ) : (
+                  <>
                 <div className="text-center pb-8 border-b border-current/15 mb-8">
                   <span className="font-sans text-xs tracking-widest uppercase opacity-60">
                     {book.title}
                   </span>
                   <h1 className="text-2xl sm:text-3xl font-bold mt-2">
-                    {currentChapter.title}
+                    {currentChapter?.title}
                   </h1>
                   <div className="flex items-center justify-center gap-3 font-sans text-xs opacity-60 mt-2 font-mono flex-wrap">
                     <span>Tác giả: {book.author}</span>
@@ -378,6 +393,8 @@ export default function ReaderModal({ book, onClose, isDarkMode }) {
                     <ChevronRight className="w-4 h-4" />
                   </button>
                 </div>
+                  </>
+                )}
               </div>
             </div>
           );

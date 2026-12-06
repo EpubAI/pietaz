@@ -12,7 +12,7 @@ export const niemMacTichDich = {
   "category": "huyen-bi",
   "wordCount": "10.0 vạn chữ (100,016 chữ)",
   "totalChapters": "11 chương (10.0 vạn chữ (100,016 chữ))",
-  "cover": "/covers/niem-mac-tich-dich.jpg",
+  "cover": "./covers/niem-mac-tich-dich.jpg",
   "awards": "Giải thưởng Hiệp hội Nhà văn Trinh thám Nhật Bản lần thứ 63 (2009) • Tập 2 Sê-ri Niêm Mạc",
   "description": "Tập 2 sê-ri Niêm Mạc đoạt Giải Hiệp hội Nhà văn Trinh thám Nhật Bản: Mở rộng thế giới ngầm với chủng tộc người bò sát Helbino và những cuộc thanh trừng đẫm máu.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTiếp nối thành công vang dội của \"Niêm Mạc Nhân Gian\", năm 2009 Amemura Ko tung ra \"Niêm Mạc Tích Dịch\" (粘膜蜥蜴) và xuất sắc giành Giải thưởng của Hiệp hội Nhà văn Trinh thám Nhật Bản lần thứ 63 — khẳng định vị thế độc tôn trong dòng văn học kinh dị pha trinh thám đen tối.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Niêm Mạc Tích Dịch\" (Tập 2, 11 chương, 10.0 vạn chữ) đẩy thế giới quan quái dị của Amemura Ko lên một tầm cao mới với sự xuất hiện của Helbino — chủng tộc người bò sát bí ẩn ẩn mình trong bóng tối xã hội. Những vụ án mạng tàn bạo, những cuộc truy sát không khoan nhượng và các màn tra tấn tâm lý đan xen tạo nên một bầu không khí ngột ngạt, rợn tóc gáy.\n\nTác phẩm không chỉ thỏa mãn cơn khát cảm giác mạnh của tín đồ kinh dị mà còn cài cắm những cú twist trinh thám sắc lẹm, bóc trần sự thối nát của bản chất con người khi bị dồn vào đường cùng.",

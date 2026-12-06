@@ -4,7 +4,7 @@ export const kyMonDuocDienLuc = {
   "originalTitle": "奇门药典录 (Qimen Yaodian Lu)",
   "author": "Lục Đạo",
   "authorBio": "Lục Đạo (六道, tên thật Tạ Cảnh Long) là một trong những tác giả Đại Thần kỳ cựu có sức ảnh hưởng sâu rộng nhất của văn học mạng Trung Quốc thế hệ đầu. Ông nổi danh từ Trục Lãng Võng với siêu phẩm khai sơn lập phái 'hắc đạo lưu' Kẻ Xấu Đã Tôi Thế Đấy (Hoại Đán Thị Chẩm Dạng Luyện Thành Đích), sau đó tiếp tục khẳng định sức viết dồi dào xuyên suốt hàng loạt tác phẩm ăn khách như Đường Dần Tại Dị Giới, Phong Quỷ Truyền Thuyết, Phản Nghịch Đích Chinh Đồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tien-hiep"
@@ -12,7 +12,7 @@ export const kyMonDuocDienLuc = {
   "category": "hien-thuc",
   "wordCount": "123.8 vạn chữ (1,238,404 chữ)",
   "totalChapters": "407 chương (123.8 vạn chữ (1,238,404 chữ))",
-  "cover": "/covers/ky-mon-duoc-dien-luc.jpg",
+  "cover": "./covers/ky-mon-duoc-dien-luc.jpg",
   "awards": "Tác phẩm Đô thị – Y thuật kỳ bí đặc sắc của Lục Đạo · 407 chương (123.8 vạn chữ) hoàn chỉnh",
   "description": "Sinh ra trong gia đình công nhân bình thường và mang tính cách nhu nhược, cậu học trò Đỗ Tiểu Phượng trở thành trò cười khi là 'thằng đàn ông đầu tiên bị Ngũ đóa kim hoa đá'. Thế nhưng từ một kỳ ngộ bất ngờ với bộ cổ thư y đạo thất truyền, cuộc đời bế tắc của cậu rẽ sang trang mới: dùng Kỳ Môn y thuật cứu người, trừng ác và nghịch tập giữa đô thị.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBên cạnh sở trường hắc đạo và dị giới, Lục Đạo còn thử sức rất thành công ở mảng đô thị y thuật – kỳ bí với Kỳ Môn Dược Điển Lục (407 chương, 123,8 vạn chữ). Tác phẩm mang phong vị gần gũi đời thường, kết hợp yếu tố y học cổ truyền với những màn nghịch tập sảng khoái.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nKỳ Môn Dược Điển Lục mở đầu đầy hài hước và chân thực về cậu thanh niên Đỗ Tiểu Phượng nhu nhược, học hành lẹt đẹt dưới áp lực kỳ vọng của cha mẹ và bị bạn bè trêu chọc bên cạnh anh bạn thân Hầu Ba. Bước ngoặt đến khi cậu tiếp cận được bí mật của Kỳ Môn Dược Điển — kho tàng y lý, độc thuật và công pháp cổ truyền. Từ một chàng trai tự ti, Đỗ Tiểu Phượng từng bước làm chủ y thuật siêu phàm, hóa giải những căn bệnh nan y, đối đầu với các thế lực ngầm và bảo vệ những người mình yêu thương. Lục Đạo kết hợp khá khéo léo giữa không khí học đường, tình cảm gia đình bình dị và những bí ẩn cổ y phương Đông. Nhịp truyện mượt, nhiều tiếng cười duyên dáng và dễ đọc liền mạch, phù hợp cho những ai thích dòng đô thị y thuật giải trí nhẹ nhàng. Từng ca bệnh kỳ lạ, từng màn đấu trí với các thế lực ngầm đều được giải quyết gọn gàng, mang lại cảm giác sảng khoái và thư giãn.",

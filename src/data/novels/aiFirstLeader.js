@@ -5,7 +5,7 @@ export const aiFirstLeader = {
   "originalTitle": "AI-First Leader: A Practical Guide",
   "author": "Bhavesh Mehta",
   "authorBio": "Bhavesh Mehta là chuyên gia tư vấn chiến lược công nghệ và AI, đồng hành cùng nhiều tập đoàn toàn cầu trong hành trình chuyển đổi số và xây dựng tổ chức thông minh thế hệ mới.",
-  "cover": "/covers/ai-first-leader.jpg",
+  "cover": "./covers/ai-first-leader.jpg",
   "categories": [
     "kinh-te",
     "khoa-hoc"
@@ -44,5 +44,6 @@ export const aiFirstLeader = {
       "title": "Lãnh đạo Tiên phong AI",
       "content": "Cẩm nang thực hành về lãnh đạo AI trong tổ chức\n\nBhavesh Mehta và Mahesh Kumar"
     }
-  ]
-  };
+  ],
+  "category": "kinh-te"
+};

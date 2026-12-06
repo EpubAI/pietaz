@@ -4,7 +4,7 @@ export const daoAcMaVongXoayDucVong = {
   "originalTitle": "恶魔岛：欲望漩涡 (Emodao: Yuwang Xuanwo)",
   "author": "Lục Đạo",
   "authorBio": "Lục Đạo (六道, tên thật Tạ Cảnh Long) là một trong những tác giả Đại Thần kỳ cựu có sức ảnh hưởng sâu rộng nhất của văn học mạng Trung Quốc thế hệ đầu. Ông nổi danh từ Trục Lãng Võng với siêu phẩm khai sơn lập phái 'hắc đạo lưu' Kẻ Xấu Đã Tôi Thế Đấy (Hoại Đán Thị Chẩm Dạng Luyện Thành Đích), sau đó tiếp tục khẳng định sức viết dồi dào xuyên suốt hàng loạt tác phẩm ăn khách như Đường Dần Tại Dị Giới, Phong Quỷ Truyền Thuyết, Phản Nghịch Đích Chinh Đồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "tam-ly",
     "hien-thuc"
@@ -12,7 +12,7 @@ export const daoAcMaVongXoayDucVong = {
   "category": "tam-ly",
   "wordCount": "139.1 vạn chữ (1,390,975 chữ)",
   "totalChapters": "817 chương (139.1 vạn chữ (1,390,975 chữ))",
-  "cover": "/covers/dao-ac-ma-vong-xoay-duc-vong.jpg",
+  "cover": "./covers/dao-ac-ma-vong-xoay-duc-vong.jpg",
   "awards": "Tác phẩm Sinh tồn hoang đảo – Tâm lý nhân tính đặc sắc của Lục Đạo · 817 chương (139.1 vạn chữ) hoàn chỉnh",
   "description": "Sau vụ đắm tàu kinh hoàng giữa đại dương, Tần Mộc Ân dốc hết sức lực chín trâu hai hổ kéo được cô gái Dương Mẫn đang thoi thóp bơi dạt vào một hòn đảo hoang không tên. Khi mọi quy tắc văn minh biến mất trước ranh giới đói khát và dục vọng sinh tồn, bản chất thật sự của từng con người trên Đảo Ác Ma dần bị phơi bày tàn nhẫn.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐảo Ác Ma — Vòng Xoáy Dục Vọng (817 chương, 139 vạn chữ) là tác phẩm khai thác đề tài sinh tồn hoang đảo kết hợp tâm lý nhân tính đầy gai góc của Lục Đạo. Không có phép thuật hay hệ thống, mọi thử thách đều đến từ thiên nhiên khắc nghiệt và sự phức tạp khó lường của lòng người.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nMở màn bằng cảnh tượng ngạt thở giữa biển khơi khi Tần Mộc Ân bám chặt tấm ván gỗ, kéo Dương Mẫn vào bờ và ép tim thổi ngạt cứu sống cô trên bãi cát hoang, câu chuyện nhanh chóng đẩy nhóm người sống sót vào cuộc chiến giành giật thức ăn, nước ngọt và quyền lực trên đảo hoang. Đúng như tên gọi “Vòng Xoáy Dục Vọng”, sức hấp dẫn của tác phẩm nằm ở cách Lục Đạo bóc tách từng lớp mặt nạ đạo đức khi con người bị dồn vào đường cùng. Giữa thiên nhiên hoang dã khắc nghiệt, mỗi quyết định sinh tồn đều kéo theo những hệ lụy tâm lý nặng nề và những màn phản bội khó lường. Căng thẳng, thực tế và giàu kịch tính, tác phẩm mang đến góc nhìn trần trụi về bản năng sinh tồn của con người. Từng cuộc đấu trí giành giật tài nguyên, từng màn hợp tác rồi phản bội giữa nhóm người mắc kẹt trên đảo hoang khiến người đọc không thể rời mắt khỏi từng chương truyện.",

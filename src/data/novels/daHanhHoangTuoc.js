@@ -12,7 +12,7 @@ export const daHanhHoangTuoc = {
   "category": "ky-ao",
   "wordCount": "11.9 vạn chữ (119,036 chữ)",
   "totalChapters": "10 chương (11.9 vạn chữ (119,036 chữ))",
-  "cover": "/covers/da-hanh-hoang-tuoc.jpg",
+  "cover": "./covers/da-hanh-hoang-tuoc.jpg",
   "awards": "Tác phẩm huyền nghi cổ phong đặc sắc của Đằng Bình",
   "description": "Một giờ sáng tại Hội quán Số 13 ở Vân Thành, vài bóng người lén lút xuất hiện bên giường cậu sinh viên năm ba khoa Triết học say mềm — mở đầu vụ án 'Búp bê'.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐằng Bình (藤萍, sinh năm 1981 tại Hạ Môn) là một trong những nữ tiểu thuyết gia võ hiệp — huyền nghi hàng đầu Trung Quốc, nổi danh khắp châu Á với kiệt tác *Cát Tường Văn Liên Hoa Lâu* (chuyển thể thành bộ phim truyền hình đình đám *Liên Hoa Lâu*) và *Thiên Cổ Quyết Trần*. Văn phong của Đằng Bình nổi tiếng uyển chuyển, tinh tế nhưng giấu kín những cú ngoặt trinh thám sắc lẹm và nỗi bi thương sâu thẳm của nhân tính.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đêm khuya, tại Hội quán Số 13 ở Vân Thành, Dịch Phàm — sinh viên năm ba khoa Triết học Đại học Vân Thành — bao trọn một phòng riêng để mừng sinh nhật... Một giờ sáng. Vài bóng người lén lút xuất hiện.\" — Mở màn bằng chương 1 mang tên *Búp bê* đầy bí ẩn giữa không gian đô thị hiện đại, \"Dạ Hành · Hoàng Tước\" dẫn dắt người đọc vào chuỗi vụ án kỳ dị nơi kẻ săn mồi và con mồi liên tục đổi vai trong bóng tối.\n\nĐúng như câu ngạn ngữ \"Bọ ngựa bắt ve, chim hoàng tước rình sau lưng\", mỗi manh mối tưởng chừng đơn giản đều ẩn chứa một tầng âm mưu sâu hơn phía sau. Sắc sảo, lôi cuốn và đậm chất tâm lý.",

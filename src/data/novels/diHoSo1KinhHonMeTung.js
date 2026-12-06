@@ -12,7 +12,7 @@ export const diHoSo1KinhHonMeTung = {
   "category": "huyen-bi",
   "wordCount": "13.0 vạn chữ (130,105 chữ)",
   "totalChapters": "34 chương (13.0 vạn chữ (130,105 chữ))",
-  "cover": "/covers/di-ho-so-1-kinh-hon-me-tung.jpg",
+  "cover": "./covers/di-ho-so-1-kinh-hon-me-tung.jpg",
   "awards": "Series Dị Hồ Sơ kỳ bí hấp dẫn",
   "description": "'Anh muốn thấy ma thật không? Sáu giờ tối mai đến cổng Nhà máy Hướng Dương!' — Từ trang Sưu Dị Võng, nhân vật chính bị cuốn vào những hồ sơ mật rợn người.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nSưu Dị Giả (搜异者) là tác giả chuyên khai thác đề tài truyền thuyết đô thị, hồ sơ mật và các hiện tượng siêu nhiên kỳ bí tại Trung Quốc. Với lối viết gần gũi như nhật ký điều tra thực tế của một quản trị viên trang web tâm linh, tác phẩm của ông luôn tạo được cảm giác chân thực, hồi hộp và rợn tóc gáy.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Anh muốn thấy ma thật không? Sáu giờ tối mai đến cổng Nhà máy Hướng Dương!\" — Từ ngày đăng mấy bài điều tra về các địa điểm tâm linh nổi tiếng ở thành phố S lên trang Sưu Dị Võng, nhân vật chính không ngờ lời thách thức ấy lại kéo mình vào *Hồ sơ 1: Lời nguyền Tỏa Hồn* và hàng loạt vụ án siêu nhiên bị niêm phong.\n\nKhông khí u ám của những khu nhà máy bỏ hoang, những căn phòng kín không lối thoát và những cái chết không thể giải thích bằng khoa học thông thường khiến \"Dị Hồ Sơ 1: Kinh Hồn Mê Tung\" giữ chặt sự tò mò của độc giả từ đầu đến cuối.",

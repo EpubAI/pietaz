@@ -4,7 +4,7 @@ export const nhatDaiThienSu = {
   "originalTitle": "一代天师 (Yidai Tianshi)",
   "author": "Hạ Ức",
   "authorBio": "Hạ Ức (夏忆) là tác giả nổi tiếng của dòng tiểu thuyết linh dị – đạo môn và trộm mộ dân gian Trung Quốc. Ông ghi dấu ấn sâu sắc nhờ bầu không khí u ám rợn gáy, bối cảnh thập niên 1960–1970 chân thực và những bí ẩn cổ mộ đầy ám ảnh qua các tác phẩm Nhất Đại Thiên Sư, Đạo Môn Vãng Sự và Đạo Sĩ Cuối Cùng.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "huyen-bi",
     "tien-hiep"
@@ -12,7 +12,7 @@ export const nhatDaiThienSu = {
   "category": "huyen-bi",
   "wordCount": "165.8 vạn chữ (1,658,466 chữ)",
   "totalChapters": "978 chương (165.8 vạn chữ (1,658,466 chữ))",
-  "cover": "/covers/nhat-dai-thien-su.jpg",
+  "cover": "./covers/nhat-dai-thien-su.jpg",
   "awards": "Tác phẩm Linh dị – Đạo môn nổi tiếng của Hạ Ức · 978 chương (165.8 vạn chữ) hoàn chỉnh",
   "description": "Mùa hè năm 1972 tại Dã Ngưu Loan thuộc Diệm Huyện, Thiệu Hưng, dưới ánh đuốc lập lòe bên bờ nước đêm khuya, đám người khoác trường bào đen kịt ném lợn dê gà vịt sống xuống lòng hồ hiến tế khiến nước máu loang đỏ. Đặt chân tới ngôi làng Cổ Đãng khô hạn kỳ lạ để đào giếng, thanh niên Triệu Hưng Quốc bị cuốn vào bí mật kinh hoàng của giới Thiên Sư.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHạ Ức (夏忆) là một trong những cây bút viết linh dị – đạo môn thập niên 60–70 có bầu không khí rùng rợn và chân thực bậc nhất. Với 978 chương (165,8 vạn chữ), Nhất Đại Thiên Sư (一代天师) dẫn dắt người đọc vào thế giới tâm linh u tối nơi những ngôi làng hẻo lánh vùng Giang Nam ẩn chứa biết bao nghi lễ tà dị.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nCảnh mở đầu mùa hè năm 1972 tại Dã Ngưu Loan đầy ám ảnh: ánh đuốc đêm, trường bào đen, tiếng kêu thảm thiết của gia súc bị ném xuống hồ hiến tế và mùi máu tanh nồng. Ngay ngày hôm sau, Triệu Hưng Quốc được dẫn đi đào giếng ở làng Cổ Đãng — nơi dân làng thà chịu khát chứ nhất quyết không dám dẫn nước từ Dã Ngưu Loan về. Từ câu hỏi ngây thơ ấy, hàng loạt hiện tượng quỷ dị, cổ mộ và truyền thừa Thiên Sư dần lộ diện. Rợn gáy, lôi cuốn và đậm chất huyền bí phương Đông.\n\nNhất Đại Thiên Sư của Hạ Ức gây ấn tượng mạnh mẽ nhờ bầu không khí u ám, lạnh lẽo và đậm chất linh dị dân gian Trung Quốc thập niên 1960–1970. Tác giả không lạm dụng những pha hù dọa rẻ tiền mà tập trung xây dựng nỗi sợ hãi từ tâm lý con người, từ những ngôi làng hẻo lánh, những phong tục ma chay kỳ quái và những lời nguyền truyền kiếp. Nhân vật chính mang trong mình trọng trách của truyền nhân đạo môn, phải đối mặt với vô vàn quỷ kế và tà thuật thâm độc. Văn phong chắc tay, miêu tả chi tiết và cốt truyện chặt chẽ khiến Nhất Đại Thiên Sư trở thành một trong những tác phẩm linh dị đáng đọc nhất của Hạ Ức.",

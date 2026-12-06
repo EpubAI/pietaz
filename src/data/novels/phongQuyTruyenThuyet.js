@@ -4,7 +4,7 @@ export const phongQuyTruyenThuyet = {
   "originalTitle": "风鬼传说 (Fenggui Chuanshuo)",
   "author": "Lục Đạo",
   "authorBio": "Lục Đạo (六道, tên thật Tạ Cảnh Long) là một trong những tác giả Đại Thần kỳ cựu có sức ảnh hưởng sâu rộng nhất của văn học mạng Trung Quốc thế hệ đầu. Ông nổi danh từ Trục Lãng Võng với siêu phẩm khai sơn lập phái 'hắc đạo lưu' Kẻ Xấu Đã Tôi Thế Đấy (Hoại Đán Thị Chẩm Dạng Luyện Thành Đích), sau đó tiếp tục khẳng định sức viết dồi dào xuyên suốt hàng loạt tác phẩm ăn khách như Đường Dần Tại Dị Giới, Phong Quỷ Truyền Thuyết, Phản Nghịch Đích Chinh Đồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "tien-hiep",
     "huyen-bi"
@@ -12,7 +12,7 @@ export const phongQuyTruyenThuyet = {
   "category": "tien-hiep",
   "wordCount": "366.2 vạn chữ (3,661,809 chữ)",
   "totalChapters": "1370 chương (366.2 vạn chữ (3,661,809 chữ))",
-  "cover": "/covers/phong-quy-truyen-thuyet.jpg",
+  "cover": "./covers/phong-quy-truyen-thuyet.jpg",
   "awards": "Đại trường thiên Huyền huyễn – Linh Võ đồ sộ của Lục Đạo · 1.370 chương (366.2 vạn chữ) hoàn chỉnh",
   "description": "Phong Lịch năm thứ 386, trước cổng Học viện Linh Võ Đế quốc, thiếu nữ kiều diễm Phan Mộng Quân nói lời chia tay chàng thanh niên cùng thôn Thượng Quan Tú vì tu vi Linh Động cảnh yếu ớt của hắn. Không ngờ chàng trai có trí nhớ siêu phàm ấy lại ẩn giấu 'Linh Phách Thôn Phệ Tâm Pháp' — mở đầu truyền thuyết Phong Quỷ chấn động cả đại lục.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nPhong Quỷ Truyền Thuyết (风鬼传说) là một trong những bộ huyền huyễn dài hơi đồ sộ nhất của Lục Đạo với 1.370 chương và hơn 366 vạn chữ hoàn chỉnh. Tác phẩm cho thấy khả năng xây dựng hệ thống tu luyện Linh Võ bài bản và những trận chiến quy mô lớn của tác giả kỳ cựu này.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nKhởi đầu bằng màn chia tay đầy tổn thương trước cổng Học viện Linh Võ Đế quốc, Thượng Quan Tú — chàng trai thôn Thái Bình sở hữu trí nhớ quá mục bất vong nhưng tu vi đình trệ suốt mười năm — bất ngờ kích hoạt bí mật của Linh Phách Thôn Phệ Tâm Pháp. Từ một kẻ bị khinh thường, hắn từng bước bứt phá qua các cảnh giới Linh Võ, khám phá những bí ẩn cổ xưa của đại lục và chứng minh bản lĩnh trước muôn vàn cường địch. Hệ thống tu luyện tầng tầng lớp lớp cùng những trận chiến quy mô đế quốc mang lại cảm giác sảng khoái đặc trưng của Lục Đạo. Cốt truyện sảng khoái, nhịp chiến đấu dứt khoát và giàu cao trào, khiến bộ trường thiên hơn 3,6 triệu chữ này luôn giữ được sức hấp dẫn riêng biệt. Hành trình từ một thiếu niên bị khinh thường đến khi đứng trên đỉnh cao Linh Võ của Thượng Quan Tú mang lại cảm giác phấn khích trọn vẹn, đặc biệt với những ai yêu thích dòng huyền huyễn tu luyện cổ điển giàu tính chiến đấu.",

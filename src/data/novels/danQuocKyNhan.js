@@ -4,15 +4,14 @@ export const danQuocKyNhan = {
   "originalTitle": "民国奇人 (Minguo Qiren)",
   "author": "Nam Vô Ca Sa Lý Khoa Phật",
   "authorBio": "Nam Vô Ca Sa Lý Khoa Phật (南无袈裟理科佛) là tác giả hàng đầu của thể loại linh dị – huyền học dân gian Trung Quốc, nổi danh với hai siêu phẩm Dân Quốc Kỳ Nhân và Tróc Cổ Ký. Tác phẩm của ông nổi bật nhờ hệ thống kiến thức phong phú về Lỗ Ban Giáo, thuật nuôi cổ Miêu Cương, kỳ môn độn giáp và nhịp kể chuyện lôi cuốn, kịch tính.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "huyen-bi",
-    "kinh-di"
+    "huyen-bi"
   ],
   "category": "huyen-bi",
   "wordCount": "168.9 vạn chữ (1,688,627 chữ)",
   "totalChapters": "732 chương (168.9 vạn chữ (1,688,627 chữ))",
-  "cover": "/covers/dan-quoc-ky-nhan.jpg",
+  "cover": "./covers/dan-quoc-ky-nhan.jpg",
   "awards": "Siêu phẩm linh dị – huyền học thời Dân Quốc của Nam Vô Ca Sa Lý Khoa Phật · Hơn 168 vạn chữ cực kỳ đồ sộ",
   "description": "Tiết Kinh Trập năm Dân Quốc tại trấn Tam Đạo Khảm, từ cuộc trò chuyện giữa hương thân Lưu Mưu và thầy bói Ngô Bán Tiên, cậu đồ đệ nhỏ của Lỗ Ban Giáo mang chứng ảo giác kỳ lạ bước vào thế giới của những kỳ nhân dị sĩ.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nNam Vô Ca Sa Lý Khoa Phật là một trong những tác giả hiếm hoi của dòng tiểu thuyết linh dị Trung Quốc vừa sở hữu văn phong cuốn hút vừa có vốn hiểu biết sâu sắc về các môn huyền học dân gian. Dân Quốc Kỳ Nhân là bộ trường thiên đồ sộ gần 170 vạn chữ, tái hiện bức tranh kỳ bí của Trung Hoa thời Dân Quốc.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nThời Dân Quốc vốn là giai đoạn giao thời đầy biến động, nơi cái cũ và cái mới va chạm, tạo nên mảnh đất màu mỡ cho những truyền thuyết về kỳ nhân dị sĩ. Tác phẩm mở đầu tại trấn Tam Đạo Khảm vào tiết Kinh Trập, đưa người đọc làm quen với thầy bói Ngô Bán Tiên, lão thợ mộc Lỗ Đại và cậu đồ đệ Tiểu Mộc Tượng thường xuyên lên cơn ảo giác.\n\nSức hút lớn nhất của Dân Quốc Kỳ Nhân nằm ở hệ thống kiến thức phong phú về Lỗ Ban Giáo, thuật yểm thắng, phong thủy và các môn phái giang hồ thất truyền. Cốt truyện trải dài qua 732 chương với vô số vụ án kỳ quái, những màn đấu pháp nghẹt thở và hành trình trưởng thành đầy chông gai của nhân vật chính. Đây là bộ truyện gối đầu giường cho những ai mê mẩn dòng linh dị Dân Quốc.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này.",

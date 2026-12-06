@@ -4,7 +4,7 @@ export const daoMonVangSu = {
   "originalTitle": "道门往事 (Daomen Wangshi)",
   "author": "Hạ Ức",
   "authorBio": "Hạ Ức (夏忆) là tác giả nổi tiếng của dòng tiểu thuyết linh dị – đạo môn và trộm mộ dân gian Trung Quốc. Ông ghi dấu ấn sâu sắc nhờ bầu không khí u ám rợn gáy, bối cảnh thập niên 1960–1970 chân thực và những bí ẩn cổ mộ đầy ám ảnh qua các tác phẩm Nhất Đại Thiên Sư, Đạo Môn Vãng Sự và Đạo Sĩ Cuối Cùng.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "huyen-bi",
     "tien-hiep"
@@ -12,7 +12,7 @@ export const daoMonVangSu = {
   "category": "huyen-bi",
   "wordCount": "168.8 vạn chữ (1,687,854 chữ)",
   "totalChapters": "725 chương (168.8 vạn chữ (1,687,854 chữ))",
-  "cover": "/covers/dao-mon-vang-su.jpg",
+  "cover": "./covers/dao-mon-vang-su.jpg",
   "awards": "Tác phẩm Linh dị – Trộm mộ thập niên 60 đặc sắc của Hạ Ức · 725 chương (168.8 vạn chữ) hoàn chỉnh",
   "description": "Mùa xuân năm 1960, trận đại hạn kéo dài biến đồng ruộng Hồng Thôn vùng Tây Bắc Chiết Giang thành đất vàng nứt nẻ. Giữa nạn đói bủa vây, hai anh em Lý Lão Đại và Lý Lão Nhị lén vác cuốc lên sườn đồi lúc rạng sáng đào trộm cổ mộ nghìn năm — vô tình mở ra một 'hố đen' kinh hoàng kéo theo những chuyện xưa quỷ dị của Đạo Môn.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐạo Môn Vãng Sự (道门往事) với 725 chương (168,8 vạn chữ) tiếp tục khẳng định sở trường của Hạ Ức trong việc kết hợp bối cảnh lịch sử khắc nghiệt thập niên 1960 với những bí ẩn đạo thuật và cổ mộ rợn người.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nKhởi đầu bằng bức tranh nạn hạn hán năm 1960 tại Hồng Thôn — ngôi làng hẻo lánh của những người chạy nạn tứ xứ — cái đói đã đẩy anh em nhà họ Lý vác cuốc đào xuống lòng đất lúc trời chưa sáng. Nhưng thứ nằm dưới lớp đất vàng ấy không chỉ có đồ tùy táng nghìn năm, mà còn là những lời nguyền, tà vật và ân oán truyền đời của Đạo Môn. Kịch tính, rùng rợn và giàu sức hút.\n\nĐạo Môn Vãng Sự là bức tranh chân thực và rợn gáy về thế giới đạo sĩ trừ tà và những bí ẩn cổ mộ trong bối cảnh lịch sử đầy biến động. Hạ Ức khéo léo lồng ghép kiến thức về phù chú, trận pháp đạo gia với những câu chuyện dân gian rùng rợn, tạo nên một không gian truyện vừa huyền bí vừa chân thực. Mỗi vụ án, mỗi lần xuống mộ hay đối đầu với tà linh đều được miêu tả tỉ mỉ, khiến người đọc như đang trực tiếp đồng hành cùng nhân vật giữa màn đêm tĩnh mịch. Tác phẩm không chỉ mang lại cảm giác hồi hộp, kịch tính mà còn khơi gợi nhiều suy ngẫm về nhân quả và lòng người.",

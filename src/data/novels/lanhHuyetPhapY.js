@@ -12,7 +12,7 @@ export const lanhHuyetPhapY = {
   "category": "trinh-tham",
   "wordCount": "121.8 vạn chữ (1,217,843 chữ)",
   "totalChapters": "694 chương (121.8 vạn chữ (1,217,843 chữ))",
-  "cover": "/covers/lanh-huyet-phap-y.jpg",
+  "cover": "./covers/lanh-huyet-phap-y.jpg",
   "awards": "Tiểu thuyết trinh thám pháp y kịch tính",
   "description": "Từ đêm khuya định mệnh của Tiểu Tịch bước ra khỏi hộp đêm giữa góc khuất đô thị, bác sĩ pháp y lạnh lùng vào cuộc giải mã những vụ án mạng tưởng như hoàn hảo.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTam Sinh Thạch 3 (三生石3) là cây bút chuyên viết dòng tiểu thuyết trinh thám pháp y và điều tra hình sự đô thị trên văn đàn mạng Trung Quốc. Tác giả nổi bật với phong cách kể chuyện sắc lạnh, chú trọng tính chân thực của hiện trường vụ án, kỹ thuật khám nghiệm tử thi và sự đối đầu tâm lý căng thẳng giữa đội phá án với tội phạm trí tuệ cao.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Trăng sáng treo cao, ánh bạc trải khắp mặt đất mênh mông. Giữa đô thị phồn hoa, ánh đèn neon nhuộm đêm tối thành muôn sắc màu. Thế nhưng ở những góc khuất ánh đèn không rọi tới, bóng đêm vẫn đặc quánh đến mức giơ tay không thấy năm ngón.\" — Từ đêm khuya định mệnh khi cô gái Tiểu Tịch mang theo hơi men bước ra khỏi hộp đêm, hàng loạt vụ án mạng tàn bạo bắt đầu khuấy đảo thành phố.\n\nGiữa những hiện trường bị xóa sạch dấu vết tưởng như hoàn hảo, vị bác sĩ pháp y lạnh lùng bước vào cuộc điều tra. Bằng đôi mắt sắc bén và lưỡi dao giải phẫu chuẩn xác, anh lần lượt vạch trần những lời nói dối tinh vi nhất, buộc tử thi \"lên tiếng\" chỉ mặt kẻ thủ ác. Kịch tính, rành mạch và lôi cuốn.",

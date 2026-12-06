@@ -12,7 +12,7 @@ export const hoSoAnMangLamThanh = {
   "category": "trinh-tham",
   "wordCount": "16.1 vạn chữ (161,427 chữ)",
   "totalChapters": "47 chương (16.1 vạn chữ (161,427 chữ))",
-  "cover": "/covers/ho-so-an-mang-lam-thanh.jpg",
+  "cover": "./covers/ho-so-an-mang-lam-thanh.jpg",
   "awards": "Tiểu thuyết hình sự phá án gai góc",
   "description": "Tại thành phố vùng biên Lâm Thành có một tòa lầu nhỏ kỳ bí cao bảy tầng, không cửa sổ, cửa lớn khóa chặt — nơi khởi phát chuỗi trọng án liên hoàn.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTứ Đan Phô (四丹铺) là tác giả chuyên viết dòng tiểu thuyết trinh thám hình sự thực tế và kỳ án mật thất tại Trung Quốc. Phong cách của tác giả nổi bật ở nhịp kể gãy gọn, không khí vùng biên u ám bí ẩn và khả năng cài cắm hàng loạt manh mối đan xen giữa hiện tại với quá khứ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Ở thành phố vùng biên Lâm Thành có một tòa lầu nhỏ kỳ bí, cao bảy tầng, không cửa sổ, cửa lớn khóa chặt, không ai vào được.\" — Hình ảnh kiến trúc dị biệt đầy ám ảnh ấy là trung tâm cho toàn bộ chuỗi trọng án liên hoàn của \"Hồ Sơ Án Mạng Lâm Thành\". Câu chuyện khởi phát vào tiết Tiểu Mãn ngày 21 tháng 5 năm 2014, từ cuộc điện thoại bất ngờ của huấn luyện viên Từ Cương trong phòng thay đồ phòng tập.\n\nTừng lớp bí mật bị chôn vùi nơi thành phố biên viễn dần bị bóc tách qua quá trình điều tra gian nan của đội trọng án. Không có những màn suy luận thần thánh hóa, tác phẩm ghi điểm bằng quy trình phá án chặt chẽ, tâm lý tội phạm chân thực và bầu không khí hồi hộp kéo dài đến tận chương cuối.",

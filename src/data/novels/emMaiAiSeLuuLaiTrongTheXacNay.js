@@ -6,10 +6,10 @@ export const emMaiAiSeLuuLaiTrongTheXacNay = {
   "authorBio": "Thất Nguyệt là nhà văn khoa học viễn tưởng tiêu biểu của Trung Quốc đương đại, chủ nhân cả hai giải thưởng đỉnh cao Tinh Vân Toàn cầu (Gold Award) và Giải Ngân Hà Trung Quốc, nổi danh với các kiệt tác Quần Tinh, Song Toàn và Tiểu Trấn Kỳ Đàm.",
   "updatedAt": "11/11/2026",
   "categories": [
-    "khoa-huyen",
+    "khoa-hoc",
     "trinh-tham"
   ],
-  "category": "khoa-huyen",
+  "category": "khoa-hoc",
   "wordCount": "20.0 vạn chữ (199,757 chữ)",
   "totalChapters": "31 chương (20.0 vạn chữ (199,757 chữ))",
   "cover": "./covers/dem-mai-ai-se-luu-lai-trong-the-xac-nay.jpg",

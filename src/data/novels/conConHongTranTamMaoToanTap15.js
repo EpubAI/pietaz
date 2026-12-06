@@ -4,7 +4,7 @@ export const conConHongTranTamMaoToanTap15 = {
   "originalTitle": "滚滚红尘 (Gungun Hongchen)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "lich-su"
@@ -12,7 +12,7 @@ export const conConHongTranTamMaoToanTap15 = {
   "category": "hien-thuc",
   "wordCount": "3.9 vạn chữ (39,051 chữ)",
   "totalChapters": "18 chương (3.9 vạn chữ (39,051 chữ))",
-  "cover": "/covers/con-con-hong-tran-tam-mao-toan-tap-15.jpg",
+  "cover": "./covers/con-con-hong-tran-tam-mao-toan-tap-15.jpg",
   "awards": "Kịch bản điện ảnh duy nhất của Tam Mao · Chuyển thể thành bộ phim kinh điển đoạt 8 giải Kim Mã (1990)",
   "description": "Kịch bản điện ảnh bất hủ cuối cùng của Tam Mao: câu chuyện tình yêu bi tráng giữa nữ nhà văn Thiều Hoa và chàng trai Năng Tài giữa bối cảnh Thượng Hải thời loạn lạc.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nCổn cổn hồng trần (滚滚红尘) là kịch bản phim điện ảnh duy nhất và cũng là tác phẩm lớn cuối cùng của Tam Mao trước khi bà qua đời. Bộ phim chuyển thể năm 1990 với sự tham gia của Lâm Thanh Hà và Tần Hán đã đại thắng tại giải Kim Mã với 8 tượng vàng danh giá.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nĐọc bản kịch bản văn học này, người đọc vẫn cảm nhận trọn vẹn chất thơ, sự bi tráng và nhịp điệu điện ảnh tinh tế mà Tam Mao gửi gắm. Câu chuyện về Thiều Hoa — cô gái Thượng Hải chịu ảnh hưởng sâu sắc từ người mẹ quá cố, bị cha giam lỏng vì mối tình đầu — mang đậm bóng dáng của lịch sử và thân phận con người trong thời đại biến động.\n\nDù viết dưới hình thức kịch bản với chỉ dẫn góc máy và phụ đề, Cổn cổn hồng trần vẫn đọc mượt mà như một tiểu thuyết ngắn đầy ám ảnh.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.",

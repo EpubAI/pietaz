@@ -4,15 +4,14 @@ export const xaThanh = {
   "originalTitle": "蛇城 (Shecheng)",
   "author": "Xà Tòng Cách",
   "authorBio": "Xà Tòng Cách (蛇从革) là tác giả kỳ cựu của dòng tiểu thuyết huyền bí, linh dị và trinh thám hiện đại Trung Quốc, nổi tiếng với loạt tác phẩm mang đậm màu sắc giả tài liệu (mockumentary) và không khí rùng rợn chân thực như Nghi Thành, Dị Hải, Xà Thành. Ông sở hữu vốn kiến thức sâu rộng về văn hóa dân gian, lịch sử, ngọc thạch và tâm lý học, tạo nên phong cách kể chuyện lạnh lùng mà đầy ám ảnh.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "kinh-di",
     "huyen-bi"
   ],
-  "category": "kinh-di",
+  "category": "huyen-bi",
   "wordCount": "14.2 vạn chữ (142,085 chữ)",
   "totalChapters": "10 chương (14.2 vạn chữ (142,085 chữ))",
-  "cover": "/covers/xa-thanh.jpg",
+  "cover": "./covers/xa-thanh.jpg",
   "awards": "Tác phẩm kinh dị sinh thái – đô thị nổi tiếng của Xà Tòng Cách · Gây ám ảnh mạnh mẽ bởi sự chân thực đến lạnh người",
   "description": "Mùa xuân ấm bất thường năm 2002 bắt đầu bằng một con rắn hoa văn loang lổ thòng xuống ngay trước mặt người thợ xây vừa tan làm — điềm báo đầu tiên cho cơn ác mộng mang tên Xà Thành.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nXà Thành là một trong những tác phẩm làm nên thương hiệu 'kinh dị chân thực' của Xà Tòng Cách. Ông có biệt tài biến những chi tiết đời thường nhất — một buổi tan làm mệt mỏi, một mẩu tin thời tiết trên báo cũ — thành điểm khởi đầu cho một thảm họa rợn tóc gáy.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nMốc thời gian cụ thể (15/3 – 20/3/2002) cùng giọng kể ngôi thứ nhất đầy tự nhiên khiến người đọc có cảm giác như đang đọc nhật ký của một nhân chứng sống sót. Cảnh tượng mở đầu khi nhân vật chính phủ đầy bụi xi măng nằm nghỉ trên sô-pha và bất ngờ thấy một con rắn da trơn bóng thòng xuống ngay trước mắt thực sự tạo ra cú sốc thị giác mạnh mẽ.\n\nTừ điềm báo đầu xuân ấy, Xà Thành từng bước mở rộng quy mô thành một nỗi kinh hoàng bao trùm cả thành phố. Tác giả không chỉ miêu tả nỗi sợ bản năng của con người trước loài bò sát lạnh lẽo mà còn lồng ghép những ẩn ức về môi trường và sự bất lực của xã hội hiện đại. Ngắn gọn, dồn dập và cực kỳ ám ảnh.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này.",

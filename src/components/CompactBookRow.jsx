@@ -94,10 +94,10 @@ export function CompactBookRow({ book, onRead, isDarkMode, onSelectDetail }) {
                   <span>{book.updatedAt}</span>
                 </div>
               )}
-              {(book.totalChapters || book.chapters?.length) && (
+              {(book.totalChapters || book.chapters?.length || book.demoChaptersCount > 0) && (
                 <div className="flex items-center gap-1 text-zinc-400">
                   <Layers className="w-3 h-3 text-zinc-400" />
-                  <span>{book.totalChapters || `${book.chapters.length} chương`}</span>
+                  <span>{book.totalChapters || `${book.chapters?.length || book.demoChaptersCount} chương`}</span>
                 </div>
               )}
             </div>

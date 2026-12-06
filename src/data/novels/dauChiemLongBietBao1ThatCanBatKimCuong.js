@@ -4,7 +4,7 @@ export const dauChiemLongBietBao1ThatCanBatKimCuong = {
   "originalTitle": "窦占龙别宝1：七杆八金刚 (Dou Zhanlong Biebao 1)",
   "author": "Thiên Hạ Bá Xướng",
   "authorBio": "Thiên Hạ Bá Xướng (天下霸唱, tên thật Trương Mục Dã, sinh năm 1978 tại Thiên Tân) là đại thần khai sơn lập phái của dòng tiểu thuyết trộm mộ – huyền bí dân gian Trung Quốc với kiệt tác Ma Thổi Đèn (Quỷ Xuy Đăng). Ông nổi tiếng với vốn tri thức phong phú về phong thủy, văn hóa Thiên Tân Vệ, kỳ văn dị sự dân gian và giọng văn kể chuyện sảng khoái, đậm chất giang hồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "huyen-bi",
     "lich-su"
@@ -12,7 +12,7 @@ export const dauChiemLongBietBao1ThatCanBatKimCuong = {
   "category": "huyen-bi",
   "wordCount": "14.6 vạn chữ (145,622 chữ)",
   "totalChapters": "10 chương (14.6 vạn chữ (145,622 chữ))",
-  "cover": "/covers/dau-chiem-long-biet-bao-1-that-can-bat-kim-cuong.jpg",
+  "cover": "./covers/dau-chiem-long-biet-bao-1-that-can-bat-kim-cuong.jpg",
   "awards": "Tập 1 trong bộ đôi 'Đậu Chiếm Long Biệt Bảo' thuộc vũ trụ Tứ Thần Đấu Tam Yêu của Thiên Hạ Bá Xướng",
   "description": "Thời Dân Quốc, những tụ điểm tạp kỹ sầm uất nhất Thiên Tân Vệ là Nam Thị Tam Bất Quản, chợ chim Hà Bắc và Địa Đạo Ngoại bên Hà Đông — nơi đầy rẫy đầm lau sậy và bãi tha ma. Giữa chốn giang hồ thật giả lẫn lộn ấy, kỳ nhân Đậu Chiếm Long với đôi mắt tinh tường nhận biết mọi bảo vật trên đời bước vào cuộc tranh đoạt Thất Can Bát Kim Cương.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrong bốn vị kỳ nhân của Thiên Hạ Bá Xướng, Đậu Chiếm Long nổi tiếng là bậc thầy giám định bảo vật — “vật gì trên đời cũng nhận ra”. Đậu Chiếm Long Biệt Bảo 1: Thất Can Bát Kim Cương mở ra thế giới cổ vật, giang hồ tạp kỹ và những âm mưu kỳ bí thời Dân Quốc tại Thiên Tân Vệ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nKhởi đầu bằng khung cảnh sầm uất mà đầy cạm bẫy của Nam Thị Tam Bất Quản và Địa Đạo Ngoại sau ga Lão Long Đầu, tác phẩm cuốn người đọc vào những câu chuyện kỳ lạ quanh cổ vật có linh tính, những màn đấu trí lừa gạt và khí chất nghĩa hiệp của giới giang hồ xưa. Đậm chất bình thư, rất lôi cuốn.\n\nĐấu Chiêm Long Biệt Bảo 1: Thất Căn Bát Kim Cương là sự kết hợp nhuần nhuyễn giữa nghệ thuật trộm mộ truyền thống và những truyền thuyết giang hồ đầy màu sắc. Thiên Hạ Bá Xướng xây dựng hệ thống nhân vật đa dạng, mỗi người một sở trường, tạo nên những màn phối hợp ăn ý nhưng cũng không thiếu sự nghi kỵ và đấu trí ngầm. Những chi tiết về phong thủy, cổ khí và các loại tà thuật cổ xưa được miêu tả tỉ mỉ, mang lại cảm giác chân thực và rùng rợn. Với nhịp điệu dồn dập và những bí ẩn được hé lộ từng lớp, tập đầu tiên của bộ truyện hứa hẹn sẽ làm hài lòng những tín đồ trung thành của dòng tiểu thuyết thám hiểm kỳ bí.",

@@ -4,7 +4,7 @@ export const thienDuongVuiVeCuaToiTamMaoToanTap17 = {
   "originalTitle": "我的快乐天堂 (Wo de Kuaile Tiantang)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tam-ly"
@@ -12,7 +12,7 @@ export const thienDuongVuiVeCuaToiTamMaoToanTap17 = {
   "category": "hien-thuc",
   "wordCount": "5.9 vạn chữ (59,111 chữ)",
   "totalChapters": "18 chương (5.9 vạn chữ (59,111 chữ))",
-  "cover": "/covers/thien-duong-vui-ve-cua-toi-tam-mao-toan-tap-17.jpg",
+  "cover": "./covers/thien-duong-vui-ve-cua-toi-tam-mao-toan-tap-17.jpg",
   "awards": "Tập tản văn ấm áp về tình cảm gia đình và những ngày tháng bình yên tại Đài Bắc",
   "description": "Với lời tựa của cha mẹ kể về cơ duyên văn chương cùng ông Bình Hâm Đào, Thiên đường vui vẻ của tôi ghi lại những khoảnh khắc bình dị mà hạnh phúc của Tam Mao tại Đài Bắc.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nThiên đường vui vẻ của tôi (我的快乐天堂) là tập tản văn mang đậm hơi thở cuộc sống Đài Bắc thập niên 1980 của Tam Mao. Mở đầu bằng lời tựa chân thành của cha mẹ bà nhắc lại ân tình của tổng biên tập Bình Hâm Đào — người đã phát hiện và nâng đỡ tài năng của Tam Mao từ bài viết 'Quán trọ sa mạc'.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nQua 18 chương sách, Tam Mao đưa người đọc dạo bước trên con đường Trung Hiếu Tây lúc 5 giờ 15 chiều, ngắm nhìn nhịp sống đô thị và lắng nghe những rung động tinh tế trong tâm hồn mình. Dù đã đi qua nửa vòng trái đất, bà vẫn tìm thấy thiên đường vui vẻ ngay trong những điều giản dị nhất quanh mình.\n\nVăn phong nhẹ nhàng, sâu lắng và tràn đầy lòng biết ơn cuộc sống.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này.",

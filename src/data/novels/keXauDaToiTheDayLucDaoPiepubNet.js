@@ -4,7 +4,7 @@ export const keXauDaToiTheDayLucDaoPiepubNet = {
   "originalTitle": "坏蛋是怎样炼成的 (Huaidan Shi Zenyang Liancheng De)",
   "author": "Lục Đạo",
   "authorBio": "Lục Đạo (六道, tên thật Tạ Cảnh Long) là một trong những tác giả Đại Thần kỳ cựu có sức ảnh hưởng sâu rộng nhất của văn học mạng Trung Quốc thế hệ đầu. Ông nổi danh từ Trục Lãng Võng với siêu phẩm khai sơn lập phái 'hắc đạo lưu' Kẻ Xấu Đã Tôi Thế Đấy (Hoại Đán Thị Chẩm Dạng Luyện Thành Đích), sau đó tiếp tục khẳng định sức viết dồi dào xuyên suốt hàng loạt tác phẩm ăn khách như Đường Dần Tại Dị Giới, Phong Quỷ Truyền Thuyết, Phản Nghịch Đích Chinh Đồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tam-ly"
@@ -12,7 +12,7 @@ export const keXauDaToiTheDayLucDaoPiepubNet = {
   "category": "hien-thuc",
   "wordCount": "106.5 vạn chữ (1,064,570 chữ)",
   "totalChapters": "345 chương (106.5 vạn chữ (1,064,570 chữ))",
-  "cover": "/covers/ke-xau-da-toi-the-day-luc-dao-piepub-net.jpg",
+  "cover": "./covers/ke-xau-da-toi-the-day-luc-dao-piepub-net.jpg",
   "awards": "Tượng đài khai sơn lập phái dòng 'Hắc đạo lưu' kinh điển của văn học mạng Trung Quốc · Chuyển thể phim truyền hình & truyện tranh đình đám",
   "description": "Thập niên 90 tại hành lang Trường Trung học số 2 thành phố J, cậu học sinh gầy gò nhút nhát Tạ Văn Đông bị hai tên du côn nhuộm tóc xanh đỏ ép vào góc tường tát chảy máu miệng. Từ đêm mưa lột xác ấy, một thanh niên yếu đuối từng bước trở thành ông trùm Văn Đông Hội khét tiếng — viết nên huyền thoại 'hắc đạo lưu' rúng động cả một thế hệ.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrong lịch sử văn học mạng Trung Quốc đầu thế kỷ 21, Kẻ Xấu Đã Tôi Thế Đấy (坏蛋是怎样炼成的) của Lục Đạo (六道) là một hiện tượng không thể thay thế. Ra mắt trên Trục Lãng Võng và tạo nên cơn sốt khổng lồ khắp cộng đồng độc giả trẻ châu Á, tác phẩm được xem là cuốn sách đặt nền móng cho toàn bộ dòng “hắc đạo đô thị” và đưa tên tuổi Tạ Văn Đông trở thành một trong những nhân vật biểu tượng nhất của tiểu thuyết mạng Hoa ngữ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nCảnh mở đầu của Kẻ Xấu Đã Tôi Thế Đấy ghi dấu ấn sâu đậm nhờ sự chân thực trần trụi: cậu học sinh Tạ Văn Đông gầy gò, bị bạn học bắt nạt tát vào mặt ngay giữa hành lang trường học nhưng vẫn cố giữ chút lòng tự trọng cuối cùng, về nhà nói dối bố mẹ là trượt chân ngã trời mưa. Chính khoảnh khắc uất ức ấy đã châm ngòi cho sự lột xác tàn khốc. Từ một kẻ yếu thế bị chà đạp, Tạ Văn Đông dùng trí tuệ sắc lạnh, sự quyết đoán và tình huynh đệ sống chết có nhau để từng bước xây dựng nên Văn Đông Hội, từ một thị trấn nhỏ vươn ra tranh bá khắp hắc đạo Nam Bắc. Đọc Kẻ Xấu Đã Tôi Thế Đấy là sống lại một thời tuổi trẻ máu lửa, nghĩa khí và đầy những màn đấu trí giang hồ kịch tính, nơi mỗi nhân vật phụ đều có cá tính riêng biệt và sức sống mãnh liệt suốt hơn một triệu chữ.",

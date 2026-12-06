@@ -4,7 +4,7 @@ export const tamMaoThanMenTamMaoToanTap16 = {
   "originalTitle": "亲爱的三毛 (Qin'ai de Sanmao)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tam-ly"
@@ -12,7 +12,7 @@ export const tamMaoThanMenTamMaoToanTap16 = {
   "category": "hien-thuc",
   "wordCount": "2.9 vạn chữ (29,154 chữ)",
   "totalChapters": "17 chương (2.9 vạn chữ (29,154 chữ))",
-  "cover": "/covers/tam-mao-than-men-tam-mao-toan-tap-16.jpg",
+  "cover": "./covers/tam-mao-than-men-tam-mao-toan-tap-16.jpg",
   "awards": "Tập hợp những bức thư hồi đáp độc giả đầy ắp tình yêu thương và sự đồng cảm của Tam Mao",
   "description": "Giữa phố thị hối hả đầy những gương mặt lạnh nhạt, Tam Mao dùng những lá thư hồi đáp chân thành để phá vỡ bức tường ngăn cách giữa người với người. Một cuốn sách nhỏ nhưng tràn đầy hơi ấm tình người.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTam Mao thân mến (亲爱的三毛) là tập hợp những lá thư trao đổi giữa Tam Mao và độc giả khắp nơi — những người coi bà như người chị, người bạn tâm giao để gửi gắm nỗi niềm về tình yêu, gia đình, học tập và tương lai.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nMở đầu bằng kỷ niệm ấm áp khi một cô gái lạ mặt khẽ chạm lên má bà trên phố Trung Hiếu Đông và gọi 'Tam Mao thân mến...', cuốn sách lan tỏa một nguồn năng lượng dịu dàng, chữa lành. Tam Mao trả lời từng lá thư bằng tất cả sự tôn trọng, thẳng thắn và thấu hiểu, không hề lên giọng dạy đời.\n\nVới dung lượng ngắn gọn 17 chương, Tam Mao thân mến là liều thuốc tinh thần dịu nhẹ cho những tâm hồn đang cảm thấy cô đơn giữa nhịp sống hiện đại.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này.",

@@ -4,15 +4,14 @@ export const docGiacThu = {
   "originalTitle": "独角兽 (The Unicorn)",
   "author": "Bàng Bối",
   "authorBio": "Bàng Bối (庞贝) là nhà văn, nhà biên kịch nổi tiếng người Trung Quốc, từng đoạt nhiều giải thưởng văn học lớn, chuyên viết tiểu thuyết hiện thực đô thị, công nghệ và tâm lý xã hội sâu sắc.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "hien-thuc",
-    "do-thi"
+    "hien-thuc"
   ],
   "category": "hien-thuc",
   "wordCount": "9.4 vạn chữ (94,395 chữ)",
   "totalChapters": "16 chương (9.4 vạn chữ (94,395 chữ))",
-  "cover": "/covers/doc-giac-thu.jpg",
+  "cover": "./covers/doc-giac-thu.jpg",
   "awards": "Tiểu thuyết văn học đương đại xuất sắc về thế giới công nghệ, dữ liệu lớn và khát vọng kỳ lân (Unicorn)",
   "description": "Từ trên tầng mây nhìn xuống đô thị chìm trong sương mù và dòng dữ liệu vô hình đan dệt từ hàng triệu thiết bị, Độc Giác Thú khắc họa bức tranh hiện thực sắc sảo về con người giữa kỷ nguyên số.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBàng Bối là nhà văn thực lực của văn đàn Trung Quốc đương đại, nổi tiếng với ngòi bút tinh tế, giàu tính triết lý và khả năng nắm bắt hơi thở thời đại. Với Độc Giác Thú (The Unicorn), ông hướng ống kính vào thế giới khởi nghiệp công nghệ, dòng chảy dữ liệu lớn và những góc khuất tâm lý của con người hiện đại.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nTác phẩm mở đầu bằng góc nhìn bao quát từ tầng cao nhìn xuống thành phố công nghiệp sầm uất, nơi song hành cùng dòng xe và dòng người là 'dòng dữ liệu vô hình' khổng lồ. Ngòi bút của Bàng Bối vừa giàu chất thơ vừa sắc lạnh, lột tả chân thực tham vọng, sự cô đơn và những lựa chọn đạo đức trong thời đại thuật toán.\n\nVới dung lượng cô đọng 16 chương (9,4 vạn chữ), Độc Giác Thú là cuốn tiểu thuyết hiện thực đáng suy ngẫm.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này. Từng lớp tình tiết được sắp đặt khéo léo, vừa giữ được sự mạch lạc trong lối kể chuyện vừa tạo ra dư âm sâu sắc cho người đọc sau khi khép lại trang cuối cùng.",

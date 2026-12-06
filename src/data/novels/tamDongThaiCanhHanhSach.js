@@ -4,7 +4,7 @@ export const tamDongThaiCanhHanhSach = {
   "originalTitle": "三瞳之太景亨策 (Santong Zhi Taijing Hengce)",
   "author": "Xà Tòng Cách",
   "authorBio": "Xà Tòng Cách (蛇从革) là tác giả kỳ cựu của dòng tiểu thuyết huyền bí, linh dị và trinh thám hiện đại Trung Quốc, nổi tiếng với loạt tác phẩm mang đậm màu sắc giả tài liệu (mockumentary) và không khí rùng rợn chân thực như Nghi Thành, Dị Hải, Xà Thành. Ông sở hữu vốn kiến thức sâu rộng về văn hóa dân gian, lịch sử, ngọc thạch và tâm lý học, tạo nên phong cách kể chuyện lạnh lùng mà đầy ám ảnh.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "lich-su",
     "huyen-bi"
@@ -12,7 +12,7 @@ export const tamDongThaiCanhHanhSach = {
   "category": "lich-su",
   "wordCount": "47.3 vạn chữ (473,247 chữ)",
   "totalChapters": "55 chương (47.3 vạn chữ (473,247 chữ))",
-  "cover": "/covers/tam-dong-thai-canh-hanh-sach.jpg",
+  "cover": "./covers/tam-dong-thai-canh-hanh-sach.jpg",
   "awards": "Tác phẩm dã sử – quyền mưu kỳ ảo đồ sộ của Xà Tòng Cách với bối cảnh triều Đại Cảnh và Tứ Đại Tiên Sơn",
   "description": "Từ ốc đảo Sa Đình dưới chân Khóc Long Sơn giữa vùng Sa Hải mênh mông, bốn môn nhân của Tứ Đại Tiên Sơn mang danh hiệu Ấu Lân, Trủng Hổ, Ngọa Long, Phượng Sồ bước vào vòng xoáy quyền mưu của hoàng tộc Đại Cảnh.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTam Đồng: Thái Cảnh Hanh Sách cho thấy tham vọng xây dựng thế giới quan đồ sộ của Xà Tòng Cách. Không còn gói gọn trong những câu chuyện linh dị ngắn, tác giả kiến tạo hẳn một vương triều giả tưởng mang tên Đại Cảnh với hệ thống địa lý, sử sách (Cảnh Sách), hoàng tộc và Tứ Đại Tiên Sơn chặt chẽ như một bộ chính sử thực thụ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nTác phẩm gây ấn tượng mạnh ngay từ phần giới thiệu hệ thống nhân vật đầy khí phách: Thiếu Đô Phù (Ấu Lân), Từ Vô Quỷ (Trủng Hổ), Nhậm Hiêu Thành (Ngọa Long) và Chi Ích Sinh (Phượng Sồ) — bốn đệ tử kiệt xuất của Tứ Đại Tiên Sơn, cùng những nhân vật hoàng tộc Đại Cảnh đầy mưu lược. Câu chuyện khởi đầu từ vùng Sa Hải đá sỏi mênh mông và ốc đảo Sa Đình gắn liền với trận Bình Dương Quan lừng lẫy.\n\nSự giao thoa giữa dã sử quân sự, quyền mưu triều đình và yếu tố huyền bí tiên môn tạo nên sức hút đặc biệt cho tác phẩm. Ngòi bút của Xà Tòng Cách vẫn giữ được sự điềm tĩnh, chắc chắn và giàu tính sử thi. Với gần 50 vạn chữ, đây là một bữa tiệc văn chương thịnh soạn cho độc giả yêu thích thể loại lịch sử kỳ ảo.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này.",

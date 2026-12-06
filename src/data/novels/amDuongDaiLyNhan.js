@@ -12,7 +12,7 @@ export const amDuongDaiLyNhan = {
   "category": "huyen-bi",
   "wordCount": "525.9 vạn chữ (5,258,738 chữ)",
   "totalChapters": "2266 chương (525.9 vạn chữ (5,258,738 chữ))",
-  "cover": "/covers/am-duong-dai-ly-nhan.jpg",
+  "cover": "./covers/am-duong-dai-ly-nhan.jpg",
   "awards": "Series linh dị đô thị dài hơi ăn khách",
   "description": "Chín mươi phần trăm kẻ thông linh là lừa đảo, nhưng tôi là một Chiêu Hồn Sư thật sự — người đại diện giữa hai cõi âm dương giải quyết những hợp đồng tâm linh.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nÁm Tu Lan (暗修兰) là tác giả kỳ cựu của dòng tiểu thuyết linh dị đô thị và trừ tà dân gian Trung Quốc. Với series dài hơi \"Âm Dương Đại Lý Nhân\" (阴阳代理人), ông đã chinh phục hàng triệu độc giả nhờ sự kết hợp nhuần nhuyễn giữa đạo thuật cổ truyền, truyền thuyết đô thị và những bài học nhân quả sâu sắc về lòng người.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Nhiều người cho rằng cái gọi là bà đồng, hay chuyện ma nhập đều là trò lừa tiền... Tất nhiên, chín mươi phần trăm trong số đó là bọn lừa đảo. Nhưng vẫn có một phần là thật, và tôi chính là một người trong số ấy. Tôi là một Chiêu Hồn Sư.\" — Mở đầu Chương 1 *Linh giác bẩm sinh* bằng lời tự bạch thẳng thắn và đầy tự tin, nhân vật chính bước vào nghề \"người đại diện\" đứng giữa hai cõi âm dương.\n\nCông việc của anh là tiếp nhận những bản hợp đồng tâm linh kỳ quái: trấn yểm oán linh, giải oan cho những linh hồn vất vưởng và đối đầu với các tà sư sử dụng cổ thuật hại người. Mỗi vụ việc không chỉ mang lại cảm giác rợn tóc gáy mà còn bóc trần chấp niệm và lòng tham của người sống.",

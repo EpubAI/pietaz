@@ -4,15 +4,15 @@ export const baoBoiCuaToiTamMaoToanTap13 = {
   "originalTitle": "我的宝贝 (Wo de Baobei)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
-    "du-ky"
+    "tan-van"
   ],
   "category": "hien-thuc",
   "wordCount": "7.7 vạn chữ (77,330 chữ)",
   "totalChapters": "87 chương (7.7 vạn chữ (77,330 chữ))",
-  "cover": "/covers/bao-boi-cua-toi-tam-mao-toan-tap-13.jpg",
+  "cover": "./covers/bao-boi-cua-toi-tam-mao-toan-tap-13.jpg",
   "awards": "Tập tản văn độc đáo kể lại câu chuyện đằng sau bộ sưu tập kỷ vật khắp thế giới của Tam Mao",
   "description": "87 mẩu chuyện nhỏ ấm áp về những món đồ sưu tầm bình dị mà Tam Mao mang về từ khắp các quốc gia trên thế giới: chiếc trâm cổ, khóa bạc, thánh giá và biết bao kỷ niệm vô giá.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBảo bối của tôi (我的宝贝) là một tập sách rất đặc biệt trong gia tài văn chương của Tam Mao. Không phải nhật ký hành trình dài hơi, cuốn sách là bộ sưu tập những câu chuyện ngắn gắn liền với từng món đồ vật bình dị mà bà nhặt nhạnh, mua lại hoặc được tặng trong suốt những năm tháng chu du khắp thế giới.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nNhư Tam Mao tâm sự trong phần 'Duyên khởi', những món đồ của bà xét về giá cả chẳng thể đong đếm bằng tiền bạc, nhưng mỗi chiếc trâm cài, sợi dây chuyền hay chiếc khóa bạc đều lưu giữ một mảnh ký ức, một cuộc gặp gỡ định mệnh. Qua 87 bài viết ngắn gọn, người đọc được chạm vào thế giới nội tâm tinh tế và giàu tình cảm của nữ nhà văn.\n\nĐọc Bảo bối của tôi giống như được ngồi trong căn phòng ấm cúng của Tam Mao, nghe bà kể chuyện về từng món kỷ vật cũ kỹ nhưng sáng lấp lánh tình người.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.",

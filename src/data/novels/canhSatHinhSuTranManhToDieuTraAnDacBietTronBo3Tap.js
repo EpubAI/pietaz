@@ -4,7 +4,7 @@ export const canhSatHinhSuTranManhToDieuTraAnDacBietTronBo3Tap = {
   "originalTitle": "刑警陈猛：重案特别行动组 (Xingjing Chen Meng)",
   "author": "Trần Mãnh",
   "authorBio": "Trần Mãnh (陈猛) là tác giả chuyên viết tiểu thuyết trinh thám hình sự và phóng sự trọng án Trung Quốc, nổi tiếng với giọng văn chân thực, gai góc và am hiểu sâu sắc nghiệp vụ điều tra phá án.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "trinh-tham",
     "hien-thuc"
@@ -12,7 +12,7 @@ export const canhSatHinhSuTranManhToDieuTraAnDacBietTronBo3Tap = {
   "category": "trinh-tham",
   "wordCount": "37.7 vạn chữ (377,163 chữ)",
   "totalChapters": "151 chương (37.7 vạn chữ (377,163 chữ))",
-  "cover": "/covers/canh-sat-hinh-su-tran-manh-to-dieu-tra-an-dac-biet-tron-bo-3-tap.jpg",
+  "cover": "./covers/canh-sat-hinh-su-tran-manh-to-dieu-tra-an-dac-biet-tron-bo-3-tap.jpg",
   "awards": "Trọn bộ 3 tập trinh thám hình sự phá án chân thực · Khắc họa sinh động đời sống và tâm lý cảnh sát hình sự",
   "description": "Từ ước mơ thuở nhỏ trở thành họa sĩ, Trần Mãnh bước vào nghề cảnh sát hình sự đối mặt với tội phạm và xác chết. Trọn bộ 3 tập mở ra hàng loạt hồ sơ trọng án rúng động bắt đầu từ vụ án 0089 tại thành phố Đông Mân.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrần Mãnh là một trong những cây bút trinh thám hình sự được đánh giá cao nhờ lối viết bám sát thực tế nghiệp vụ công an Trung Quốc. Tác phẩm của ông không thần thánh hóa nhân vật thám tử mà khắc họa chân thực những giằng xé nội tâm, áp lực phá án và sự hy sinh thầm lặng của người chiến sĩ cảnh sát.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nCảnh Sát Hình Sự Trần Mãnh: Tổ Điều Tra Án Đặc Biệt gây ấn tượng ngay từ lời nói đầu chân thành của nhân vật chính — một chàng trai 29 tuổi từng mơ cầm cọ vẽ nhưng lại gắn bó năm năm với những hiện trường đẫm máu. Hồ sơ vụ án 0089 về mười một vụ án mạng tại phân cục Vận Hà mở màn cho chuỗi điều tra nghẹt thở.\n\nTác phẩm kết hợp nhuần nhuyễn giữa phân tích tâm lý tội phạm, khám nghiệm hiện trường và những màn truy bắt kịch tính. Trọn bộ 3 tập (151 chương) là món quà tuyệt vời cho những ai yêu thích dòng trinh thám hình sự thực tế.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này.",

@@ -12,7 +12,7 @@ export const niemMacChienSi = {
   "category": "huyen-bi",
   "wordCount": "9.7 vạn chữ (97,188 chữ)",
   "totalChapters": "10 chương (9.7 vạn chữ (97,188 chữ))",
-  "cover": "/covers/niem-mac-chien-si.jpg",
+  "cover": "./covers/niem-mac-chien-si.jpg",
   "awards": "Tập 4 Sê-ri Niêm Mạc (2012) • Khám phá các mặt trận dị giới tàn khốc",
   "description": "Tập 4 sê-ri Niêm Mạc: Mở rộng chiến trường đẫm máu và những màn sinh tồn dị biến giữa con người và các thực thể quái dị.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nXuất bản năm 2012, \"Niêm Mạc Chiến Sĩ\" (粘膜戦士) là mảnh ghép thứ 4 trong vũ trụ kinh dị \"Niêm Mạc Series\" của Amemura Ko, mang đến những lát cắt dữ dội và bạo liệt hơn về thế giới giả tưởng đầy máu và bùn lầy.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nGồm 10 chương (9.7 vạn chữ), \"Niêm Mạc Chiến Sĩ\" đưa người đọc ra khỏi những căn phòng kín để tiến vào chiến trường sinh tồn khốc liệt. Những \"chiến sĩ\" mang trên mình cơ thể dị biến, chiến đấu trong tuyệt vọng chống lại cả kẻ thù lẫn bản năng quái vật bên trong chính mình.\n\nVẫn giữ nguyên chất văn tỉnh táo, trào phúng đen tối và miêu tả cận cảnh đầy ám ảnh, tập 4 là bước đệm hoàn hảo nối liền các tuyến truyện của vũ trụ Niêm Mạc.",

@@ -3,7 +3,8 @@ import {
   Sun, Moon, Search, Feather, Send, MessageCircle, X, Sparkles, Compass, LayoutGrid, List,
   SlidersHorizontal, ArrowUpDown, ArrowUpNarrowWide, ArrowDownWideNarrow, RotateCcw, DollarSign
 } from 'lucide-react';
-import { BOOKS } from './data/books';
+import BOOKS from './data/booksCatalog.generated.json';
+import { loadBookWithChapters } from './data/bookLoader';
 import { CATEGORIES } from './data/categories';
 import { getBookPrice } from './data/pricing';
 import { InteractiveBookCard } from './components/InteractiveBookCard';
@@ -28,6 +29,7 @@ export default function App() {
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [readingBook, setReadingBook] = useState(null);
+  const [loadingChapters, setLoadingChapters] = useState(false);
   const [detailBook, setDetailBook] = useState(null);
   const [trendingTimeframe, setTrendingTimeframe] = useState('week');
   const [remoteViews, setRemoteViews] = useState({});
@@ -102,9 +104,20 @@ export default function App() {
     return getTrendingBooks(BOOKS, trendingTimeframe, remoteViews, 6);
   }, [trendingTimeframe, remoteViews]);
 
-  const handleReadBook = (book) => {
+  const handleReadBook = async (book) => {
     recordBookInteraction(book?.id);
     setReadingBook(book);
+    if (!Array.isArray(book?.chapters) || book.chapters.length === 0) {
+      setLoadingChapters(true);
+      try {
+        const fullBook = await loadBookWithChapters(book);
+        setReadingBook((prev) => (prev?.id === book?.id ? fullBook : prev));
+      } catch (err) {
+        console.error('Lỗi tải nội dung chương:', err);
+      } finally {
+        setLoadingChapters(false);
+      }
+    }
   };
 
   const handleSelectDetail = (book) => {
@@ -829,8 +842,12 @@ export default function App() {
       {readingBook && (
         <ReaderModal 
           book={readingBook} 
-          onClose={() => setReadingBook(null)}
+          onClose={() => {
+            setReadingBook(null);
+            setLoadingChapters(false);
+          }}
           isDarkMode={isDarkMode}
+          isLoading={loadingChapters}
         />
       )}
 

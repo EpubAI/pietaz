@@ -4,7 +4,7 @@ export const tangBanMotConNguaTamMaoToanTap07 = {
   "originalTitle": "送你一匹马 (Song Ni Yi Pi Ma)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tam-ly"
@@ -12,7 +12,7 @@ export const tangBanMotConNguaTamMaoToanTap07 = {
   "category": "hien-thuc",
   "wordCount": "10.6 vạn chữ (105,682 chữ)",
   "totalChapters": "34 chương (10.6 vạn chữ (105,682 chữ))",
-  "cover": "/covers/tang-ban-mot-con-ngua-tam-mao-toan-tap-07.jpg",
+  "cover": "./covers/tang-ban-mot-con-ngua-tam-mao-toan-tap-07.jpg",
   "awards": "Tập tản văn giàu triết lý sống và sự sẻ chia của Tam Mao giai đoạn trở về Đài Loan",
   "description": "34 bài tản văn ấm áp viết về nghề cầm bút, về những chuyến về thăm nhà ngoại, tình bạn, và lời chúc tự do như vó ngựa phi nước đại mà Tam Mao gửi gắm tới bạn đọc.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTặng bạn một con ngựa (送你一匹马) ra đời khi Tam Mao đã trở về Đài Loan giảng dạy và viết lách, mang theo sự điềm tĩnh, từng trải của một người đã đi qua nhiều giông bão. Tập sách gồm 34 tản văn ngắn, như những món quà tinh thần bà trao tặng cho độc giả trẻ.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nMở đầu bằng bài viết 'Yêu ngựa', Tam Mao chia sẻ quan điểm rất chân thành về nghề viết và sự cầu tiến của người cầm bút. Sang đến 'Về nhà ngoại', bà lại khiến người đọc bật cười bởi sự tinh tế, dí dỏm khi bàn về niềm vui giản dị của những cô gái lấy chồng được trở về mái nhà xưa.\n\nKhông còn những chuyến phiêu lưu mạo hiểm nơi sa mạc xa xôi, Tặng bạn một con ngựa hướng vào chiều sâu nội tâm, bàn về tình bạn, gia đình, sự cô đơn và lòng bao dung. Giọng văn nhẹ nhàng, sâu lắng nhưng vẫn đầy chất thơ và sự lạc quan.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.",

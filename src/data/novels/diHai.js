@@ -4,15 +4,14 @@ export const diHai = {
   "originalTitle": "异海 (Yihai)",
   "author": "Xà Tòng Cách",
   "authorBio": "Xà Tòng Cách (蛇从革) là tác giả kỳ cựu của dòng tiểu thuyết huyền bí, linh dị và trinh thám hiện đại Trung Quốc, nổi tiếng với loạt tác phẩm mang đậm màu sắc giả tài liệu (mockumentary) và không khí rùng rợn chân thực như Nghi Thành, Dị Hải, Xà Thành. Ông sở hữu vốn kiến thức sâu rộng về văn hóa dân gian, lịch sử, ngọc thạch và tâm lý học, tạo nên phong cách kể chuyện lạnh lùng mà đầy ám ảnh.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "huyen-bi",
-    "kinh-di"
+    "huyen-bi"
   ],
   "category": "huyen-bi",
   "wordCount": "25.4 vạn chữ (253,774 chữ)",
   "totalChapters": "35 chương (25.4 vạn chữ (253,774 chữ))",
-  "cover": "/covers/di-hai.jpg",
+  "cover": "./covers/di-hai.jpg",
   "awards": "Tác phẩm tiêu biểu của Xà Tòng Cách · Nổi tiếng với phong cách giả tài liệu (mockumentary) chân thực đến rợn người",
   "description": "Một tệp tài liệu Word gửi ngoại tuyến từ người bạn mạng bí ẩn mang tên Mã Giáp mở ra những ghi chép kỳ lạ về một vùng biển dị thường và những bí mật không bao giờ xuất hiện trong bất kỳ hồ sơ lưu trữ chính thức nào.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nXà Tòng Cách (蛇从革) là một trong những cây bút độc đáo nhất của dòng tiểu thuyết huyền bí – linh dị Trung Quốc đương đại. Khác với lối viết khoa trương thường thấy, ông nổi danh nhờ kỹ thuật kể chuyện giả tài liệu (mockumentary), biến những câu chuyện hư cấu thành những mảnh ghép ký ức, hồ sơ cá nhân và lời kể truyền miệng chân thực đến mức khiến người đọc phải rùng mình tự hỏi liệu chuyện đó có từng xảy ra thật hay không.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nDị Hải là minh chứng rõ nét cho tài năng dựng không khí của Xà Tòng Cách. Ngay từ những trang đầu tiên, tác giả đã khéo léo thiết lập một lớp sương mù nghi hoặc: người kể chuyện khẳng định mình không làm trong ngành mật vụ hay lưu trữ, chỉ tình cờ nhận được một tệp văn bản từ người bạn mạng có cha từng trải qua biến cố ngoài khơi. Cách dẫn dắt từ tốn, giàu chi tiết đời thường tương phản hoàn toàn với những hiện tượng quái dị dần lộ diện giữa biển khơi mênh mông.\n\nSức hấp dẫn của Dị Hải không nằm ở những pha hù dọa bất thình lình mà ở cảm giác bất an âm ỉ lan tỏa qua từng chương. Những sinh vật kỳ lạ, vùng hải lưu bất thường và tâm lý con người khi đối mặt với cái chưa biết giữa đại dương cô độc được khắc họa vô cùng sống động. Văn phong điềm tĩnh, logic chặt chẽ và nhịp độ tăng tiến hợp lý khiến Dị Hải trở thành cuốn sách khó lòng đặt xuống đối với những ai mê mẩn thể loại thám hiểm bí ẩn.",

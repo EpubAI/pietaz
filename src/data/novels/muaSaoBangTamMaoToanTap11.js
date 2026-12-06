@@ -4,7 +4,7 @@ export const muaSaoBangTamMaoToanTap11 = {
   "originalTitle": "流星雨 (Liuxingyu)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tam-ly"
@@ -12,7 +12,7 @@ export const muaSaoBangTamMaoToanTap11 = {
   "category": "hien-thuc",
   "wordCount": "9.0 vạn chữ (90,257 chữ)",
   "totalChapters": "11 chương (9.0 vạn chữ (90,257 chữ))",
-  "cover": "/covers/mua-sao-bang-tam-mao-toan-tap-11.jpg",
+  "cover": "./covers/mua-sao-bang-tam-mao-toan-tap-11.jpg",
   "awards": "Tập hợp những bài diễn thuyết và tâm sự chân thành nhất của Tam Mao trước công chúng",
   "description": "Từ câu chuyện tình 13 năm với chàng trai Tây Ban Nha Hà Tây cho đến những buổi diễn thuyết chật kín giảng đường, Mưa sao băng ghi lại tiếng nói chân thành, rực cháy nhiệt huyết của Tam Mao.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nMưa sao băng (流星雨) là tập sách đặc biệt ghi lại những bài diễn thuyết, trò chuyện và tâm sự của Tam Mao với sinh viên, độc giả tại Đài Loan. Qua từng trang sách, người đọc như được ngồi ngay trong giảng đường chật kín người, lắng nghe giọng nói truyền cảm của nữ nhà văn huyền thoại.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nTrong bài mở đầu 'Một câu chuyện tình của chàng trai', Tam Mao kể về José — người mà bà gọi là Hà Tây, nhưng đáng lẽ phải gọi là Hòa Hi bởi ánh sáng bình minh dịu dàng mà anh mang lại cho cuộc đời bà. Tiếp đó là những chia sẻ thẳng thắn về 'Cuộc sống viết lách của tôi', về những áp lực, niềm vui và trách nhiệm của người cầm bút.\n\nSự gần gũi, không khoảng cách giữa diễn giả và khán giả tạo nên sức sống mãnh liệt cho tập sách. Mưa sao băng tựa như một vệt sáng rực rỡ nhưng ngắn ngủi, để lại dư âm sâu lắng mãi về sau.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.",

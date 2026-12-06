@@ -4,15 +4,14 @@ export const daoSiCuoiCung = {
   "originalTitle": "最后的道士 (Zuihou de Daoshi)",
   "author": "Hạ Ức",
   "authorBio": "Hạ Ức (夏忆) là tác giả nổi tiếng của dòng tiểu thuyết linh dị – đạo môn và trộm mộ dân gian Trung Quốc. Ông ghi dấu ấn sâu sắc nhờ bầu không khí u ám rợn gáy, bối cảnh thập niên 1960–1970 chân thực và những bí ẩn cổ mộ đầy ám ảnh qua các tác phẩm Nhất Đại Thiên Sư, Đạo Môn Vãng Sự và Đạo Sĩ Cuối Cùng.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "huyen-bi",
-    "kinh-di"
+    "huyen-bi"
   ],
   "category": "huyen-bi",
   "wordCount": "108.2 vạn chữ (1,082,054 chữ)",
   "totalChapters": "517 chương (108.2 vạn chữ (1,082,054 chữ))",
-  "cover": "/covers/dao-si-cuoi-cung.jpg",
+  "cover": "./covers/dao-si-cuoi-cung.jpg",
   "awards": "Tác phẩm khép lại bộ ba linh dị – đạo môn kinh điển của Hạ Ức · Hơn 108 vạn chữ",
   "description": "Giữa thời đại Đạo gia dần chìm vào lớp bụi lịch sử, một vị đạo sĩ mang số phận kỳ bí và trắc trở bắt đầu hành trình cứu người từ lời tiên tri chín năm của dì út và căn bệnh quái lạ nửa đêm.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHạ Ức là một trong những cây bút chắc tay nhất của dòng tiểu thuyết linh dị – đạo môn Trung Quốc. Tiếp nối thành công của Nhất Đại Thiên Sư và Đạo Môn Vãng Sự, Đạo Sĩ Cuối Cùng (最后的道士) là tác phẩm đồ sộ hơn 108 vạn chữ, đưa người đọc đi sâu vào số phận thăng trầm của vị đạo sĩ cuối cùng giữa thời đại hiện đại hóa.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nTruyện mở đầu bằng lời tiên tri chín năm của dì út và tiếng thét kinh hoàng giữa đêm khuya khi bé Tú chín tuổi trèo xuống giường với những biểu hiện quái lạ. Từ một biến cố gia đình tưởng chừng nhỏ bé, Hạ Ức dần mở ra cả một thế giới tâm linh đầy rẫy âm mưu, tà thuật và những truyền thuyết dân gian rợn tóc gáy.\n\nĐiểm đáng quý nhất ở ngòi bút Hạ Ức là sự điềm tĩnh, chân thực và chiều sâu nhân văn. Nhân vật vị đạo sĩ không phải bậc thần tiên toàn năng mà mang nhiều nỗi bất lực trước nhân tâm và thời cuộc. Với 517 chương kịch tính, Đạo Sĩ Cuối Cùng là bộ truyện không thể bỏ qua cho fan thể loại linh dị đạo môn.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này.",

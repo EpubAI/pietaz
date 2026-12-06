@@ -4,15 +4,14 @@ export const suPhuCuaTaLaQuanTai = {
   "originalTitle": "我师父是棺材 (Wo Shifu Shi Guancai)",
   "author": "Tây Tây Phất Tư",
   "authorBio": "Tây Tây Phất Tư (西西弗斯) là tác giả tiểu thuyết linh dị – hài hước mạng Trung Quốc, nổi tiếng với lối viết dí dỏm, tình huống tréo ngoe và những câu chuyện ma quái đầy bất ngờ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "huyen-bi",
-    "kinh-di"
+    "huyen-bi"
   ],
   "category": "huyen-bi",
   "wordCount": "132.6 vạn chữ (1,326,269 chữ)",
   "totalChapters": "638 chương (132.6 vạn chữ (1,326,269 chữ))",
-  "cover": "/covers/su-phu-cua-ta-la-quan-tai.jpg",
+  "cover": "./covers/su-phu-cua-ta-la-quan-tai.jpg",
   "awards": "Tác phẩm linh dị pha hài hước cực kỳ duyên dáng · Hơn 132 vạn chữ",
   "description": "Sau cú tai nạn giao thông giả chết bất thành, nhân vật chính liên tiếp gặp phải những chuyện quái dị từ 'cơm ma' đến 'ma đòi nợ', để rồi bái một chiếc quan tài bí ẩn làm sư phụ.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTây Tây Phất Tư sở hữu phong cách viết linh dị rất riêng: không quá u ám nặng nề mà luôn biết cách chêm vào những tình huống hài hước đời thường. Sư Phụ Của Ta Là Quan Tài là bộ truyện dài 638 chương đã thu hút đông đảo độc giả nhờ ý tưởng độc lạ và giọng văn duyên dáng.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nNgay chương 1, màn học lỏm bí kíp giả chết trên mạng khi bị xe tông khiến tài xế phóng thẳng đi mất, báo hại nhân vật chính phải tự gọi 120, đã tạo nên tiếng cười sảng khoái. Từ đó, những sự kiện tâm linh dở khóc dở cười liên tiếp ập đến, kéo anh vào thế giới của âm hồn, tà thuật và vị sư phụ đặc biệt nhất trần đời.\n\nNhịp truyện nhanh, giải trí cao nhưng vẫn giữ được độ rợn người cần thiết ở những phân đoạn đối đầu ma quỷ.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này. Từng lớp tình tiết được sắp đặt khéo léo, vừa giữ được sự mạch lạc trong lối kể chuyện vừa tạo ra dư âm sâu sắc cho người đọc sau khi khép lại trang cuối cùng.",

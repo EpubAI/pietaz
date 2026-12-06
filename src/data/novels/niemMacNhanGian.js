@@ -12,7 +12,7 @@ export const niemMacNhanGian = {
   "category": "huyen-bi",
   "wordCount": "6.7 vạn chữ (66,783 chữ)",
   "totalChapters": "7 chương (6.7 vạn chữ (66,783 chữ))",
-  "cover": "/covers/niem-mac-nhan-gian.jpg",
+  "cover": "./covers/niem-mac-nhan-gian.jpg",
   "awards": "Giải thưởng Tiểu thuyết Kinh dị Nhật Bản lần thứ 15 (2008) • Tập mở đầu Sê-ri Niêm Mạc",
   "description": "Tác phẩm đầu tay đoạt Giải Tiểu thuyết Kinh dị Nhật Bản mở ra thế giới quan tàn bạo, quái đản của sê-ri Niêm Mạc — nơi dục vọng, đố kỵ và dị biến thể xác đan xen đến nghẹt thở.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nAmemura Ko (飴村行, sinh năm 1969) là hiện tượng kỳ dị của văn học kinh dị Nhật Bản đương đại. Từng bỏ dở ngành nha khoa và làm đủ nghề lao động chân tay, ông gây chấn động văn đàn năm 2008 khi đoạt Giải thưởng Tiểu thuyết Kinh dị Nhật Bản lần thứ 15 ngay với tác phẩm đầu tay \"Niêm Mạc Nhân Gian\", khai sinh ra chuỗi tiểu thuyết \"Niêm Mạc Series\" khét tiếng.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Niêm Mạc Nhân Gian\" (Tập 1, 6.7 vạn chữ) là cánh cửa dẫn vào một thế giới ngầm nhầy nhụa, tàn khốc và điên rồ bậc nhất văn học Nhật Bản. Lấy bối cảnh hậu chiến ám ảnh nhưng bị bóp méo bởi các sinh vật dị dạng và bản năng thú tính của con người, tác phẩm phơi bày sự tha hóa, lòng đố kỵ và bạo lực trần trụi qua những trang viết đậm chất body-horror.\n\nĐiều làm nên sức hút ma mị của Amemura Ko chính là sự tương phản rợn người: nội dung càng máu me, bệnh hoạn và quái đản bao nhiêu, thì giọng văn của ông lại càng tỉnh táo, lạnh lùng và sắc sảo bấy nhiêu. Một kiệt tác kinh dị nặng đô không dành cho người yếu tim.",

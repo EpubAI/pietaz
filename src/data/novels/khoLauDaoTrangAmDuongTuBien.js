@@ -4,7 +4,7 @@ export const khoLauDaoTrangAmDuongTuBien = {
   "originalTitle": "骷髅道场：阴阳四辩 (Kulou Daochang: Yinyang Sibian)",
   "author": "Xà Tòng Cách",
   "authorBio": "Xà Tòng Cách (蛇从革) là tác giả kỳ cựu của dòng tiểu thuyết huyền bí, linh dị và trinh thám hiện đại Trung Quốc, nổi tiếng với loạt tác phẩm mang đậm màu sắc giả tài liệu (mockumentary) và không khí rùng rợn chân thực như Nghi Thành, Dị Hải, Xà Thành. Ông sở hữu vốn kiến thức sâu rộng về văn hóa dân gian, lịch sử, ngọc thạch và tâm lý học, tạo nên phong cách kể chuyện lạnh lùng mà đầy ám ảnh.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "huyen-bi",
     "lich-su"
@@ -12,7 +12,7 @@ export const khoLauDaoTrangAmDuongTuBien = {
   "category": "huyen-bi",
   "wordCount": "25.9 vạn chữ (259,051 chữ)",
   "totalChapters": "120 chương (25.9 vạn chữ (259,051 chữ))",
-  "cover": "/covers/kho-lau-dao-trang-am-duong-tu-bien.jpg",
+  "cover": "./covers/kho-lau-dao-trang-am-duong-tu-bien.jpg",
   "awards": "Tác phẩm kết hợp lịch sử Nam Tống và huyền học Đạo giáo đặc sắc của Xà Tòng Cách",
   "description": "Bốn năm sau biến cố Tĩnh Khang, giữa tiết trời rét buốt trên núi Thanh Thành và cổ trạch họ Hoàng ở Kiếm Phố, những bí ẩn xoay quanh bộ Đạo Tạng của học sĩ Hoàng Thường mở màn cho cuộc đấu trí âm dương đầy khốc liệt.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nBên cạnh những tác phẩm lấy bối cảnh hiện đại như Nghi Thành hay Dị Hải, Xà Tòng Cách còn chứng tỏ vốn kiến thức lịch sử và đạo học uyên thâm qua Khô Lâu Đạo Tràng (Âm Dương Tứ Biện). Tác giả đưa người đọc ngược dòng thời gian về thời kỳ Nam Tống đầy biến động, nơi lịch sử chính thống giao thoa với những truyền thuyết đạo môn kỳ bí.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nBối cảnh truyện mở ra vào năm Kiến Viêm thứ ba thời Nam Tống, bốn năm sau biến cố Tĩnh Khang, với hai không gian song hành đầy ấn tượng: Thượng Thanh Cung quạnh quẽ phủ tuyết trắng trên núi Thanh Thành và cổ trạch náo nhiệt của lão học sĩ Hoàng Thường — nhân vật lịch sử nổi tiếng từng phụng chỉ biên soạn Đạo Tạng. Từ đại thọ tám mươi bảy tuổi của Hoàng lão học sĩ, những âm mưu ngầm và các thế lực huyền học bắt đầu va chạm.\n\nĐiểm mạnh của tác phẩm là sự kết hợp nhuần nhuyễn giữa không khí lịch sử cổ kính, triết lý âm dương bát quái và những màn đấu trí căng thẳng. Các nhân vật được xây dựng có chiều sâu, mang đậm khí chất văn nhân và đạo sĩ thời loạn. Với 120 chương ngắn gọn, nhịp truyện dồn dập và nhiều nút thắt bất ngờ, Khô Lâu Đạo Tràng là lựa chọn tuyệt vời cho độc giả yêu thích dòng huyền bí cổ trang.",

@@ -4,7 +4,7 @@ export const muaMuaKhongTroLaiTamMaoToanTap = {
   "originalTitle": "雨季不再来 (Yuji Bu Zai Lai)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tam-ly"
@@ -12,7 +12,7 @@ export const muaMuaKhongTroLaiTamMaoToanTap = {
   "category": "hien-thuc",
   "wordCount": "13.1 vạn chữ (131,095 chữ)",
   "totalChapters": "36 chương (13.1 vạn chữ (131,095 chữ))",
-  "cover": "/covers/mua-mua-khong-tro-lai-tam-mao-toan-tap.jpg",
+  "cover": "./covers/mua-mua-khong-tro-lai-tam-mao-toan-tap.jpg",
   "awards": "Tập hợp những sáng tác đầu tay tuổi 17–22 của Tam Mao · Góc nhìn chân thực về tuổi trẻ và sự trưởng thành",
   "description": "Tập hợp những bài viết từ năm 17 đến 22 tuổi khi Tam Mao hãy còn là 'Nhị Mao': những rung động đầu đời, nỗi hoang mang của tuổi mới lớn và hành trình tự chữa lành để bước ra thế giới rộng lớn.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrước khi trở thành nữ lữ khách Tam Mao phóng khoáng nơi sa mạc Sahara, bà từng có một thời tuổi trẻ nhiều trăn trở, nhạy cảm và cô độc mang bút danh Nhị Mao. Mùa mưa không trở lại (雨季不再来) là tập hợp 36 bài viết quý giá từ giai đoạn 17–22 tuổi ấy, giúp độc giả nhìn thấy trọn vẹn hành trình trưởng thành của một tâm hồn lớn.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nKhác với giọng văn rộn ràng tiếng cười trong Chuyện Sa Mạc Sahara, Mùa mưa không trở lại mang nét trầm lắng, bâng khuâng và đôi khi có chút bi lụy rất đặc trưng của tuổi trẻ. Tam Mao không ngần ngại phơi bày những góc khuất ngây ngô ngày bé như chuyện 'Kẻ nhút nhát' lén lấy tiền của bố mẹ, hay những đêm dài đối diện với sự cô đơn.\n\nChính sự chân thật không tô vẽ ấy tạo nên sức hút đặc biệt cho cuốn sách. Đọc để thấy rằng ngay cả một người phụ nữ mạnh mẽ nhất cũng từng có những ngày mưa dầm dề trong tâm tưởng trước khi tìm thấy ánh mặt trời của riêng mình.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.",

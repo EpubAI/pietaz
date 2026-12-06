@@ -4,15 +4,14 @@ export const chaoMungToiThanhPhoQuyTac = {
   "originalTitle": "欢迎来到规则怪谈城市 (Huanying Laidao Guize Guaitan Chengshi)",
   "author": "lesliya",
   "authorBio": "lesliya là tác giả nổi bật của dòng tiểu thuyết quy tắc quái đàm (Rule Horror) và vô hạn lưu hiện đại Trung Quốc, được yêu thích nhờ tư duy logic sắc bén, xây dựng hệ thống quy tắc chặt chẽ và nữ chính lý trí, điềm tĩnh.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "huyen-bi",
-    "kinh-di"
+    "huyen-bi"
   ],
   "category": "huyen-bi",
   "wordCount": "32.3 vạn chữ (323,154 chữ)",
   "totalChapters": "134 chương (32.3 vạn chữ (323,154 chữ))",
-  "cover": "/covers/chao-mung-toi-thanh-pho-quy-tac.jpg",
+  "cover": "./covers/chao-mung-toi-thanh-pho-quy-tac.jpg",
   "awards": "Tác phẩm tiêu biểu dòng Quy Tắc Quái Đàm · Nữ chính Mộ Ải thông minh, lạnh lùng và giải mã quy tắc cực cuốn",
   "description": "Mỗi thế giới đều có quy tắc riêng, kẻ vi phạm ắt phải chịu trừng phạt. Giữa cơn mưa sấm chớp không một tiếng động lọt vào Chung Cư Quy Trạch, Mộ Ải cầm chiếc chân nến tự chế bắt đầu hành trình giải mã những quy tắc sinh tồn đẫm máu.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nlesliya là cây bút trẻ ghi dấu ấn mạnh mẽ trong trào lưu Quy Tắc Quái Đàm (Rule Horror) — thể loại đang làm mưa làm gió trên văn đàn mạng Trung Quốc. Khác với những tác phẩm chỉ dựa vào hù dọa, truyện của lesliya nổi tiếng nhờ tính logic cao, hệ thống manh mối gài cắm tinh vi và nhân vật chính có đầu óc phân tích sắc sảo.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nChào Mừng Tới Thành Phố Quy Tắc mở đầu bằng một bầu không khí ngột ngạt đến rợn người: bên ngoài Chung Cư Quy Trạch mưa gió gầm gào, nhưng bên trong hành lang tầng ba lại tĩnh lặng tuyệt đối. Nữ chính Mộ Ải xuất hiện với gương mặt không cảm xúc, tay nâng chiếc chân nến cốc giấy đếm từng bước chân để tìm căn phòng định mệnh.\n\nSức hấp dẫn lớn nhất của tác phẩm nằm ở cách Mộ Ải đối diện với các bản quy tắc đầy bẫy rập: vừa phải tuân thủ để giữ mạng, vừa phải tìm ra kẽ hở logic ẩn sau từng câu chữ. Nhịp truyện căng thẳng, nhiều pha lật kèo thông minh trong 134 chương gọn gàng.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này.",

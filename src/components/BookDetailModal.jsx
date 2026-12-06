@@ -12,7 +12,7 @@ export function BookDetailModal({ book, isOpen, onClose, onRead, onReadBook, isD
   const handleRead = onRead || onReadBook || (() => {});
   const coverSrc = book.cover || book.coverImage || './covers/ban-tron-chi-mang.jpg';
   const pricing = getBookPrice(book);
-  const chaptersCount = book.chapters?.length || book.demoChapters?.length || 0;
+  const chaptersCount = book.chapters?.length || book.demoChapters?.length || book.demoChaptersCount || 0;
 
   return (
     <>

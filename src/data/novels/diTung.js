@@ -4,15 +4,14 @@ export const diTung = {
   "originalTitle": "异悚 (Yisong)",
   "author": "Hắc Sắc Hỏa Chủng",
   "authorBio": "Hắc Sắc Hỏa Chủng (黑色火种) là tác giả kỳ cựu bậc nhất của dòng tiểu thuyết kinh dị – vô hạn lưu Trung Quốc, nổi danh với loạt siêu phẩm Địa Ngục Công Ngụ, Địa Ngục Điện Ảnh Viện, Ma Quỷ Khảo Quyển và Dị Tủng. Ông có biệt tài tạo dựng bầu không khí tuyệt vọng, quy tắc sinh tồn tàn khốc và những cú twist rợn người.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "kinh-di",
     "huyen-bi"
   ],
-  "category": "kinh-di",
+  "category": "huyen-bi",
   "wordCount": "52.7 vạn chữ (527,273 chữ)",
   "totalChapters": "194 chương (52.7 vạn chữ (527,273 chữ))",
-  "cover": "/covers/di-tung.jpg",
+  "cover": "./covers/di-tung.jpg",
   "awards": "Tác phẩm kinh dị – trinh thám rợn gáy của bậc thầy Hắc Sắc Hỏa Chủng",
   "description": "Tỉnh dậy giữa phòng khách tối om với cảm giác có thứ gì đó đang nhìn chằm chằm từ trên đỉnh đầu, cùng cái chết tàn nhẫn của Tạ Tiểu Hào mở ra chuỗi sự kiện kinh hoàng không lời giải.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHắc Sắc Hỏa Chủng là cái tên không thể thay thế trong lòng người hâm mộ truyện kinh dị Trung Quốc. Với Dị Tủng, ông tiếp tục phát huy sở trường xây dựng nỗi sợ hãi từ những không gian quen thuộc nhất như căn phòng tối, đồn cảnh sát và những lời đồn đại rợn người.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nChương mở đầu 'Người thứ nhất' lập tức kéo người đọc vào trạng thái căng thẳng tột độ khi nhân vật chính tỉnh giấc ở phòng khách thay vì phòng ngủ và nghe thấy tiếng thở dốc ngay trên đỉnh đầu. Sự kết hợp giữa điều tra án mạng và yếu tố siêu nhiên khiến từng trang sách đều đầy áp lực.\n\nVới 194 chương gọn gàng, Dị Tủng là lựa chọn tuyệt vời cho những đêm muốn thử thách lòng can đảm.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này. Từng lớp tình tiết được sắp đặt khéo léo, vừa giữ được sự mạch lạc trong lối kể chuyện vừa tạo ra dư âm sâu sắc cho người đọc. Đây thực sự là một tác phẩm nổi bật, thể hiện rõ bản sắc sáng tạo và sức viết bền bỉ của tác giả, rất đáng để trải nghiệm từ chương đầu tiên cho đến tận hồi kết.",

@@ -4,7 +4,7 @@ export const trongSinhTaiDaiChuTaKhaiVoSong = {
   "originalTitle": "重生在大周，我开无双 (Chongsheng Zai Dazhou, Wo Kai Wushuang)",
   "author": "Lục Đạo",
   "authorBio": "Lục Đạo (六道, tên thật Tạ Cảnh Long) là một trong những tác giả Đại Thần kỳ cựu có sức ảnh hưởng sâu rộng nhất của văn học mạng Trung Quốc thế hệ đầu. Ông nổi danh từ Trục Lãng Võng với siêu phẩm khai sơn lập phái 'hắc đạo lưu' Kẻ Xấu Đã Tôi Thế Đấy (Hoại Đán Thị Chẩm Dạng Luyện Thành Đích), sau đó tiếp tục khẳng định sức viết dồi dào xuyên suốt hàng loạt tác phẩm ăn khách như Đường Dần Tại Dị Giới, Phong Quỷ Truyền Thuyết, Phản Nghịch Đích Chinh Đồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "lich-su",
     "tien-hiep"
@@ -12,7 +12,7 @@ export const trongSinhTaiDaiChuTaKhaiVoSong = {
   "category": "lich-su",
   "wordCount": "185.8 vạn chữ (1,857,568 chữ)",
   "totalChapters": "970 chương (185.8 vạn chữ (1,857,568 chữ))",
-  "cover": "/covers/trong-sinh-tai-dai-chu-ta-khai-vo-song.jpg",
+  "cover": "./covers/trong-sinh-tai-dai-chu-ta-khai-vo-song.jpg",
   "awards": "Tác phẩm Xuyên không – Quyền mưu Cổ đại đặc sắc của Lục Đạo · 970 chương (185.8 vạn chữ) hoàn chỉnh",
   "description": "Vừa mở mắt trong căn phòng gỗ hồng mộc hoa văn tinh xảo, Lý Dư còn chưa kịp hiểu vì sao mình ngồi đối diện một võ tướng râu quai nón mặc trường bào cổ đại thì thích khách áo đen đã lao vào ám sát. Bị đá bay thẳng qua khung cửa sổ giữa lằn ranh sinh tử, chàng trai hiện đại bắt đầu hành trình xoay chuyển càn khôn tại vương triều Đại Chu.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrọng Sinh Tại Đại Chu, Ta Khai Vô Song (970 chương, gần 186 vạn chữ) cho thấy sự biến hóa đa dạng của Lục Đạo khi bước vào đề tài xuyên không – lịch sử giá không. Tác phẩm giữ nhịp độ nhanh, tình tiết bất ngờ ngay từ những trang đầu tiên.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nKhởi đầu bằng một bữa tiệc rượu biến thành hiện trường ám sát nghẹt thở, Lý Dư — kẻ hiện đại vừa xuyên không vào thân xác công tử nhà quyền quý — bị thích khách đá văng qua cửa sổ ngay chương hai. Từ tình thế hiểm nghèo ấy, hắn vận dụng trí tuệ hiện đại kết hợp bản lĩnh quyết đoán để từng bước đối phó với những âm mưu triều đình, thu phục nhân tâm và mở ra cục diện vô song giữa thời loạn Đại Chu. Sự kết hợp giữa yếu tố xuyên không, quyền mưu cung đình và những màn đối đầu quân sự tạo nên nhịp truyện rất cuốn hút. Hấp dẫn, sảng khoái và giàu kịch tính, đây là bộ truyện xuyên không cổ đại rất đáng trải nghiệm của Lục Đạo, đặc biệt phù hợp với độc giả thích nhân vật chính mưu trí, quyết đoán và không ngại va chạm giữa chốn triều đình đầy rẫy sóng ngầm và âm mưu tranh đoạt quyền lực từ trong cung ra tận biên ải sa trường, tạo nên sức cuốn hút khó cưỡng suốt gần một nghìn chương.",

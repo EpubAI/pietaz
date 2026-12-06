@@ -12,7 +12,7 @@ export const tacCanh = {
   "category": "trinh-tham",
   "wordCount": "168.8 vạn chữ (1,687,619 chữ)",
   "totalChapters": "586 chương (168.8 vạn chữ (1,687,619 chữ))",
-  "cover": "/covers/tac-canh.jpg",
+  "cover": "./covers/tac-canh.jpg",
   "awards": "Tiểu thuyết hình sự phá án thực tế hấp dẫn",
   "description": "Trước làn sóng trả thù của các băng nhóm tội phạm xuyên quốc gia, Tổ Trọng Án 7 đứng bên bờ vực giải thể. Đội trưởng Tả La thực hiện Kế hoạch Thủy Nghịch chiêu mộ thiên tài ngoài vòng pháp luật Tô Thành.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHà Tả (何左) là cây bút trinh thám — hình sự kỳ cựu của văn học mạng Trung Quốc, nổi danh với bút pháp hiện thực gai góc, am hiểu tường tận quy trình điều tra phá án cũng như thế giới ngầm của tội phạm công nghệ và tội phạm có tổ chức. \"Tặc Cảnh\" (贼警) là một trong những tác phẩm hình sự xuất sắc và được độc giả yêu thích nhất trong sự nghiệp của ông.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nTrước làn sóng tấn công và trả thù tàn bạo của các băng nhóm tội phạm xuyên quốc gia có trí tuệ cao, Tổ Trọng Án 7 tinh nhuệ đứng trước nguy cơ bị giải thể. Nhận lệnh giữa lúc nguy nan, đội trưởng Tả La đã mạo hiểm kích hoạt \"Kế hoạch Thủy Nghịch\" — chiêu mộ Tô Thành, một thiên tài từng đứng ngoài vòng pháp luật, để cùng hợp tác bù trừ sở đoản và khôi phục vinh quang cho Tổ 7.\n\nSức hấp dẫn nghẹt thở của \"Tặc Cảnh\" nằm ở mối quan hệ vừa hợp tác vừa đề phòng đầy căng thẳng giữa một nữ cảnh sát nguyên tắc (Tả La) và một \"tặc\" tinh quái, hiểu rõ tâm lý tội phạm như lòng bàn tay (Tô Thành). Từng vụ án từ trộm cắp tinh vi, bắt cóc tống tiền đến các âm mưu xuyên biên giới đều được dàn dựng như những ván cờ đấu trí cân não, sắc lạnh và đầy bất ngờ.",

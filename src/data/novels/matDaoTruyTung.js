@@ -4,7 +4,7 @@ export const matDaoTruyTung = {
   "originalTitle": "密道追踪 (Midao Zhuizong)",
   "author": "Xà Tòng Cách",
   "authorBio": "Xà Tòng Cách (蛇从革) là tác giả kỳ cựu của dòng tiểu thuyết huyền bí, linh dị và trinh thám hiện đại Trung Quốc, nổi tiếng với loạt tác phẩm mang đậm màu sắc giả tài liệu (mockumentary) và không khí rùng rợn chân thực như Nghi Thành, Dị Hải, Xà Thành. Ông sở hữu vốn kiến thức sâu rộng về văn hóa dân gian, lịch sử, ngọc thạch và tâm lý học, tạo nên phong cách kể chuyện lạnh lùng mà đầy ám ảnh.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "huyen-bi",
     "trinh-tham"
@@ -12,7 +12,7 @@ export const matDaoTruyTung = {
   "category": "huyen-bi",
   "wordCount": "23.6 vạn chữ (235,685 chữ)",
   "totalChapters": "10 chương (23.6 vạn chữ (235,685 chữ))",
-  "cover": "/covers/mat-dao-truy-tung.jpg",
+  "cover": "./covers/mat-dao-truy-tung.jpg",
   "awards": "Tác phẩm trinh thám – dị năng được chuyển thể thành phim điện ảnh ăn khách tại Trung Quốc",
   "description": "Giữa hàng tỉ người trên thế giới, những kẻ sở hữu năng lực đặc biệt tưởng chừng khó lòng gặp gỡ lại vô tình chạm mặt nhau trong một cuộc truy tìm mật đạo cổ xưa ẩn giấu bí mật kinh thiên.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nXà Tòng Cách luôn biết cách làm mới mình trong dòng văn học huyền bí. Với Mật Đạo Truy Tung (密道追踪), ông kết hợp khéo léo yếu tố dị năng hiện đại với mô-típ truy tìm bảo vật và mật đạo cổ xưa. Tác phẩm từng được chuyển thể thành phim điện ảnh, khẳng định sức hút đại chúng mạnh mẽ của cốt truyện.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nMật Đạo Truy Tung bắt đầu bằng một suy ngẫm thú vị của tác giả về sự thu hút kỳ lạ giữa những người mang năng lực đặc biệt. Từ nhân vật Lão Sa, câu chuyện nhanh chóng cuốn người đọc vào hành trình lần theo dấu vết của những mật đạo bí ẩn, nơi cạm bẫy cơ quan cổ đại đan xen với những toan tính thâm sâu của lòng người.\n\nKhông khí truyện mang đậm chất trinh thám – phiêu lưu hiện đại, nhịp độ nhanh và gọn gàng trong 10 chương dài. Xà Tòng Cách tiếp tục phát huy thế mạnh miêu tả tâm lý nhân vật sắc sảo, khiến ranh giới giữa đồng minh và kẻ thù luôn trong trạng thái căng như dây đàn. Đây là cuốn sách rất phù hợp cho những ai thích thể loại giải mã mật đạo kết hợp dị năng.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này.",

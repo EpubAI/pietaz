@@ -4,15 +4,14 @@ export const coMieuCamDia = {
   "originalTitle": "古庙禁地 (Gumiao Jindi)",
   "author": "Tương Tây Quỷ Vương",
   "authorBio": "Tương Tây Quỷ Vương (湘西鬼王) là tác giả nổi tiếng của dòng tiểu thuyết linh dị dân gian vùng Tương Tây Trung Quốc, chuyên khai thác các đề tài cổ miếu, đuổi thi, cổ thuật và truyền thuyết vùng núi hẻo lánh.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
-    "huyen-bi",
-    "kinh-di"
+    "huyen-bi"
   ],
   "category": "huyen-bi",
   "wordCount": "137.3 vạn chữ (1,372,532 chữ)",
   "totalChapters": "680 chương (137.3 vạn chữ (1,372,532 chữ))",
-  "cover": "/covers/co-mieu-cam-dia.jpg",
+  "cover": "./covers/co-mieu-cam-dia.jpg",
   "awards": "Tác phẩm linh dị dân gian Tương Tây đặc sắc · Hơn 137 vạn chữ kịch tính từ đầu đến cuối",
   "description": "Tại ngôi làng Ngõa Tây Trại hẻo lánh, biến cố kỳ lạ khi sửa miếu cổ đã khiến cậu bé mang số mệnh đặc biệt phải rời xa gia đình theo chân cao nhân bôn ba mười năm để giữ mạng.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTương Tây Quỷ Vương là cái tên bảo chứng cho chất lượng của dòng truyện linh dị dân gian vùng Tương Tây — mảnh đất nổi tiếng với những truyền thuyết kỳ bí bậc nhất Trung Hoa. Cổ Miếu Cấm Địa là một trong những bộ trường thiên dài hơi và được yêu thích nhất của ông.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nTruyện mở đầu tại ngôi làng Ngõa Tây Trại với không khí gia tộc tứ đại đồng đường ấm áp, trước khi bất ngờ rẽ sang bước ngoặt rùng rợn ở chương 'Chuyện lạ sửa miếu'. Hình ảnh người cha run rẩy cầu xin ông Đông cứu lấy đứa con trai nhỏ đặt nền móng cho một hành trình bôn ba đầy hiểm nguy kéo dài suốt mười năm.\n\nVới 680 chương, Cổ Miếu Cấm Địa dẫn dắt độc giả đi qua vô số ngôi miếu hoang, vùng cấm địa và những tập tục cổ xưa rợn tóc gáy. Văn phong mộc mạc, giàu không khí dân gian và nhịp truyện lôi cuốn.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này. Từng lớp tình tiết được sắp đặt khéo léo, vừa giữ được sự mạch lạc trong lối kể chuyện vừa tạo ra dư âm sâu sắc cho người đọc sau khi khép lại trang cuối cùng.",

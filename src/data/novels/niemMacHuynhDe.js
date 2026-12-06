@@ -12,7 +12,7 @@ export const niemMacHuynhDe = {
   "category": "huyen-bi",
   "wordCount": "15.9 vạn chữ (159,149 chữ)",
   "totalChapters": "19 chương (15.9 vạn chữ (159,149 chữ))",
-  "cover": "/covers/niem-mac-huynh-de.jpg",
+  "cover": "./covers/niem-mac-huynh-de.jpg",
   "awards": "Tập 3 Sê-ri Niêm Mạc (2010) • Đỉnh cao tâm lý bệnh hoạn gia đình",
   "description": "Tập 3 sê-ri Niêm Mạc: Xoáy sâu vào mối quan hệ gia đình vặn vẹo, tàn nhẫn và những bí mật huyết thống kinh hoàng nơi vùng quê u tối.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nRa mắt năm 2010, \"Niêm Mạc Huynh Đệ\" (粘膜兄弟) là tập thứ 3 trong chuỗi tiểu thuyết kinh dị \"Niêm Mạc Series\" của Amemura Ko, tiếp tục khẳng định tài năng xây dựng không khí ngột ngạt và tâm lý nhân vật méo mó đến rợn người của ông.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\nVới quy mô đồ sộ 19 chương (15.9 vạn chữ), \"Niêm Mạc Huynh Đệ\" thu hẹp không gian về một gia đình nơi vùng quê hẻo lánh, nhưng lại mở toang vực thẳm của sự điên loạn. Tình thân, huyết thống và lòng hận thù bị bóp méo thành thứ bạo lực lạnh lẽo, nơi những người anh em quay lưng xâu xé nhau trong bóng tối của quá khứ.\n\nĐây là tập truyện đào sâu nhất vào khía cạnh tâm lý bệnh hoạn của Amemura Ko, khiến người đọc vừa ghê sợ trước sự tàn nhẫn, vừa bị cuốn hút không thể dứt ra khỏi vòng xoáy bi kịch.",

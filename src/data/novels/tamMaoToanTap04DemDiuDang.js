@@ -4,7 +4,7 @@ export const tamMaoToanTap04DemDiuDang = {
   "originalTitle": "温柔的夜 (Wenrou de Ye)",
   "author": "Tam Mao",
   "authorBio": "Tam Mao (三毛, tên thật Trần Mậu Bình / Trần Bình, 1943–1991) là nữ nhà văn, dịch giả và lữ khách huyền thoại người Đài Loan. Bà nổi tiếng khắp thế giới Hoa ngữ với những tập tản văn du ký viết bằng trái tim tự do, phóng khoáng và sâu sắc về cuộc sống nơi sa mạc Sahara, quần đảo Canary, Mỹ Latinh cùng mối tình khắc cốt ghi tâm với người chồng Tây Ban Nha Hà Tây (José María Quero).",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "hien-thuc",
     "tam-ly"
@@ -12,7 +12,7 @@ export const tamMaoToanTap04DemDiuDang = {
   "category": "hien-thuc",
   "wordCount": "10.3 vạn chữ (102,820 chữ)",
   "totalChapters": "20 chương (10.3 vạn chữ (102,820 chữ))",
-  "cover": "/covers/tam-mao-toan-tap-04-dem-diu-dang.jpg",
+  "cover": "./covers/tam-mao-toan-tap-04-dem-diu-dang.jpg",
   "awards": "Tác phẩm khắc họa sâu sắc chân dung những người phụ nữ và ký ức tuổi thơ của Tam Mao",
   "description": "Từ ý tưởng về 'Eva vĩnh cửu' và những người bạn gái từng bước qua đời mình, Tam Mao kể lại những câu chuyện về thân phận phụ nữ, ký ức tuổi thơ và những đêm dài dịu dàng đầy chiêm nghiệm.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nĐêm Dịu Dàng (温柔的夜) là một trong những tập tản văn giàu tính nữ và sâu lắng nhất của Tam Mao. Bà dành nhiều trang viết để tôn vinh vẻ đẹp, sự kiên cường cũng như những nỗi niềm thầm kín của những người phụ nữ đến từ nhiều nền văn hóa khác nhau.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nMở đầu bằng phần 'Eva vĩnh cửu', Tam Mao dẫn dắt độc giả đi từ câu chuyện của cô bạn gái người Tây Ban Nha đến hồi ức thời tiểu học với cô giáo chủ nhiệm nghiêm khắc và giấc mơ nhặt rác ngây thơ thuở bé. Qua 20 chương sách, bà khéo léo đan xen quá khứ và hiện tại, giữa những nụ cười hồn nhiên và những giọt nước mắt cảm thông cho kiếp người.\n\nVăn phong của Tam Mao trong Đêm Dịu Dàng mềm mại, tinh tế nhưng vẫn giữ được nét cá tính thẳng thắn vốn có. Đây là cuốn sách giúp người đọc thêm yêu thương và trân trọng những khoảnh khắc bình dị bên gia đình và bạn bè.\n\nNgòi bút của Tam Mao không cầu kỳ hoa mỹ mà chân thành, ấm áp và giàu sức sống, như lời tâm tình của một người bạn tri kỷ. Đọc Tam Mao là để cảm nhận một tâm hồn tự do không chịu khuất phục trước định kiến, biết tìm thấy vẻ đẹp kỳ diệu ngay giữa những thiếu thốn và mất mát của cuộc đời. Đây là tác phẩm không thể thiếu trong tủ sách của những ai yêu thích văn học du ký, tản văn giàu cảm xúc và khao khát sống trọn vẹn từng khoảnh khắc.",

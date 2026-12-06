@@ -4,7 +4,7 @@ export const hoaThanCuuHaLongXa = {
   "originalTitle": "火神：九河龙蛇 (Huoshen: Jiuhe Longshe)",
   "author": "Thiên Hạ Bá Xướng",
   "authorBio": "Thiên Hạ Bá Xướng (天下霸唱, tên thật Trương Mục Dã, sinh năm 1978 tại Thiên Tân) là đại thần khai sơn lập phái của dòng tiểu thuyết trộm mộ – huyền bí dân gian Trung Quốc với kiệt tác Ma Thổi Đèn (Quỷ Xuy Đăng). Ông nổi tiếng với vốn tri thức phong phú về phong thủy, văn hóa Thiên Tân Vệ, kỳ văn dị sự dân gian và giọng văn kể chuyện sảng khoái, đậm chất giang hồ.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "huyen-bi",
     "trinh-tham"
@@ -12,7 +12,7 @@ export const hoaThanCuuHaLongXa = {
   "category": "huyen-bi",
   "wordCount": "14.8 vạn chữ (147,766 chữ)",
   "totalChapters": "10 chương (14.8 vạn chữ (147,766 chữ))",
-  "cover": "/covers/hoa-than-cuu-ha-long-xa.jpg",
+  "cover": "./covers/hoa-than-cuu-ha-long-xa.jpg",
   "awards": "Tác phẩm thuộc vũ trụ 'Tứ Thần Đấu Tam Yêu' tại Thiên Tân Vệ của Thiên Hạ Bá Xướng · Chuyển thể thành phim truyền hình ăn khách",
   "description": "\"Tam Xóa Hà Khẩu xuất kỳ nhân, Sáu ngọn chân hỏa rực quanh thân; Hạ lưu Cửu Hà nhiều dị sĩ, Tầm thường sao xứng hiệu Hỏa Thần?\" — Tại thương cảng Thiên Tân Vệ nơi hai tuyến Đại Vận Hà giao nhau, tiếng súng nổ trên Đài Mỹ Nhân mở màn cho hành trình phá giải những kỳ án quỷ dị của 'Phi Mao Thối' Lưu Hoành Thuận.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nSau Ma Thổi Đèn, Thiên Hạ Bá Xướng xây dựng nên một vũ trụ kỳ án dân gian cực kỳ đặc sắc lấy bối cảnh chính tại quê hương Thiên Tân Vệ mang tên “Tứ Thần Đấu Tam Yêu”. Trong đó, Hỏa Thần: Cửu Hà Long Xà (火神) là một trong bốn trụ cột quan trọng nhất, kể về đội trưởng cảnh sát đồn miếu Hỏa Thần Lưu Hoành Thuận — người được mệnh danh là “Phi Mao Thối” với tài điều tra phá án xuất thần.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nHỏa Thần: Cửu Hà Long Xà mở đầu bằng những vần thơ hào sảng đậm chất bình thư dân gian Thiên Tân Vệ, giới thiệu mảnh đất Trần Đường Quan xưa nay đã thành thương cảng sầm uất. Từ vụ nổ súng chấn động trên Đài Mỹ Nhân, Thiên Hạ Bá Xướng dẫn dắt độc giả đi qua hàng loạt truyền thuyết kỳ bí vùng sông nước Cửu Hà, những bang phái giang hồ và những vụ án mạng tưởng chừng do ma quỷ gây ra. Giọng văn lôi cuốn, giàu phong vị văn hóa dân gian và nhịp phá án nhanh gọn khiến cuốn sách cực kỳ dễ đọc liền mạch.\n\nĐiểm sáng lớn nhất của Hỏa Thần: Cửu Hà Long Xà nằm ở cách Thiên Hạ Bá Xướng tái hiện bầu không khí thương cảng Thiên Tân Vệ đầu thế kỷ XX với độ chi tiết đáng kinh ngạc. Từ những bến tàu nhộn nhịp, các bang hội thủy vận, những lời đồn đại về thủy quái dưới đáy sông Hải Hà cho đến những màn đấu trí căng thẳng giữa đội trưởng Lưu Hoành Thuận và thế lực ngầm, mọi chi tiết đều được đan cài khéo léo. Nhân vật chính không phải kiểu anh hùng hoàn hảo mà mang nét bụi bặm, nghĩa khí, đôi khi láu cá nhưng cực kỳ sắc sảo trước những hiện tượng tưởng chừng siêu nhiên. Nếu bạn yêu thích phong cách trinh thám dân gian pha chút huyền bí, nhịp truyện dồn dập và đậm chất bình thư truyền thống, đây là tác phẩm không thể bỏ qua trong vũ trụ Tứ Thần Đấu Tam Yêu.",

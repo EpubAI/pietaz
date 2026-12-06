@@ -12,7 +12,7 @@ export const cauChuyenKieuNhatNayKhongQuaLanh = {
   "category": "hien-thuc",
   "wordCount": "146.8 vạn chữ (1,467,792 chữ)",
   "totalChapters": "523 chương (146.8 vạn chữ (1,467,792 chữ))",
-  "cover": "/covers/cau-chuyen-kieu-nhat-nay-khong-qua-lanh.jpg",
+  "cover": "./covers/cau-chuyen-kieu-nhat-nay-khong-qua-lanh.jpg",
   "awards": "Tác phẩm đời thường nhẹ nhàng phong cách Nhật",
   "description": "Từ căn nhà gỗ hai tầng kiểu Nhật ẩm mốc kêu cọt kẹt lúc 12 giờ đêm của Bạch Phàm, tác phẩm mở ra những câu chuyện ấm áp, dí dỏm và đầy tính chữa lành.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHòa Phong Ngộ Nguyệt (和风遇月) là cây bút văn học mạng được yêu thích nhờ phong cách viết nhẹ nhàng, dí dỏm, khéo léo lồng ghép văn hóa đời sống Nhật Bản đương đại với chút gia vị huyền bí vừa đủ để tạo sự tò mò mà vẫn giữ nguyên tinh thần chữa lành ấm áp.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Đây là một căn nhà gỗ hai tầng kiểu Nhật âm u và lạnh lẽo. Không gian tối tăm, mùi ẩm mốc nồng nặc, tường và trần nhà loang lổ vết mốc, sàn gỗ mỗi lần dẫm lên lại kêu cọt kẹt... Chắc là chỗ này rồi. Bạch Phàm đứng giữa phòng khách...\" — Mở đầu Chương 1 *Thời gian là mười hai giờ đêm* bằng khung cảnh y hệt một bộ phim kinh dị Nhật Bản, nhưng tác phẩm lại rẽ sang một hướng đi đầy bất ngờ và duyên dáng.\n\nĐúng như nhan đề \"Câu Chuyện Kiểu Nhật Này Không Quá Lạnh\", đằng sau vẻ ngoài có phần u ám ban đầu là những tình huống đời thường hài hước, những mối quan hệ ấm áp tình người và nét tinh tế dễ chịu, mang đến những giờ phút thư giãn thực sự sảng khoái cho người đọc.",

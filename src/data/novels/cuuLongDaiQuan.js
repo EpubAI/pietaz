@@ -12,7 +12,7 @@ export const cuuLongDaiQuan = {
   "category": "hien-thuc",
   "wordCount": "85.6 vạn chữ (856,307 chữ)",
   "totalChapters": "339 chương (85.6 vạn chữ (856,307 chữ))",
-  "cover": "/covers/cuu-long-dai-quan.jpg",
+  "cover": "./covers/cuu-long-dai-quan.jpg",
   "awards": "Tiểu thuyết huyền bí đạo quán đặc sắc",
   "description": "La Đường — thợ làm hàng mã phục vụ việc hiếu — vừa làm xong lô hình nhân giấy ban ngày thì nửa đêm nghe tiếng thì thầm rợn người: 'Vợ mày... không phải người.'",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nDư Nguyên Kiệt (余元杰) là cây bút nổi bật của dòng tiểu thuyết linh dị dân gian, nghề truyền thống kiêng kỵ và huyền bí đạo quán. Tác phẩm của ông tạo ấn tượng mạnh nhờ giọng kể ngôi thứ nhất cực kỳ tự nhiên, chân thực như lời tâm sự lúc nửa đêm của một người trong nghề.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Chào mọi người, tôi tên La Đường, là một thợ làm hàng mã, chuyên phục vụ việc hiếu. Cánh làm nghề buôn bán cho người chết như chúng tôi kiểu gì cũng gặp phải khối chuyện quái gở. Ban ngày tôi vừa làm xong một lô hình nhân giấy cho nhà người ta, thế mà tối đến nửa đêm không gian tĩnh mịch: Vợ mày... không phải người.\" — Chỉ vài câu mở đầu của Chương 1 *Hú hồn chim én* đã đủ khiến người đọc lạnh sống lưng!\n\nTừ nghề làm hình nhân giấy đầy những quy tắc kiêng kỵ chốn dân gian, La Đường bị cuốn vào những bí mật tâm linh rợn người gắn liền với ngôi đạo quán cổ Cửu Long Đài. Không khí ma mị, giàu bản sắc dân gian và nhịp truyện lôi cuốn khó cưỡng.",

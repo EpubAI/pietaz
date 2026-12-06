@@ -4,7 +4,7 @@ export const tuThuTayHa = {
   "originalTitle": "西夏死书 (Xixia Sishu)",
   "author": "Cố Phi Ngư",
   "authorBio": "Cố Phi Ngư (顾非鱼) là tác giả nổi tiếng của dòng tiểu thuyết thám hiểm cổ mộ, giải mã lịch sử và huyền bí Trung Quốc, với các tác phẩm tiêu biểu như Tử Thư Tây Hạ, Tầm Long.",
-  "updatedAt": "03/11/2026",
+  "updatedAt": "06/12/2026",
   "categories": [
     "huyen-bi",
     "lich-su"
@@ -12,7 +12,7 @@ export const tuThuTayHa = {
   "category": "huyen-bi",
   "wordCount": "92.0 vạn chữ (919,985 chữ)",
   "totalChapters": "117 chương (92.0 vạn chữ (919,985 chữ))",
-  "cover": "/covers/tu-thu-tay-ha.jpg",
+  "cover": "./covers/tu-thu-tay-ha.jpg",
   "awards": "Tác phẩm thám hiểm lịch sử nổi tiếng về vương triều Tây Hạ bí ẩn · Hơn 92 vạn chữ",
   "description": "Từ một phiên đấu giá nghệ thuật tại Bắc Kinh và vụ án mạng bí ẩn ở ngõ mưa Quảng Châu, Đường Phong bị cuốn vào cuộc truy tìm Tử Thư Tây Hạ — bảo vật chôn giấu bí mật diệt vong của vương triều Tây Hạ.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nCố Phi Ngư là một trong những tác giả tiêu biểu của dòng tiểu thuyết thám hiểm khảo cổ Trung Quốc. Ông nổi tiếng với khả năng kết hợp nhuần nhuyễn giữa tư liệu lịch sử có thật và trí tưởng tượng phong phú, tạo nên những cuộc phiêu lưu quy mô lớn. Tử Thư Tây Hạ (西夏死书) là tác phẩm tâm huyết nhất của ông về vương triều Tây Hạ bí ẩn.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nTác phẩm mở đầu đầy cuốn hút tại hai đầu đất nước: phiên đấu giá mùa xuân của Hoa Bảo Quốc tế ở Bắc Kinh và quán trà ven sông Châu Giang trong màn mưa Quảng Châu. Sự mất tích của Lương Vân Kiệt kéo Đường Phong vào một mạng lưới âm mưu xoay quanh cổ vật Tây Hạ.\n\nVới gần 92 vạn chữ, Tử Thư Tây Hạ dẫn dắt độc giả vượt qua những sa mạc khắc nghiệt, những lăng mộ cổ bị lãng quên và vô số cạm bẫy chết người. Nếu bạn yêu thích Mật Mã Da Vinci hay Ma Thổi Đèn, đây là cuốn sách thám hiểm lịch sử rất đáng trải nghiệm.\n\nNhìn chung, tác phẩm không chỉ chinh phục độc giả bằng cốt truyện giàu kịch tính và những nút thắt bất ngờ, mà còn ở chiều sâu tâm lý nhân vật cùng không khí đặc trưng khó trộn lẫn. Từng trang viết đều được trau chuốt kỹ lưỡng, tạo nên sức hút bền bỉ từ đầu đến cuối, xứng đáng có mặt trong tủ sách của những người yêu thích thể loại này.",
