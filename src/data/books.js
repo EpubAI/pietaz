@@ -392,6 +392,31 @@ import { thienDuongVuiVeCuaToiTamMaoToanTap17 } from './novels/thienDuongVuiVeCu
 import { hoaBachHopTrenCaoNguyenTamMaoToanTap18 } from './novels/hoaBachHopTrenCaoNguyenTamMaoToanTap18.js';
 import { linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19 } from './novels/linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19.js';
 
+import { chaoMungToiThanhPhoQuyTac } from './novels/chaoMungToiThanhPhoQuyTac.js';
+import { canhSatHinhSuTranManhToDieuTraAnDacBietTronBo3Tap } from './novels/canhSatHinhSuTranManhToDieuTraAnDacBietTronBo3Tap.js';
+import { coMieuCamDia } from './novels/coMieuCamDia.js';
+import { nguHanhThien } from './novels/nguHanhThien.js';
+import { naoDongTamQuoc } from './novels/naoDongTamQuoc.js';
+import { suPhuCuaTaLaQuanTai } from './novels/suPhuCuaTaLaQuanTai.js';
+import { thaiBinhKhachSan } from './novels/thaiBinhKhachSan.js';
+import { titanKhongTiengNguoi } from './novels/titanKhongTiengNguoi.js';
+import { daoTruongThoiDaiBienRoi } from './novels/daoTruongThoiDaiBienRoi.js';
+import { docGiacThu } from './novels/docGiacThu.js';
+import { oCungTa } from './novels/oCungTa.js';
+
+import { acYTrungKienVaSaNga1 } from './novels/acYTrungKienVaSaNga1.js';
+import { canTruongTrungKienVaSaNga2 } from './novels/canTruongTrungKienVaSaNga2.js';
+import { dieuTanTrungKienVaSaNga3 } from './novels/dieuTanTrungKienVaSaNga3.js';
+import { thinhNoTrungKienVaSaNga4 } from './novels/thinhNoTrungKienVaSaNga4.js';
+import { khanhDuNien } from './novels/khanhDuNien.js';
+import { daiDaoTrieuThien } from './novels/daiDaoTrieuThien.js';
+import { diTung } from './novels/diTung.js';
+import { maQuyKhaoQuyen } from './novels/maQuyKhaoQuyen.js';
+import { diaNgucCongNgu } from './novels/diaNgucCongNgu.js';
+import { diaNgucDienAnhVien } from './novels/diaNgucDienAnhVien.js';
+import { taAmTho } from './novels/taAmTho.js';
+import { taAmTho2 } from './novels/taAmTho2.js';
+
 export const BOOKS = [
   daoMonVangSu,
   nhatDaiThienSu,
@@ -782,4 +807,27 @@ export const BOOKS = [
   thienDuongVuiVeCuaToiTamMaoToanTap17,
   hoaBachHopTrenCaoNguyenTamMaoToanTap18,
   linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19,
+  chaoMungToiThanhPhoQuyTac,
+  canhSatHinhSuTranManhToDieuTraAnDacBietTronBo3Tap,
+  coMieuCamDia,
+  nguHanhThien,
+  naoDongTamQuoc,
+  suPhuCuaTaLaQuanTai,
+  thaiBinhKhachSan,
+  titanKhongTiengNguoi,
+  daoTruongThoiDaiBienRoi,
+  docGiacThu,
+  oCungTa,
+  acYTrungKienVaSaNga1,
+  canTruongTrungKienVaSaNga2,
+  dieuTanTrungKienVaSaNga3,
+  thinhNoTrungKienVaSaNga4,
+  khanhDuNien,
+  daiDaoTrieuThien,
+  diTung,
+  maQuyKhaoQuyen,
+  diaNgucCongNgu,
+  diaNgucDienAnhVien,
+  taAmTho,
+  taAmTho2,
 ];
