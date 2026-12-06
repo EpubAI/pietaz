@@ -7,11 +7,107 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 418,
+    "numberOfItems": 424,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Đại Quyên: Băng đảng Hoa kiều số một vươn ra khỏi châu Á",
+          "alternateName": "大圈：华人第一黑帮走向亚洲之外 (Daquan)",
+          "author": {
+            "@type": "Person",
+            "name": "Tương Tây Quỷ Vương"
+          },
+          "inLanguage": "vi",
+          "description": "Ngày 25/12/1980 tại huyện Đông Quảng tỉnh Hồ Bắc tuyết rơi trắng xóa, người cựu binh trẻ Trần Lâm trải qua biến cố kinh hoàng nhất đời mình, để rồi ba năm sau cuộc gặp gỡ người đàn ông mặc quân phục không quân hàm kéo anh vào huyền thoại của bang 'Đại Quyên'.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "name": "Âm Sơn Chú Trớ",
+          "alternateName": "阴山诅咒 (Yinshan Zuzhou)",
+          "author": {
+            "@type": "Person",
+            "name": "Bỉ Ngạn Phù Đồ"
+          },
+          "inLanguage": "vi",
+          "description": "Đêm cửu tinh liên châu cuối thời mạt pháp, đứa trẻ sơ sinh bị bỏ rơi nơi cửa nhà Lương gia lớn lên làm nghề lo liệu tang ma tại trấn Phật Hỏa, cùng bí mật rợn người phía sau giá sách trong thư phòng sân sau mỗi tuần phải 'cho ăn' một lần.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Book",
+          "name": "Vinh Quang Hình Cảnh",
+          "alternateName": "荣耀刑警 (Rongyao Xingjing)",
+          "author": {
+            "@type": "Person",
+            "name": "Bất Tín Thiên Thượng Điếu Hãm Bính"
+          },
+          "inLanguage": "vi",
+          "description": "Hai mươi năm kinh nghiệm làm cảnh sát hình sự lão luyện bỗng gói gọn vào thân xác một chàng cảnh sát trẻ trên chuyến xe buýt nóng bức: Vương Vi bắt đầu hành trình viết lại huyền thoại phá án từ vụ bắt tên trộm thư sinh ngay phút đầu tiên.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Book",
+          "name": "Thập Tứ Niên Liệp Quỷ Nhân",
+          "alternateName": "十四年猎鬼人 (Shisinian Lieguiren)",
+          "author": {
+            "@type": "Person",
+            "name": "Lý Nghệ Phàm"
+          },
+          "inLanguage": "vi",
+          "description": "Một gã thợ săn ma giải nghệ ở tuổi ba mươi mốt kể lại mười bốn năm lăn lộn trong nghề: từ cổ trấn Ninh Xưởng hẻo lánh vùng Vu Khê (Trùng Khánh) tới những góc khuất rợn người ẩn sau ánh đèn đô thị.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Book",
+          "name": "Thiên Hạ Tàng Cục",
+          "alternateName": "天下藏局 (Tianxia Cangju)",
+          "author": {
+            "@type": "Person",
+            "name": "Tiểu Cửu Đồ"
+          },
+          "inLanguage": "vi",
+          "description": "Năm 1991, cha mẹ cậu bé bán sạch biệt thự và gia sản lên đường sang Tây Vực tìm mua 'Phật Thiên Châu' rồi bặt vô âm tín, để lại cậu lạc vào thế giới ngầm đầy cạm bẫy của giới đồ cổ và cuộc gặp gỡ định mệnh với 'Thần Tiên Tỷ Tỷ' Cửu Nhi.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "Book",
+          "name": "Quái Đạo Hồ Tông Nhân",
+          "alternateName": "怪道胡宗仁 (Guidao Hu Zongren)",
+          "author": {
+            "@type": "Person",
+            "name": "Lý Nghệ Phàm"
+          },
+          "inLanguage": "vi",
+          "description": "Qua lời kể đầy chân thực của người bạn chí cốt Lý Nghệ Phàm, cuộc đời kỳ bí của đạo nhân áo trắng Hồ Tông Nhân — đệ tử của Hình Nhai Tử thuộc phái Diêu Sơn truyền thừa từ thời Tống — dần hé lộ qua hàng loạt kỳ án dân gian rợn tóc gáy.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
         "item": {
           "@type": "Book",
           "name": "Hán Thiên Tử",
@@ -27,7 +123,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 8,
         "item": {
           "@type": "Book",
           "name": "Đạo Quân",
@@ -43,7 +139,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 9,
         "item": {
           "@type": "Book",
           "name": "Đô Thị Âm Dương Sư",
@@ -59,7 +155,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 10,
         "item": {
           "@type": "Book",
           "name": "Bàn Tròn Tử Thần",
@@ -75,7 +171,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 11,
         "item": {
           "@type": "Book",
           "name": "Ác Ma Công Ngụ",
@@ -91,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "Bộ Sách Dự Báo Xu Hướng Tiên Phong (Trọn Bộ 9 Quyển)",
@@ -107,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "Chào Mừng Tới Thành Phố Quy Tắc",
@@ -123,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "Cảnh Sát Hình Sự Trần Mãnh: Tổ Điều Tra Án Đặc Biệt (Trọn bộ 3 tập)",
@@ -139,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Cổ Miếu Cấm Địa",
@@ -155,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "Ngũ Hành Thiên",
@@ -171,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "Não Động Tam Quốc",
@@ -187,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "Sư Phụ Của Ta Là Quan Tài",
@@ -203,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Thái Bình Khách Sạn",
@@ -219,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Titan Không Tiếng Người",
@@ -235,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Đạo Trưởng, Thời Đại Biến Rồi",
@@ -251,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Độc Giác Thú",
@@ -267,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Ở Cùng Ta",
@@ -283,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Ác Ý — Trung Kiên và Sa Ngã 1",
@@ -299,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Can Trường — Trung Kiên và Sa Ngã 2",
@@ -315,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Điêu Tàn — Trung Kiên và Sa Ngã 3",
@@ -331,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Thịnh Nộ — Trung Kiên và Sa Ngã 4",
@@ -347,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Khánh Dư Niên",
@@ -363,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Đại Đạo Triều Thiên",
@@ -379,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Dị Tủng",
@@ -395,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Ma Quỷ Khảo Quyển",
@@ -411,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Địa Ngục Công Ngụ",
@@ -427,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 27,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Địa Ngục Điện Ảnh Viện",
@@ -443,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Tá Âm Thọ",
@@ -459,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Tá Âm Thọ 2",
@@ -470,102 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Lưu Trường Sinh — đứa trẻ được rạch bụng mẹ lôi ra khi mẹ đã tắt thở ở vùng giáp ranh Kiềm – Vân — chỉ vì một đêm quên mặc áo liệm đi ngủ đã đánh thức những thế lực quái dị ngoài sân.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 30,
-        "item": {
-          "@type": "Book",
-          "name": "Đạo Sĩ Cuối Cùng",
-          "alternateName": "最后的道士 (Zuihou de Daoshi)",
-          "author": {
-            "@type": "Person",
-            "name": "Hạ Ức"
-          },
-          "inLanguage": "vi",
-          "description": "Giữa thời đại Đạo gia dần chìm vào lớp bụi lịch sử, một vị đạo sĩ mang số phận kỳ bí và trắc trở bắt đầu hành trình cứu người từ lời tiên tri chín năm của dì út và căn bệnh quái lạ nửa đêm.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 31,
-        "item": {
-          "@type": "Book",
-          "name": "Ta Chính Là Thiên Địch Của Các Ngươi",
-          "alternateName": "我就是你们的天敌 (Wo Jiushi Nimen de Tiandi)",
-          "author": {
-            "@type": "Person",
-            "name": "Bất Phóng Tâm Du Điều"
-          },
-          "inLanguage": "vi",
-          "description": "Giữa đại sảnh kim loại trống trải với dàn máy tính cày game cũ kỹ, Ôn Ngôn mơ thấy khu Bia Lâm kỳ dị và nhận được sức mạnh bí ẩn, bước vào con đường trở thành thiên địch của mọi thế lực quỷ dị.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 32,
-        "item": {
-          "@type": "Book",
-          "name": "Mô Cốt Sư",
-          "alternateName": "摸骨师 (Mogushi)",
-          "author": {
-            "@type": "Person",
-            "name": "Lý Nghệ Phàm"
-          },
-          "inLanguage": "vi",
-          "description": "Vào ngày 'tận thế' 21/12/2012, một thanh niên làm nghề mát-xa học lỏm thuật sờ xương từ người cha mù bất ngờ bị cuốn vào một vụ án mạng kỳ quái và những bí mật truyền thừa của Mô Cốt Sư.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 33,
-        "item": {
-          "@type": "Book",
-          "name": "Tử Thư Tây Hạ",
-          "alternateName": "西夏死书 (Xixia Sishu)",
-          "author": {
-            "@type": "Person",
-            "name": "Cố Phi Ngư"
-          },
-          "inLanguage": "vi",
-          "description": "Từ một phiên đấu giá nghệ thuật tại Bắc Kinh và vụ án mạng bí ẩn ở ngõ mưa Quảng Châu, Đường Phong bị cuốn vào cuộc truy tìm Tử Thư Tây Hạ — bảo vật chôn giấu bí mật diệt vong của vương triều Tây Hạ.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 34,
-        "item": {
-          "@type": "Book",
-          "name": "Bảo bối của tôi (Tam Mao toàn tập · 13)",
-          "alternateName": "我的宝贝 (Wo de Baobei)",
-          "author": {
-            "@type": "Person",
-            "name": "Tam Mao"
-          },
-          "inLanguage": "vi",
-          "description": "87 mẩu chuyện nhỏ ấm áp về những món đồ sưu tầm bình dị mà Tam Mao mang về từ khắp các quốc gia trên thế giới: chiếc trâm cổ, khóa bạc, thánh giá và biết bao kỷ niệm vô giá.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Náo học ký (Tam Mao toàn tập · 14)",
-          "alternateName": "闹学记 (Naoxue Ji)",
-          "author": {
-            "@type": "Person",
-            "name": "Tam Mao"
-          },
-          "inLanguage": "vi",
-          "description": "Từ lời tựa đầy yêu thương của người cha Trần Tự Khánh về cô con gái thứ hai Trần Mậu Bình, Náo học ký mở ra những trang viết dí dỏm về thời đi học và nếp nhà ấm áp của Tam Mao.",
           "url": "https://piepub.net"
         }
       }

@@ -3048,6 +3048,12 @@ export const BOOK_PRICING = {
   "ban-tron-tu-than": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 393343, "rawWordCountFormatted": "393.343 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (150k - 500k chữ)"},
   "ac-ma-cong-ngu": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 1629350, "rawWordCountFormatted": "1.629.350 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
   "bo-sach-du-bao-xu-huong-tien-phong-tron-bo-9-quyen": {"price": 100000, "priceDisplay": "100.000 đ", "isFree": false, "rawWordCount": 976163, "rawWordCountFormatted": "976.163 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 3 (500k - 1M chữ)"},
+  "quai-dao-ho-tong-nhan": {"price": 100000, "priceDisplay": "100.000 đ", "isFree": false, "rawWordCount": 774002, "rawWordCountFormatted": "774.002 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 3 (500k - 1M chữ)"},
+  "thien-ha-tang-cuc": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 2274014, "rawWordCountFormatted": "2.274.014 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "thap-tu-nien-liep-quy-nhan": {"price": 100000, "priceDisplay": "100.000 đ", "isFree": false, "rawWordCount": 883325, "rawWordCountFormatted": "883.325 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 3 (500k - 1M chữ)"},
+  "vinh-quang-hinh-canh": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 2520379, "rawWordCountFormatted": "2.520.379 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "am-son-chu-tro": {"price": 100000, "priceDisplay": "100.000 đ", "isFree": false, "rawWordCount": 605454, "rawWordCountFormatted": "605.454 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 3 (500k - 1M chữ)"},
+  "dai-quyen-bang-dang-hoa-kieu-so-mot-vuon-ra-khoi-chau-a": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 182423, "rawWordCountFormatted": "182.423 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1B (150k - 300k chữ)"},
 };
 
 /**

@@ -1,3 +1,9 @@
+import { daiQuyenBangDangHoaKieuSoMotVuonRaKhoiChauA } from './novels/daiQuyenBangDangHoaKieuSoMotVuonRaKhoiChauA.js';
+import { amSonChuTro } from './novels/amSonChuTro.js';
+import { vinhQuangHinhCanh } from './novels/vinhQuangHinhCanh.js';
+import { thapTuNienLiepQuyNhan } from './novels/thapTuNienLiepQuyNhan.js';
+import { thienHaTangCuc } from './novels/thienHaTangCuc.js';
+import { quaiDaoHoTongNhan } from './novels/quaiDaoHoTongNhan.js';
 import { hanThienTu } from './novels/hanThienTu.js';
 import { daoQuan } from './novels/daoQuan.js';
 import { doThiAmDuongSu } from './novels/doThiAmDuongSu.js';
@@ -418,6 +424,12 @@ import { kiemLai } from './novels/kiemLai.js';
 import { daiKichDoi } from './novels/daiKichDoi.js';
 
 export const BOOKS = [
+  daiQuyenBangDangHoaKieuSoMotVuonRaKhoiChauA,
+  amSonChuTro,
+  vinhQuangHinhCanh,
+  thapTuNienLiepQuyNhan,
+  thienHaTangCuc,
+  quaiDaoHoTongNhan,
   hanThienTu,
   daoQuan,
   doThiAmDuongSu,
