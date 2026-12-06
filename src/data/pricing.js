@@ -3054,6 +3054,15 @@ export const BOOK_PRICING = {
   "vinh-quang-hinh-canh": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 2520379, "rawWordCountFormatted": "2.520.379 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
   "am-son-chu-tro": {"price": 100000, "priceDisplay": "100.000 đ", "isFree": false, "rawWordCount": 605454, "rawWordCountFormatted": "605.454 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 3 (500k - 1M chữ)"},
   "dai-quyen-bang-dang-hoa-kieu-so-mot-vuon-ra-khoi-chau-a": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 182423, "rawWordCountFormatted": "182.423 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1B (150k - 300k chữ)"},
+  "chuong-dang-phan-quan": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 3148675, "rawWordCountFormatted": "3.148.675 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "mi-anh-than-bo-toan-3-tap": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 381414, "rawWordCountFormatted": "381.414 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (300k - 500k chữ)"},
+  "trung-quoc-co-dai-di-van-luc": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 108887, "rawWordCountFormatted": "108.887 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "trung-quoc-co-dai-di-van-luc-2": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 106213, "rawWordCountFormatted": "106.213 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "trung-quoc-co-dai-di-van-luc-3": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 109036, "rawWordCountFormatted": "109.036 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "tao-thu-linh": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 223714, "rawWordCountFormatted": "223.714 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1B (150k - 300k chữ)"},
+  "o-bon-ky-nghin-nam-huyet-chu-tai-lam": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 125304, "rawWordCountFormatted": "125.304 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "da-cuoi-ma-quai": {"price": 80000, "priceDisplay": "80.000 đ", "isFree": false, "rawWordCount": 321876, "rawWordCountFormatted": "321.876 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 2 (300k - 500k chữ)"},
+  "dia-thiet-quy-su": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 2520735, "rawWordCountFormatted": "2.520.735 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
 };
 
 /**

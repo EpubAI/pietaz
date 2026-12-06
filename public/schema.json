@@ -7,11 +7,155 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 424,
+    "numberOfItems": 433,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Địa Thiết Quỷ Sự",
+          "alternateName": "地铁诡事 (Ditie Guishi)",
+          "author": {
+            "@type": "Person",
+            "name": "Dạ Hắc Vũ"
+          },
+          "inLanguage": "vi",
+          "description": "Những đường hầm sâu dưới lòng thành phố luôn ẩn chứa âm khí và tai nạn khó lý giải từ thuở khởi công. Trên chuyến tàu điện ngầm cuối đêm, cánh cửa bất ngờ đóng sập lại nhốt chặt cậu sinh viên cùng một bé gái bê bết máu qua suốt bảy nhà ga.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "name": "Đá Cười Ma Quái",
+          "alternateName": "嬗变 / 笑石 (Xiaoshi)",
+          "author": {
+            "@type": "Person",
+            "name": "Hô Diên Vân"
+          },
+          "inLanguage": "vi",
+          "description": "Giấc mơ lặp đi lặp lại về cô bạn cùng lớp mặc áo len đỏ vẫy tay từ biệt trước bức tường đá da hổ loang lổ cuối thu, cùng luồng khí lạnh buốt dưới tán rừng im phăng phắc mở ra bí ẩn kinh hoàng từ thập niên 90.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Book",
+          "name": "Ô Bồn Ký: Nghìn Năm Huyết Chú Tái Lâm",
+          "alternateName": "乌盆记：千年血咒再临 (Wupenji)",
+          "author": {
+            "@type": "Person",
+            "name": "Hô Diên Vân"
+          },
+          "inLanguage": "vi",
+          "description": "Lấy cảm hứng từ vở tạp kịch thời Nguyên 'Đinh Đinh Đương Đương Bồn Nhi Quỷ' — một trong những vụ án rợn người bậc nhất lịch sử Trung Hoa — lời nguyền nghìn năm của chiếc chậu đen bất ngờ tái hiện giữa ký túc xá sinh viên thời hiện đại.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Book",
+          "name": "Tảo Thử Lĩnh",
+          "alternateName": "扫鼠岭 (Saoshuling)",
+          "author": {
+            "@type": "Person",
+            "name": "Hô Diên Vân"
+          },
+          "inLanguage": "vi",
+          "description": "Tiếng kèn harmonica đột ngột vang lên rồi tắt lịm giữa màn mưa thu mười giờ đêm, kéo Lý Chí Dũng và người bạn cũ Lâm Hương Mính tại Vọng Nguyệt Viên vào vòng xoáy của những vụ án mạng liên hoàn mang bóng ma quá khứ tại Tảo Thử Lĩnh.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Book",
+          "name": "Trung Quốc Cổ Đại Dị Văn Lục 3",
+          "alternateName": "中国古代异闻录 3 (Zhongguo Gudai Yiwenlu 3)",
+          "author": {
+            "@type": "Person",
+            "name": "Hô Diên Vân"
+          },
+          "inLanguage": "vi",
+          "description": "Từ điển tích rợn người về 'người hóa hổ', ma trành dẫn đường cho đến chân tướng vụ án mạng tại ngôi cổ tự ngoài Địa An Môn, Hô Diên Vân tiếp tục bóc tách những tầng sương mù văn hóa ẩn giấu sau các ghi chép cổ xưa.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "Book",
+          "name": "Trung Quốc Cổ Đại Dị Văn Lục 2",
+          "alternateName": "中国古代异闻录 2 (Zhongguo Gudai Yiwenlu 2)",
+          "author": {
+            "@type": "Person",
+            "name": "Hô Diên Vân"
+          },
+          "inLanguage": "vi",
+          "description": "Thi thể bỗng dưng biến mất, cái đầu tự di chuyển, vụ án thuyền rỗng niên hiệu Gia Khánh và 'Sherlock Holmes phương Đông': Hô Diên Vân dùng phương pháp suy luận diễn dịch để giải mã những 'quỷ án bất khả thi' trong sử sách cổ.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "item": {
+          "@type": "Book",
+          "name": "Trung Quốc Cổ Đại Dị Văn Lục",
+          "alternateName": "中国古代异闻录 (Zhongguo Gudai Yiwenlu)",
+          "author": {
+            "@type": "Person",
+            "name": "Hô Diên Vân"
+          },
+          "inLanguage": "vi",
+          "description": "Từ góc nhìn của một nhà văn trinh thám và sử học, Hô Diên Vân bước vào kho tàng bút ký cổ đại Trung Hoa để giải mã hàng loạt truyền thuyết kỳ bí như bí ẩn 'cản thi' cuối Thanh đầu Dân Quốc bằng logic khoa học và tư liệu lịch sử sắc bén.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "item": {
+          "@type": "Book",
+          "name": "Mị Ảnh Thần Bộ (Toàn 3 Tập)",
+          "alternateName": "魅影神捕 (Meiying Shenbu)",
+          "author": {
+            "@type": "Person",
+            "name": "Vương Kha"
+          },
+          "inLanguage": "vi",
+          "description": "Dưới vương triều Đại Thế đầy sóng gió, Quỷ Bộ Lê Tư phá án quỷ quyệt cùng Thanh Phong Thần Bộ Mông Duệ mang vết bớt xanh và thanh đao 'Tử Thần' lần theo dấu vết kẻ áo choàng đen trên gốc hòe cổ trăm năm để giải mã những kỳ án rợn người.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "item": {
+          "@type": "Book",
+          "name": "Chưởng Đăng Phán Quan",
+          "alternateName": "掌灯判官 (Zhangdeng Panguan)",
+          "author": {
+            "@type": "Person",
+            "name": "Sa Lạp Cổ Tư"
+          },
+          "inLanguage": "vi",
+          "description": "Bị tên ác bá Lưu Đức An đánh thừa sống thiếu chết ngay tại Tiểu Khế Viên của Vũ Triệt Thư Viện chỉ vì vô tình giẫm trúng chân, chàng 'ngốc' Từ Chí Khung bất ngờ thức tỉnh ký ức xuyên không và bước vào cuộc đấu trí sinh tử với cả thứ tử Hình Bộ Thượng Thư.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
         "item": {
           "@type": "Book",
           "name": "Đại Quyên: Băng đảng Hoa kiều số một vươn ra khỏi châu Á",
@@ -27,7 +171,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 11,
         "item": {
           "@type": "Book",
           "name": "Âm Sơn Chú Trớ",
@@ -43,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "Vinh Quang Hình Cảnh",
@@ -59,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "Thập Tứ Niên Liệp Quỷ Nhân",
@@ -75,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "Thiên Hạ Tàng Cục",
@@ -91,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Quái Đạo Hồ Tông Nhân",
@@ -107,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "Hán Thiên Tử",
@@ -123,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "Đạo Quân",
@@ -139,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "Đô Thị Âm Dương Sư",
@@ -155,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Bàn Tròn Tử Thần",
@@ -171,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Ác Ma Công Ngụ",
@@ -187,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Bộ Sách Dự Báo Xu Hướng Tiên Phong (Trọn Bộ 9 Quyển)",
@@ -203,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Chào Mừng Tới Thành Phố Quy Tắc",
@@ -219,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Cảnh Sát Hình Sự Trần Mãnh: Tổ Điều Tra Án Đặc Biệt (Trọn bộ 3 tập)",
@@ -235,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Cổ Miếu Cấm Địa",
@@ -251,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Ngũ Hành Thiên",
@@ -267,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Não Động Tam Quốc",
@@ -283,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Sư Phụ Của Ta Là Quan Tài",
@@ -299,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Thái Bình Khách Sạn",
@@ -315,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Titan Không Tiếng Người",
@@ -331,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Đạo Trưởng, Thời Đại Biến Rồi",
@@ -347,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Độc Giác Thú",
@@ -363,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Ở Cùng Ta",
@@ -379,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Ác Ý — Trung Kiên và Sa Ngã 1",
@@ -395,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Can Trường — Trung Kiên và Sa Ngã 2",
@@ -411,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Điêu Tàn — Trung Kiên và Sa Ngã 3",
@@ -422,150 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Các phe phái tiến sâu vào vùng hoang dã phương bắc và pháo đài khổng lồ Murias của Người Khổng Lồ, nơi Corban tìm kiếm chị gái Cywen và những báu vật cổ xưa quyết định vận mệnh thế giới.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 27,
-        "item": {
-          "@type": "Book",
-          "name": "Thịnh Nộ — Trung Kiên và Sa Ngã 4",
-          "alternateName": "Wrath (The Faithful and the Fallen #4)",
-          "author": {
-            "@type": "Person",
-            "name": "John Gwynne"
-          },
-          "inLanguage": "vi",
-          "description": "Sau khi pháo đài Drassil thất thủ, Veradis rơi xuống dòng sông băng giá và Corban tập hợp tàn quân chuẩn bị cho trận quyết chiến cuối cùng giữa Trung Kiên và Sa Ngã.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 28,
-        "item": {
-          "@type": "Book",
-          "name": "Khánh Dư Niên",
-          "alternateName": "庆余年 (Qing Yu Nian)",
-          "author": {
-            "@type": "Person",
-            "name": "Miêu Nị"
-          },
-          "inLanguage": "vi",
-          "description": "Chàng thanh niên mắc bệnh nhược cơ nặng Phạm Thận bất ngờ tái sinh thành Phạm Nhàn tại cảng Đạm Châu thuộc Khánh Quốc, bước vào hành trình đấu trí kinh thiên động địa từ kinh thành đến bí mật của Thần Miếu.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 29,
-        "item": {
-          "@type": "Book",
-          "name": "Đại Đạo Triều Thiên",
-          "alternateName": "大道朝天 (Dadao Chaotian)",
-          "author": {
-            "@type": "Person",
-            "name": "Miêu Nị"
-          },
-          "inLanguage": "vi",
-          "description": "Làm người rồi lại muốn thành tiên, sống dưới đất mà cứ đòi lên trời. Trên đại lục Triều Thiên mây mù bao phủ, hành trình tu đạo lạnh lùng mà đầy khí phách của Tỉnh Cửu bắt đầu.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 30,
-        "item": {
-          "@type": "Book",
-          "name": "Dị Tủng",
-          "alternateName": "异悚 (Yisong)",
-          "author": {
-            "@type": "Person",
-            "name": "Hắc Sắc Hỏa Chủng"
-          },
-          "inLanguage": "vi",
-          "description": "Tỉnh dậy giữa phòng khách tối om với cảm giác có thứ gì đó đang nhìn chằm chằm từ trên đỉnh đầu, cùng cái chết tàn nhẫn của Tạ Tiểu Hào mở ra chuỗi sự kiện kinh hoàng không lời giải.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 31,
-        "item": {
-          "@type": "Book",
-          "name": "Ma Quỷ Khảo Quyển",
-          "alternateName": "魔鬼考卷 (Mogui Kaojuan)",
-          "author": {
-            "@type": "Person",
-            "name": "Hắc Sắc Hỏa Chủng"
-          },
-          "inLanguage": "vi",
-          "description": "Giữa kỳ thi Đại học trời đổ mưa sấm chớp, hình đầu lâu trên tờ đề thi của Cao Ảnh bỗng biến thành thật, kéo cả phòng thi vào lớp học kinh dị lập lòe ánh nến với những bài kiểm tra sinh tử.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 32,
-        "item": {
-          "@type": "Book",
-          "name": "Địa Ngục Công Ngụ",
-          "alternateName": "地狱公寓 (Diyu Gongyu)",
-          "author": {
-            "@type": "Person",
-            "name": "Hắc Sắc Hỏa Chủng"
-          },
-          "inLanguage": "vi",
-          "description": "Khi dòng chữ viết bằng máu tươi hiện lên trên bức tường trắng của phòng khách, Lý Ẩn biết rằng mình lại phải bước vào một nhiệm vụ sinh tử mới của tòa chung cư địa ngục.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 33,
-        "item": {
-          "@type": "Book",
-          "name": "Địa Ngục Điện Ảnh Viện",
-          "alternateName": "地狱电影院 (Diyu Dianyingyuan)",
-          "author": {
-            "@type": "Person",
-            "name": "Hắc Sắc Hỏa Chủng"
-          },
-          "inLanguage": "vi",
-          "description": "Trở thành diễn viên bất đắc dĩ trong những bộ phim kinh dị đời thực nơi cái chết là thật, Diệp Tưởng phải đóng hết bộ phim này tới bộ phim khác để tích lũy đủ mười nghìn Phiếu Chuộc Mạng.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 34,
-        "item": {
-          "@type": "Book",
-          "name": "Tá Âm Thọ",
-          "alternateName": "借阴寿 (Jie Yinshou)",
-          "author": {
-            "@type": "Person",
-            "name": "Ngũ Đấu Mễ"
-          },
-          "inLanguage": "vi",
-          "description": "Lý Nhất Lưỡng từ nhỏ mất mẹ, năm mười tám tuổi gia đình xảy ra biến cố kinh thiên khi bàn tay người ông nội đã chết bỗng bóp chặt lấy cổ tay cậu trước quan tài.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Tá Âm Thọ 2",
-          "alternateName": "借阴寿2 (Jie Yinshou 2)",
-          "author": {
-            "@type": "Person",
-            "name": "Ngũ Đấu Mễ"
-          },
-          "inLanguage": "vi",
-          "description": "Lưu Trường Sinh — đứa trẻ được rạch bụng mẹ lôi ra khi mẹ đã tắt thở ở vùng giáp ranh Kiềm – Vân — chỉ vì một đêm quên mặc áo liệm đi ngủ đã đánh thức những thế lực quái dị ngoài sân.",
           "url": "https://piepub.net"
         }
       }
