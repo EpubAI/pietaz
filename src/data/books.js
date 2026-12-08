@@ -1,3 +1,24 @@
+import { danOngKhongTheNgheo2 } from './novels/danOngKhongTheNgheo2.js';
+import { danOngKhongTheNgheo } from './novels/danOngKhongTheNgheo.js';
+import { amGianThanTham } from './novels/amGianThanTham.js';
+import { amGianThuongNhan } from './novels/amGianThuongNhan.js';
+import { truongGiangTranThiNhan } from './novels/truongGiangTranThiNhan.js';
+import { quocGiaBaoTangQuyenThuong } from './novels/quocGiaBaoTangQuyenThuong.js';
+import { phongSinhThuyKhoi } from './novels/phongSinhThuyKhoi.js';
+import { nhungNamToiLamMoKimHieuUy } from './novels/nhungNamToiLamMoKimHieuUy.js';
+import { nhapLiemSu } from './novels/nhapLiemSu.js';
+import { liepToiThanTham } from './novels/liepToiThanTham.js';
+import { changQuyThuKy } from './novels/changQuyThuKy.js';
+import { phamNhanSach } from './novels/phamNhanSach.js';
+import { daiTuyetVoNgan } from './novels/daiTuyetVoNgan.js';
+import { thuongThienTaiThuong } from './novels/thuongThienTaiThuong.js';
+import { runRayOViDoCao } from './novels/runRayOViDoCao.js';
+import { neNhat } from './novels/neNhat.js';
+import { mocDot } from './novels/mocDot.js';
+import { menhVan } from './novels/menhVan.js';
+import { matTroiTrenCaoNguyenTangNa } from './novels/matTroiTrenCaoNguyenTangNa.js';
+import { bayChimSeDen } from './novels/bayChimSeDen.js';
+import { biThuTinhUy } from './novels/biThuTinhUy.js';
 import { doQuySu } from './novels/doQuySu.js';
 import { xichTamTuanThien } from './novels/xichTamTuanThien.js';
 import { vanVuongVaDutTuyetTrieuDucPhatPiepubNet } from './novels/vanVuongVaDutTuyetTrieuDucPhatPiepubNet.js';
@@ -473,6 +494,27 @@ import { kiemLai } from './novels/kiemLai.js';
 import { daiKichDoi } from './novels/daiKichDoi.js';
 
 export const BOOKS = [
+  danOngKhongTheNgheo2,
+  danOngKhongTheNgheo,
+  amGianThanTham,
+  amGianThuongNhan,
+  truongGiangTranThiNhan,
+  quocGiaBaoTangQuyenThuong,
+  phongSinhThuyKhoi,
+  nhungNamToiLamMoKimHieuUy,
+  nhapLiemSu,
+  liepToiThanTham,
+  changQuyThuKy,
+  phamNhanSach,
+  daiTuyetVoNgan,
+  thuongThienTaiThuong,
+  runRayOViDoCao,
+  neNhat,
+  mocDot,
+  menhVan,
+  matTroiTrenCaoNguyenTangNa,
+  bayChimSeDen,
+  biThuTinhUy,
   doQuySu,
   xichTamTuanThien,
   vanVuongVaDutTuyetTrieuDucPhatPiepubNet,
