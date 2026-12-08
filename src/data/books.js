@@ -1,3 +1,43 @@
+import { doQuySu } from './novels/doQuySu.js';
+import { xichTamTuanThien } from './novels/xichTamTuanThien.js';
+import { vanVuongVaDutTuyetTrieuDucPhatPiepubNet } from './novels/vanVuongVaDutTuyetTrieuDucPhatPiepubNet.js';
+import { thuongThanhAThoPiepubNet } from './novels/thuongThanhAThoPiepubNet.js';
+import { thienLyGiangSonDo } from './novels/thienLyGiangSonDo.js';
+import { sonHaiBiVanLuc } from './novels/sonHaiBiVanLuc.js';
+import { quyXa } from './novels/quyXa.js';
+import { phienToi } from './novels/phienToi.js';
+import { myThucCungUngThuong } from './novels/myThucCungUngThuong.js';
+import { matMaCoMo } from './novels/matMaCoMo.js';
+import { muuSatPhapTac } from './novels/muuSatPhapTac.js';
+import { lamUyenHanh } from './novels/lamUyenHanh.js';
+import { luyenHonPhapTac } from './novels/luyenHonPhapTac.js';
+import { longThanhTamBoKhuc } from './novels/longThanhTamBoKhuc.js';
+import { linhQuanDaHanh } from './novels/linhQuanDaHanh.js';
+import { honTaiTamQuocDuongQuanPhiet } from './novels/honTaiTamQuocDuongQuanPhiet.js';
+import { chungTaDaLamSaoThe } from './novels/chungTaDaLamSaoThe.js';
+import { chienTranhGianDiep } from './novels/chienTranhGianDiep.js';
+import { voHanThuQuang } from './novels/voHanThuQuang.js';
+import { hongHoangLich } from './novels/hongHoangLich.js';
+import { nhatKyTayDu } from './novels/nhatKyTayDu.js';
+import { ngoKhongTruyen } from './novels/ngoKhongTruyen.js';
+import { cuuChauVuTruyenThuyet } from './novels/cuuChauVuTruyenThuyet.js';
+import { amDaTuongChi } from './novels/amDaTuongChi.js';
+import { danDieuCucDiVanLucHauTruyen } from './novels/danDieuCucDiVanLucHauTruyen.js';
+import { danDieuCucDiVanLucChuongCuoi } from './novels/danDieuCucDiVanLucChuongCuoi.js';
+import { danQuocDaoMoVangSu } from './novels/danQuocDaoMoVangSu.js';
+import { truyenKyTheGioiChiTrungChauCuBien } from './novels/truyenKyTheGioiChiTrungChauCuBien.js';
+import { ngoTaDichTuGiaButKy } from './novels/ngoTaDichTuGiaButKy.js';
+import { haNamDuong } from './novels/haNamDuong.js';
+import { dungGiaDaiMaoHiemHoangTuyenThuKy } from './novels/dungGiaDaiMaoHiemHoangTuyenThuKy.js';
+import { tuVongTuanHoan } from './novels/tuVongTuanHoan.js';
+import { thienKhanhUngLiep } from './novels/thienKhanhUngLiep.js';
+import { thienKhanhTruyPhi } from './novels/thienKhanhTruyPhi.js';
+import { thienKhanhBaoTang } from './novels/thienKhanhBaoTang.js';
+import { ngaDichLanCuThiYeuQuai } from './novels/ngaDichLanCuThiYeuQuai.js';
+import { mucDaQuySu } from './novels/mucDaQuySu.js';
+import { meHangConLonKhu } from './novels/meHangConLonKhu.js';
+import { hungTrachManhQuy } from './novels/hungTrachManhQuy.js';
+import { hoatKienQuyVuDaYeuDam } from './novels/hoatKienQuyVuDaYeuDam.js';
 import { diaThietQuySu } from './novels/diaThietQuySu.js';
 import { daCuoiMaQuai } from './novels/daCuoiMaQuai.js';
 import { oBonKyNghinNamHuyetChuTaiLam } from './novels/oBonKyNghinNamHuyetChuTaiLam.js';
@@ -433,6 +473,46 @@ import { kiemLai } from './novels/kiemLai.js';
 import { daiKichDoi } from './novels/daiKichDoi.js';
 
 export const BOOKS = [
+  doQuySu,
+  xichTamTuanThien,
+  vanVuongVaDutTuyetTrieuDucPhatPiepubNet,
+  thuongThanhAThoPiepubNet,
+  thienLyGiangSonDo,
+  sonHaiBiVanLuc,
+  quyXa,
+  phienToi,
+  myThucCungUngThuong,
+  matMaCoMo,
+  muuSatPhapTac,
+  lamUyenHanh,
+  luyenHonPhapTac,
+  longThanhTamBoKhuc,
+  linhQuanDaHanh,
+  honTaiTamQuocDuongQuanPhiet,
+  chungTaDaLamSaoThe,
+  chienTranhGianDiep,
+  voHanThuQuang,
+  hongHoangLich,
+  nhatKyTayDu,
+  ngoKhongTruyen,
+  cuuChauVuTruyenThuyet,
+  amDaTuongChi,
+  danDieuCucDiVanLucHauTruyen,
+  danDieuCucDiVanLucChuongCuoi,
+  danQuocDaoMoVangSu,
+  truyenKyTheGioiChiTrungChauCuBien,
+  ngoTaDichTuGiaButKy,
+  haNamDuong,
+  dungGiaDaiMaoHiemHoangTuyenThuKy,
+  tuVongTuanHoan,
+  thienKhanhUngLiep,
+  thienKhanhTruyPhi,
+  thienKhanhBaoTang,
+  ngaDichLanCuThiYeuQuai,
+  mucDaQuySu,
+  meHangConLonKhu,
+  hungTrachManhQuy,
+  hoatKienQuyVuDaYeuDam,
   diaThietQuySu,
   daCuoiMaQuai,
   oBonKyNghinNamHuyetChuTaiLam,
