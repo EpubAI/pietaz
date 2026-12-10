@@ -7,11 +7,75 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 494,
+    "numberOfItems": 498,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
+        "item": {
+          "@type": "Book",
+          "name": "Địa Ngục Truyền Thông",
+          "alternateName": "地狱传媒 (Diyu Chuanmei)",
+          "author": {
+            "@type": "Person",
+            "name": "Trần Tiệm"
+          },
+          "inLanguage": "vi",
+          "description": "Tờ Nhật báo Đô thị Thương Thành bất ngờ đăng tải dòng tin lạnh gáy: '18:30 hôm nay, Tô Nghê sẽ chết tại Quảng trường Tài Phú', và đúng giờ khắc ấy cô gái thực sự rơi lầu tử vong trước mắt thiếu gia Chu Mộc. Kinh hoàng hơn cả là ngay nửa đêm hôm đó, Tô Nghê — người đáng lẽ đã chết suốt mười năm trước trong một trận hỏa hoạn — lại gõ cửa phòng anh giữa cơn mưa giông.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "name": "Phố Thi Lạnh: Đồ Tể Không Mặt",
+          "alternateName": "尸冷街：无面屠夫 (Shilengjie: Wumian Tufu)",
+          "author": {
+            "@type": "Person",
+            "name": "Hắc Nhãn Quyển"
+          },
+          "inLanguage": "vi",
+          "description": "Tỉnh giấc sau một đêm ngủ vùi trên chiếc giường xa hoa bỗng thấy mình bị ném nằm sõng soài trước cổng Phân cục Tây Ngạn trên Đảo Khu, gã thiếu gia ngông nghênh mang trí nhớ siêu phàm buộc phải bắt tay với đội trưởng phá án lạnh lùng Hình Tỉnh. Từ tấm thẻ chỉ điểm chỗ giấu ma túy trong đèn chùm tới vụ 'Xác không lỗ' trong đêm mưa, bóng ma Đồ Tể Không Mặt chính thức lộ diện.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Book",
+          "name": "Mưu Sát Cấm Kỵ",
+          "alternateName": "谋杀禁忌 (Mousha Jinji)",
+          "author": {
+            "@type": "Person",
+            "name": "Hắc Nhãn Quyển"
+          },
+          "inLanguage": "vi",
+          "description": "Thế gian vốn chẳng có ma quỷ, mọi vụ án khoác áo 'quỷ gọi cơm', nuôi tiểu quỷ hay bùa ngải giết người đều để lại dấu vết vật lý không thể chối cãi. Là cựu sinh viên xuất sắc chuyên ngành dấu vết học bị đuổi khỏi học viện cảnh sát vì hàm oan, Phương Hàm lăn lộn dưới đáy xã hội và lần lượt bóc trần những màn mưu sát rợn người.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Book",
+          "name": "Côn Luân",
+          "alternateName": "昆仑 (Kunlun)",
+          "author": {
+            "@type": "Person",
+            "name": "Phượng Ca"
+          },
+          "inLanguage": "vi",
+          "description": "Giữa buổi giao thời Nam Tống – Nguyên Mông đầy binh lửa từ Đại Ba Sơn tới Kiếm Môn Quan hiểm trở, chàng thiếu niên mang mối thù sát phụ Lương Tiêu lạc bước vào Thiên Cơ Cung và phá giải Thiên Cơ Thập Toán huyền bí. Từ đây, toán học, thiên văn và võ học đỉnh cao hòa quyện tạo nên hành trình kiêu ngạo, ngang tàng mà đầy bi kịch giữa giang hồ và chiến trận Tương Dương.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
         "item": {
           "@type": "Book",
           "name": "Đàn Ông Không Thể Nghèo 2",
@@ -27,7 +91,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 6,
         "item": {
           "@type": "Book",
           "name": "Đàn Ông Không Thể Nghèo",
@@ -43,7 +107,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 7,
         "item": {
           "@type": "Book",
           "name": "Âm Gian Thần Thám",
@@ -59,7 +123,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 8,
         "item": {
           "@type": "Book",
           "name": "Âm Gian Thương Nhân",
@@ -75,7 +139,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 9,
         "item": {
           "@type": "Book",
           "name": "Trường Giang Trấn Thi Nhân",
@@ -91,7 +155,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 10,
         "item": {
           "@type": "Book",
           "name": "Quốc Gia Bảo Tàng (Quyển Thượng)",
@@ -107,7 +171,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 11,
         "item": {
           "@type": "Book",
           "name": "Phong Sinh Thủy Khởi",
@@ -123,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "Những Năm Tôi Làm Mô Kim Hiệu Úy",
@@ -139,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "Nhập Liễm Sư",
@@ -155,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "Liệp Tội Thần Thám",
@@ -171,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Chàng Quỷ Thủ Ký",
@@ -187,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "Phàm Nhân Sách",
@@ -203,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "Đại Tuyết Vô Ngân",
@@ -219,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "Thương Thiên Tại Thượng",
@@ -235,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Run Rẩy Ở Vĩ Độ Cao",
@@ -251,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Nê Nhật",
@@ -267,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Mộc Đột",
@@ -283,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Mệnh Vận",
@@ -299,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Mặt Trời Trên Cao Nguyên Tang Na",
@@ -315,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Bầy Chim Sẻ Đen",
@@ -331,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Bí Thư Tỉnh Ủy",
@@ -347,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Độ Quỷ Sư",
@@ -363,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Xích Tâm Tuần Thiên",
@@ -379,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Vấn Vương Và Dứt Tuyệt",
@@ -395,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Thương Thành",
@@ -411,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Thiên Lý Giang Sơn Đồ",
@@ -427,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 27,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Sơn Hải Bí Văn Lục",
@@ -443,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Quỷ Xá",
@@ -459,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Phiến Tội",
@@ -475,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 30,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Mỹ Thực Cung Ứng Thương",
@@ -491,7 +555,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 31,
+        "position": 35,
         "item": {
           "@type": "Book",
           "name": "Mật Mã Cổ Mộ",
@@ -502,70 +566,6 @@
           },
           "inLanguage": "vi",
           "description": "Một tên trộm mộ từng tung hoành từ lòng chảo Tarim tới đỉnh Everest bất ngờ được Trương Nghị giải thoát khỏi nhà tù cùng bốn đồng đội đặc biệt để tiến vào dãy núi Long Thủ truy tìm kho báu và mật mã cổ mộ bị chôn vùi hàng nghìn năm.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 32,
-        "item": {
-          "@type": "Book",
-          "name": "Mưu Sát Pháp Tắc",
-          "alternateName": "谋杀法则 (Mousha Faze)",
-          "author": {
-            "@type": "Person",
-            "name": "Hắc Nhãn Khuyên"
-          },
-          "inLanguage": "vi",
-          "description": "Là một giáo sư chuyên ngành trinh sát chẳng bao giờ tin vào ma quỷ, vị giảng viên họ Lý bấm vào chuyên mục Liên Bồng Quỷ Thoại trên diễn đàn Thiên Nhai và đối mặt với hàng loạt hiện trường rùng rợn như vụ mất tích chuyến xe 330 và khu rừng tự sát treo đầy bù nhìn rơm.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 33,
-        "item": {
-          "@type": "Book",
-          "name": "Lâm Uyên Hành",
-          "alternateName": "临渊行 (Linyuan Xing)",
-          "author": {
-            "@type": "Person",
-            "name": "Trạch Trư"
-          },
-          "inLanguage": "vi",
-          "description": "Tại nước Nguyên Sóc nơi trường học Tường Tự san sát và văn khí đại nho vút thẳng lên trời cao khi Quỷ Thị mở giữa Thiên Thị Viên, thiếu niên Tô Vân cùng Cừu Thủy Kính bước vào hành trình khám phá bí mật 'thư sinh – yêu ma – thần ma' rúng động thiên địa.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 34,
-        "item": {
-          "@type": "Book",
-          "name": "Luyện Hồn Pháp Tắc",
-          "alternateName": "炼魂法则 (Lianhun Faze)",
-          "author": {
-            "@type": "Person",
-            "name": "Đạo Môn Lão Cửu"
-          },
-          "inLanguage": "vi",
-          "description": "Giữa vùng cấm địa Rừng Mê Thất của Tô Á Lạp Vương Triều nơi thánh thú Vu Giao trú ngụ, chàng trai trầm tĩnh Trần Mộ ẩn mình sau đoàn xe Thương hội Dong Binh bất ngờ phải ra tay ngăn cản tai họa diệt đoàn từ gã cường giả kiêu ngạo Thanh Y.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 35,
-        "item": {
-          "@type": "Book",
-          "name": "Long Thành Tam Bộ Khúc",
-          "alternateName": "龙城三部曲 (Longcheng Sanbuqu)",
-          "author": {
-            "@type": "Person",
-            "name": "Địch An"
-          },
-          "inLanguage": "vi",
-          "description": "Giữa thành phố công nghiệp phương Bắc mang tên Long Thành có mùa đông lạnh cắt da và chiều tà sập xuống từ bốn giờ, ba anh chị em họ Trịnh — Tây Quyết, Đông Nghê, Nam Âm — cùng đi qua những vết thương, bí mật và tình thân không thể cắt lìa.",
           "url": "https://piepub.net"
         }
       }

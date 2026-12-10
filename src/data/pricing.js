@@ -3124,6 +3124,10 @@ export const BOOK_PRICING = {
   "am-gian-than-tham": {"price": 165000, "priceDisplay": "165.000 đ", "isFree": false, "rawWordCount": 1457068, "rawWordCountFormatted": "1.457.068 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
   "dan-ong-khong-the-ngheo": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 125695, "rawWordCountFormatted": "125.695 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
   "dan-ong-khong-the-ngheo-2": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 124554, "rawWordCountFormatted": "124.554 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "con-luan": {"price": 140000, "priceDisplay": "140.000 đ", "isFree": false, "rawWordCount": 999058, "rawWordCountFormatted": "999.058 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 3 (500k - 1M chữ)"},
+  "muu-sat-cam-ky": {"price": 150000, "priceDisplay": "150.000 đ", "isFree": false, "rawWordCount": 1097306, "rawWordCountFormatted": "1.097.306 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 4 (> 1M chữ)"},
+  "pho-thi-lanh-do-te-khong-mat": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 124966, "rawWordCountFormatted": "124.966 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
+  "dia-nguc-truyen-thong": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 159215, "rawWordCountFormatted": "159.215 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1B (150k - 300k chữ)"},
 };
 
 /**

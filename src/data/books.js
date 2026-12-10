@@ -1,3 +1,7 @@
+import { diaNgucTruyenThong } from './novels/diaNgucTruyenThong.js';
+import { phoThiLanhDoTeKhongMat } from './novels/phoThiLanhDoTeKhongMat.js';
+import { muuSatCamKy } from './novels/muuSatCamKy.js';
+import { conLuan } from './novels/conLuan.js';
 import { danOngKhongTheNgheo2 } from './novels/danOngKhongTheNgheo2.js';
 import { danOngKhongTheNgheo } from './novels/danOngKhongTheNgheo.js';
 import { amGianThanTham } from './novels/amGianThanTham.js';
@@ -494,6 +498,10 @@ import { kiemLai } from './novels/kiemLai.js';
 import { daiKichDoi } from './novels/daiKichDoi.js';
 
 export const BOOKS = [
+  diaNgucTruyenThong,
+  phoThiLanhDoTeKhongMat,
+  muuSatCamKy,
+  conLuan,
   danOngKhongTheNgheo2,
   danOngKhongTheNgheo,
   amGianThanTham,
