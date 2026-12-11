@@ -1,7 +1,7 @@
 # PIETAZ PRIVATE DEN — Thư Khố Bản Dịch & Đọc Thử Tiểu Thuyết Chọn Lọc
 
 > Website chính thức: https://piepub.net
-> Cập nhật lần cuối: 10/12/2026
+> Cập nhật lần cuối: 11/12/2026
 > Mô tả: Nền tảng giới thiệu và đọc thử bản dịch tiểu thuyết tinh hoa chất lượng cao sang tiếng Việt. Hỗ trợ đa dạng thể loại: Trinh thám, Kinh dị hiện sinh, Huyền thuật dân gian, Khoa học viễn tưởng, Tiên hiệp cổ phong, Văn học hiện thực và Kinh tế quản trị.
 
 ## Danh Mục Tác Phẩm Chọn Lọc (498 tác phẩm)
@@ -2809,9 +2809,9 @@
 ### 351. Blue (ブルー (Blue))
 - **Tác giả:** Hamanaka Aki
 - **Quy mô:** 53 chương (15.1 vạn chữ (150,647 chữ))
-- **Thể loại:** ngon-tinh, tam-ly
-- **Thành tựu & Giải thưởng:** Tiểu thuyết tâm lý thanh xuân tinh tế của Nhật Bản
-- **Tóm tắt:** Mang sắc xanh man mác của tuổi trẻ, 'Blue' ghi lại những rung động đầu đời, tình bạn và nỗi cô đơn dịu dàng của thế hệ lớn lên cùng thời đại Heisei (1989–2019).
+- **Thể loại:** trinh-tham, hien-thuc
+- **Thành tựu & Giải thưởng:** Tiểu thuyết trinh thám xã hội xuất sắc của Hamanaka Aki (Nhà xuất bản Kobunsha, 2019) · Tác giả đoạt Giải Hội Nhà văn Trinh thám Nhật Bản & Giải Oyabu Haruhiko
+- **Tóm tắt:** Sinh ra vào ngày đầu tiên của thời đại Heisei (8/1/1989) dưới cái tên 'Ao' (Blue) nhưng lại lớn lên như một bóng ma vô hộ tịch ngoài lề xã hội, gã thanh niên ấy qua đời đúng ngày Heisei khép lại (30/4/2019). Từ vùng quê nghèo Việt Nam năm 1997 qua thảm án diệt môn năm người ở Ome bên bờ sông Tama cho tới xác đôi nam nữ vô gia cư tại khu chung cư Tama New Town, cuộc truy tìm chân tướng của thanh tra Fujisaki Bungo và nữ hình sự Okunuki Ayano phơi bày mặt tối lạnh gáy của nước Nhật suốt ba thập kỷ.
 - **Đọc thử trực tuyến:** https://piepub.net
 
 ### 352. Bàn Cờ Lớn: Vị Thế Tối Thượng Của Mỹ Và Các Mệnh Lệnh Địa Chiến Lược (The Grand Chessboard: American Primacy and Its Geostrategic Imperatives)

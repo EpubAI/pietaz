@@ -3,24 +3,26 @@ export const blue = {
   "title": "Blue",
   "originalTitle": "ブルー (Blue)",
   "author": "Hamanaka Aki",
-  "authorBio": "Hamanaka Aki (浜中アキ) là tác giả văn học thanh xuân và tâm lý Nhật Bản.",
-  "updatedAt": "03/11/2026",
+  "authorBio": "Hamanaka Aki (葉真中顕, sinh năm 1976 tại Tokyo) là một trong những nhà văn trinh thám xã hội (shakai-ha mystery) xuất sắc nhất của Nhật Bản đương đại. Ông từng đoạt Giải Tân binh Văn học Trinh thám Nhật Bản lần thứ 16 với tác phẩm đầu tay Lost Care, cú đúp Giải Oyabu Haruhiko lần thứ 21 và Giải Hội Nhà văn Trinh thám Nhật Bản lần thứ 72 với Mặt Trời Đóng Băng (Itetsuku Taiyo), cùng Giải Văn học Watanabe Jun'ichi lần thứ 29 với Thiêu Đốt (Shakunetsu).",
+  "updatedAt": "11/12/2026",
   "categories": [
-    "ngon-tinh",
-    "tam-ly"
+    "trinh-tham",
+    "hien-thuc"
   ],
-  "category": "ngon-tinh",
+  "category": "trinh-tham",
   "wordCount": "15.1 vạn chữ (150,647 chữ)",
   "totalChapters": "53 chương (15.1 vạn chữ (150,647 chữ))",
   "cover": "./covers/blue.jpg",
-  "awards": "Tiểu thuyết tâm lý thanh xuân tinh tế của Nhật Bản",
-  "description": "Mang sắc xanh man mác của tuổi trẻ, 'Blue' ghi lại những rung động đầu đời, tình bạn và nỗi cô đơn dịu dàng của thế hệ lớn lên cùng thời đại Heisei (1989–2019).",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHamanaka Aki (浜中アキ) là cây bút văn học đương đại Nhật Bản được yêu thích nhờ lối viết tinh tế, nhạy cảm với những biến chuyển tâm lý tinh vi và không khí hoài niệm sâu lắng về nước Nhật thời kỳ Heisei. Các tác phẩm của tác giả thường mang nhịp điệu nhẹ nhàng nhưng để lại dư vị buồn man mác và day dứt dài lâu.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Từng có một thời đại mang tên Heisei. Thời đại ấy bắt đầu vào ngày 8 tháng 1 năm 1989 và kết thúc vào ngày 30 tháng 4 năm 2019, kéo dài ba mươi năm bốn tháng... Thế nhưng với nhiều người sinh ra và lớn lên tại quốc đảo này, đó là cả một bầu trời ký ức không thể thay thế.\" — Mở đầu đầy chất thơ và nỗi buồn dịu dàng, \"Blue\" nhuộm lên từng trang sách sắc xanh trong trẻo mà khắc khoải của tuổi trẻ.\n\nTác phẩm ghi lại những rung động đầu đời, tình bạn gắn bó, những lần vấp ngã và nỗi cô đơn khó gọi tên của thế hệ thanh niên lớn lên giữa ba thập kỷ đầy biến động của thời đại Heisei. Nhẹ nhàng, sâu lắng và đậm chất điện ảnh Nhật Bản.",
+  "awards": "Tiểu thuyết trinh thám xã hội xuất sắc của Hamanaka Aki (Nhà xuất bản Kobunsha, 2019) · Tác giả đoạt Giải Hội Nhà văn Trinh thám Nhật Bản & Giải Oyabu Haruhiko",
+  "description": "Sinh ra vào ngày đầu tiên của thời đại Heisei (8/1/1989) dưới cái tên 'Ao' (Blue) nhưng lại lớn lên như một bóng ma vô hộ tịch ngoài lề xã hội, gã thanh niên ấy qua đời đúng ngày Heisei khép lại (30/4/2019). Từ vùng quê nghèo Việt Nam năm 1997 qua thảm án diệt môn năm người ở Ome bên bờ sông Tama cho tới xác đôi nam nữ vô gia cư tại khu chung cư Tama New Town, cuộc truy tìm chân tướng của thanh tra Fujisaki Bungo và nữ hình sự Okunuki Ayano phơi bày mặt tối lạnh gáy của nước Nhật suốt ba thập kỷ.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nHamanaka Aki (葉真中顕, sinh năm 1976 tại Tokyo) được giới phê bình Nhật Bản xem là người kế thừa xuất sắc ngọn cờ trinh thám xã hội (shakai-ha mystery) từ những bậc thầy như Matsumoto Seicho hay Miyabe Miyuki. Ngay từ tiểu thuyết đầu tay Lost Care (2013), ông đã ẵm trọn Giải Tân binh Văn học Trinh thám Nhật Bản lần thứ 16 với đề tài an tử và gánh nặng chăm sóc người già. Đỉnh cao tiếp nối với Mặt Trời Đóng Băng (Itetsuku Taiyo) giành cú đúp Giải Oyabu Haruhiko lần thứ 21 và Giải Hội Nhà văn Trinh thám Nhật Bản lần thứ 72, trước khi Thiêu Đốt (Shakunetsu) mang về Giải Văn học Watanabe Jun'ichi lần thứ 29.\n\nXuất bản bởi Kobunsha vào tháng 4 năm 2019 — đúng thời điểm Nhật Bản chuẩn bị chuyển giao niên hiệu từ Heisei sang Reiwa — tiểu thuyết Blue (ブルー) được xem như bản tổng kết lạnh lùng và ám ảnh nhất về toàn bộ kỷ nguyên Heisei kéo dài ba mươi năm bốn tháng. Không né tránh những vết thương nhức nhối của xã hội hiện đại như trẻ em vô hộ tịch, bạo hành gia đình, nạn bóc lột lao động nhập cư và khoảng cách giàu nghèo sau bong bóng kinh tế, tác phẩm nhận được sự tán dương rộng rãi như một cột mốc trọng đại trong gia tài văn chương của Hamanaka Aki.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\n\"Có một người sinh ra đúng ngày Heisei bắt đầu, và qua đời đúng ngày Heisei khép lại.\" Chỉ bằng một câu mở đầu lạnh lùng trong Lời mở đầu, Hamanaka Aki lập tức đặt dấu hỏi nghi vấn lên toàn bộ ký ức của nhân vật chính: mẹ cậu bảo đặt tên cậu là 'Ao' (Blue) vì nhìn thấy khoảng trời xanh thẳm qua khung cửa sổ bệnh viện tư nhân ở Hiroo ngày 8/1/1989, thế nhưng hồ sơ khí tượng hôm ấy Tokyo lại mưa dầm suốt từ sáng đến tối. Tương tự như lời kể của cậu về đêm 25/12 năm Heisei thứ 15 chạy trốn giữa cơn bão tuyết bên sông Tama thuộc thành phố Ome dù lịch sử không hề ghi nhận trận tuyết nào. Ai nói dối, hay chính quá khứ đã bị cắt xén thành những mảnh sự thật chủ quan không thể kiểm chứng?\n\nĐiểm gây chấn động và chạm sâu vào cảm xúc độc giả Việt Nam nhất chính là chương hai mang tên 'Phạm Thị Liên'. Bối cảnh bất ngờ rời Tokyo để quay về một miền quê tỉnh B cách Hà Nội ba tiếng chạy xe vào mùa hè năm 1997, nơi cô bé bảy tuổi Liên buổi sớm theo mẹ gánh nước bờ sông bị muỗi đốt, ăn sáng bát phở không thịt chỉ nêm bột ngọt Nhật Bản, trưa ra đồng nhổ cỏ khoai lang vải thiều và chiều ngồi thêu khăn tay phụ bà nội. Khoảnh khắc người chú đạp xích lô ở Hà Nội mang về cuốn truyện tranh Đôrêmon cùng một vị khách Nhật trẻ tuổi bập bẹ tiếng Việt khiến cô bé thốt lên ngây thơ 'Mì chính ạ?', không ai ngờ sợi dây định mệnh ấy lại nối thẳng từ xóm nghèo miền Bắc Việt Nam tới bi kịch đẫm máu trên đất Nhật nhiều năm sau.\n\nSang chương ba, câu chuyện cắt thẳng về tháng Giêng năm Heisei thứ 16 (2004) bên bờ sông Tama buốt giá, nơi điều tra viên Fujisaki Bungo xoa tay trước làn gió tanh mùi nước sông và những tấm áp phích bầu cử 'Dốc sức cải cách' dán trên lưới thép để đối diện với vụ thảm sát gia đình thầy giáo ở Ome. Mười lăm năm sau, vào những ngày cuối cùng của thời đại Heisei, sự xuất hiện của hai thi thể đôi nam nữ sống lang thang tại quán net trong căn hộ bỏ trống ở khu chung cư Tama New Town buộc nữ thanh tra Okunuki Ayano cùng đồng nghiệp phải lật lại hồ sơ cũ. Với kết cấu đan xen đa tuyến chặt chẽ như máy đồng hồ, văn phong tiết chế không một giọt nước mắt giả tạo nhưng nặng trĩu nỗi xót xa trước thân phận những con người bị xóa tên khỏi sổ hộ tịch xã hội, Blue biến 53 chương sách thành một bản cáo trạng trinh thám sắc lạnh mà day dứt khôn nguôi.",
   "tags": [
     "Hamanaka Aki",
-    "Thanh xuân",
-    "Tâm lý",
-    "Nhật Bản"
+    "Trinh thám xã hội",
+    "Heisei",
+    "Vô hộ tịch",
+    "Nhật Bản",
+    "Hiện thực"
   ],
   "chapters": [
     {
