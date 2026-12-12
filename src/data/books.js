@@ -1,3 +1,30 @@
+import { yenKhuynhThienHa } from './novels/yenKhuynhThienHa.js';
+import { vuongTieuQuanThietChuongVoDich } from './novels/vuongTieuQuanThietChuongVoDich.js';
+import { vuaMoManDaGietTaoThao } from './novels/vuaMoManDaGietTaoThao.js';
+import { vienLuuTruPhoTapHoSoQuyDi } from './novels/vienLuuTruPhoTapHoSoQuyDi.js';
+import { viCanThanMaQuaDoiHungHan } from './novels/viCanThanMaQuaDoiHungHan.js';
+import { vanMinh } from './novels/vanMinh.js';
+import { tuTramYeuTruMaBatDauTruongSinhBatTu } from './novels/tuTramYeuTruMaBatDauTruongSinhBatTu.js';
+import { amAnhDiepVan } from './novels/amAnhDiepVan.js';
+import { acMaTuLung } from './novels/acMaTuLung.js';
+import { tuyetDoiTuanHoan } from './novels/tuyetDoiTuanHoan.js';
+import { tuyetCanhHacDa } from './novels/tuyetCanhHacDa.js';
+import { tuanLinhKienVanLuc } from './novels/tuanLinhKienVanLuc.js';
+import { tuHon } from './novels/tuHon.js';
+import { trungYBatDiet } from './novels/trungYBatDiet.js';
+import { tranAmQuan } from './novels/tranAmQuan.js';
+import { tinTucToanTriGia } from './novels/tinTucToanTriGia.js';
+import { tiepAmNhan } from './novels/tiepAmNhan.js';
+import { tiepAmBa } from './novels/tiepAmBa.js';
+import { thuongVuTinhUy } from './novels/thuongVuTinhUy.js';
+import { thuongLangChiThuy } from './novels/thuongLangChiThuy.js';
+import { thuyChuTramPhu } from './novels/thuyChuTramPhu.js';
+import { thanhSon } from './novels/thanhSon.js';
+import { quanTaiQuyMon } from './novels/quanTaiQuyMon.js';
+import { kieuSat } from './novels/kieuSat.js';
+import { bachQuyThuDungLuc } from './novels/bachQuyThuDungLuc.js';
+import { aiBaoHanTuTien } from './novels/aiBaoHanTuTien.js';
+import { aCongKeChuyenMaMoNguyen } from './novels/aCongKeChuyenMaMoNguyen.js';
 import { diaNgucTruyenThong } from './novels/diaNgucTruyenThong.js';
 import { phoThiLanhDoTeKhongMat } from './novels/phoThiLanhDoTeKhongMat.js';
 import { muuSatCamKy } from './novels/muuSatCamKy.js';
@@ -498,6 +525,33 @@ import { kiemLai } from './novels/kiemLai.js';
 import { daiKichDoi } from './novels/daiKichDoi.js';
 
 export const BOOKS = [
+  yenKhuynhThienHa,
+  vuongTieuQuanThietChuongVoDich,
+  vuaMoManDaGietTaoThao,
+  vienLuuTruPhoTapHoSoQuyDi,
+  viCanThanMaQuaDoiHungHan,
+  vanMinh,
+  tuTramYeuTruMaBatDauTruongSinhBatTu,
+  amAnhDiepVan,
+  acMaTuLung,
+  tuyetDoiTuanHoan,
+  tuyetCanhHacDa,
+  tuanLinhKienVanLuc,
+  tuHon,
+  trungYBatDiet,
+  tranAmQuan,
+  tinTucToanTriGia,
+  tiepAmNhan,
+  tiepAmBa,
+  thuongVuTinhUy,
+  thuongLangChiThuy,
+  thuyChuTramPhu,
+  thanhSon,
+  quanTaiQuyMon,
+  kieuSat,
+  bachQuyThuDungLuc,
+  aiBaoHanTuTien,
+  aCongKeChuyenMaMoNguyen,
   diaNgucTruyenThong,
   phoThiLanhDoTeKhongMat,
   muuSatCamKy,
