@@ -3,8 +3,8 @@ export const danGianPhongThuyKyDamToanTap = {
   "title": "Dân Gian Phong Thủy Kỳ Đàm (Toàn Tập)",
   "originalTitle": "民间风水奇谈 (Toàn tập)",
   "author": "Trương Tự Đạo",
-  "authorBio": "Trương Tự Đạo (张自道) là tác giả chuyên viết về phong thủy dân gian và kỳ đàm huyền bí.",
-  "updatedAt": "03/11/2026",
+  "authorBio": "Trương Tự Đạo (张自道) là tác giả nổi tiếng hàng đầu của dòng tiểu thuyết phong thủy – linh dị dân gian trên văn đàn mạng Trung Quốc. Ông nổi bật với bộ đại trường thiên Dân Gian Phong Thủy Kỳ Đàm dài hơn 2.150 chương, kết hợp nhuần nhuyễn giữa tri thức phong thủy tầm long – la kinh cổ truyền với các giai thoại đô thị vùng Đông Bắc và bản chất thiện ác của lòng người.",
+  "updatedAt": "14/12/2026",
   "categories": [
     "huyen-bi",
     "trinh-tham"
@@ -13,14 +13,16 @@ export const danGianPhongThuyKyDamToanTap = {
   "wordCount": "468.4 vạn chữ (4,684,469 chữ)",
   "totalChapters": "2159 chương (468.4 vạn chữ (4,684,469 chữ))",
   "cover": "./covers/dan-gian-phong-thuy-ky-dam-toan-tap.jpg",
-  "awards": "Tuyển tập phong thủy kỳ đàm toàn tập",
-  "description": "Từ sự kiện công trường Đại Kịch Viện Tứ Xuyên năm 2013 đào trúng thần thú trấn thủy gây đại hồng thủy, toàn tập ghi lại những câu chuyện phong thủy kỳ bí rợn người.",
-  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrương Tự Đạo (张自道) là tác giả chuyên nghiên cứu và viết tiểu thuyết về nghệ thuật phong thủy dân gian, địa lý tầm long và các giai thoại huyền bí lưu truyền trong xã hội Trung Quốc. Tác phẩm của ông được đánh giá cao nhờ lượng kiến thức phong thủy thực tế phong phú kết hợp giọng kể kịch tính, giàu sức thuyết phục.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ CHUYÊN SÂU ===\n\"Năm 2013, công trường Đại Kịch Viện Tứ Xuyên đào trúng thần thú trấn thủy, ngay sau đó là trận đại hồng thủy ập tới, khiến người ta lại phải nhớ đến tám chữ cảnh báo đanh thép nhất của giới phong thủy núi Vạn Thọ Bắc Kinh: Ngươi không động ta, ta không động ngươi.\" — Mở đầu Chương 1 *Cỗ Quan Tài Quái Dị Dưới Lòng Sông* bằng một giai thoại phong thủy chấn động, bộ toàn tập lập tức kéo người đọc vào thế giới huyền bí của long mạch, mộ phần và những điều cấm kỵ ngàn năm.\n\n\"Phong thủy có thể dưỡng người, cũng có thể giết người\" — từng câu chuyện ly kỳ trong cuốn sách vừa mang lại cảm giác hồi hộp rợn người, vừa gửi gắm triết lý tôn trọng tự nhiên và luật nhân quả sâu sắc.",
+  "awards": "Siêu phẩm phong thủy – linh dị dân gian ăn khách dài 2.159 chương (468,4 vạn chữ) · Bản Toàn Tập hoàn chỉnh",
+  "description": "Từ những truyền thuyết phong thủy chấn động như công trường Đại Kịch Viện Tứ Xuyên đào trúng thần thú trấn thủy, Long Trụ cầu vượt Thượng Hải đến giếng Tỏa Long Bắc Tân Kiều, bộ toàn tập theo chân Trương Đại Bảo bước vào thế giới thầy phong thủy dân gian sau hung tin của cha mẹ tại Bệnh viện Thịnh Kinh. Qua 2.159 chương sách đầy rẫy âm cục, mộ phần và tà thuật, tác giả khẳng định: thứ đáng sợ nhất không phải ma quỷ mà là lòng người.",
+  "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nTrương Tự Đạo (张自道) là một trong những cây bút bền bỉ và được săn đón nhất của thể loại phong thủy – huyền học dân gian Trung Quốc. Khác với những tác phẩm chỉ mượn vài thuật ngữ bát quái để đánh đấm, ngòi bút của ông thấm đẫm hơi thở đời sống vùng Đông Bắc và Hoa Bắc, nơi từng ngôi miếu cổ, cây cầu vượt hay giếng nước bỏ hoang đều gắn liền với những lời đồn truyền miệng qua nhiều thế hệ.\n\nBộ đại trường thiên Dân Gian Phong Thủy Kỳ Đàm (民间风水奇谈) với quy mô đồ sộ lên tới 2.159 chương và hơn 468,4 vạn chữ đã trở thành hiện tượng đọc dài kỳ suốt nhiều năm liền, lọt top sách huyền bí – trinh thám dân gian có lượng độc giả trung thành đông đảo bậc nhất nhờ cốt truyện chắc tay, kết cấu án nối án và những màn phá giải tà cục đầy thuyết phục.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nNgay từ Chương 1 'Cỗ Quan Tài Quái Dị Dưới Lòng Sông', Trương Tự Đạo đã kéo người đọc vào bầu không khí vừa quen thuộc vừa rợn tóc gáy bằng hàng loạt giai thoại đô thị nổi tiếng: trận đại hồng thủy sau khi công trường Đại Kịch Viện Tứ Xuyên năm 2013 đào trúng thần thú trấn thủy, những cột Long Trụ trên cầu vượt Thượng Hải, giếng Tỏa Long ở Bắc Tân Kiều hay ngôi miếu Bắc Đỉnh Nương Nương khiến cả công trình sân vận động Tổ Chim phải dời hàng trăm mét. Tám chữ cảnh báo của giới phong thủy núi Vạn Thọ Bắc Kinh — 'Ngươi không động ta, ta không động ngươi' — vang lên như lời nguyền xuyên suốt toàn bộ thiên truyện.\n\nThế nhưng sức nặng cảm xúc thực sự của tác phẩm lại nằm ở số phận cậu học sinh Trương Đại Bảo. Vốn được ông nội kỳ vọng thoát khỏi nghiệp âm dương để thi đại học, cuộc đời cậu bất ngờ sụp đổ ngay giữa giờ ra chơi bởi cuộc gọi lạnh băng từ Bệnh viện Thịnh Kinh ở Chương 2 'Hung Tin Của Bố Mẹ'. Để nuôi cháu ăn học sau biến cố gia đình, ông nội buộc phải tái xuất giang hồ xem đất định huyệt rồi dính phải lời nguyền phản phệ vì chạm vào thiên cơ, đẩy Đại Bảo phải bỏ dở đường đèn sách, xách la kinh và bấc đèn dấn thân vào giang hồ phong thủy.\n\nTừ ca dời mộ đầu tay cho ông khách họ Lưu đi xe Audi ở Chương 3 'Ngọc Thố Thiềm Cung' với cung Tử Nữ hồng nhuận đầy mâu thuẫn, chuỗi 50 chương đọc thử đầu tiên mở ra hàng trăm vụ án ly kỳ như chết cá hàng loạt ở hồ Liêu Trung, chợ âm Văn Quan Đồn hay bóng kiệu cách cách trước Cố Cung Thẩm Dương. Mười năm lăn lộn giữa hung trạch và ác địa giúp nhân vật chính ngộ ra chân lý lạnh lẽo: 'Phong thủy có thể dưỡng người, cũng có thể giết người; thứ tà ác nhất chưa từng là yêu ma, mà chính là lòng tham không đáy của con người.'",
   "tags": [
     "Trương Tự Đạo",
     "Phong thủy",
     "Kỳ đàm",
-    "Huyền bí"
+    "Huyền bí",
+    "Trương Đại Bảo",
+    "La kinh"
   ],
   "chapters": [
     {
