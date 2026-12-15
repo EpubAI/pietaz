@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useRef, useCallback } from 'react';
 import { 
   Sun, Moon, Search, Feather, Send, MessageCircle, X, Sparkles, Compass, LayoutGrid, List,
   SlidersHorizontal, ArrowUpDown, ArrowUpNarrowWide, ArrowDownWideNarrow, RotateCcw, DollarSign
@@ -10,6 +10,7 @@ import { getBookPrice } from './data/pricing';
 import { InteractiveBookCard } from './components/InteractiveBookCard';
 import { CompactBookRow } from './components/CompactBookRow';
 import { BookDetailModal } from './components/BookDetailModal';
+import { CoverHoverPreview } from './components/CoverHoverPreview';
 import { TrendingSpotlight } from './components/TrendingSpotlight';
 import { recordBookInteraction, getTrendingBooks, fetchRemoteViews } from './utils/analytics';
 import ReaderModal from './components/ReaderModal';
@@ -134,6 +135,37 @@ export default function App() {
     }
     return 'list';
   });
+
+  const [hoverPreview, setHoverPreview] = useState(null);
+  const hoverTimerRef = useRef(null);
+
+  const handleCoverHoverStart = useCallback((book, el) => {
+    if (typeof window === 'undefined') return;
+    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    if (hoverTimerRef.current) clearTimeout(hoverTimerRef.current);
+    hoverTimerRef.current = setTimeout(() => {
+      if (!el) return;
+      const rect = el.getBoundingClientRect();
+      setHoverPreview({ book, rect });
+    }, 110);
+  }, []);
+
+  const handleCoverHoverEnd = useCallback(() => {
+    if (hoverTimerRef.current) {
+      clearTimeout(hoverTimerRef.current);
+      hoverTimerRef.current = null;
+    }
+    setHoverPreview(null);
+  }, []);
+
+  useEffect(() => {
+    const clearOnScroll = () => handleCoverHoverEnd();
+    window.addEventListener('scroll', clearOnScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', clearOnScroll);
+      if (hoverTimerRef.current) clearTimeout(hoverTimerRef.current);
+    };
+  }, [handleCoverHoverEnd]);
 
   const handleSetViewMode = (mode) => {
     setViewMode(mode);
@@ -764,6 +796,8 @@ export default function App() {
                     book={book}
                     onRead={(selected) => handleReadBook(selected)}
                     onSelectDetail={(selected) => handleSelectDetail(selected)}
+                    onCoverHoverStart={handleCoverHoverStart}
+                    onCoverHoverEnd={handleCoverHoverEnd}
                     isDarkMode={isDarkMode}
                   />
                 ))}
@@ -777,6 +811,8 @@ export default function App() {
                     book={book}
                     onRead={(selected) => handleReadBook(selected)}
                     onSelectDetail={(selected) => handleSelectDetail(selected)}
+                    onCoverHoverStart={handleCoverHoverStart}
+                    onCoverHoverEnd={handleCoverHoverEnd}
                     isDarkMode={isDarkMode}
                   />
                 ))}
@@ -863,6 +899,9 @@ export default function App() {
           isDarkMode={isDarkMode}
         />
       )}
+
+      {/* Floating Cover Hover Preview (Desktop hover-to-zoom) */}
+      <CoverHoverPreview preview={hoverPreview} isDarkMode={isDarkMode} />
 
     </div>
   );

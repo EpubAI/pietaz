@@ -2,7 +2,7 @@ import React, { useRef, useState } from 'react';
 import { BookOpen, Calendar, Maximize2, Tag, ChevronRight, Layers } from 'lucide-react';
 import { getBookPrice } from '../data/pricing';
 
-export function CompactBookRow({ book, onRead, isDarkMode, onSelectDetail }) {
+export function CompactBookRow({ book, onRead, isDarkMode, onSelectDetail, onCoverHoverStart, onCoverHoverEnd }) {
   const [rotate, setRotate] = useState({ x: 0, y: 0 });
   const containerRef = useRef(null);
 
@@ -51,7 +51,11 @@ export function CompactBookRow({ book, onRead, isDarkMode, onSelectDetail }) {
 
         {/* THUMBNAIL BÌA GỌN */}
         <div className="w-24 sm:w-28 md:w-32 flex-shrink-0 relative select-none">
-          <div className="aspect-[3/4.2] w-full rounded-lg overflow-hidden border border-black/40 shadow-md relative group/thumb">
+          <div
+            onMouseEnter={(e) => onCoverHoverStart?.(book, e.currentTarget)}
+            onMouseLeave={() => onCoverHoverEnd?.()}
+            className="aspect-[3/4.2] w-full rounded-lg overflow-hidden border border-black/40 shadow-md relative group/thumb"
+          >
             <img
               src={coverSrc}
               alt={book.title}

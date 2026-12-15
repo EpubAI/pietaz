@@ -2,7 +2,7 @@ import React, { useRef, useState } from 'react';
 import { BookOpen, Calendar, Maximize2, X, Award, ChevronRight, FileText, Info, Tag } from 'lucide-react';
 import { getBookPrice } from '../data/pricing';
 
-export function InteractiveBookCard({ book, onRead, onSelectDetail, isDarkMode }) {
+export function InteractiveBookCard({ book, onRead, onSelectDetail, isDarkMode, onCoverHoverStart, onCoverHoverEnd }) {
   const [isCoverModalOpen, setIsCoverModalOpen] = useState(false);
   const [rotate, setRotate] = useState({ x: 0, y: 0 });
   const [spotlight, setSpotlight] = useState({ x: 0, y: 0 });
@@ -71,8 +71,11 @@ export function InteractiveBookCard({ book, onRead, onSelectDetail, isDarkMode }
               
               {/* Realistic Book Mockup with 3D Spine and Pages Thickness */}
               <div 
+                onMouseEnter={(e) => onCoverHoverStart?.(book, e.currentTarget)}
+                onMouseLeave={() => onCoverHoverEnd?.()}
                 onClick={(e) => {
                   e.stopPropagation();
+                  onCoverHoverEnd?.();
                   setIsCoverModalOpen(true);
                 }}
                 className="relative aspect-[3/4.4] w-full rounded-r-xl overflow-hidden border-r-2 border-b-2 border-black/50 shadow-[0_15px_35px_rgba(0,0,0,0.6)] cursor-pointer group/cover transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_20px_45px_rgba(229,181,79,0.3)]"
