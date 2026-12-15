@@ -1,3 +1,4 @@
+import { leGioThuMuoiBa } from './novels/leGioThuMuoiBa.js';
 import { amThi } from './novels/amThi.js';
 import { hinhDo } from './novels/hinhDo.js';
 import { uocHenCungThuongDe } from './novels/uocHenCungThuongDe.js';
@@ -623,6 +624,7 @@ import { kiemLai } from './novels/kiemLai.js';
 import { daiKichDoi } from './novels/daiKichDoi.js';
 
 export const BOOKS = [
+  leGioThuMuoiBa,
   amThi,
   hinhDo,
   uocHenCungThuongDe,

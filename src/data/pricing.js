@@ -3253,6 +3253,7 @@ export const BOOK_PRICING = {
   "doi-quai-kiet-cua-tran-nhi-cau": {"price": 140000, "priceDisplay": "140.000 đ", "isFree": false, "rawWordCount": 920187, "rawWordCountFormatted": "920.187 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 3 (500k - 1M chữ)"},
   "dung-ai-choc-vao-toi": {"price": 120000, "priceDisplay": "120.000 đ", "isFree": false, "rawWordCount": 782312, "rawWordCountFormatted": "782.312 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 3 (500k - 1M chữ)"},
   "uoc-hen-cung-thuong-de": {"price": 70000, "priceDisplay": "70.000 đ", "isFree": false, "rawWordCount": 172404, "rawWordCountFormatted": "172.404 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1B (150k - 300k chữ)"},
+  "le-gio-thu-muoi-ba": {"price": 50000, "priceDisplay": "50.000 đ", "isFree": false, "rawWordCount": 71347, "rawWordCountFormatted": "71.347 chữ gốc", "rawUnit": "chữ gốc", "priceTier": "Tier 1A (< 150k chữ)"},
 };
 
 /**
