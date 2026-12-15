@@ -1,9 +1,10 @@
 import React from 'react';
 
-const POPUP_WIDTH = 300;
-const POPUP_HEIGHT = 468;
+const MAX_POPUP_WIDTH = 440;
+const MIN_POPUP_WIDTH = 300;
+const FOOTER_HEIGHT = 58;
 const VIEWPORT_PADDING = 16;
-const GAP = 18;
+const GAP = 20;
 
 export function CoverHoverPreview({ preview, isDarkMode }) {
   if (!preview || !preview.book || !preview.rect) return null;
@@ -13,18 +14,24 @@ export function CoverHoverPreview({ preview, isDarkMode }) {
   const vw = typeof window !== 'undefined' ? window.innerWidth : 1440;
   const vh = typeof window !== 'undefined' ? window.innerHeight : 900;
 
+  const popupWidth = Math.min(
+    MAX_POPUP_WIDTH,
+    Math.max(MIN_POPUP_WIDTH, Math.floor((vh - VIEWPORT_PADDING * 2 - FOOTER_HEIGHT) / 1.4))
+  );
+  const popupHeight = Math.round(popupWidth * 1.4) + FOOTER_HEIGHT;
+
   let left = rect.right + GAP;
-  if (left + POPUP_WIDTH > vw - VIEWPORT_PADDING) {
-    left = Math.max(VIEWPORT_PADDING, rect.left - POPUP_WIDTH - GAP);
+  if (left + popupWidth > vw - VIEWPORT_PADDING) {
+    left = Math.max(VIEWPORT_PADDING, rect.left - popupWidth - GAP);
   }
 
-  let top = rect.top + rect.height / 2 - POPUP_HEIGHT / 2;
-  top = Math.max(VIEWPORT_PADDING, Math.min(top, vh - POPUP_HEIGHT - VIEWPORT_PADDING));
+  let top = rect.top + rect.height / 2 - popupHeight / 2;
+  top = Math.max(VIEWPORT_PADDING, Math.min(top, vh - popupHeight - VIEWPORT_PADDING));
 
   return (
     <div
       aria-hidden="true"
-      style={{ left: `${left}px`, top: `${top}px`, width: `${POPUP_WIDTH}px` }}
+      style={{ left: `${left}px`, top: `${top}px`, width: `${popupWidth}px` }}
       className="fixed z-50 pointer-events-none transition-all duration-200 ease-out animate-[coverHoverIn_0.16s_ease-out]"
     >
       <div
