@@ -1,3 +1,25 @@
+import { twisted } from './novels/twisted.js';
+import { gietChoToiGietChoCo } from './novels/gietChoToiGietChoCo.js';
+import { motNguoiTrongChungTaCoToiLoatSachEddieFlynnTap10 } from './novels/motNguoiTrongChungTaCoToiLoatSachEddieFlynnTap10.js';
+import { haiKieuNguoiLaLoatSachEddieFlynnTap9 } from './novels/haiKieuNguoiLaLoatSachEddieFlynnTap9.js';
+import { nhanChungSo8 } from './novels/nhanChungSo8.js';
+import { keDongPham } from './novels/keDongPham.js';
+import { luatSuCuaQuy } from './novels/luatSuCuaQuy.js';
+import { banDiChucDoatMang } from './novels/banDiChucDoatMang.js';
+import { nanNhanSo13 } from './novels/nanNhanSo13.js';
+import { theLiar } from './novels/theLiar.js';
+import { thePlea } from './novels/thePlea.js';
+import { theDefence } from './novels/theDefence.js';
+import { theCross } from './novels/theCross.js';
+import { theNeonPunch } from './novels/theNeonPunch.js';
+import { choAnhSaoRoi } from './novels/choAnhSaoRoi.js';
+import { chuyenVonKhongCoThat } from './novels/chuyenVonKhongCoThat.js';
+import { chimVongHon } from './novels/chimVongHon.js';
+import { canhCuaTramLuan } from './novels/canhCuaTramLuan.js';
+import { canBoQuocGia } from './novels/canBoQuocGia.js';
+import { dauDauTay } from './novels/dauDauTay.js';
+import { khoDo } from './novels/khoDo.js';
+import { duaConCamKy } from './novels/duaConCamKy.js';
 import { leGioThuMuoiBa } from './novels/leGioThuMuoiBa.js';
 import { amThi } from './novels/amThi.js';
 import { hinhDo } from './novels/hinhDo.js';
@@ -624,6 +646,28 @@ import { kiemLai } from './novels/kiemLai.js';
 import { daiKichDoi } from './novels/daiKichDoi.js';
 
 export const BOOKS = [
+  twisted,
+  gietChoToiGietChoCo,
+  motNguoiTrongChungTaCoToiLoatSachEddieFlynnTap10,
+  haiKieuNguoiLaLoatSachEddieFlynnTap9,
+  nhanChungSo8,
+  keDongPham,
+  luatSuCuaQuy,
+  banDiChucDoatMang,
+  nanNhanSo13,
+  theLiar,
+  thePlea,
+  theDefence,
+  theCross,
+  theNeonPunch,
+  choAnhSaoRoi,
+  chuyenVonKhongCoThat,
+  chimVongHon,
+  canhCuaTramLuan,
+  canBoQuocGia,
+  dauDauTay,
+  khoDo,
+  duaConCamKy,
   leGioThuMuoiBa,
   amThi,
   hinhDo,
