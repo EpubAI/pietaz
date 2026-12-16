@@ -1,3 +1,74 @@
+import { chinhPhapThuKy } from './novels/chinhPhapThuKy.js';
+import { quocHoa } from './novels/quocHoa.js';
+import { thuKyThiTruong } from './novels/thuKyThiTruong.js';
+import { diepVong } from './novels/diepVong.js';
+import { maiThuCoSu } from './novels/maiThuCoSu.js';
+import { viPhuNu } from './novels/viPhuNu.js';
+import { toaNhaChocTroi } from './novels/toaNhaChocTroi.js';
+import { nuotChung } from './novels/nuotChung.js';
+import { toanTapTuNhatQuaTronBo8Tap } from './novels/toanTapTuNhatQuaTronBo8Tap.js';
+import { suKienThapXoanOc } from './novels/suKienThapXoanOc.js';
+import { mongDoanQuanHa } from './novels/mongDoanQuanHa.js';
+import { matTroiThuHai } from './novels/matTroiThuHai.js';
+import { thoiDaiAnhHung } from './novels/thoiDaiAnhHung.js';
+import { mongDienChiThanh } from './novels/mongDienChiThanh.js';
+import { coLo } from './novels/coLo.js';
+import { hoiHanLuc } from './novels/hoiHanLuc.js';
+import { bauTroiLichSu } from './novels/bauTroiLichSu.js';
+import { lauChuongTrongChungCoLau } from './novels/lauChuongTrongChungCoLau.js';
+import { thapDienMaiPhuc } from './novels/thapDienMaiPhuc.js';
+import { keNguyTrang } from './novels/keNguyTrang.js';
+import { thuongHoang } from './novels/thuongHoang.js';
+import { thauTom } from './novels/thauTom.js';
+import { hoatTruChiThuong } from './novels/hoatTruChiThuong.js';
+import { quyUyenNhatKyThienYVoPhung } from './novels/quyUyenNhatKyThienYVoPhung.js';
+import { daiThanhTuongQuoc } from './novels/daiThanhTuongQuoc.js';
+import { suKienHacDieuQuan } from './novels/suKienHacDieuQuan.js';
+import { capTren } from './novels/capTren.js';
+import { vuAnMangNguyetDangQuan } from './novels/vuAnMangNguyetDangQuan.js';
+import { quanTaiMuaDongGiaRet } from './novels/quanTaiMuaDongGiaRet.js';
+import { lamSaoChoPhai } from './novels/lamSaoChoPhai.js';
+import { vuAnDaoKinhNguc } from './novels/vuAnDaoKinhNguc.js';
+import { thamTuTu } from './novels/thamTuTu.js';
+import { duoiChanNuiHoKhe } from './novels/duoiChanNuiHoKhe.js';
+import { luoiDaoVoHinh } from './novels/luoiDaoVoHinh.js';
+import { duongTrieuQuySuLucTronBo3Tap } from './novels/duongTrieuQuySuLucTronBo3Tap.js';
+import { daiDuongHuyenNghiLucTronBo4Tap } from './novels/daiDuongHuyenNghiLucTronBo4Tap.js';
+import { demNayNenCoCauVong } from './novels/demNayNenCoCauVong.js';
+import { khiVaChiKhiTuyetTrang } from './novels/khiVaChiKhiTuyetTrang.js';
+import { keMangHoTuVuDeuPhaiChet } from './novels/keMangHoTuVuDeuPhaiChet.js';
+import { kINGPhongDoiSachThienTai } from './novels/kINGPhongDoiSachThienTai.js';
+import { meCungAlpha } from './novels/meCungAlpha.js';
+import { mosesTrenBinhNguyen } from './novels/mosesTrenBinhNguyen.js';
+import { daiBieuNhanDan } from './novels/daiBieuNhanDan.js';
+import { dinhQuanSon } from './novels/dinhQuanSon.js';
+import { tayChauNguyet } from './novels/tayChauNguyet.js';
+import { thuKyThiTruongTienTruyen } from './novels/thuKyThiTruongTienTruyen.js';
+import { thietCotChuCuongHon } from './novels/thietCotChuCuongHon.js';
+import { ongTrumBatDongSan } from './novels/ongTrumBatDongSan.js';
+import { quanSonHai } from './novels/quanSonHai.js';
+import { hacNuXaCan } from './novels/hacNuXaCan.js';
+import { phucQuoc } from './novels/phucQuoc.js';
+import { daiGiangDongKhu } from './novels/daiGiangDongKhu.js';
+import { soTayThuKy } from './novels/soTayThuKy.js';
+import { sonTinhHaiQuaiTronBoDoPhoSonHaiKinhBanChibi } from './novels/sonTinhHaiQuaiTronBoDoPhoSonHaiKinhBanChibi.js';
+import { congVuVienButKy } from './novels/congVuVienButKy.js';
+import { nguoiSuaChuaDoChoi } from './novels/nguoiSuaChuaDoChoi.js';
+import { keKhongBietDieu } from './novels/keKhongBietDieu.js';
+import { viSaoBanMaiChangHaiLongVoiChinhMinh6LoiThoatKhoiPhienToaCuaChaMeNoiTam } from './novels/viSaoBanMaiChangHaiLongVoiChinhMinh6LoiThoatKhoiPhienToaCuaChaMeNoiTam.js';
+import { giaSon } from './novels/giaSon.js';
+import { matMaSonHaiKinh } from './novels/matMaSonHaiKinh.js';
+import { quaiDamUMinhVatNgu } from './novels/quaiDamUMinhVatNgu.js';
+import { phongDieuTraThiAnTronBo5Tap } from './novels/phongDieuTraThiAnTronBo5Tap.js';
+import { hoSoQuyVuc } from './novels/hoSoQuyVuc.js';
+import { loiIchToiThuong } from './novels/loiIchToiThuong.js';
+import { heThongTroLinhViLac } from './novels/heThongTroLinhViLac.js';
+import { tuyenTapTieuThuyetDaiLuongHieuThanh } from './novels/tuyenTapTieuThuyetDaiLuongHieuThanh.js';
+import { bachMonLieuTap1TichDuongPhuongThao } from './novels/bachMonLieuTap1TichDuongPhuongThao.js';
+import { thienTinhSa } from './novels/thienTinhSa.js';
+import { diDaoCungToiNhe } from './novels/diDaoCungToiNhe.js';
+import { coNguoiLuaBan } from './novels/coNguoiLuaBan.js';
+import { cuocDoiDaoMoCuaToi } from './novels/cuocDoiDaoMoCuaToi.js';
 import { twisted } from './novels/twisted.js';
 import { gietChoToiGietChoCo } from './novels/gietChoToiGietChoCo.js';
 import { motNguoiTrongChungTaCoToiLoatSachEddieFlynnTap10 } from './novels/motNguoiTrongChungTaCoToiLoatSachEddieFlynnTap10.js';
@@ -646,6 +717,77 @@ import { kiemLai } from './novels/kiemLai.js';
 import { daiKichDoi } from './novels/daiKichDoi.js';
 
 export const BOOKS = [
+  chinhPhapThuKy,
+  quocHoa,
+  thuKyThiTruong,
+  diepVong,
+  maiThuCoSu,
+  viPhuNu,
+  toaNhaChocTroi,
+  nuotChung,
+  toanTapTuNhatQuaTronBo8Tap,
+  suKienThapXoanOc,
+  mongDoanQuanHa,
+  matTroiThuHai,
+  thoiDaiAnhHung,
+  mongDienChiThanh,
+  coLo,
+  hoiHanLuc,
+  bauTroiLichSu,
+  lauChuongTrongChungCoLau,
+  thapDienMaiPhuc,
+  keNguyTrang,
+  thuongHoang,
+  thauTom,
+  hoatTruChiThuong,
+  quyUyenNhatKyThienYVoPhung,
+  daiThanhTuongQuoc,
+  suKienHacDieuQuan,
+  capTren,
+  vuAnMangNguyetDangQuan,
+  quanTaiMuaDongGiaRet,
+  lamSaoChoPhai,
+  vuAnDaoKinhNguc,
+  thamTuTu,
+  duoiChanNuiHoKhe,
+  luoiDaoVoHinh,
+  duongTrieuQuySuLucTronBo3Tap,
+  daiDuongHuyenNghiLucTronBo4Tap,
+  demNayNenCoCauVong,
+  khiVaChiKhiTuyetTrang,
+  keMangHoTuVuDeuPhaiChet,
+  kINGPhongDoiSachThienTai,
+  meCungAlpha,
+  mosesTrenBinhNguyen,
+  daiBieuNhanDan,
+  dinhQuanSon,
+  tayChauNguyet,
+  thuKyThiTruongTienTruyen,
+  thietCotChuCuongHon,
+  ongTrumBatDongSan,
+  quanSonHai,
+  hacNuXaCan,
+  phucQuoc,
+  daiGiangDongKhu,
+  soTayThuKy,
+  sonTinhHaiQuaiTronBoDoPhoSonHaiKinhBanChibi,
+  congVuVienButKy,
+  nguoiSuaChuaDoChoi,
+  keKhongBietDieu,
+  viSaoBanMaiChangHaiLongVoiChinhMinh6LoiThoatKhoiPhienToaCuaChaMeNoiTam,
+  giaSon,
+  matMaSonHaiKinh,
+  quaiDamUMinhVatNgu,
+  phongDieuTraThiAnTronBo5Tap,
+  hoSoQuyVuc,
+  loiIchToiThuong,
+  heThongTroLinhViLac,
+  tuyenTapTieuThuyetDaiLuongHieuThanh,
+  bachMonLieuTap1TichDuongPhuongThao,
+  thienTinhSa,
+  diDaoCungToiNhe,
+  coNguoiLuaBan,
+  cuocDoiDaoMoCuaToi,
   twisted,
   gietChoToiGietChoCo,
   motNguoiTrongChungTaCoToiLoatSachEddieFlynnTap10,

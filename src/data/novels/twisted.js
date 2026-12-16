@@ -1,6 +1,6 @@
 export const twisted = {
   "id": "twisted",
-  "title": "Twisted",
+  "title": "Bút Ký Kẻ Sát Nhân (Twisted)",
   "originalTitle": "Twisted",
   "author": "Steve Cavanagh",
   "authorBio": "Steve Cavanagh là nhà văn trinh thám pháp lý hàng đầu xuất thân từ Belfast (Bắc Ireland), từng là luật sư tranh tụng chuyên về dân quyền và luật lao động trước khi chuyển sang viết tiểu thuyết. Ông là cha đẻ loạt truyện luật sư kiêm cựu tay lừa đảo Eddie Flynn, từng đoạt giải CWA Gold Dagger (2018), Theakston Old Peculier Crime Novel of the Year (2019) và Prix du Polar Cognac.",
@@ -12,7 +12,7 @@ export const twisted = {
   "category": "trinh-tham",
   "wordCount": "13.2 vạn chữ (131,646 chữ)",
   "totalChapters": "76 chương (13.2 vạn chữ (131,646 chữ))",
-  "cover": "./covers/twisted.jpg",
+  "cover": "./covers/twisted.jpg?v=2",
   "awards": "Tiểu thuyết trinh thám tâm lý độc lập (Standalone, 2019) đầy cú lừa của Steve Cavanagh",
   "description": "Tháng Tám dưới cái nắng gay gắt trên đại lộ La Brea, Paul Cooper siết chặt khẩu súng trong túi quần chờ bên ngoài một nhà hát. Bốn tháng trước đó, mối tình vụng trộm đầy mê đắm giữa Maria và Daryl đã châm ngòi cho một chuỗi phản bội, tống tiền và những cú lừa đảo xoắn não đúng như nhan đề Twisted.",
   "extendedReview": "=== TIỂU SỬ TÁC GIẢ & THÀNH TỰU VĂN HỌC ===\nPhát hành năm 2019 ngay sau cơn bão Thirteen, Twisted là tiểu thuyết trinh thám tâm lý độc lập đầu tiên đánh dấu bước thử nghiệm táo bạo của Steve Cavanagh ngoài vũ trụ Eddie Flynn. Đúng như tên gọi của mình, cuốn sách được tác giả xây dựng như một chuỗi câu đố tâm lý nhiều lớp xoay quanh danh tính bí ẩn của nhà văn bestseller ẩn danh J.T. LeBeau cùng những mối quan hệ tình ái – hôn nhân đầy giả dối.\n\nTác phẩm thể hiện rõ sở thích 'đùa giỡn với kỳ vọng của độc giả' của Cavanagh: ngay khi bạn tin chắc mình đã nhìn thấu bộ mặt thật của nhân vật, câu chuyện lập tức rẽ ngoặt theo hướng không ai ngờ tới.\n\n=== BÌNH LUẬN & ĐÁNH GIÁ ===\nCảnh mở đầu mang tên 'Khởi đầu của Kết thúc' đặt Paul Cooper đứng sát hàng rào chắn trên đại lộ La Brea dưới nắng trưa tháng Tám với khẩu súng trong túi quần, rà soát lần cuối kế hoạch phục kích đám khách mời bước ra từ nhà hát. Sau cú mồi lửa căng thẳng ấy, mạch truyện lùi lại bốn tháng để theo chân Maria trong cuộc ngoại tình nồng nhiệt mà đầy bất an cùng Daryl, mở ra một mạng lưới dối trá chằng chịt.\n\nTwisted hấp dẫn không phải bởi những màn rượt đuổi súng đạn, mà bởi sự nghi kỵ len lỏi trong từng cuộc đối thoại: ai đang lừa ai, ai mới là kẻ giật dây thực sự phía sau màn kịch hôn nhân và danh tính ẩn danh kia? Tốc độ dồn dập, nhiều tầng bẫy tâm lý và cái kết bùng nổ khiến cuốn sách đọc một mạch khó dứt.",

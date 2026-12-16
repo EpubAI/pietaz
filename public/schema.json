@@ -7,21 +7,21 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 646,
+    "numberOfItems": 717,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "item": {
           "@type": "Book",
-          "name": "Twisted",
-          "alternateName": "Twisted",
+          "name": "Chính Pháp Thư Ký",
+          "alternateName": "政法书记 (Zhengfa Shuji)",
           "author": {
             "@type": "Person",
-            "name": "Steve Cavanagh"
+            "name": "Hứa Khai Trinh"
           },
           "inLanguage": "vi",
-          "description": "Tháng Tám dưới cái nắng gay gắt trên đại lộ La Brea, Paul Cooper siết chặt khẩu súng trong túi quần chờ bên ngoài một nhà hát. Bốn tháng trước đó, mối tình vụng trộm đầy mê đắm giữa Maria và Daryl đã châm ngòi cho một chuỗi phản bội, tống tiền và những cú lừa đảo xoắn não đúng như nhan đề Twisted.",
+          "description": "Bị Tỉnh ủy đột ngột rút khỏi ghế Phó Chỉ huy Khu phát triển Cảnh Sơn để điều chuyển về thành phố Tam Hà, Mã Kỳ Minh bước vào nhiệm sở mới với nỗi uất ức nghẹn lòng. Ngay từ cuộc đại luyện binh công an phủ đầu của Ngô Đạt Công và Bí thư Viên Ba, ông nhận ra mình đang đứng giữa tâm bão của những thế lực ngầm chốn tư pháp.",
           "url": "https://piepub.net"
         }
       },
@@ -30,14 +30,14 @@
         "position": 2,
         "item": {
           "@type": "Book",
-          "name": "Giết cho tôi, giết cho cô (Kill for Me, Kill for You)",
-          "alternateName": "Kill for Me, Kill for You",
+          "name": "Quốc Họa",
+          "alternateName": "国画 (Guohua)",
           "author": {
             "@type": "Person",
-            "name": "Steve Cavanagh"
+            "name": "Vương Dược Văn"
           },
           "inLanguage": "vi",
-          "description": "Amanda White tiệt trùng khẩu súng lục .22 trong máy tiệt trùng bình sữa để xóa sạch mọi dấu vết ADN, trong khi ở một đầu thành phố khác, Ruth Gelman đang chịu đựng cuộc hôn nhân ngột ngạt bên người chồng lạnh lùng. Hai người phụ nữ xa lạ gặp nhau với một thỏa thuận điên rồ: giết giúp nhau kẻ thù không đội trời chung.",
+          "description": "Từ cuộc gặp gỡ giữa Chu Hoài Kính và gã họa sĩ lập dị Lý Minh Khê bên khán đài bóng rổ, Quốc Họa phác họa bức tranh thủy mặc sống động về bộ máy hành chính Kinh Đô cuối thập niên 90. Mỗi nét vẽ là một màn chạy chọt, nâng đỡ, đố kỵ và thỏa hiệp âm thầm, nơi ranh giới giữa tri thức và mánh khóe dần trở nên mờ nhòa.",
           "url": "https://piepub.net"
         }
       },
@@ -46,14 +46,14 @@
         "position": 3,
         "item": {
           "@type": "Book",
-          "name": "10 Kẻ có tội giữa chúng ta (One of Us Is Guilty)",
-          "alternateName": "One of Us Is Guilty (Eddie Flynn #10)",
+          "name": "Thư Ký Thị Trưởng",
+          "alternateName": "市长秘书 (Shizhang Mishu)",
           "author": {
             "@type": "Person",
-            "name": "Steve Cavanagh"
+            "name": "Vương Hiểu Phương"
           },
           "inLanguage": "vi",
-          "description": "Đêm xảy ra án mạng, Patrick Vanderpool nằm nhìn chiếc quạt trần quay chậm rãi, ngón tay khẽ chạm vào vết sẹo tròn xoắn vặn trên vai phải — dấu tích của một quá khứ chưa từng kể hết với vợ mình. Khi mọi nghi ngờ dồn về một nhóm người thân cận, Eddie Flynn phải tìm ra ai thực sự là kẻ có tội.",
+          "description": "Mở đầu bằng cảnh tượng rùng mình trước giờ tiêm thuốc độc tử hình trong ráng chiều đỏ thẫm, Thư Ký Thị Trưởng là bản tự bạch trần trụi của một người từng đứng sát cạnh đỉnh cao quyền lực thành phố Đông Châu. Từ chiếc ghế thư ký phải mỉm cười nghe lãnh đạo đọc chính báo cáo mình viết, mọi vinh nhục và cạm bẫy quan trường dần được bóc trần.",
           "url": "https://piepub.net"
         }
       },
@@ -62,14 +62,14 @@
         "position": 4,
         "item": {
           "@type": "Book",
-          "name": "09 Hai mặt của kẻ lạ (Two Kinds of Stranger)",
-          "alternateName": "Two Kinds of Stranger (Eddie Flynn #9)",
+          "name": "Điệp Võng",
+          "alternateName": "谍网 (Diewang)",
           "author": {
             "@type": "Person",
-            "name": "Steve Cavanagh"
+            "name": "Thâm Lam Đích Quốc Độ"
           },
           "inLanguage": "vi",
-          "description": "Chỉ trong hai tuần ngắn ngủi, Elly Parker — nhà báo kiêm influencer nổi tiếng với kênh @EllysLittleLife — đánh mất cả người chồng hoàn hảo, căn hộ lẫn sự nghiệp. Khi một cuộc chạm trán tình cờ kéo cô vào vụ án mạng rúng động, Eddie Flynn phát hiện sự thật sau những khung hình hào nhoáng trên mạng xã hội.",
+          "description": "Đêm Thượng Hải năm 1939 rực rỡ ánh đèn neon giữa vòng vây chiếm đóng của quân Nhật, Trần Minh Tường trở về căn nhà thuê dưới lớp vỏ bọc một phiên dịch viên tầm thường. Ẩn sau vẻ ngoài vô hại ấy là ván cờ sinh tử của một điệp viên ba mang, âm thầm dệt nên mạng lưới tình báo khổng lồ giữa lòng sào huyệt địch.",
           "url": "https://piepub.net"
         }
       },
@@ -78,14 +78,14 @@
         "position": 5,
         "item": {
           "@type": "Book",
-          "name": "08 Nhân Chứng Số 8 (Witness 8)",
-          "alternateName": "Witness 8 (Eddie Flynn #8)",
+          "name": "Mai Thứ Cố Sự",
+          "alternateName": "梅次故事 (Meici Gushi)",
           "author": {
             "@type": "Person",
-            "name": "Steve Cavanagh"
+            "name": "Vương Dược Văn"
           },
           "inLanguage": "vi",
-          "description": "Ruby Johnson — cô gái hai mươi hai tuổi làm bảo mẫu cho những gia đình siêu giàu tại khu nhà phố Manhattan — vô tình trở thành nhân chứng duy nhất của một vụ án mạng tàn bạo. Thế nhưng cô bảo mẫu 'không giống người thường' ấy lại chọn giấu kín sự thật để thực hiện một ván cờ trả thù riêng.",
+          "description": "Rời khỏi chốn Kinh Đô nhiều thị phi, Chu Hoài Kính được điều động về địa khu Mai Thứ giữ chức Phó Bí thư địa ủy — nơi mọi biến động chính trường đều khởi nguồn từ những lời đồn. Trước sự săn đón của thuộc cấp như Vu Kiến Dương và mạng lưới lợi ích chằng chịt ở địa phương, ông phải lựa chọn giữa hòa mình vào dòng chảy quyền lực hay giữ vững khí tiết.",
           "url": "https://piepub.net"
         }
       },
@@ -94,14 +94,14 @@
         "position": 6,
         "item": {
           "@type": "Book",
-          "name": "07 Kẻ Đồng Phạm (The Accomplice)",
-          "alternateName": "The Accomplice (Eddie Flynn #7)",
+          "name": "Vì Phụ Nữ",
+          "alternateName": "因为女人 (Yinwei Nuren)",
           "author": {
             "@type": "Person",
-            "name": "Steve Cavanagh"
+            "name": "Diêm Chân"
           },
           "inLanguage": "vi",
-          "description": "Đội SWAT của Paige Delaney áp sát tòa biệt thự gạch tại Old Westbury, New York trong cuộc truy lùng tên sát nhân hàng loạt mang biệt danh 'Người Cát'. Khi gã hung thủ biến mất, người vợ của hắn lại trở thành tâm điểm của phiên tòa xét xử đồng phạm — nơi Eddie Flynn phải giải mã xem cô ta là nạn nhân hay ác quỷ.",
+          "description": "Một buổi tối tình cờ tại nhà hàng Âu – Á Mona Lisa, giọng nói quen thuộc vọng ra từ phòng riêng bên cạnh đánh thức trong Liễu Y Y cả một miền ký ức ngổn ngang. Từ cô sinh viên tỉnh lẻ bước vào giảng đường Đại học Tài chính Kinh tế với bao mộng ước thuần khiết, cuộc đời cô dần bị cuốn vào vòng xoáy vật chất và hôn nhân thời đại mới.",
           "url": "https://piepub.net"
         }
       },
@@ -110,14 +110,14 @@
         "position": 7,
         "item": {
           "@type": "Book",
-          "name": "06 Kẻ biện hộ cho quỷ dữ (The Devil's Advocate)",
-          "alternateName": "The Devil's Advocate (Eddie Flynn #6)",
+          "name": "Tòa Nhà Chọc Trời",
+          "alternateName": "摩天大楼 (Motian Dalou)",
           "author": {
             "@type": "Person",
-            "name": "Steve Cavanagh"
+            "name": "Trần Tuyết"
           },
           "inLanguage": "vi",
-          "description": "Rời khỏi New York hoa lệ, Eddie Flynn đặt chân tới vùng đất khắc nghiệt hạt Escambia bang Alabama — nơi công tố viên tàn nhẫn Randal Korn đang nắm kỷ lục đưa hàng loạt phạm nhân lên chiếc ghế điện 'Yellow Mama'. Để cứu một thanh niên vô tội trước án tử hình, Eddie phải đối đầu với cả một hệ thống tư pháp mục ruỗng.",
+          "description": "Từ khúc dạo đầu về những tòa tháp rỗng ruột sừng sững giữa bầu trời, Tòa Nhà Chọc Trời mở ra vụ án mạng bí ẩn của cô chủ quán cà phê Chung Mỹ Bảo ngay trong căn hộ khóa kín. Qua lời kể chồng chéo kiểu La Sinh Môn của những người hàng xóm, tòa cao ốc hào nhoáng hiện nguyên hình là một tháp Babel của cô độc, dối trá và tổn thương.",
           "url": "https://piepub.net"
         }
       },
@@ -126,14 +126,14 @@
         "position": 8,
         "item": {
           "@type": "Book",
-          "name": "05 Bản Di Chúc Đoạt Mạng (Fifty-Fifty)",
-          "alternateName": "Fifty-Fifty (Eddie Flynn #5)",
+          "name": "Nuốt Chửng",
+          "alternateName": "生吞 (Shengtun)",
           "author": {
             "@type": "Person",
-            "name": "Steve Cavanagh"
+            "name": "Trịnh Chấp"
           },
           "inLanguage": "vi",
-          "description": "Đêm 5 tháng 10 tại số 152 phố Franklin, hai cuộc gọi 911 hoảng loạn vang lên gần như cùng lúc từ hai cô con gái của cựu thị trưởng New York: cả hai đều tố cáo người chị em ruột của mình vừa đâm chết cha. Một người nói thật, một người nói dối — và Eddie Flynn chỉ được chọn bảo vệ một người.",
+          "description": "Giữa mùa đông buốt giá vùng Đông Bắc năm 2003, cái chết thảm khốc của thiếu nữ Hoàng Xu trong hố tuyết phủ băng mở ra một vết thương kéo dài suốt hơn một thập kỷ. Mười năm sau, án mạng tương tự tái diễn, buộc cựu cảnh sát Phùng Quốc Kim và nhóm bạn cũ năm xưa phải đối diện với bí mật tàn khốc họ từng chôn giấu.",
           "url": "https://piepub.net"
         }
       },
@@ -142,14 +142,14 @@
         "position": 9,
         "item": {
           "@type": "Book",
-          "name": "04 Nạn Nhân Số 13 (Thirteen)",
-          "alternateName": "Thirteen (Eddie Flynn #4)",
+          "name": "Toàn Tập Tu Nhất Qua (Trọn Bộ 8 Tập)",
+          "alternateName": "须一瓜作品集 (Xu Yigua Zuopinji)",
           "author": {
             "@type": "Person",
-            "name": "Steve Cavanagh"
+            "name": "Tu Nhất Qua"
           },
           "inLanguage": "vi",
-          "description": "Joshua Kane — tên sát nhân hàng loạt lạnh máu nhất New York — không ngồi trên ghế bị cáo trong phiên tòa thế kỷ xét xử ngôi sao Hollywood, mà trà trộn làm thành viên thứ mười ba ngay trong chính hàng ghế bồi thẩm đoàn để tự tay định đoạt cái chết của kẻ vô tội.",
+          "description": "Tuyển tập trọn bộ 8 tác phẩm đặc sắc nhất của Tu Nhất Qua — nữ nhà văn từng có nhiều năm lăn lộn với nghề phóng viên pháp chế. Từ bãi biển đêm Hạ Môn, cuốc xe taxi của bác tài Dương Tự Đạo đến những vụ án rúng động lương tri, bộ sách là cuộc giải phẫu lạnh lùng mà day dứt về ranh giới thiện ác trong lòng người.",
           "url": "https://piepub.net"
         }
       },
@@ -158,14 +158,14 @@
         "position": 10,
         "item": {
           "@type": "Book",
-          "name": "03 Lời khai dối trá (The Liar)",
-          "alternateName": "The Liar (Eddie Flynn #3)",
+          "name": "Sự Kiện Tháp Xoắn Ốc",
+          "alternateName": "螺旋塔事件 (Luoxuanta Shijian)",
           "author": {
             "@type": "Person",
-            "name": "Steve Cavanagh"
+            "name": "Tôn Quốc Đống"
           },
           "inLanguage": "vi",
-          "description": "Một bí mật chôn vùi từ đêm tháng Tám năm 2002 tại ngoại ô bang New York bất ngờ trỗi dậy khi Eddie Flynn nhận lời bào chữa cho người cha tuyệt vọng bị buộc tội sát hại kẻ bắt cóc con gái mình. Giữa mê cung của những lời nói dối chồng chất, sự thật càng phơi bày càng lạnh sống lưng.",
+          "description": "Tại thôn Cổ Nam heo hút, hai công trình kỳ lạ Lô Xoắn Trận và Tháp Xoắn Ốc trở thành sân khấu cho tiệc sinh nhật của tiểu thư Thẩm Diệc Tâm. Sáng hôm sau, nạn nhân rơi từ phòng khóa trái ở tầng mười hai, cây cầu treo độc đạo bị chặt đứt, buộc Tống Lập Học và nữ thiên tài vật lý Tôn Tiểu Linh bước vào cuộc đấu trí sinh tử.",
           "url": "https://piepub.net"
         }
       },
@@ -174,14 +174,14 @@
         "position": 11,
         "item": {
           "@type": "Book",
-          "name": "02 Bản án mặc cả (The Plea)",
-          "alternateName": "The Plea (Eddie Flynn #2)",
+          "name": "Mộng đoạn quan hà",
+          "alternateName": "梦断关河 (Mengduan Guanhe)",
           "author": {
             "@type": "Person",
-            "name": "Steve Cavanagh"
+            "name": "Lăng Lực"
           },
           "inLanguage": "vi",
-          "description": "Từ hiện trường đẫm máu trên tầng 37 hãng luật Harland & Sinton ở New York, đồng hồ đếm ngược 48 giờ về trước khi Eddie Flynn bị cuốn vào một vụ án doanh nghiệp khổng lồ: cả FBI lẫn thế lực ngầm đều ép anh phải buộc thân chủ nhận tội trong một bản án mặc cả đầy uẩn khúc.",
+          "description": "Khởi đầu từ tiếng hát kinh kịch 'Liễu Dao Kim' trong gánh hát Ngọc Duẩn ban của Liễu sư phụ, Mộng Đoạn Quan Hà mở ra bức tranh sử thi hoành tráng về thời kỳ Chiến tranh Nha phiến. Giữa cơn lốc thời đại khi sơn hà chao đảo trước làn sóng ngoại xâm và triều đình suy vi, số phận những nghệ nhân lê viên, sĩ phu và thường dân đan xen thành bản bi ca hào hùng.",
           "url": "https://piepub.net"
         }
       },
@@ -190,14 +190,14 @@
         "position": 12,
         "item": {
           "@type": "Book",
-          "name": "01 48 giờ bào chữa (The Defence)",
-          "alternateName": "The Defence (Eddie Flynn #1)",
+          "name": "Mặt trời thứ hai",
+          "alternateName": "第二个太阳 (Dierge Taiyang)",
           "author": {
             "@type": "Person",
-            "name": "Steve Cavanagh"
+            "name": "Lưu Bạch Vũ"
           },
           "inLanguage": "vi",
-          "description": "Bị găm bom trực tiếp vào người trong khoang sau chiếc limousine đầy khói xì gà và họng súng Đông Âu dí sát cột sống, cựu tay lừa đảo Eddie Flynn chỉ có vỏn vẹn 48 giờ để bào chữa trắng án cho tên trùm mafia khét tiếng nếu muốn giữ mạng cho chính mình và cô con gái nhỏ.",
+          "description": "Năm 1949 lịch sử giữa lúc Trường Giang và Hoàng Hà cuồn cuộn tung sóng, đoàn tàu hỏa chở xe jeep lao nhanh về phương nam trong cơn bão mưa tầm tã cùng Phó Tư lệnh Binh đoàn Tần Chấn. Từ khói lửa chiến dịch vượt sông giải phóng Vũ Hán đến bình minh khai quốc, cuốn sách khắc họa bản anh hùng ca bi tráng của một thế hệ.",
           "url": "https://piepub.net"
         }
       },
@@ -206,14 +206,14 @@
         "position": 13,
         "item": {
           "@type": "Book",
-          "name": "0.5 Cú lật kèo chí mạng (The Cross)",
-          "alternateName": "The Cross (Eddie Flynn #0.5)",
+          "name": "Thời Đại Anh Hùng",
+          "alternateName": "英雄时代 (Yingxiong Shidai)",
           "author": {
             "@type": "Person",
-            "name": "Steve Cavanagh"
+            "name": "Liễu Kiến Vĩ"
           },
           "inLanguage": "vi",
-          "description": "Freddy Lớn Marzone tưởng rằng pha lẫn vài giọt dối trá vào đại dương sự thật trên bục nhân chứng sẽ giúp hắn thoát tội. Hai mươi bốn giờ trước phiên đối chất định mệnh, Eddie Flynn cùng cộng sự mê bài poker là Jack phải tìm ra kẽ hở chí mạng để lật ngược thế cờ.",
+          "description": "Giữa khu biệt thự Tây Sơn rực sắc lá phong đỏ, Lục Thừa Vĩ trong bộ vest Pierre Cardin suy tính phản ứng của Sử Thiên Hùng — người con nuôi mồ côi từ năm lên sáu và nay là anh rể trong gia đình nhà họ Lục. Hai người đàn ông, hai hệ giá trị đối lập giữa lý tưởng cống hiến và quy luật thị trường va chạm dữ dội trong cơn lốc cải cách.",
           "url": "https://piepub.net"
         }
       },
@@ -222,14 +222,14 @@
         "position": 14,
         "item": {
           "@type": "Book",
-          "name": "0.25 Ván bài ánh đèn Neon (The Neon Punch)",
-          "alternateName": "The Neon Punch (Eddie Flynn #0.25)",
+          "name": "Mông diện chi thành",
+          "alternateName": "蒙面之城 (Mengmian Zhi Cheng)",
           "author": {
             "@type": "Person",
-            "name": "Steve Cavanagh"
+            "name": "Ninh Khẳng"
           },
           "inLanguage": "vi",
-          "description": "Được Steve Cavanagh viết như món quà tinh thần giữa thời điểm đại dịch căng thẳng, Ván bài ánh đèn Neon đưa độc giả trở về quá khứ đường phố của Eddie Flynn — khi tay lừa đảo giải nghệ mới chập chững bước vào nghề luật sư tranh tụng tại New York nhưng vẫn mang trọn bản năng sòng bạc.",
+          "description": "'Bao giờ chúng ta mới sinh ra nổi người cha?' — Hai cậu thiếu niên mười lăm tuổi Ba La và Mã Cách đi bộ dọc đường sắt ăn vào núi, phát hiện dấu son môi đỏ trên chiếc khăn ăn trong hang đá. Từ những toa tàu chật nêm mùi rượu và bụi đường, hành trình tiến về thành phố mang mặt nạ Tây Tạng mở ra cuộc truy tìm bản thể đầy ám ảnh.",
           "url": "https://piepub.net"
         }
       },
@@ -238,14 +238,14 @@
         "position": 15,
         "item": {
           "@type": "Book",
-          "name": "Chờ Ánh Sao Rơi",
-          "alternateName": "等星落 / 等星星 (Deng Xingxing)",
+          "name": "Cổ Lô",
+          "alternateName": "古炉 (Gu Lu)",
           "author": {
             "@type": "Person",
-            "name": "Mạch Ngôn Xuyên"
+            "name": "Giả Bình Ao"
           },
           "inLanguage": "vi",
-          "description": "Từ ngôi biệt thự Tinh Uyển tráng lệ đến con ngõ Hà Tây cũ kỹ chưa giải tỏa giữa lòng Giang Thành, tiểu thư Chúc Tinh Dao bất ngờ bước vào thế giới cô độc của Giang Đồ — chàng học sinh đeo kính gọng đen luôn bị cả lớp dè chừng. Hai thế giới tưởng chừng đối lập dần sưởi ấm cho nhau qua những năm tháng thanh xuân.",
+          "description": "Tại ngôi làng lò gốm Cổ Lô cổ kính nơi Thiểm Tây, cậu bé Nấm Đái Chó trèo lên nóc tủ ngửi thứ mùi kỳ lạ trên tường làm vỡ chiếc bình sứ thanh hoa gia truyền hàng trăm năm. Qua đôi mắt ngây thơ mà sắc sảo của đứa trẻ bệnh tật ấy, cơn bão lịch sử tràn qua ngôi làng gốm hiện lên vừa trần trụi vừa ám ảnh.",
           "url": "https://piepub.net"
         }
       },
@@ -254,14 +254,14 @@
         "position": 16,
         "item": {
           "@type": "Book",
-          "name": "Chuyện Vốn Không Có Thật",
-          "alternateName": "莫须有 (Mo Xu You)",
+          "name": "Hối Hận Lục",
+          "alternateName": "后悔录 (Houhui Lu)",
           "author": {
             "@type": "Person",
-            "name": "Vương Dược Văn"
+            "name": "Đông Tây"
           },
           "inLanguage": "vi",
-          "description": "Mỗi sáng trời đẹp, cụ Sử Tế tóc bạc như lông hạc lại thong thả dạo bước ra đình Lai Hạc trong Công viên Minh Nguyệt hát đôi câu Kinh kịch cùng hội bạn già. Thế nhưng đằng sau dáng vẻ tiên phong đạo cốt ấy, một câu chuyện 'vốn không có thật' bỗng lan truyền, phơi bày bản chất nực cười của tin đồn và nhân tình thế thái.",
+          "description": "'Mép chưa mọc râu, làm đâu hỏng đấy' — lời răn của người cha Tăng Trường Phong như vận vào cả cuộc đời Tăng Quảng Hiền. Từ thời niên thiếu cấm dục ngột ngạt bỏ lỡ mối tình đầu tới án oan mười năm tù vì một bước chân lầm lạc, Hối Hận Lục là bản tự sự chua chát mà bật cười ra nước mắt.",
           "url": "https://piepub.net"
         }
       },
@@ -270,14 +270,14 @@
         "position": 17,
         "item": {
           "@type": "Book",
-          "name": "Chim Vong Hồn",
-          "alternateName": "亡魂鸟 (Wanghun Niao)",
+          "name": "Bầu trời lịch sử",
+          "alternateName": "历史的天空 (Lishi De Tiankong)",
           "author": {
             "@type": "Person",
-            "name": "Vương Dược Văn"
+            "name": "Từ Quý Tường"
           },
           "inLanguage": "vi",
-          "description": "Lấy cảm hứng từ một bài báo có thật chưa đầy hai ngàn chữ về cô nữ thanh niên trí thức bị ép gả cho nông trường trưởng để cứu người yêu nhưng vẫn chứng kiến bi kịch oan khuất, Vương Dược Văn dệt nên câu chuyện day dứt giữa nhà văn Lục Đà và người phụ nữ bí ẩn Duy Na.",
+          "description": "Từ cảnh cô gái Hàn Thu Vân buộc dây treo cổ dưới gốc ngô đồng già để trốn cuộc hôn nhân ép buộc với gã Lương Đại Nha quê mùa ở Lam Kiều Phụ, bánh xe chiến tranh chống Nhật cuốn cả những con người bình dị ấy vào dòng thác lịch sử đầy máu lửa, tình yêu và sự trưởng thành bi tráng.",
           "url": "https://piepub.net"
         }
       },
@@ -286,14 +286,14 @@
         "position": 18,
         "item": {
           "@type": "Book",
-          "name": "Cánh Cửa Trầm Luân",
-          "alternateName": "堕落门 (Duoluo Men)",
+          "name": "Lầu Chuông Trống (Chung Cổ Lâu)",
+          "alternateName": "钟鼓楼 (Zhonggu Lou)",
           "author": {
             "@type": "Person",
-            "name": "Hứa Khai Trinh"
+            "name": "Lưu Tâm Vũ"
           },
           "inLanguage": "vi",
-          "description": "Tin dữ truyền vào khách sạn giữa đêm khi Tư Tuyết đang bị cách ly trong tổ đấu thầu gói thầu số 2 đường cao tốc Cảnh – Ngô, mở màn cho chuỗi biến cố từ vụ sập cầu bắc qua sông Hồng Hà. Trong khi đó, người chồng nhà văn Nhạc Văn lại sa vào vòng xoáy tình ái và cám dỗ vật chất nơi đô thị.",
+          "description": "Gói gọn trong đúng 12 tiếng đồng hồ từ 5 giờ sáng đến 5 giờ chiều ngày 12 tháng 12 năm 1982 tại một khu tứ hợp viện dưới chân Lầu Chuông Trống Bắc Kinh, xoay quanh đám cưới nhà họ Tiết, cuốn sách tái hiện số phận của gần bốn mươi con người qua nhiều thập kỷ như bức Thanh Minh Thượng Hà Đồ thời hiện đại.",
           "url": "https://piepub.net"
         }
       },
@@ -302,14 +302,14 @@
         "position": 19,
         "item": {
           "@type": "Book",
-          "name": "Cán bộ quốc gia",
-          "alternateName": "国家干部 (Guojia Ganbu)",
+          "name": "Thập Diện Mai Phục",
+          "alternateName": "十面埋伏 (Shimian Maifu)",
           "author": {
             "@type": "Person",
             "name": "Trương Bình"
           },
           "inLanguage": "vi",
-          "description": "Đoàn khảo sát cán bộ của Ban Tổ chức Thành ủy Hạo Châu bất ngờ xuống thành phố Đặng Giang ngay trước kỳ thi tuyển công khai chức danh huyện trưởng, thị trưởng. Quanh cái tên Hạ Trung Dân — vị Phó Thị trưởng Thường trực nhiều lần lỡ nhịp đề bạt — một cuộc đấu tranh ngầm giữa công tâm và lợi ích nhóm bùng lên dữ dội.",
+          "description": "Trước tên phạm nhân bốc mùi hôi thối bỗng dưng giả điên nhai đầu lọc thuốc lá trong trại giam và cơn địa chấn cách chức hàng loạt lãnh đạo công an thành phố, Ban chuyên án 1·13 hơn trăm người được thành lập để phá vỡ mạng lưới bảo kê tội phạm tinh vi giăng khắp mười phương.",
           "url": "https://piepub.net"
         }
       },
@@ -318,14 +318,14 @@
         "position": 20,
         "item": {
           "@type": "Book",
-          "name": "Dấu Dâu Tây",
-          "alternateName": "草莓印 (Caomei Yin)",
+          "name": "Kẻ Ngụy Trang",
+          "alternateName": "伪装者 (Weizhuangzhe)",
           "author": {
             "@type": "Person",
-            "name": "Bất Chỉ Thị Khỏa Thái"
+            "name": "Trương Dũng"
           },
           "inLanguage": "vi",
-          "description": "Chuyến tàu cao tốc dừng lại ở ga Nam Hội Trạch đưa cô nàng Thẩm Tinh Nhược bước vào cuộc sống chung nhà đầy bất ngờ với cậu thiếu gia ngổ ngáo Lục Tinh Diên tại khu biệt thự Hồ Lạc Tinh. Từ những màn đấu khẩu không khoan nhượng tuổi mười bảy, cả hai dần trở thành ngoại lệ dịu dàng nhất của nhau.",
+          "description": "Thượng Hải đêm đen không trăng năm 1939, tiếng súng hành quyết tại bãi mỏ bỏ hoang và đôi ủng bóng loáng của Uông Mạn Xuân mở màn cho ván cờ sinh tử nơi 'Cô đảo'. Giữa ba thế lực Nhật – Ngụy – Trùng Khánh – Diên An, anh em nhà họ Minh khoác lên mình muôn vàn lớp mặt nạ ngụy trang để giữ trọn niềm tin.",
           "url": "https://piepub.net"
         }
       },
@@ -334,14 +334,14 @@
         "position": 21,
         "item": {
           "@type": "Book",
-          "name": "Khó Dỗ",
-          "alternateName": "难哄 (Nan Hong)",
+          "name": "Thương Hoàng",
+          "alternateName": "苍黄 (Cang Huang)",
           "author": {
             "@type": "Person",
-            "name": "Trúc Dĩ"
+            "name": "Vương Dược Văn"
           },
           "inLanguage": "vi",
-          "description": "Số phận trớ trêu đưa Ôn Dĩ Phàm dọn vào ở ghép chung căn hộ với Tang Diên — chàng bạn học cấp ba kiêu ngạo từng bị cô khéo léo từ chối năm xưa. Từ những sáng tỉnh dậy bàng hoàng vì tật mộng du đến lớp vỏ bọc lạnh lùng che giấu vết thương lòng, sợi dây tình cảm tưởng đã đứt đoạn năm nào dần nối lại.",
+          "description": "Mở đầu bằng lời cảm thán của Mặc Tử trong thiên Sở Nhiễm — 'Nhuộm vào màu xanh thì hóa xanh, nhuộm vào màu vàng thì hóa vàng' — Thương Hoàng theo chân Lý Tế Vận và Bí thư Lưu Tinh Minh giữa bức tranh quan trường cấp huyện đầy biến ảo, nơi phẩm chất con người bị thử thách bởi quyền lực.",
           "url": "https://piepub.net"
         }
       },
@@ -350,14 +350,14 @@
         "position": 22,
         "item": {
           "@type": "Book",
-          "name": "Đứa Con Cấm Kỵ",
-          "alternateName": "禁忌の子 (Kinki no Ko)",
+          "name": "Thâu Tóm",
+          "alternateName": "拿下 (Na Xia)",
           "author": {
             "@type": "Person",
-            "name": "Yamaguchi Mio"
+            "name": "Hứa Khai Trinh"
           },
           "inLanguage": "vi",
-          "description": "Một thi thể chết đuối vô danh được đưa vào phòng cấp cứu của bác sĩ Takeda — và điều khiến anh chết lặng là khuôn mặt người chết giống hệt anh như đúc. Cùng người bạn cũ là bác sĩ Shirosaki lần theo manh mối, Takeda chạm vào những vụ án mạng phòng kín liên hoàn và bí mật động trời sau công nghệ hỗ trợ sinh sản.",
+          "description": "'Mặt biển càng phẳng lặng, bên dưới càng dễ ấp ủ cuồng phong.' — Mạnh Đông Nhiên, mẫu 'người đàn ông năm tốt thời mới' chiều vợ hết mực trước cô vợ Diệp Tiểu Đường mê đi phượt, phải căng mình xoay xở giữa những trận sóng ngầm tranh đoạt dự án và quyền lực ở chính trường cấp thành phố.",
           "url": "https://piepub.net"
         }
       },
@@ -366,14 +366,14 @@
         "position": 23,
         "item": {
           "@type": "Book",
-          "name": "Lễ giỗ thứ mười ba",
-          "alternateName": "十三回忌 (Jūsankaiki)",
+          "name": "Hoạt Trứ Chi Thượng",
+          "alternateName": "活着之上 (Huozhe Zhi Shang)",
           "author": {
             "@type": "Person",
-            "name": "Masaki Kojima"
+            "name": "Diêm Chân"
           },
           "inLanguage": "vi",
-          "description": "Khởi nguồn từ cái chết đầy uẩn khúc của phu nhân Ritsuko trong điền trang gia tộc Utsushiro, cứ mỗi kỳ giỗ đầu, lễ giỗ thứ ba rồi thứ bảy suốt mười hai năm ròng, những vụ án mạng kỳ dị lại giáng xuống các cô gái trong nhà. Tới trước thềm lễ giỗ thứ mười ba, bất chấp vòng vây cảnh giới nghiêm ngặt, lưỡi hái bí ẩn một lần nữa lại vung lên.",
+          "description": "Từ tuổi thơ ở thị trấn Ngư Vĩ hẻo lánh bên hồ Lưu Trạch và hai cuốn Thạch Đầu Ký trên chuyến tàu lên Bắc Kinh nhập học nghiên cứu sinh tiến sĩ Sử học tại Đại học Kinh Hoa, Nhiếp Trí Viễn bước vào tháp ngà học thuật để rồi choáng váng trước nạn đạo văn, chạy chức danh và cuộc giằng xé giữ lấy nhân cách trí thức.",
           "url": "https://piepub.net"
         }
       },
@@ -382,14 +382,14 @@
         "position": 24,
         "item": {
           "@type": "Book",
-          "name": "Ám Thị",
-          "alternateName": "暗示 (Anshi)",
+          "name": "Quý Uyển Nhật Ký (Thiên Y Vô Phùng)",
+          "alternateName": "贵婉日记 / 天衣无缝 (Guiwan Riji)",
           "author": {
             "@type": "Person",
-            "name": "Hàn Thiếu Công"
+            "name": "Trương Dũng"
           },
           "inLanguage": "vi",
-          "description": "Không đi theo lối tự sự tiểu thuyết thông thường, Ám Thị là cuốn 'từ điển ký ức đời sống' sâu sắc mở đầu bằng chương 'Ngoài ngôn từ'. Qua 117 đoản văn tinh tế, Hàn Thiếu Công giải mã những tín hiệu văn hóa, tâm lý, ký ức lịch sử và các tầng ý nghĩa ẩn giấu sau ngôn ngữ thường nhật.",
+          "description": "'Tôi đã tự đào cho mình một cái hố, mà không chỉ một.' — Cuốn nhật ký giản ước viết ngày cuối cùng năm 1933 mở ra cuộc gặp gỡ định mệnh tại tiệm trà đường Tư Nam Thượng Hải đầu xuân 1936 giữa Quý Dực và Tư Lịch Bình. Đằng sau đường dây giao thông đỏ và mật danh gián điệp là cuộc thanh trừng nội gián nghẹt thở.",
           "url": "https://piepub.net"
         }
       },
@@ -398,14 +398,14 @@
         "position": 25,
         "item": {
           "@type": "Book",
-          "name": "Hình Đồ",
-          "alternateName": "刑徒 (Xingtu)",
+          "name": "Đại Thanh Tướng Quốc",
+          "alternateName": "大清相国 (Da Qing Xiangguo)",
           "author": {
             "@type": "Person",
-            "name": "Canh Tân"
+            "name": "Vương Dược Văn (王跃文)"
           },
           "inLanguage": "vi",
-          "description": "Tháng Ba năm Tần Vương Chính thứ hai mươi sáu, bầu trời sau cơn mưa giông bên bờ sông Tứ Thủy vẫn cuồn cuộn mây đen báo hiệu bão tố sắp ập xuống thiên hạ. Giữa tiếng khóc thảm thiết từ đoàn xe bên sông trong cảnh 'Bạch long phục thi' và vùng đất Bái đầy hào kiệt ẩn mình, một kẻ mang thân phận hình đồ bắt đầu khuấy động thời đại Tần – Hán.",
+          "description": "Từ mùa thu năm Thuận Trị thứ mười bốn (1657) tại thành Thái Nguyên khi Trần Kính từ biệt người vợ hiền Thục Hiền lên kinh ứng thí, Đại Thanh Tướng Quốc khắc họa trọn vẹn hơn năm mươi năm quan lộ đầy sóng gió của danh thần Trần Đình Kính — người giữ trọn thanh liêm và trí tuệ giữa triều đại Khang Hy.",
           "url": "https://piepub.net"
         }
       },
@@ -414,14 +414,14 @@
         "position": 26,
         "item": {
           "@type": "Book",
-          "name": "Ước Hẹn Cùng Thượng Đế",
-          "alternateName": "与上帝签约 (Yu Shangdi Qianyue)",
+          "name": "Sự Kiện Hắc Diệu Quán",
+          "alternateName": "黑曜馆事件 (Heiyaoguan Shijian)",
           "author": {
             "@type": "Person",
-            "name": "Bắc Thôn"
+            "name": "Thời Thần (时晨)"
           },
           "inLanguage": "vi",
-          "description": "Sau vụ án mạng chấn động tại Chương Bản và khu Hồng Tinh Tân Thôn, Trần Bộ Sâm vội vã ôm năm vạn tệ trốn chạy trong nỗi hoảng loạn và dằn vặt tột cùng. Trên hành trình trốn chạy khỏi luật pháp và chính lương tâm mình, gã tội phạm chạm trán những câu hỏi rốt ráo về tội lỗi, đức tin và sự cứu rỗi.",
+          "description": "Hai mươi năm sau thảm kịch tại bữa tiệc của phú thương Cổ Vĩnh Huy, người con trai mời các chuyên gia quay trở lại tòa dinh thự chẳng lành mang tên 'Hắc Diệu Quán' để tìm chân tướng — để rồi chính anh lại gục ngã trong mật thất theo vòng lặp rợn người của truyện cổ tích đen Nàng Bạch Tuyết trong mật thất.",
           "url": "https://piepub.net"
         }
       },
@@ -430,14 +430,14 @@
         "position": 27,
         "item": {
           "@type": "Book",
-          "name": "Đừng Ai Chọc Vào Tôi",
-          "alternateName": "谁都别惹我 (Shei Dou Bie Re Wo)",
+          "name": "Cấp Trên",
+          "alternateName": "上级 (Shangji)",
           "author": {
             "@type": "Person",
-            "name": "Trương Tiểu Hoa"
+            "name": "Hứa Khai Trinh"
           },
           "inLanguage": "vi",
-          "description": "Bắt đầu từ cảnh bị một lão già lạ mặt dí chiếc vòng tre vào tận mặt gạ gẫm 'Ném vòng không?' cùng màn giải thích cắc cớ về điển tích tính tuổi sinh cuối tháng Chạp, cuộc đời bình yên của nhân vật chính lập tức rẽ sang ngã rẽ dở khóc dở cười. Một tác phẩm giải trí đậm chất tấu hài duyên dáng hiếm có.",
+          "description": "Giữa đại sảnh rực rỡ ánh vàng của Khách sạn Shangri-La, Trần Tiểu Nhiễm sốt ruột chờ thư ký tỉnh và Phó Tỉnh trưởng Chu tới dự tiệc của Hiệu trưởng Khổng Khánh Vân — nhưng tin sét đánh lại ập xuống tai Lê Giang Bắc: Khổng Khánh Vân vừa gặp chuyện lớn, kéo theo cơn địa chấn từ Phó Tỉnh trưởng đến Ban Tổ chức.",
           "url": "https://piepub.net"
         }
       },
@@ -446,14 +446,14 @@
         "position": 28,
         "item": {
           "@type": "Book",
-          "name": "Đời Quái Kiệt Của Trần Nhị Cẩu",
-          "alternateName": "陈二狗的妖孽人生 (Chen Ergou De Yaonie Rensheng)",
+          "name": "Vụ Án Mạng Nguyệt Đăng Quán",
+          "alternateName": "月灯館殺人事件 (Getsutōkan Satsujin Jiken)",
           "author": {
             "@type": "Person",
-            "name": "Phong Hỏa Hí Chư Hầu"
+            "name": "Bắc Sơn Mãnh Bang"
           },
           "inLanguage": "vi",
-          "description": "Đoàn năm chiếc xe địa hình tiến sâu vào núi Hoàn Đạt vùng Tiểu Hưng An Lĩnh tuyết phủ, mở màn cho câu chuyện về Trần Nhị Cẩu — gã thanh niên thôn quê lớn lên bên ngôi mộ người ông nội điên. Rời khỏi núi rừng Đông Bắc tiến vào phồn hoa Thượng Hải, con đường quái kiệt đầy máu, mồ hôi và tình nghĩa chính thức bắt đầu.",
+          "description": "Giữa con đường núi tuyết phủ dày đặc, Hồ Mộc tìm thấy Nguyệt Đăng Quán — tòa dinh thự trăm năm kiểu Victoria tối đen bất đối xứng với mười bốn ô cửa sổ hắt ánh đèn le lói. Nơi đây quy tụ bảy nhà văn trinh thám tượng trưng cho Bảy Tội Lỗi, mở màn cho chuỗi án mạng mật thất và xác không đầu không tưởng.",
           "url": "https://piepub.net"
         }
       },
@@ -462,14 +462,14 @@
         "position": 29,
         "item": {
           "@type": "Book",
-          "name": "Đổ Vương",
-          "alternateName": "赌王 (Du Wang)",
+          "name": "Quan Tài Mùa Đông Giá Rét",
+          "alternateName": "凛冬之棺 (Lindong Zhi Guan)",
           "author": {
             "@type": "Person",
-            "name": "Chung Liên Thành"
+            "name": "Tôn Thấm Văn"
           },
           "inLanguage": "vi",
-          "description": "Bắt nguồn từ dòng lịch sử đầy biến động của bán đảo Ma Cao từ năm 1553, câu chuyện theo chân một thần đồng cờ bạc xuất hiện trên những con phố lát đá phiến cổ kính. Đằng sau ánh đèn sòng bài và tiếng xúc xắc lách cách là những ván cược định đoạt danh dự, sinh mạng và thời cuộc.",
+          "description": "Dưới ánh trăng trắng bệch soi mặt hồ phẳng lặng, một bóng hình ma quái tóc xõa che mặt lướt đi trong sương đêm ôm theo vật thể kỳ dị. Tại tòa đại trạch họ Lục bên bờ Thai Hồ, hàng loạt vụ án mật thất mang lời nguyền 'anh chú' bùng nổ, buộc họa sĩ thiên tài An Chẩn phải vào cuộc.",
           "url": "https://piepub.net"
         }
       },
@@ -478,14 +478,14 @@
         "position": 30,
         "item": {
           "@type": "Book",
-          "name": "Đệ Nhất Nghề Bếp",
-          "alternateName": "第一厨神 / 厨道第一 (Chudao Diyi)",
+          "name": "Làm Sao Cho Phải",
+          "alternateName": "如何是好 (Ruhe Shi Hao)",
           "author": {
             "@type": "Person",
-            "name": "Quang Ám Chi Tâm"
+            "name": "Diêm Chân"
           },
           "inLanguage": "vi",
-          "description": "Chu Đống — chàng trai trẻ đang phải vật lộn với căn bệnh trầm cảm nặng nề — bất ngờ kích hoạt hệ thống thực tập tại gian bếp của khách sạn 5 sao Cửu Châu Đỉnh Thực. Từ những nhát dao thái rau run rẩy đầu tiên đến hương vị món ăn đánh thức vị giác thực khách, ngọn lửa bếp sưởi ấm lại tâm hồn anh.",
+          "description": "'Có lẽ, tôi cần phải nhìn nhận lại thế giới này' — từ khoảnh khắc đèn phòng học vụt tắt và nỗi lo trượt suất tuyển thẳng cao học Đại học Vũ Hán, cô sinh viên trẻ bước ra đời đối mặt với cơn bão mưu sinh, những thỏa hiệp đầy tủi hổ và câu hỏi lớn: làm sao để sống vừa trọn vẹn phẩm giá vừa không bị nghiền nát?",
           "url": "https://piepub.net"
         }
       },
@@ -494,14 +494,14 @@
         "position": 31,
         "item": {
           "@type": "Book",
-          "name": "Đế Hoàng Thương Hải Trường Ca",
-          "alternateName": "帝凰之沧海长歌 / 沧海长歌 (Canghai Changge)",
+          "name": "Vụ Án Đảo Kính Ngục",
+          "alternateName": "镜狱岛事件 (Jingyu Dao Shijian)",
           "author": {
             "@type": "Person",
-            "name": "Thiên Hạ Quy Nguyên"
+            "name": "Thời Thần"
           },
           "inLanguage": "vi",
-          "description": "Tại vùng đất Tây Lương gió cát đầy bí ẩn, nhân vật Tần Trường Ca chạm trán gã 'Quỷ Sứ' khét tiếng trong một cục diện quyền mưu chồng chéo giữa triều đình và giang hồ. Từ những màn đấu trí sắc lạnh nơi biên ải, một bản trường ca về khát vọng giang sơn và tình yêu kiêu hãnh dần ngân vang.",
+          "description": "Trên hòn đảo cô lập giam giữ hàng trăm tội phạm mắc bệnh tâm thần, vị cựu viện trưởng bị sát hại ngay trong phòng kín trong khi hung khí biến mất không dấu vết. Giữa cơn đau đầu choáng váng dưới mạng nhện khổng lồ trên trần nhà trắng xám, nhà toán học Trần Tước và tiểu thuyết gia Hàn Tấn bước vào cuộc giải mã rợn người.",
           "url": "https://piepub.net"
         }
       },
@@ -510,14 +510,14 @@
         "position": 32,
         "item": {
           "@type": "Book",
-          "name": "Đạo Mộ Bút Ký 2019: Cực Hải Thính Lôi",
-          "alternateName": "盗墓笔记2019 / 重启之极海听雷",
+          "name": "Thám Tử Tư",
+          "alternateName": "私家侦探 (Sijia Zhentan)",
           "author": {
             "@type": "Person",
-            "name": "Nam Phái Tam Thúc"
+            "name": "Kỷ Úy Nhiên (纪蔚然)"
           },
           "inLanguage": "vi",
-          "description": "Bắt đầu từ cuốn sổ bị xé mất trang của ông nội và câu chuyện về chiếc tủ đồ ở Nam Kinh qua lời kể của Điền Hữu Kim — gã buôn đông trùng hạ thảo, Ngô Tà một lần nữa bước lên hành trình giải mã bí ẩn 'Thính Lôi'. Những tiếng sấm kỳ lạ vọng về từ lăng mộ cổ mở ra chương mới cho Thiết Tam Giác.",
+          "description": "Từ bỏ chức giảng viên đại học, rút khỏi cuộc hôn nhân hữu danh vô thực và rời xa giới sân khấu, gã trí thức trung niên dọn tới phố Ngọa Long lấy bãi tha ma làm phông nền để mở văn phòng thám tử tư. Bị bủa vây bởi chứng sợ đám đông và nỗi cô độc, vụ án đầu tiên hắn muốn phá lại chính là giải cứu bản thân mình.",
           "url": "https://piepub.net"
         }
       },
@@ -526,14 +526,14 @@
         "position": 33,
         "item": {
           "@type": "Book",
-          "name": "Đạo Mộ Bí Kíp",
-          "alternateName": "盗墓秘笈 (Daomu Miji)",
+          "name": "Dưới Chân Núi Hổ Khê",
+          "alternateName": "虎溪山下 (Huxi Shanxia)",
           "author": {
             "@type": "Person",
-            "name": "Chung Liên Thành"
+            "name": "Thái Mịch Diễm"
           },
           "inLanguage": "vi",
-          "description": "Tại cổ thành Đô Lương cuối triều Thanh, gã phu khiêng xác Đàm Lão Qua mưu sinh dưới chân tường thành phía nam bất ngờ bị cuốn vào bí mật của những ngôi mộ cổ và cuốn bí kíp truyền đời. Giữa thời buổi loạn lạc, nghề hạ huyệt tầm bảo mở ra hàng loạt cạm bẫy quỷ dị lẫn ân oán giang hồ.",
+          "description": "Từ những buổi Thanh minh theo ông nội lên viếng mộ tổ núi Hổ Khê nhìn thẳng ra ngọn Bút Giá, nữ tác giả lần giở lại cuộc đời đầy sóng gió của cụ nội Thái Đức Tú — từ thiếu gia nhà giàu, học y, theo Tân học, tòng quân cách mạng đến chức huyện trưởng giữa trăm năm biến động Trung Hoa.",
           "url": "https://piepub.net"
         }
       },
@@ -542,14 +542,14 @@
         "position": 34,
         "item": {
           "@type": "Book",
-          "name": "Đại Vương Tha Mạng",
-          "alternateName": "大王饶命 (Dawang Raoming)",
+          "name": "Lưỡi Đao Vô Hình",
+          "alternateName": "无形之刃 (Wuxing Zhi Ren)",
           "author": {
             "@type": "Person",
-            "name": "Hội Thuyết Thoại Đích Trửu Tử"
+            "name": "Trần Nghiên Nhất"
           },
           "inLanguage": "vi",
-          "description": "Sáng mùng Ba Tết giữa hội chợ miếu Lạc Thành nhộn nhịp, Lữ Thụ và cô em gái Lữ Tiểu Ngư vừa ăn kẹo hồ lô vừa tính toán từng đồng tiền lẻ trong thời đại linh khí sắp hồi phục. Sở hữu hệ thống thu thập điểm cảm xúc tiêu cực từ người khác, hai anh em bắt đầu hành trình 'cà khịa cả thế giới' vừa lầy lội vừa ấm áp.",
+          "description": "Từ Xưởng chiếu Ái Mỹ Lệ phá sản bỏ hoang tại thành phố Tinh Cảng đến buổi chiều tuần tra ngột ngạt bên ngoài siêu thị Walmart của cảnh sát Chung Ninh, một vụ án xoay quanh câu hỏi nhức nhối 'người già trở xấu hay kẻ xấu già đi' bùng phát, thử thách ranh giới giữa công lý thủ tục và lòng trắc ẩn.",
           "url": "https://piepub.net"
         }
       },
@@ -558,14 +558,14 @@
         "position": 35,
         "item": {
           "@type": "Book",
-          "name": "Đại Vũ Trụ Thời Đại",
-          "alternateName": "大宇宙时代 (Da Yuzhou Shidai)",
+          "name": "Đường Triều Quỷ Sự Lục (Trọn Bộ 3 Tập)",
+          "alternateName": "唐朝诡事录 (全三册)",
           "author": {
             "@type": "Person",
-            "name": "Trương Hằng (zhttty)"
+            "name": "Ngụy Phong Hoa"
           },
           "inLanguage": "vi",
-          "description": "Giữa thành phố chết chóc tan hoang sau cơn loạn quân tận thế, Diêu Nguyên vật lộn giành giật cơ hội sống sót trước khi thảm họa hủy diệt buộc loài người phải rời bỏ Trái Đất. Từ con tàu hy vọng đầu tiên, nhân loại bước vào Đại Vũ Trụ Thời Đại đầy máu lửa và tiến hóa.",
+          "description": "Chắt lọc từ hàng chục tập bút ký chí quái cổ điển đời Đường như Dậu Dương Tạp Trở, Huyền Quái Lục, Tuyên Thất Chí, bộ sách mở màn bằng kỳ án bốn vạn quân Đường một đêm hóa xác băng dưới thời Đường Huyền Tông, phơi bày một Đại Đường vừa rực rỡ vừa quái dị sau ánh hào quang.",
           "url": "https://piepub.net"
         }
       }
