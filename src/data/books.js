@@ -1,3 +1,22 @@
+import { hieuVeToChucCuoiCungThiCungHieu } from './novels/hieuVeToChucCuoiCungThiCungHieu.js';
+import { bauVatGiuaTranTheHoangMang } from './novels/bauVatGiuaTranTheHoangMang.js';
+import { maYThanTuongMaYTheGia } from './novels/maYThanTuongMaYTheGia.js';
+import { diaCauDaiPhao } from './novels/diaCauDaiPhao.js';
+import { gioTuyetDuongCoLap } from './novels/gioTuyetDuongCoLap.js';
+import { nhatSinhHuyenMang } from './novels/nhatSinhHuyenMang.js';
+import { thapDenTrongMenhMang } from './novels/thapDenTrongMenhMang.js';
+import { tamKinh } from './novels/tamKinh.js';
+import { daSoTramMac } from './novels/daSoTramMac.js';
+import { banTayCaoHonKhoiOcBanTranTang } from './novels/banTayCaoHonKhoiOcBanTranTang.js';
+import { motCauDinhVanCau } from './novels/motCauDinhVanCau.js';
+import { daiHiepDiLamGioHanhChinh } from './novels/daiHiepDiLamGioHanhChinh.js';
+import { conNguoiMa } from './novels/conNguoiMa.js';
+import { trangMau } from './novels/trangMau.js';
+import { taiDinhNghiaQuanTriHeMauNhaQuanTriNhaLanhDaoBenLienQuanHuuQuan } from './novels/taiDinhNghiaQuanTriHeMauNhaQuanTriNhaLanhDaoBenLienQuanHuuQuan.js';
+import { heThongRatTruuTuongMayMaTaCungVay } from './novels/heThongRatTruuTuongMayMaTaCungVay.js';
+import { nhungNamLamThayPhongThuyGioiShowbiz } from './novels/nhungNamLamThayPhongThuyGioiShowbiz.js';
+import { acLinhQuocDo } from './novels/acLinhQuocDo.js';
+import { nguoiTheoDuoiAnhSang } from './novels/nguoiTheoDuoiAnhSang.js';
 import { chinhPhapThuKy } from './novels/chinhPhapThuKy.js';
 import { quocHoa } from './novels/quocHoa.js';
 import { thuKyThiTruong } from './novels/thuKyThiTruong.js';
@@ -717,6 +736,25 @@ import { kiemLai } from './novels/kiemLai.js';
 import { daiKichDoi } from './novels/daiKichDoi.js';
 
 export const BOOKS = [
+  hieuVeToChucCuoiCungThiCungHieu,
+  bauVatGiuaTranTheHoangMang,
+  maYThanTuongMaYTheGia,
+  diaCauDaiPhao,
+  gioTuyetDuongCoLap,
+  nhatSinhHuyenMang,
+  thapDenTrongMenhMang,
+  tamKinh,
+  daSoTramMac,
+  banTayCaoHonKhoiOcBanTranTang,
+  motCauDinhVanCau,
+  daiHiepDiLamGioHanhChinh,
+  conNguoiMa,
+  trangMau,
+  taiDinhNghiaQuanTriHeMauNhaQuanTriNhaLanhDaoBenLienQuanHuuQuan,
+  heThongRatTruuTuongMayMaTaCungVay,
+  nhungNamLamThayPhongThuyGioiShowbiz,
+  acLinhQuocDo,
+  nguoiTheoDuoiAnhSang,
   chinhPhapThuKy,
   quocHoa,
   thuKyThiTruong,
