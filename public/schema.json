@@ -7,7 +7,7 @@
   "inLanguage": "vi",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 736,
+    "numberOfItems": 684,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -174,22 +174,6 @@
         "position": 11,
         "item": {
           "@type": "Book",
-          "name": "Một câu đỉnh vạn câu",
-          "alternateName": "一句顶一万句 (Yiju Ding Yiwanju)",
-          "author": {
-            "@type": "Person",
-            "name": "Lưu Chấn Vân"
-          },
-          "inLanguage": "vi",
-          "description": "Giữa vùng đồng bằng Hà Nam suốt hàng thế kỷ, những con người bé nhỏ như thợ bán đậu phụ, anh đồ tể, thầy giáo làng hay người gánh hàng rong lặng lẽ đi qua cuộc đời với cùng một nỗi khát khao: tìm được một người thực sự hiểu mình để nói một câu tâm đắc. Được ví như 'Trăm Năm Cô Đơn của phương Đông', tác phẩm là bản sử thi về sự cô độc nghìn năm của kiếp người.",
-          "url": "https://piepub.net"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 12,
-        "item": {
-          "@type": "Book",
           "name": "Đại hiệp đi làm giờ hành chính",
           "alternateName": "大侠朝九晚五",
           "author": {
@@ -203,7 +187,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 12,
         "item": {
           "@type": "Book",
           "name": "Con người mà",
@@ -219,7 +203,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 13,
         "item": {
           "@type": "Book",
           "name": "Trăng Máu (Killing Moon)",
@@ -235,7 +219,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 14,
         "item": {
           "@type": "Book",
           "name": "Tái định nghĩa Quản trị: Hệ mẫu Nhà quản trị/Nhà lãnh đạo–Bên liên quan Hữu quan",
@@ -251,7 +235,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 15,
         "item": {
           "@type": "Book",
           "name": "Hệ Thống Rất Trừu Tượng, May Mà Ta Cũng Vậy",
@@ -267,7 +251,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 16,
         "item": {
           "@type": "Book",
           "name": "Những Năm Làm Thầy Phong Thủy Giới Showbiz",
@@ -283,7 +267,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 17,
         "item": {
           "@type": "Book",
           "name": "Ác Linh Quốc Độ",
@@ -299,7 +283,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 18,
         "item": {
           "@type": "Book",
           "name": "Người Theo Đuổi Ánh Sáng",
@@ -315,7 +299,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 19,
         "item": {
           "@type": "Book",
           "name": "Chính Pháp Thư Ký",
@@ -331,7 +315,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 20,
         "item": {
           "@type": "Book",
           "name": "Quốc Họa",
@@ -347,7 +331,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 21,
         "item": {
           "@type": "Book",
           "name": "Thư Ký Thị Trưởng",
@@ -363,7 +347,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 22,
         "item": {
           "@type": "Book",
           "name": "Điệp Võng",
@@ -379,7 +363,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 23,
         "item": {
           "@type": "Book",
           "name": "Mai Thứ Cố Sự",
@@ -395,7 +379,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 24,
         "item": {
           "@type": "Book",
           "name": "Vì Phụ Nữ",
@@ -411,7 +395,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 25,
         "item": {
           "@type": "Book",
           "name": "Tòa Nhà Chọc Trời",
@@ -427,7 +411,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 27,
+        "position": 26,
         "item": {
           "@type": "Book",
           "name": "Nuốt Chửng",
@@ -443,7 +427,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 27,
         "item": {
           "@type": "Book",
           "name": "Toàn Tập Tu Nhất Qua (Trọn Bộ 8 Tập)",
@@ -459,7 +443,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 28,
         "item": {
           "@type": "Book",
           "name": "Sự Kiện Tháp Xoắn Ốc",
@@ -475,7 +459,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 30,
+        "position": 29,
         "item": {
           "@type": "Book",
           "name": "Mộng đoạn quan hà",
@@ -491,7 +475,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 31,
+        "position": 30,
         "item": {
           "@type": "Book",
           "name": "Mặt trời thứ hai",
@@ -507,7 +491,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 32,
+        "position": 31,
         "item": {
           "@type": "Book",
           "name": "Thời Đại Anh Hùng",
@@ -523,7 +507,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 33,
+        "position": 32,
         "item": {
           "@type": "Book",
           "name": "Mông diện chi thành",
@@ -539,7 +523,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 34,
+        "position": 33,
         "item": {
           "@type": "Book",
           "name": "Cổ Lô",
@@ -555,7 +539,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 35,
+        "position": 34,
         "item": {
           "@type": "Book",
           "name": "Hối Hận Lục",
@@ -566,6 +550,22 @@
           },
           "inLanguage": "vi",
           "description": "'Mép chưa mọc râu, làm đâu hỏng đấy' — lời răn của người cha Tăng Trường Phong như vận vào cả cuộc đời Tăng Quảng Hiền. Từ thời niên thiếu cấm dục ngột ngạt bỏ lỡ mối tình đầu tới án oan mười năm tù vì một bước chân lầm lạc, Hối Hận Lục là bản tự sự chua chát mà bật cười ra nước mắt.",
+          "url": "https://piepub.net"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 35,
+        "item": {
+          "@type": "Book",
+          "name": "Bầu trời lịch sử",
+          "alternateName": "历史的天空 (Lishi De Tiankong)",
+          "author": {
+            "@type": "Person",
+            "name": "Từ Quý Tường"
+          },
+          "inLanguage": "vi",
+          "description": "Từ cảnh cô gái Hàn Thu Vân buộc dây treo cổ dưới gốc ngô đồng già để trốn cuộc hôn nhân ép buộc với gã Lương Đại Nha quê mùa ở Lam Kiều Phụ, bánh xe chiến tranh chống Nhật cuốn cả những con người bình dị ấy vào dòng thác lịch sử đầy máu lửa, tình yêu và sự trưởng thành bi tráng.",
           "url": "https://piepub.net"
         }
       }
