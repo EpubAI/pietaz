@@ -334,21 +334,6 @@ import { daoSiCuoiCung } from './novels/daoSiCuoiCung.js';
 import { taChinhLaThienDichCuaCacNguoi } from './novels/taChinhLaThienDichCuaCacNguoi.js';
 import { moCotSu } from './novels/moCotSu.js';
 import { tuThuTayHa } from './novels/tuThuTayHa.js';
-import { baoBoiCuaToiTamMaoToanTap13 } from './novels/baoBoiCuaToiTamMaoToanTap13.js';
-import { naoHocKyTamMaoToanTap14 } from './novels/naoHocKyTamMaoToanTap14.js';
-import { conConHongTranTamMaoToanTap15 } from './novels/conConHongTranTamMaoToanTap15.js';
-import { tamMaoThanMenTamMaoToanTap16 } from './novels/tamMaoThanMenTamMaoToanTap16.js';
-import { thienDuongVuiVeCuaToiTamMaoToanTap17 } from './novels/thienDuongVuiVeCuaToiTamMaoToanTap17.js';
-import { hoaBachHopTrenCaoNguyenTamMaoToanTap18 } from './novels/hoaBachHopTrenCaoNguyenTamMaoToanTap18.js';
-import { linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19 } from './novels/linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19.js';
-import { tamMaoToanTap1ChuyenSaMacSahara } from './novels/tamMaoToanTap1ChuyenSaMacSahara.js';
-import { muaMuaKhongTroLaiTamMaoToanTap } from './novels/muaMuaKhongTroLaiTamMaoToanTap.js';
-import { khocConLacDaTamMaoToanTap } from './novels/khocConLacDaTamMaoToanTap.js';
-import { trongMongHoaRoiBietBaoNhieuTamMaoToanTap05 } from './novels/trongMongHoaRoiBietBaoNhieuTamMaoToanTap05.js';
-import { vanThuyThienSonTauBienTamMaoToanTap06 } from './novels/vanThuyThienSonTauBienTamMaoToanTap06.js';
-import { tangBanMotConNguaTamMaoToanTap07 } from './novels/tangBanMotConNguaTamMaoToanTap07.js';
-import { muaSaoBangTamMaoToanTap11 } from './novels/muaSaoBangTamMaoToanTap11.js';
-import { tuyTuongTamMaoToanTap12 } from './novels/tuyTuongTamMaoToanTap12.js';
 import { diHai } from './novels/diHai.js';
 import { khoLauDaoTrangAmDuongTuBien } from './novels/khoLauDaoTrangAmDuongTuBien.js';
 import { matDaoTruyTung } from './novels/matDaoTruyTung.js';
@@ -511,9 +496,7 @@ import { nguyenDiaDaoLy } from './novels/nguyenDiaDaoLy.js';
 import { nhungChiTietCuaLichSuTronBo5Quyen } from './novels/nhungChiTietCuaLichSuTronBo5Quyen.js';
 import { nghiXuongQuySu } from './novels/nghiXuongQuySu.js';
 import { sieuPhamTuongSu } from './novels/sieuPhamTuongSu.js';
-import { nganHaDeQuocTronBo15Quyen } from './novels/nganHaDeQuocTronBo15Quyen.js';
 import { luuBach } from './novels/luuBach.js';
-import { matDanhDTronBo4TapJokerGame } from './novels/matDanhDTronBo4TapJokerGame.js';
 import { moPhongPham } from './novels/moPhongPham.js';
 import { phaMieuHuuThanTien } from './novels/phaMieuHuuThanTien.js';
 import { danDieuCucDiVanLuc6VoBienMinhGioi } from './novels/danDieuCucDiVanLuc6VoBienMinhGioi.js';
@@ -574,7 +557,6 @@ import { thanhHoanTamQuyen } from './novels/thanhHoanTamQuyen.js';
 import { keChoBanNgheMotCauChuyenDungKhocNhe } from './novels/keChoBanNgheMotCauChuyenDungKhocNhe.js';
 import { hongNamLucNu } from './novels/hongNamLucNu.js';
 import { taLaPhongDoDaiDe } from './novels/taLaPhongDoDaiDe.js';
-import { tuyenTapKindaichiKosuke } from './novels/tuyenTapKindaichiKosuke.js';
 import { toiVoKhaXa } from './novels/toiVoKhaXa.js';
 import { hoSoDieuTraSuKienSieuNhien } from './novels/hoSoDieuTraSuKienSieuNhien.js';
 import { thamHaiDuTan } from './novels/thamHaiDuTan.js';
@@ -618,7 +600,6 @@ import { deCheBinhMinh } from './novels/deCheBinhMinh.js';
 import { daPhongMon } from './novels/daPhongMon.js';
 import { tamDoChi } from './novels/tamDoChi.js';
 import { nhungNamThangToiLamNguoiChim } from './novels/nhungNamThangToiLamNguoiChim.js';
-import { thuatGiaKim } from './novels/thuatGiaKim.js';
 import { vuonDiaDangDauTienCuaPhongTuKy } from './novels/vuonDiaDangDauTienCuaPhongTuKy.js';
 import { canPhongKinCuaSchrodinger } from './novels/canPhongKinCuaSchrodinger.js';
 import { coOpetition } from './novels/coOpetition.js';
@@ -1020,21 +1001,6 @@ export const BOOKS = [
   taChinhLaThienDichCuaCacNguoi,
   moCotSu,
   tuThuTayHa,
-  baoBoiCuaToiTamMaoToanTap13,
-  naoHocKyTamMaoToanTap14,
-  conConHongTranTamMaoToanTap15,
-  tamMaoThanMenTamMaoToanTap16,
-  thienDuongVuiVeCuaToiTamMaoToanTap17,
-  hoaBachHopTrenCaoNguyenTamMaoToanTap18,
-  linhHonToiCuoiTrenLungTrangGiayTamMaoToanTap19,
-  tamMaoToanTap1ChuyenSaMacSahara,
-  muaMuaKhongTroLaiTamMaoToanTap,
-  khocConLacDaTamMaoToanTap,
-  trongMongHoaRoiBietBaoNhieuTamMaoToanTap05,
-  vanThuyThienSonTauBienTamMaoToanTap06,
-  tangBanMotConNguaTamMaoToanTap07,
-  muaSaoBangTamMaoToanTap11,
-  tuyTuongTamMaoToanTap12,
   diHai,
   khoLauDaoTrangAmDuongTuBien,
   matDaoTruyTung,
@@ -1197,9 +1163,7 @@ export const BOOKS = [
   nhungChiTietCuaLichSuTronBo5Quyen,
   nghiXuongQuySu,
   sieuPhamTuongSu,
-  nganHaDeQuocTronBo15Quyen,
   luuBach,
-  matDanhDTronBo4TapJokerGame,
   moPhongPham,
   phaMieuHuuThanTien,
   danDieuCucDiVanLuc6VoBienMinhGioi,
@@ -1260,7 +1224,6 @@ export const BOOKS = [
   keChoBanNgheMotCauChuyenDungKhocNhe,
   hongNamLucNu,
   taLaPhongDoDaiDe,
-  tuyenTapKindaichiKosuke,
   toiVoKhaXa,
   hoSoDieuTraSuKienSieuNhien,
   thamHaiDuTan,
@@ -1304,7 +1267,6 @@ export const BOOKS = [
   daPhongMon,
   tamDoChi,
   nhungNamThangToiLamNguoiChim,
-  thuatGiaKim,
   vuonDiaDangDauTienCuaPhongTuKy,
   canPhongKinCuaSchrodinger,
   coOpetition,
