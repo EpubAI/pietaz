@@ -4,6 +4,8 @@
 // - Nhóm 2: Tiểu thuyết trung & Trường thiên vừa (300k - 2.0M chữ): bậc 100k chữ (+10k/bậc)
 // - Nhóm 3: Đại trường thiên & Siêu phẩm (>= 2.0M chữ): bậc 50k đến 400k và step đều đặn đến 1 triệu
 
+export const SHOW_PRICING = false;
+
 export const FREE_BOOK_IDS = new Set([
   'vang-rong-me-hoac',
   'mon-linh-quai-dam',
@@ -3374,6 +3376,7 @@ export const BOOK_PRICING = {
  * @returns {{ price: number, priceDisplay: string, isFree: boolean, rawWordCountFormatted: string, priceTier: string }}
  */
 export function getBookPrice(book) {
+  if (!SHOW_PRICING) return null;
   if (!book || !book.id) return null;
   const raw = BOOK_PRICING[book.id];
   const pricing = typeof raw === 'number'

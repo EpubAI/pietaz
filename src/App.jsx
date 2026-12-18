@@ -6,7 +6,7 @@ import {
 import BOOKS from './data/booksCatalog.generated.json';
 import { loadBookWithChapters } from './data/bookLoader';
 import { CATEGORIES } from './data/categories';
-import { getBookPrice } from './data/pricing';
+import { getBookPrice, SHOW_PRICING } from './data/pricing';
 import { InteractiveBookCard } from './components/InteractiveBookCard';
 import { CompactBookRow } from './components/CompactBookRow';
 import { BookDetailModal } from './components/BookDetailModal';
@@ -435,8 +435,8 @@ export default function App() {
               }`}
             >
               <option value="default">Sắp xếp: Mới nhất</option>
-              <option value="price-asc">Giá: Thấp ➔ Cao</option>
-              <option value="price-desc">Giá: Cao ➔ Thấp</option>
+              {SHOW_PRICING && <option value="price-asc">Giá: Thấp ➔ Cao</option>}
+              {SHOW_PRICING && <option value="price-desc">Giá: Cao ➔ Thấp</option>}
               <option value="chapters-desc">Quy mô: Nhiều chương nhất</option>
             </select>
             <div className="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-[10px] opacity-60">
@@ -447,6 +447,7 @@ export default function App() {
 
         {/* Mức giá nhanh & Toggle View Mobile */}
         <div className="flex items-center gap-2">
+          {SHOW_PRICING && (
           <div className="relative flex-1">
             <select
               value={pricePreset}
@@ -471,6 +472,7 @@ export default function App() {
               ▼
             </div>
           </div>
+          )}
 
           {isFilterActive && (
             <button
@@ -555,6 +557,7 @@ export default function App() {
             </div>
 
             {/* KHỐI 2: LỌC THEO MỨC GIÁ & KHOẢNG GIÁ TÙY CHỈNH */}
+            {SHOW_PRICING && (
             <div className={`p-4 rounded-xl border ${isDarkMode ? 'bg-[#0C0E14] border-white/[0.08]' : 'bg-white border-black/[0.08]'}`}>
               <div className="flex items-center justify-between pb-2.5 mb-2.5 border-b border-current/10 font-mono text-[11px]">
                 <span className="uppercase tracking-widest text-zinc-400 font-semibold flex items-center gap-1.5">
@@ -664,6 +667,7 @@ export default function App() {
                 )}
               </div>
             </div>
+            )}
 
           </aside>
 
@@ -724,8 +728,8 @@ export default function App() {
                       }`}
                     >
                       <option value="default">Mới cập nhật</option>
-                      <option value="price-asc">Giá: Thấp ➔ Cao</option>
-                      <option value="price-desc">Giá: Cao ➔ Thấp</option>
+                      {SHOW_PRICING && <option value="price-asc">Giá: Thấp ➔ Cao</option>}
+                      {SHOW_PRICING && <option value="price-desc">Giá: Cao ➔ Thấp</option>}
                       <option value="chapters-desc">Quy mô: Nhiều chương nhất</option>
                     </select>
                     <div className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-[10px] opacity-60">
