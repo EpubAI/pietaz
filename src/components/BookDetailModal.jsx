@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { Info, X, BookOpen, Award, FileText } from 'lucide-react';
-import { getBookPrice } from '../data/pricing';
 
 export function BookDetailModal({ book, isOpen, onClose, onRead, onReadBook, isDarkMode }) {
   const [isCoverModalOpen, setIsCoverModalOpen] = useState(false);
@@ -11,7 +10,6 @@ export function BookDetailModal({ book, isOpen, onClose, onRead, onReadBook, isD
 
   const handleRead = onRead || onReadBook || (() => {});
   const coverSrc = book.cover || book.coverImage || './covers/ban-tron-chi-mang.jpg';
-  const pricing = getBookPrice(book);
   const chaptersCount = book.chapters?.length || book.demoChapters?.length || book.demoChaptersCount || 0;
 
   return (

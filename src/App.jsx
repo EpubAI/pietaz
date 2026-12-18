@@ -1,12 +1,11 @@
 import React, { useState, useMemo, useEffect, useRef, useCallback } from 'react';
 import { 
   Sun, Moon, Search, Feather, Send, MessageCircle, X, Sparkles, Compass, LayoutGrid, List,
-  SlidersHorizontal, ArrowUpDown, ArrowUpNarrowWide, ArrowDownWideNarrow, RotateCcw, DollarSign
+  SlidersHorizontal, ArrowUpDown, ArrowUpNarrowWide, ArrowDownWideNarrow, RotateCcw
 } from 'lucide-react';
 import BOOKS from './data/booksCatalog.generated.json';
 import { loadBookWithChapters } from './data/bookLoader';
 import { CATEGORIES } from './data/categories';
-import { getBookPrice, SHOW_PRICING } from './data/pricing';
 import { InteractiveBookCard } from './components/InteractiveBookCard';
 import { CompactBookRow } from './components/CompactBookRow';
 import { BookDetailModal } from './components/BookDetailModal';
@@ -15,15 +14,6 @@ import { TrendingSpotlight } from './components/TrendingSpotlight';
 import { recordBookInteraction, getTrendingBooks, fetchRemoteViews } from './utils/analytics';
 import ReaderModal from './components/ReaderModal';
 import { normalizeVietnamese } from './utils/text';
-
-// Định nghĩa các preset khoảng giá nhanh
-const PRICE_PRESETS = [
-  { id: 'all', label: 'Tất cả mức giá' },
-  { id: 'free', label: 'Miễn phí (0 đ)' },
-  { id: 'under-100k', label: 'Dưới 100.000 đ' },
-  { id: '100k-200k', label: '100.000 - 200.000 đ' },
-  { id: 'above-200k', label: 'Trên 200.000 đ' },
-];
 
 export default function App() {
   const [isDarkMode, setIsDarkMode] = useState(true);
@@ -35,11 +25,7 @@ export default function App() {
   const [trendingTimeframe, setTrendingTimeframe] = useState('week');
   const [remoteViews, setRemoteViews] = useState({});
 
-  // State lọc và sắp xếp theo giá
-  const [pricePreset, setPricePreset] = useState('all');
-  const [customMinPrice, setCustomMinPrice] = useState('');
-  const [customMaxPrice, setCustomMaxPrice] = useState('');
-  const [sortOption, setSortOption] = useState('default'); // 'default' | 'price-asc' | 'price-desc' | 'chapters-desc'
+  const [sortOption, setSortOption] = useState('default'); // 'default' | 'chapters-desc'
 
   // Tự động inject Schema.org JSON-LD CollectionPage + Books vào head để tối ưu Google & AI SEO
   useEffect(() => {
@@ -200,20 +186,14 @@ export default function App() {
   const handleResetFilters = () => {
     setSelectedCategory('all');
     setSearchQuery('');
-    setPricePreset('all');
-    setCustomMinPrice('');
-    setCustomMaxPrice('');
     setSortOption('default');
   };
 
-  const isFilterActive = selectedCategory !== 'all' || searchQuery.trim() !== '' || pricePreset !== 'all' || customMinPrice !== '' || customMaxPrice !== '' || sortOption !== 'default';
+  const isFilterActive = selectedCategory !== 'all' || searchQuery.trim() !== '' || sortOption !== 'default';
 
-  // Filter books với chuẩn hóa không dấu, tìm kiếm toàn diện và lọc theo giá
+  // Filter books với chuẩn hóa không dấu và tìm kiếm toàn diện
   const filteredBooks = useMemo(() => {
     const queryNorm = normalizeVietnamese(searchQuery);
-
-    const minPriceNum = customMinPrice !== '' ? parseInt(customMinPrice.replace(/\D/g, ''), 10) : null;
-    const maxPriceNum = customMaxPrice !== '' ? parseInt(customMaxPrice.replace(/\D/g, ''), 10) : null;
 
     let result = BOOKS.filter((book) => {
       const bookCats = getBookCategories(book);
@@ -240,35 +220,11 @@ export default function App() {
         if (!matchSearch) return false;
       }
 
-      // 3. Lọc theo giá
-      const priceInfo = getBookPrice(book);
-      const bookPrice = priceInfo?.price ?? 0;
-
-      // Lọc theo khoảng tùy chỉnh (Từ ... Đến ...) nếu có nhập
-      if (minPriceNum !== null && !isNaN(minPriceNum) && bookPrice < minPriceNum) {
-        return false;
-      }
-      if (maxPriceNum !== null && !isNaN(maxPriceNum) && bookPrice > maxPriceNum) {
-        return false;
-      }
-
-      // Lọc theo preset (nếu người dùng chưa nhập khoảng tùy chỉnh)
-      if (minPriceNum === null && maxPriceNum === null) {
-        if (pricePreset === 'free' && bookPrice > 0) return false;
-        if (pricePreset === 'under-100k' && (bookPrice <= 0 || bookPrice >= 100000)) return false;
-        if (pricePreset === '100k-200k' && (bookPrice < 100000 || bookPrice > 200000)) return false;
-        if (pricePreset === 'above-200k' && bookPrice <= 200000) return false;
-      }
-
       return true;
     });
 
-    // 4. Sắp xếp danh sách
-    if (sortOption === 'price-asc') {
-      result.sort((a, b) => (getBookPrice(a)?.price ?? 0) - (getBookPrice(b)?.price ?? 0));
-    } else if (sortOption === 'price-desc') {
-      result.sort((a, b) => (getBookPrice(b)?.price ?? 0) - (getBookPrice(a)?.price ?? 0));
-    } else if (sortOption === 'chapters-desc') {
+    // 3. Sắp xếp danh sách
+    if (sortOption === 'chapters-desc') {
       const getChapCount = (b) => {
         const m = (b.totalChapters || '').match(/(\d+)\s*chương/);
         return m ? parseInt(m[1], 10) : (Array.isArray(b.chapters) ? b.chapters.length : 0);
@@ -277,7 +233,7 @@ export default function App() {
     }
 
     return result;
-  }, [selectedCategory, searchQuery, pricePreset, customMinPrice, customMaxPrice, sortOption]);
+  }, [selectedCategory, searchQuery, sortOption]);
 
   return (
     <div className={isDarkMode ? 'dark bg-[#07080B] text-[#E8ECF2] min-h-screen selection:bg-[#E5B54F] selection:text-black font-sans' : 'bg-[#F9FAFB] text-[#1A1F2C] min-h-screen selection:bg-amber-600 selection:text-white font-sans'}>
@@ -435,8 +391,6 @@ export default function App() {
               }`}
             >
               <option value="default">Sắp xếp: Mới nhất</option>
-              {SHOW_PRICING && <option value="price-asc">Giá: Thấp ➔ Cao</option>}
-              {SHOW_PRICING && <option value="price-desc">Giá: Cao ➔ Thấp</option>}
               <option value="chapters-desc">Quy mô: Nhiều chương nhất</option>
             </select>
             <div className="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-[10px] opacity-60">
@@ -445,34 +399,8 @@ export default function App() {
           </div>
         </div>
 
-        {/* Mức giá nhanh & Toggle View Mobile */}
-        <div className="flex items-center gap-2">
-          {SHOW_PRICING && (
-          <div className="relative flex-1">
-            <select
-              value={pricePreset}
-              onChange={(e) => {
-                setPricePreset(e.target.value);
-                setCustomMinPrice('');
-                setCustomMaxPrice('');
-              }}
-              className={`w-full px-2.5 py-1.5 text-xs rounded-lg border outline-none font-mono appearance-none transition-colors pr-7 truncate ${
-                isDarkMode 
-                  ? 'bg-[#121620] border-white/15 text-zinc-100 focus:border-[#E5B54F]' 
-                  : 'bg-white border-black/15 text-zinc-800 focus:border-amber-600'
-              }`}
-            >
-              {PRICE_PRESETS.map((p) => (
-                <option key={p.id} value={p.id}>
-                  {p.label}
-                </option>
-              ))}
-            </select>
-            <div className="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-[10px] opacity-60">
-              ▼
-            </div>
-          </div>
-          )}
+        {/* Toggle View Mobile */}
+        <div className="flex items-center justify-end gap-2">
 
           {isFilterActive && (
             <button
@@ -556,119 +484,6 @@ export default function App() {
               </nav>
             </div>
 
-            {/* KHỐI 2: LỌC THEO MỨC GIÁ & KHOẢNG GIÁ TÙY CHỈNH */}
-            {SHOW_PRICING && (
-            <div className={`p-4 rounded-xl border ${isDarkMode ? 'bg-[#0C0E14] border-white/[0.08]' : 'bg-white border-black/[0.08]'}`}>
-              <div className="flex items-center justify-between pb-2.5 mb-2.5 border-b border-current/10 font-mono text-[11px]">
-                <span className="uppercase tracking-widest text-zinc-400 font-semibold flex items-center gap-1.5">
-                  <DollarSign className="w-3.5 h-3.5 text-[#E5B54F]" />
-                  Mức Giá Tác Phẩm
-                </span>
-                {(pricePreset !== 'all' || customMinPrice || customMaxPrice) && (
-                  <button
-                    onClick={() => {
-                      setPricePreset('all');
-                      setCustomMinPrice('');
-                      setCustomMaxPrice('');
-                    }}
-                    className="text-[10px] text-zinc-400 hover:text-[#E5B54F] flex items-center gap-1"
-                    title="Đặt lại giá"
-                  >
-                    <RotateCcw className="w-3 h-3" />
-                    Reset
-                  </button>
-                )}
-              </div>
-
-              {/* Các nút chọn khoảng giá nhanh */}
-              <div className="space-y-1 mb-3">
-                {PRICE_PRESETS.map((p) => {
-                  const active = pricePreset === p.id && !customMinPrice && !customMaxPrice;
-                  let count = 0;
-                  if (p.id === 'all') count = BOOKS.length;
-                  else if (p.id === 'free') count = BOOKS.filter(b => (getBookPrice(b)?.price ?? 0) === 0).length;
-                  else if (p.id === 'under-100k') count = BOOKS.filter(b => {
-                    const pr = getBookPrice(b)?.price ?? 0;
-                    return pr > 0 && pr < 100000;
-                  }).length;
-                  else if (p.id === '100k-200k') count = BOOKS.filter(b => {
-                    const pr = getBookPrice(b)?.price ?? 0;
-                    return pr >= 100000 && pr <= 200000;
-                  }).length;
-                  else if (p.id === 'above-200k') count = BOOKS.filter(b => (getBookPrice(b)?.price ?? 0) > 200000).length;
-
-                  return (
-                    <button
-                      key={p.id}
-                      onClick={() => {
-                        setPricePreset(p.id);
-                        setCustomMinPrice('');
-                        setCustomMaxPrice('');
-                      }}
-                      className={`w-full flex items-center justify-between px-3 py-1.5 rounded text-xs font-mono transition-all ${
-                        active
-                          ? isDarkMode 
-                            ? 'bg-[#E5B54F] text-black font-semibold' 
-                            : 'bg-amber-600 text-white font-semibold'
-                          : isDarkMode 
-                            ? 'text-zinc-400 hover:text-white hover:bg-white/[0.03]' 
-                            : 'text-zinc-600 hover:text-black hover:bg-black/[0.03]'
-                      }`}
-                    >
-                      <span>{p.label}</span>
-                      <span className={`text-[10px] px-1.5 py-0.2 rounded font-mono ${active ? 'bg-black/20 text-current' : 'opacity-50'}`}>
-                        {count}
-                      </span>
-                    </button>
-                  );
-                })}
-              </div>
-
-              {/* Nhập khoảng giá tùy chỉnh: Từ ... Đến ... */}
-              <div className="pt-2.5 border-t border-current/10">
-                <label className="block text-[11px] font-mono text-zinc-400 mb-1.5 uppercase tracking-wider">
-                  Khoảng giá tùy chỉnh (đ)
-                </label>
-                <div className="flex items-center gap-1.5">
-                  <input
-                    type="number"
-                    step="10000"
-                    min="0"
-                    placeholder="Từ (vd: 50000)"
-                    value={customMinPrice}
-                    onChange={(e) => {
-                      setCustomMinPrice(e.target.value);
-                      setPricePreset('custom');
-                    }}
-                    className={`w-1/2 px-2 py-1 text-[11px] rounded border outline-none font-mono ${
-                      isDarkMode ? 'bg-white/[0.04] border-white/10 text-zinc-100 placeholder-zinc-600 focus:border-[#E5B54F]' : 'bg-black/[0.03] border-black/10 text-zinc-800 placeholder-zinc-400 focus:border-amber-600'
-                    }`}
-                  />
-                  <span className="text-xs text-zinc-500 font-mono">-</span>
-                  <input
-                    type="number"
-                    step="10000"
-                    min="0"
-                    placeholder="Đến (vd: 150000)"
-                    value={customMaxPrice}
-                    onChange={(e) => {
-                      setCustomMaxPrice(e.target.value);
-                      setPricePreset('custom');
-                    }}
-                    className={`w-1/2 px-2 py-1 text-[11px] rounded border outline-none font-mono ${
-                      isDarkMode ? 'bg-white/[0.04] border-white/10 text-zinc-100 placeholder-zinc-600 focus:border-[#E5B54F]' : 'bg-black/[0.03] border-black/10 text-zinc-800 placeholder-zinc-400 focus:border-amber-600'
-                    }`}
-                  />
-                </div>
-                {(customMinPrice || customMaxPrice) && (
-                  <p className="text-[10px] text-[#E5B54F] font-mono mt-1.5">
-                    Đang lọc: {customMinPrice ? `${parseInt(customMinPrice, 10).toLocaleString('vi-VN')} đ` : '0 đ'} ➔ {customMaxPrice ? `${parseInt(customMaxPrice, 10).toLocaleString('vi-VN')} đ` : 'Vô cực'}
-                  </p>
-                )}
-              </div>
-            </div>
-            )}
-
           </aside>
 
           {/* Gallery / Feed of Books */}
@@ -682,18 +497,6 @@ export default function App() {
                   <Sparkles className="w-4 h-4 text-[#E5B54F]" />
                   <span className="text-xs font-normal opacity-50 font-mono">({filteredBooks.length})</span>
                 </h1>
-
-                {/* Badge trạng thái lọc giá nếu đang kích hoạt */}
-                {(pricePreset !== 'all' || customMinPrice || customMaxPrice) && (
-                  <span className={`text-[10px] font-mono px-2 py-0.5 rounded-full border flex items-center gap-1 ${
-                    isDarkMode ? 'bg-[#E5B54F]/10 border-[#E5B54F]/30 text-[#E5B54F]' : 'bg-amber-50 border-amber-300 text-amber-800'
-                  }`}>
-                    <DollarSign className="w-3 h-3" />
-                    {customMinPrice || customMaxPrice 
-                      ? `${customMinPrice || '0'} - ${customMaxPrice || '∞'} đ`
-                      : PRICE_PRESETS.find(p => p.id === pricePreset)?.label}
-                  </span>
-                )}
 
                 {isFilterActive && (
                   <button
@@ -728,8 +531,6 @@ export default function App() {
                       }`}
                     >
                       <option value="default">Mới cập nhật</option>
-                      {SHOW_PRICING && <option value="price-asc">Giá: Thấp ➔ Cao</option>}
-                      {SHOW_PRICING && <option value="price-desc">Giá: Cao ➔ Thấp</option>}
                       <option value="chapters-desc">Quy mô: Nhiều chương nhất</option>
                     </select>
                     <div className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-[10px] opacity-60">

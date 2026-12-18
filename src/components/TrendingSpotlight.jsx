@@ -1,6 +1,5 @@
 import React, { useRef } from 'react';
 import { Flame, ChevronLeft, ChevronRight, TrendingUp, BookOpen, Eye } from 'lucide-react';
-import { getBookPrice } from '../data/pricing';
 
 export function TrendingSpotlight({ 
   trendingItems, 
@@ -106,7 +105,6 @@ export function TrendingSpotlight({
       >
         {trendingItems.map((item, idx) => {
           const { book, score } = item;
-          const pricing = getBookPrice(book);
           const coverSrc = book.cover || book.coverImage || './covers/ban-tron-chi-mang.jpg';
           const rank = idx + 1;
 
@@ -196,18 +194,6 @@ export function TrendingSpotlight({
                   <BookOpen className="w-3 h-3" />
                   <span>Đọc thử</span>
                 </button>
-
-                {pricing && (
-                  <span className={`text-[10px] font-mono font-bold px-2 py-1 rounded-md border ${
-                    pricing.isFree
-                      ? 'bg-emerald-500/20 border-emerald-400/40 text-emerald-400'
-                      : isDarkMode
-                        ? 'bg-white/[0.04] border-white/10 text-zinc-300'
-                        : 'bg-black/[0.04] border-black/10 text-zinc-700'
-                  }`}>
-                    {pricing.isFree ? 'FREE' : pricing.priceDisplay}
-                  </span>
-                )}
               </div>
             </div>
           );

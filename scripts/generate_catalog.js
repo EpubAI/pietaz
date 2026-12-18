@@ -87,9 +87,6 @@ for (const varName of orderedVars) {
       tags: Array.isArray(book.tags) ? book.tags : [],
       rawWordCount: book.rawWordCount,
       rawChapters: book.rawChapters,
-      price: book.price,
-      priceDisplay: book.priceDisplay,
-      priceTier: book.priceTier,
       demoChaptersCount,
       _moduleKey: `./novels/${fileName}`,
       _exportName: varName

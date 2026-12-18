@@ -1,13 +1,11 @@
 import React, { useRef, useState } from 'react';
-import { BookOpen, Calendar, Maximize2, Tag, ChevronRight, Layers } from 'lucide-react';
-import { getBookPrice } from '../data/pricing';
+import { BookOpen, Calendar, Maximize2, ChevronRight, Layers } from 'lucide-react';
 
 export function CompactBookRow({ book, onRead, isDarkMode, onSelectDetail, onCoverHoverStart, onCoverHoverEnd }) {
   const [rotate, setRotate] = useState({ x: 0, y: 0 });
   const containerRef = useRef(null);
 
   const coverSrc = book.cover || book.coverImage || './covers/ban-tron-chi-mang.jpg';
-  const pricing = getBookPrice(book);
 
   const handleMouseMove = (e) => {
     if (!containerRef.current) return;
@@ -136,31 +134,8 @@ export function CompactBookRow({ book, onRead, isDarkMode, onSelectDetail, onCov
           )}
         </div>
 
-        {/* CỘT PHẢI: GIÁ & NÚT THAO TÁC */}
+        {/* CỘT PHẢI: NÚT THAO TÁC */}
         <div className="w-full sm:w-44 flex-shrink-0 flex flex-col justify-between sm:items-end gap-2.5 pt-2 sm:pt-0 border-t sm:border-t-0 sm:border-l sm:pl-5 border-current/10 self-stretch">
-          {/* Price badge */}
-          {pricing && (
-            <div className={`w-full py-1.5 px-2.5 rounded-lg border font-mono text-xs font-bold flex items-center justify-between sm:justify-center gap-1.5 shadow-sm ${
-              pricing.isFree
-                ? 'bg-emerald-500/20 border-emerald-400 text-emerald-400 shadow-[0_0_12px_rgba(16,185,129,0.2)]'
-                : isDarkMode
-                  ? 'bg-[#E5B54F]/10 border-[#E5B54F]/40 text-[#E5B54F]'
-                  : 'bg-amber-50 border-amber-300 text-amber-900'
-            }`}>
-              <div className="flex items-center gap-1 text-[10px] font-bold tracking-wider">
-                <Tag className={`w-3 h-3 ${pricing.isFree ? 'text-emerald-400' : 'text-[#E5B54F]'}`} />
-                <span>{pricing.isFree ? 'FREE' : 'GIÁ:'}</span>
-              </div>
-              <span className={`text-xs uppercase tracking-wide px-1.5 py-0.2 rounded ${
-                pricing.isFree
-                  ? 'bg-emerald-500 text-black font-black'
-                  : 'text-[#E5B54F] font-black'
-              }`}>
-                {pricing.priceDisplay}
-              </span>
-            </div>
-          )}
-
           {/* Action buttons */}
           <div className="w-full space-y-1.5 mt-auto">
             <button
